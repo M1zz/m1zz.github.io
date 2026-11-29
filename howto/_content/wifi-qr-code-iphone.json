@@ -1,0 +1,76 @@
+{
+  "app": "myfi",
+  "updated": "2026-11-30",
+  "related": ["share-wifi-password-iphone", "printable-wifi-sign"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 와이파이 QR 코드 만들기 (앱 없이 · 1분)",
+      "description": "iOS 18 이상이면 암호 앱에서 바로 와이파이 QR을 띄울 수 있습니다. 순서, 안 보일 때 해결법, 오래된 iOS에서 만드는 법까지 정리했습니다.",
+      "h1": "아이폰에서 와이파이 QR 코드 만드는 법",
+      "answer": "<p><b>iOS 18 이상이면 앱 없이 됩니다.</b> <b>암호</b> 앱 ▸ <b>Wi-Fi</b> ▸ 네트워크 선택 ▸ <b>네트워크 QR 코드 보기</b>를 누르면 QR이 뜨고, 상대가 카메라로 비추면 바로 연결됩니다.</p><p>그보다 오래된 iOS라면 아래 'QR 직접 만들기'의 글자 형식으로 아무 QR 생성기에서나 만들 수 있습니다.</p>",
+      "steps": [
+        {"name": "암호 앱 열기", "text": "iOS 18부터 들어 있는 <b>암호</b> 앱(열쇠 아이콘)을 엽니다. 홈 화면에 없으면 화면 가운데를 아래로 쓸어 '암호'로 검색하세요."},
+        {"name": "Wi-Fi 고르기", "text": "<b>Wi-Fi</b> 항목을 누르면 이 아이폰이 한 번이라도 접속한 와이파이 목록이 나옵니다. 공유할 네트워크를 누릅니다."},
+        {"name": "QR 코드 띄우기", "text": "<b>네트워크 QR 코드 보기</b>를 누르면 화면에 QR이 뜹니다. Face ID로 잠금을 풀어야 할 수 있습니다."},
+        {"name": "상대가 카메라로 비추기", "text": "상대 아이폰은 기본 <b>카메라</b> 앱으로 QR을 비추고 '네트워크 연결' 알림을 누르면 끝입니다. 안드로이드도 대부분 기본 카메라나 QR 스캐너로 연결됩니다."},
+        {"name": "필요하면 저장", "text": "QR을 자주 쓴다면 스크린숏을 찍어 두거나 인쇄해 둡니다. 비밀번호가 담긴 그림이므로 공개된 곳에 올리지 마세요."}
+      ],
+      "sections": [
+        {"h2": "QR 직접 만들기 (iOS 17 이하 · 다른 기기)", "html": "<p>와이파이 QR은 사실 정해진 형식의 글자입니다. 아래 글자를 아무 QR 생성기(웹 · 단축어 앱의 'QR 코드 생성' 동작)에 넣으면 같은 QR이 됩니다.</p><p><code>WIFI:T:WPA;S:와이파이이름;P:비밀번호;;</code></p><ul><li><code>T</code>는 보안 방식입니다. 요즘 공유기는 대부분 <code>WPA</code>(WPA2 · WPA3 포함), 비밀번호가 없으면 <code>nopass</code>.</li><li>이름이나 비밀번호에 <code>; , : \\ \"</code>가 들어 있으면 앞에 <code>\\</code>를 붙여야 합니다. 이걸 빠뜨리면 QR은 찍히는데 연결이 안 됩니다.</li><li>숨긴 네트워크라면 끝에 <code>H:true;</code>를 더합니다.</li></ul>"},
+        {"h2": "QR이 안 보이거나 연결이 안 될 때", "html": "<ul><li><b>암호 앱에 Wi-Fi 항목이 없다</b>: iOS 18 이상인지 확인하세요(설정 ▸ 일반 ▸ 정보).</li><li><b>목록에 그 와이파이가 없다</b>: 이 아이폰이 접속한 적 있는 네트워크만 나옵니다. 처음 보는 와이파이라면 위의 형식으로 직접 만드세요.</li><li><b>찍었는데 연결 실패</b>: 비밀번호가 바뀌었거나 특수문자 처리가 빠진 경우가 대부분입니다.</li><li><b>회사 · 학교 와이파이</b>: 아이디와 비밀번호를 함께 쓰는 엔터프라이즈 방식은 QR로 연결되지 않습니다.</li></ul>"}
+      ],
+      "app": "<p>마이파이는 지금 연결된 와이파이 이름을 알아보고 비밀번호만 넣으면 QR을 만들어 줍니다. 만든 QR은 이미지로 보내거나, 홈 화면 · 잠금화면 <b>위젯</b>에 띄워 두고 탭하면 큰 QR로 열 수 있습니다. 내 <b>핫스팟</b>도 QR로 나눌 수 있고, 반대로 벽에 붙은 와이파이 안내문을 <b>찍으면</b> 이름과 비밀번호를 읽어 바로 연결합니다.</p>",
+      "faq": [
+        {"q": "와이파이 QR 코드에 비밀번호가 그대로 들어 있나요?", "a": "네. QR을 읽으면 이름과 비밀번호를 글자로 볼 수 있습니다. 손님에게 주는 QR은 집 · 매장의 주 네트워크 말고 게스트 네트워크로 만드는 게 안전합니다."},
+        {"q": "내 아이폰에 저장된 와이파이 비밀번호도 볼 수 있나요?", "a": "설정 ▸ Wi-Fi ▸ 네트워크 옆 (i) ▸ 암호를 누르고 Face ID로 확인하면 보이고 복사할 수 있습니다(iOS 16 이상)."},
+        {"q": "안드로이드 폰도 아이폰이 만든 QR로 연결되나요?", "a": "대부분 됩니다. 와이파이 QR은 표준 형식이라 안드로이드 카메라나 와이파이 설정의 QR 스캔으로 연결됩니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Make a Wi-Fi QR Code on iPhone (No App Needed)",
+      "description": "On iOS 18 or later the Passwords app shows a Wi-Fi QR code in a few taps. Steps, fixes when it doesn't appear, and how to make one on older iOS.",
+      "h1": "How to make a Wi-Fi QR code on iPhone",
+      "answer": "<p><b>On iOS 18 or later you don't need an app.</b> Open <b>Passwords</b> ▸ <b>Wi-Fi</b> ▸ pick the network ▸ <b>Show Network QR Code</b>. Anyone who points their camera at it joins right away.</p><p>On older iOS, put the text format shown below into any QR generator.</p>",
+      "steps": [
+        {"name": "Open the Passwords app", "text": "Open the <b>Passwords</b> app (the key icon, built in since iOS 18). If it isn't on your Home Screen, swipe down and search for “Passwords”."},
+        {"name": "Tap Wi-Fi", "text": "The <b>Wi-Fi</b> section lists every network this iPhone has joined. Tap the one you want to share."},
+        {"name": "Show the QR code", "text": "Tap <b>Show Network QR Code</b>. You may need to unlock with Face ID."},
+        {"name": "Let the other person scan it", "text": "On another iPhone, open the regular <b>Camera</b> app, point it at the code and tap the “Join network” banner. Most Android phones can scan it with their camera too."},
+        {"name": "Save it if you share often", "text": "Take a screenshot or print it. The image contains your password, so don't post it publicly."}
+      ],
+      "sections": [
+        {"h2": "Make the QR code yourself (iOS 17 or earlier)", "html": "<p>A Wi-Fi QR code is just text in a fixed format. Paste this into any QR generator (a website, or the “Generate QR Code” action in the Shortcuts app):</p><p><code>WIFI:T:WPA;S:NetworkName;P:password;;</code></p><ul><li><code>T</code> is the security type: <code>WPA</code> for almost every modern router (WPA2 and WPA3 included), <code>nopass</code> for an open network.</li><li>If the name or password contains <code>; , : \\ \"</code>, put a <code>\\</code> before that character. Skipping this is the most common reason a code scans but won't connect.</li><li>For a hidden network, add <code>H:true;</code> at the end.</li></ul>"},
+        {"h2": "If the code doesn't show up or won't connect", "html": "<ul><li><b>No Wi-Fi section in Passwords</b>: check you're on iOS 18 or later (Settings ▸ General ▸ About).</li><li><b>The network isn't listed</b>: only networks this iPhone has joined appear. Build the code by hand with the format above.</li><li><b>Scans but fails to join</b>: usually the password changed or a special character wasn't escaped.</li><li><b>Work or school Wi-Fi</b>: enterprise networks that need a username and password can't be shared with a QR code.</li></ul>"}
+      ],
+      "app": "<p>MyFi recognizes the network you're on, so you only type the password and it makes the QR code. Send the code as an image, or keep it in a Home Screen or Lock Screen <b>widget</b> that opens a large code with one tap. You can share your <b>hotspot</b> the same way, and when you're the guest, <b>snap a photo</b> of a Wi-Fi sign and MyFi reads the name and password and connects.</p>",
+      "faq": [
+        {"q": "Does a Wi-Fi QR code contain my password?", "a": "Yes. Anyone who scans it can read the network name and password as text. For guests, make the code for a guest network rather than your main one."},
+        {"q": "Can I see a saved Wi-Fi password on my iPhone?", "a": "Yes, on iOS 16 or later: Settings ▸ Wi-Fi ▸ tap (i) next to the network ▸ Password, then confirm with Face ID. You can copy it from there."},
+        {"q": "Can Android phones join from a QR code made on iPhone?", "a": "Usually yes. The Wi-Fi QR format is a standard, so Android cameras and the QR option in Wi-Fi settings can read it."}
+      ]
+    },
+    "ja": {
+      "title": "iPhoneでWi-FiのQRコードを作る方法(アプリ不要)",
+      "description": "iOS 18以降なら「パスワード」アプリからWi-FiのQRコードをすぐ表示できます。手順、表示されないときの対処、古いiOSでの作り方をまとめました。",
+      "h1": "iPhoneでWi-FiのQRコードを作る方法",
+      "answer": "<p><b>iOS 18以降ならアプリは要りません。</b><b>パスワード</b>App ▸ <b>Wi-Fi</b> ▸ ネットワークを選ぶ ▸ <b>ネットワークのQRコードを表示</b>。相手がカメラで読み取ればすぐにつながります。</p><p>それより古いiOSでは、下の「自分で作る」の書式をQRコード作成サービスに入れれば同じものが作れます。</p>",
+      "steps": [
+        {"name": "パスワードAppを開く", "text": "iOS 18から入っている<b>パスワード</b>App(鍵のアイコン)を開きます。ホーム画面にないときは、画面中央を下にスワイプして検索します。"},
+        {"name": "Wi-Fiを選ぶ", "text": "<b>Wi-Fi</b>を開くと、このiPhoneが接続したことのあるネットワークが並びます。共有したいものをタップします。"},
+        {"name": "QRコードを表示", "text": "<b>ネットワークのQRコードを表示</b>をタップします。Face IDでの確認が必要な場合があります。"},
+        {"name": "相手がカメラで読み取る", "text": "相手のiPhoneは標準の<b>カメラ</b>で読み取り、「ネットワークに接続」の通知をタップするだけです。多くのAndroidもカメラで読み取れます。"},
+        {"name": "よく使うなら保存", "text": "スクリーンショットを撮るか印刷しておきます。パスワードを含む画像なので、公開の場には載せないでください。"}
+      ],
+      "sections": [
+        {"h2": "自分でQRコードを作る(iOS 17以前)", "html": "<p>Wi-FiのQRコードは決まった書式の文字です。次の文字をQRコード作成サイトやショートカットAppの「QRコードを生成」に入れれば作れます。</p><p><code>WIFI:T:WPA;S:ネットワーク名;P:パスワード;;</code></p><ul><li><code>T</code>は暗号化方式。いまのルーターはほぼ<code>WPA</code>(WPA2・WPA3を含む)、パスワードなしは<code>nopass</code>。</li><li>名前やパスワードに<code>; , : \\ \"</code>が含まれるときは前に<code>\\</code>を付けます。これを忘れると読み取れても接続できません。</li><li>ステルスSSIDは最後に<code>H:true;</code>を追加します。</li></ul>"},
+        {"h2": "表示されない・つながらないとき", "html": "<ul><li><b>パスワードAppにWi-Fiがない</b>:iOS 18以降か確認してください(設定 ▸ 一般 ▸ 情報)。</li><li><b>一覧にそのWi-Fiがない</b>:このiPhoneが接続したネットワークだけが表示されます。上の書式で作ってください。</li><li><b>読み取れるが接続できない</b>:パスワードの変更か、記号のエスケープ漏れがほとんどです。</li><li><b>会社・学校のWi-Fi</b>:IDとパスワードを使うエンタープライズ方式はQRで共有できません。</li></ul>"}
+      ],
+      "app": "<p>MyFiは接続中のネットワーク名を自動で認識するので、パスワードを入れるだけでQRコードができます。画像で送ったり、ホーム画面・ロック画面の<b>ウィジェット</b>に置いてタップで大きく表示したりできます。<b>インターネット共有</b>もQRで渡せ、ゲストの立場ならWi-Fi案内を<b>撮影</b>するだけで名前とパスワードを読み取って接続します。</p>",
+      "faq": [
+        {"q": "Wi-FiのQRコードにはパスワードがそのまま入っていますか?", "a": "はい。読み取るとネットワーク名とパスワードを文字で見られます。来客用にはメインではなくゲスト用ネットワークで作るのが安全です。"},
+        {"q": "iPhoneに保存されたWi-Fiのパスワードを見られますか?", "a": "iOS 16以降なら、設定 ▸ Wi-Fi ▸ ネットワーク横の(i) ▸ パスワードをタップし、Face IDで確認すると表示・コピーできます。"},
+        {"q": "AndroidでもiPhoneで作ったQRで接続できますか?", "a": "たいていできます。Wi-FiのQRは共通の書式なので、AndroidのカメラやWi-Fi設定のQRスキャンで読み取れます。"}
+      ]
+    }
+  }
+}

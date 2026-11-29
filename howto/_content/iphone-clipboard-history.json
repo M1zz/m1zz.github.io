@@ -1,0 +1,55 @@
+{
+  "app": "clipkeyboard",
+  "updated": "2026-11-30",
+  "related": ["iphone-text-replacement", "iphone-type-address-fast"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 클립보드 기록 보는 법 (있는 것 · 없는 것 정리)",
+      "description": "아이폰에는 클립보드 기록(히스토리)이 없고 마지막으로 복사한 것 하나만 남습니다. 지금 클립보드 확인하는 법, 기록처럼 쓰는 방법 3가지를 정리했습니다.",
+      "h1": "아이폰 클립보드 기록 보는 법",
+      "answer": "<p><b>아이폰에는 클립보드 기록 기능이 없습니다.</b> 복사하면 이전 것은 사라지고, 마지막으로 복사한 <b>하나만</b> 남습니다. 지금 클립보드에 무엇이 있는지는 아무 입력칸을 길게 눌러 <b>붙여넣기</b>하면 볼 수 있습니다.</p><p>지난 복사를 다시 쓰고 싶다면 메모에 모아 두거나, 단축어, 클립보드를 모아 주는 앱을 써야 합니다.</p>",
+      "steps": [
+        {"name": "지금 클립보드 확인", "text": "메모 앱 새 메모에서 빈 곳을 길게 누르고 <b>붙여넣기</b>를 누르면 지금 복사된 내용이 나옵니다. 최신 iOS에서는 다른 앱 입력칸을 열면 키보드 위에 방금 복사한 것이 제안으로 뜨기도 합니다."},
+        {"name": "자주 다시 쓰는 건 메모에 모으기", "text": "계좌번호 · 주소처럼 여러 번 쓸 것은 복사한 김에 고정 메모 하나에 붙여 둡니다. 가장 단순하고 확실한 방법입니다."},
+        {"name": "단축어로 클립보드 저장하기", "text": "<b>단축어</b> 앱에서 '클립보드 가져오기' → '메모에 추가' 동작으로 단축어를 만들고, 뒷면 탭이나 홈 화면에 두면 버튼 한 번에 지금 복사한 걸 메모에 쌓을 수 있습니다."},
+        {"name": "맥이 있다면", "text": "같은 Apple 계정이면 아이폰에서 복사한 것을 맥에서 바로 붙여넣을 수 있습니다(유니버설 클립보드). 맥(macOS 26 이상)에는 Spotlight에서 클립보드 기록을 볼 수 있습니다."},
+        {"name": "기록이 꼭 필요하면 앱 쓰기", "text": "iOS는 다른 앱이 몰래 클립보드를 읽지 못하게 막기 때문에, 클립보드 앱은 <b>앱을 열 때</b> 방금 복사한 것을 담는 방식으로 동작합니다."}
+      ],
+      "sections": [
+        {"h2": "'붙여넣기를 허용하겠습니까?' 창은 뭔가요", "html": "<p>앱이 클립보드를 읽으려 할 때 iOS가 묻는 창입니다. 내가 붙여넣으려 한 게 아니라면 '허용 안 함'을 누르세요. 설정 ▸ 앱 ▸ 그 앱 ▸ <b>다른 앱에서 붙여넣기</b>에서 항상 허용 · 묻기 · 거부를 정할 수 있습니다.</p>"},
+        {"h2": "클립보드 지우기", "html": "<p>비밀번호 같은 민감한 걸 복사했다면, 아무 글자(공백 하나)를 다시 복사하면 덮어써져 사라집니다.</p>"}
+      ],
+      "app": "<p>클립키보드는 복사한 뒤 앱이나 키보드를 열면 그 내용을 <b>'최근'에 담아 두고</b>, 이메일 · 전화번호 · 주소 · 카드번호 · IBAN을 알아서 분류해 나중에 바로 찾게 해 줍니다. 계속 쓸 것은 문구로 저장해 키보드에서 탭 한 번에 넣고, 민감한 건 Face ID로 잠가 둘 수 있습니다. 저장한 내용은 기기 안에만, iCloud 백업을 켜면 내 iCloud에 암호화되어 보관됩니다.</p>",
+      "app_note": " · 문구를 100번 넣을 때까지 모든 기능 무료",
+      "faq": [
+        {"q": "아이폰 클립보드는 어디에 있나요?", "a": "따로 보는 화면은 없습니다. 입력칸을 길게 눌러 붙여넣기 하면 지금 복사된 내용을 확인할 수 있습니다."},
+        {"q": "지난번에 복사한 걸 되살릴 수 있나요?", "a": "기본 기능으로는 안 됩니다. 새로 복사하는 순간 이전 내용은 덮어써집니다. 앞으로를 위해 메모 · 단축어 · 클립보드 앱을 써 두세요."},
+        {"q": "클립보드 앱은 안전한가요?", "a": "복사한 내용이 서버로 가는지 개인정보 처리방침을 확인하세요. 기기 안에만 저장하는 앱을 고르는 게 좋습니다."}
+      ]
+    },
+    "en": {
+      "title": "iPhone Clipboard History: Where It Is (and Isn't) and What to Use Instead",
+      "description": "iPhone has no clipboard history; it keeps only the last thing you copied. How to see what's on your clipboard now, and three ways to keep a history yourself.",
+      "h1": "How to see clipboard history on iPhone",
+      "answer": "<p><b>iPhone doesn't have a clipboard history.</b> Each copy replaces the previous one, so only the <b>last item</b> is kept. To see what's on the clipboard right now, long-press any text field and tap <b>Paste</b>.</p><p>To reuse older copies, you need to collect them yourself: in Notes, with a shortcut, or with a clipboard app.</p>",
+      "steps": [
+        {"name": "Check the current clipboard", "text": "In a new note, long-press an empty spot and tap <b>Paste</b>. On recent iOS versions, opening a text field in another app may also show what you just copied as a suggestion above the keyboard."},
+        {"name": "Collect things you reuse in a note", "text": "For account numbers, addresses and similar, paste them into one pinned note as you copy them. Simple and reliable."},
+        {"name": "Save the clipboard with a shortcut", "text": "In <b>Shortcuts</b>, build “Get Clipboard” → “Append to Note”. Put it on Back Tap or your Home Screen and one tap adds the current copy to a running note."},
+        {"name": "If you have a Mac", "text": "With the same Apple Account, Universal Clipboard lets you paste on your Mac what you copied on iPhone. On macOS 26 or later, the Mac keeps a clipboard history in Spotlight."},
+        {"name": "Use an app if you need real history", "text": "iOS doesn't let apps read the clipboard silently, so clipboard apps save what you copied <b>when you open them</b>."}
+      ],
+      "sections": [
+        {"h2": "What is the “Allow Paste?” prompt?", "html": "<p>iOS asks when an app tries to read your clipboard. If you didn't mean to paste, tap Don't Allow. In Settings ▸ Apps ▸ that app ▸ <b>Paste from Other Apps</b>, you can choose Allow, Ask or Deny.</p>"},
+        {"h2": "Clearing the clipboard", "html": "<p>If you copied a password or something sensitive, copy a single space and it's overwritten.</p>"}
+      ],
+      "app": "<p>Clip Keyboard saves what you copied to <b>Recent</b> when you open the app or keyboard, and sorts emails, phone numbers, addresses, card numbers and IBANs so you can find them later. Keep anything you reuse as a snippet and insert it with one tap from the keyboard, and lock sensitive ones behind Face ID. Everything stays on the device, or encrypted in your own iCloud if you turn on backup.</p>",
+      "app_note": " · every feature is free for your first 100 snippet inserts",
+      "faq": [
+        {"q": "Where is the clipboard on iPhone?", "a": "There's no screen for it. Long-press a text field and tap Paste to see what's currently copied."},
+        {"q": "Can I recover something I copied earlier?", "a": "Not with built-in features; a new copy overwrites the old one. Set up a note, shortcut or clipboard app for the future."},
+        {"q": "Are clipboard apps safe?", "a": "Check the privacy policy to see whether copied text leaves your device. Prefer apps that store it only on your device."}
+      ]
+    }
+  }
+}

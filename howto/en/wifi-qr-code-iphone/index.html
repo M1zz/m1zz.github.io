@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Make a Wi-Fi QR Code on iPhone (No App Needed)</title>
+<meta name="description" content="On iOS 18 or later the Passwords app shows a Wi-Fi QR code in a few taps. Steps, fixes when it doesn&#x27;t appear, and how to make one on older iOS.">
+<link rel="canonical" href="https://m1zz.github.io/howto/en/wifi-qr-code-iphone/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/howto/ko/wifi-qr-code-iphone/"><link rel="alternate" hreflang="en" href="https://m1zz.github.io/howto/en/wifi-qr-code-iphone/"><link rel="alternate" hreflang="ja" href="https://m1zz.github.io/howto/ja/wifi-qr-code-iphone/"><link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/howto/en/wifi-qr-code-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Make a Wi-Fi QR Code on iPhone (No App Needed)">
+<meta property="og:description" content="On iOS 18 or later the Passwords app shows a Wi-Fi QR code in a few taps. Steps, fixes when it doesn&#x27;t appear, and how to make one on older iOS.">
+<meta property="og:url" content="https://m1zz.github.io/howto/en/wifi-qr-code-iphone/">
+<meta property="og:image" content="https://m1zz.github.io/WifiSnap/icon.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Leeo">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/howto/howto.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "How to make a Wi-Fi QR code on iPhone", "description": "On iOS 18 or later the Passwords app shows a Wi-Fi QR code in a few taps. Steps, fixes when it doesn't appear, and how to make one on older iOS.", "inLanguage": "en", "step": [{"@type": "HowToStep", "position": 1, "name": "Open the Passwords app", "text": "Open the Passwords app (the key icon, built in since iOS 18). If it isn't on your Home Screen, swipe down and search for “Passwords”."}, {"@type": "HowToStep", "position": 2, "name": "Tap Wi-Fi", "text": "The Wi-Fi section lists every network this iPhone has joined. Tap the one you want to share."}, {"@type": "HowToStep", "position": 3, "name": "Show the QR code", "text": "Tap Show Network QR Code. You may need to unlock with Face ID."}, {"@type": "HowToStep", "position": 4, "name": "Let the other person scan it", "text": "On another iPhone, open the regular Camera app, point it at the code and tap the “Join network” banner. Most Android phones can scan it with their camera too."}, {"@type": "HowToStep", "position": 5, "name": "Save it if you share often", "text": "Take a screenshot or print it. The image contains your password, so don't post it publicly."}]}, {"@type": "SoftwareApplication", "name": "MyFi: Wi-Fi QR", "operatingSystem": "iOS", "applicationCategory": "UtilitiesApplication", "url": "https://apps.apple.com/app/id6793472383", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does a Wi-Fi QR code contain my password?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Anyone who scans it can read the network name and password as text. For guests, make the code for a guest network rather than your main one."}}, {"@type": "Question", "name": "Can I see a saved Wi-Fi password on my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, on iOS 16 or later: Settings ▸ Wi-Fi ▸ tap (i) next to the network ▸ Password, then confirm with Face ID. You can copy it from there."}}, {"@type": "Question", "name": "Can Android phones join from a QR code made on iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Usually yes. The Wi-Fi QR format is a standard, so Android cameras and the QR option in Wi-Fi settings can read it."}}]}]}</script>
+</head>
+
+<body><main>
+<nav class="crumb"><a href="https://m1zz.github.io/howto/en/">All guides</a></nav>
+<p class="langs"><a href="https://m1zz.github.io/howto/ko/wifi-qr-code-iphone/" hreflang="ko">KO</a> · <b>EN</b> · <a href="https://m1zz.github.io/howto/ja/wifi-qr-code-iphone/" hreflang="ja">JA</a></p>
+<h1>How to make a Wi-Fi QR code on iPhone</h1>
+<p class="meta">Updated 2026-11-30 · By Leeo</p>
+<div class="answer"><p><b>On iOS 18 or later you don't need an app.</b> Open <b>Passwords</b> ▸ <b>Wi-Fi</b> ▸ pick the network ▸ <b>Show Network QR Code</b>. Anyone who points their camera at it joins right away.</p><p>On older iOS, put the text format shown below into any QR generator.</p></div>
+<h2>Step by step</h2><ol class="steps">
+<li><b>Open the Passwords app</b><br>Open the <b>Passwords</b> app (the key icon, built in since iOS 18). If it isn't on your Home Screen, swipe down and search for “Passwords”.</li>
+<li><b>Tap Wi-Fi</b><br>The <b>Wi-Fi</b> section lists every network this iPhone has joined. Tap the one you want to share.</li>
+<li><b>Show the QR code</b><br>Tap <b>Show Network QR Code</b>. You may need to unlock with Face ID.</li>
+<li><b>Let the other person scan it</b><br>On another iPhone, open the regular <b>Camera</b> app, point it at the code and tap the “Join network” banner. Most Android phones can scan it with their camera too.</li>
+<li><b>Save it if you share often</b><br>Take a screenshot or print it. The image contains your password, so don't post it publicly.</li>
+</ol>
+<h2>Make the QR code yourself (iOS 17 or earlier)</h2><p>A Wi-Fi QR code is just text in a fixed format. Paste this into any QR generator (a website, or the “Generate QR Code” action in the Shortcuts app):</p><p><code>WIFI:T:WPA;S:NetworkName;P:password;;</code></p><ul><li><code>T</code> is the security type: <code>WPA</code> for almost every modern router (WPA2 and WPA3 included), <code>nopass</code> for an open network.</li><li>If the name or password contains <code>; , : \ "</code>, put a <code>\</code> before that character. Skipping this is the most common reason a code scans but won't connect.</li><li>For a hidden network, add <code>H:true;</code> at the end.</li></ul>
+<h2>If the code doesn&#x27;t show up or won&#x27;t connect</h2><ul><li><b>No Wi-Fi section in Passwords</b>: check you're on iOS 18 or later (Settings ▸ General ▸ About).</li><li><b>The network isn't listed</b>: only networks this iPhone has joined appear. Build the code by hand with the format above.</li><li><b>Scans but fails to join</b>: usually the password changed or a special character wasn't escaped.</li><li><b>Work or school Wi-Fi</b>: enterprise networks that need a username and password can't be shared with a QR code.</li></ul>
+<section class="app"><img src="https://m1zz.github.io/WifiSnap/icon.png" alt="" width="64" height="64" loading="lazy"><div><h2>A faster way: MyFi: Wi-Fi QR</h2><p>MyFi recognizes the network you're on, so you only type the password and it makes the QR code. Send the code as an image, or keep it in a Home Screen or Lock Screen <b>widget</b> that opens a large code with one tap. You can share your <b>hotspot</b> the same way, and when you're the guest, <b>snap a photo</b> of a Wi-Fi sign and MyFi reads the name and password and connects.</p><p><a class="btn" href="https://apps.apple.com/app/id6793472383?ct=seo-wifi-qr-code-iphone&amp;mt=8">Get it on the App Store</a> <a href="https://m1zz.github.io/WifiSnap/en/">About the app</a></p><p class="small">Free to download</p></div></section>
+<h2>FAQ</h2>
+<details><summary>Does a Wi-Fi QR code contain my password?</summary><p>Yes. Anyone who scans it can read the network name and password as text. For guests, make the code for a guest network rather than your main one.</p></details>
+<details><summary>Can I see a saved Wi-Fi password on my iPhone?</summary><p>Yes, on iOS 16 or later: Settings ▸ Wi-Fi ▸ tap (i) next to the network ▸ Password, then confirm with Face ID. You can copy it from there.</p></details>
+<details><summary>Can Android phones join from a QR code made on iPhone?</summary><p>Usually yes. The Wi-Fi QR format is a standard, so Android cameras and the QR option in Wi-Fi settings can read it.</p></details>
+<h2>Related guides</h2><ul class="related">
+<li><a href="https://m1zz.github.io/howto/en/printable-wifi-sign/">How to make a printable Wi-Fi sign with a QR code</a></li>
+<li><a href="https://m1zz.github.io/howto/en/share-wifi-password-iphone/">How to share your Wi-Fi password from an iPhone</a></li>
+</ul>
+<footer><a href="https://m1zz.github.io/howto/en/">iPhone how-to guides</a></footer></main></body></html>

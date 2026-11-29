@@ -1,0 +1,56 @@
+{
+  "app": "sunny",
+  "os": "iOS, watchOS",
+  "updated": "2026-11-30",
+  "related": ["sunlight-per-day", "track-time-outside-iphone"],
+  "langs": {
+    "ko": {
+      "title": "애플워치 햇빛 시간(Time in Daylight) 보는 법과 안 잡힐 때",
+      "description": "애플워치는 햇빛 아래 있던 시간을 자동으로 잽니다. 건강 앱에서 찾는 법, 지원 모델, 기록이 0분으로 나올 때 확인할 것을 정리했습니다.",
+      "h1": "애플워치 햇빛 아래 있었던 시간 보는 법",
+      "answer": "<p>watchOS 10 이상, <b>Apple Watch Series 6 이후 · SE(2세대) · Ultra</b>는 착용만 하면 햇빛 아래 있던 시간을 자동으로 잽니다. 아이폰 <b>건강</b> 앱에서 <b>검색(돋보기)</b>을 누르고 '햇빛' 또는 'Daylight'를 치면 나옵니다.</p>",
+      "steps": [
+        {"name": "워치 모델 · 버전 확인", "text": "Series 6 이후, SE(2세대), Ultra 모델이어야 하고 watchOS 10 이상이어야 합니다. Series 5 이전과 1세대 SE는 지원하지 않습니다."},
+        {"name": "평소처럼 차고 밖에 있기", "text": "따로 켤 필요 없이 워치의 주변광 센서가 햇빛을 감지해 기록합니다."},
+        {"name": "건강 앱에서 찾기", "text": "아이폰 <b>건강</b> 앱 ▸ <b>검색</b> ▸ '햇빛'(또는 Daylight)을 입력하고 해당 항목을 누릅니다. 둘러보기의 정신 건강 · 기타 데이터 쪽에도 있습니다."},
+        {"name": "요약에 고정", "text": "항목 아래쪽 <b>즐겨찾기에 추가</b>를 누르면 건강 앱 첫 화면에서 바로 보입니다."},
+        {"name": "일 · 주 · 월로 보기", "text": "위쪽 탭으로 하루 · 주 · 월 평균을 바꿔 보며 계절에 따라 얼마나 달라지는지 확인합니다."}
+      ],
+      "sections": [
+        {"h2": "0분으로 나오거나 적게 잡힐 때", "html": "<ul><li><b>소매가 워치를 가림</b>: 센서가 하늘 쪽 빛을 봐야 해서 긴소매 · 장갑 속에 있으면 거의 안 잡힙니다.</li><li><b>그늘 · 흐린 날</b>: 밝기가 기준보다 낮으면 바깥이어도 덜 잡힙니다. 값은 추정치입니다.</li><li><b>권한이 꺼짐</b>: 아이폰 Watch 앱 ▸ 나의 시계 ▸ 개인정보 보호에서 관련 항목이 켜져 있는지 보세요.</li><li><b>모델 미지원</b>: Series 5 이전, 1세대 SE는 기록되지 않습니다.</li></ul>"},
+        {"h2": "워치가 없으면", "html": "<p>아이폰 혼자서는 햇빛 시간을 자동으로 재지 않습니다. 다른 방법은 <a href=\"../track-time-outside-iphone/\">아이폰으로 밖에 있던 시간 기록하기</a>를 보세요.</p>"}
+      ],
+      "app": "<p>건강 앱의 숫자는 그래프로만 남아 '오늘 얼마나 더 나가야 하지?'가 잘 안 보입니다. 햇빛바라기는 설정에서 켜면 이 워치 기록을 받아 <b>하루 목표를 채우는 배터리</b>로 보여 주고, 카메라로 잰 시간과 겹치면 한 번만 셉니다. 워치 앱과 컴플리케이션에서 배터리와 오늘 진행률을 바로 보고, 목표를 채우면 알려 줍니다. 기록은 기기 안에만 저장되고 가입도 필요 없습니다.</p>",
+      "app_note": " · 측정 · 목표 · 기록은 모두 무료, 위젯 · 월간 통계는 Pro",
+      "faq": [
+        {"q": "이 기능은 따로 켜야 하나요?", "a": "아니요. 지원 모델이면 watchOS 10부터 자동으로 기록됩니다. 오히려 끄려면 워치나 아이폰 Watch 앱의 개인정보 보호 설정에서 끕니다."},
+        {"q": "언제부터의 기록이 있나요?", "a": "기능이 생긴 watchOS 10(2023년) 이후, 지원 워치를 찬 날부터 쌓입니다."},
+        {"q": "얼마나 있어야 좋은가요?", "a": "목적에 따라 다릅니다. 비타민D 기준은 <a href=\"../sunlight-per-day/\">햇빛 하루에 몇 분</a>을 보세요."}
+      ]
+    },
+    "en": {
+      "title": "Apple Watch Time in Daylight: Where to Find It and Why It Shows Zero",
+      "description": "Apple Watch automatically tracks how long you're in daylight. Where to find it in the Health app, which models support it, and what to check when it reads zero.",
+      "h1": "How to see Time in Daylight from Apple Watch",
+      "answer": "<p>On watchOS 10 or later, <b>Apple Watch Series 6 or later, SE (2nd generation) and Ultra</b> track time in daylight automatically while you wear them. On iPhone, open <b>Health</b>, tap <b>Search</b> and type “Daylight”.</p>",
+      "steps": [
+        {"name": "Check model and software", "text": "You need Series 6 or later, SE (2nd generation) or any Ultra, on watchOS 10 or later. Series 5 and earlier and the first SE aren't supported."},
+        {"name": "Wear it outside as usual", "text": "There's nothing to turn on. The ambient light sensor detects daylight and logs it."},
+        {"name": "Find it in Health", "text": "iPhone <b>Health</b> ▸ <b>Search</b> ▸ type “Daylight” and tap <b>Time in Daylight</b>. It's also under Browse, in Mental Wellbeing or Other Data."},
+        {"name": "Pin it to Summary", "text": "Scroll down and tap <b>Add to Favorites</b> so it appears on the Summary screen."},
+        {"name": "Switch between day, week and month", "text": "Use the tabs at the top to compare averages and see how the seasons change it."}
+      ],
+      "sections": [
+        {"h2": "Why it shows zero or too little", "html": "<ul><li><b>Sleeves cover the watch</b>: the sensor needs to see the sky, so a long sleeve or glove blocks most readings.</li><li><b>Shade or heavy cloud</b>: below the brightness threshold, time outside may not count. The value is an estimate.</li><li><b>Setting turned off</b>: check iPhone Watch app ▸ My Watch ▸ Privacy.</li><li><b>Unsupported model</b>: Series 5 and earlier and the first SE don't record it.</li></ul>"},
+        {"h2": "No Apple Watch?", "html": "<p>iPhone alone doesn't record time in daylight. See <a href=\"../track-time-outside-iphone/\">how to track time outside with an iPhone</a>.</p>"}
+      ],
+      "app": "<p>In Health, the number is just a chart, so it's hard to tell how much more time outside you need today. Turn on Health in Sunny Sunflower and it reads Time in Daylight into a <b>battery that fills toward your daily goal</b>, counting overlaps with camera-measured time only once. The watch app and complication show the battery and today's progress, and you get a notification when you hit your goal. Records stay on your device, with no sign-up.</p>",
+      "app_note": " · tracking, goals and history are free; widgets and monthly stats are Pro",
+      "faq": [
+        {"q": "Do I need to turn it on?", "a": "No. Supported watches record it automatically from watchOS 10. To turn it off, use the privacy settings on the watch or in the Watch app on iPhone."},
+        {"q": "How far back does the data go?", "a": "From watchOS 10 (2023) onward, for days you wore a supported watch."},
+        {"q": "How much daylight is enough?", "a": "It depends on the goal. For vitamin D, see <a href=\"../sunlight-per-day/\">how much sunlight per day</a>."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "app": "sunny",
+  "updated": "2026-11-30",
+  "related": ["apple-watch-time-in-daylight", "track-time-outside-iphone"],
+  "langs": {
+    "ko": {
+      "title": "햇빛 하루에 몇 분 쬐야 할까? 비타민D와 햇빛 시간 정리",
+      "description": "비타민D를 위해 햇빛을 하루 몇 분 쬐어야 하는지, 피부색 · 계절 · 시간대에 따라 왜 다른지, 겨울엔 어떻게 해야 하는지 근거와 함께 정리했습니다.",
+      "h1": "햇빛은 하루에 몇 분 쬐어야 할까",
+      "answer": "<p><b>정해진 한 가지 숫자는 없습니다.</b> 영국 연구에서는 봄 · 여름(3~9월) 한낮에 팔 · 다리를 내놓고 <b>밝은 피부는 하루 약 9분, 어두운 피부는 약 25분</b>이면 비타민D가 충분했다고 봤습니다. 위도 · 계절 · 시간 · 피부색 · 노출 면적에 따라 크게 달라지고, <b>겨울에는 햇빛만으로 채우기 어려운</b> 지역이 많습니다.</p>",
+      "steps": [
+        {"name": "한낮 전후로 나가기", "text": "비타민D를 만드는 자외선(UVB)은 해가 높이 뜬 한낮 무렵에 가장 강합니다. 이른 아침 · 늦은 오후 햇빛은 기분 · 생체리듬에는 좋지만 비타민D는 덜 만듭니다."},
+        {"name": "팔이나 다리를 내놓기", "text": "얼굴과 손만으로는 노출 면적이 작습니다. 반팔 · 걷어 올린 소매로 팔뚝을 내놓으면 같은 시간에 더 많이 만듭니다."},
+        {"name": "짧게, 자주", "text": "한 번에 오래 있기보다 매일 10~30분 정도를 꾸준히 하는 쪽이 좋습니다. 피부가 붉어지기 전에 그늘로 들어가세요."},
+        {"name": "유리창 너머는 효과 없음", "text": "UVB는 대부분 유리를 통과하지 못합니다. 창가에 앉아 있는 것은 비타민D에는 거의 도움이 되지 않습니다."},
+        {"name": "겨울과 실내 생활이라면 상담", "text": "겨울, 실내 근무, 늘 피부를 가리는 경우는 햇빛만으로 부족하기 쉽습니다. 영양제가 필요한지는 혈액 검사와 함께 의사와 상의하세요."}
+      ],
+      "sections": [
+        {"h2": "왜 사람마다 다를까", "html": "<table><tr><th>요인</th><th>영향</th></tr><tr><td>계절 · 위도</td><td>해가 낮게 뜨는 겨울과 고위도일수록 UVB가 약합니다. 영국은 10~3월엔 햇빛만으로 부족하다고 안내합니다</td></tr><tr><td>시간대</td><td>한낮 무렵이 가장 효율적입니다</td></tr><tr><td>피부색</td><td>멜라닌이 많을수록 같은 양을 만드는 데 더 오래 걸립니다</td></tr><tr><td>노출 면적</td><td>얼굴만보다 팔 · 다리를 함께 내놓을 때 훨씬 많이 만듭니다</td></tr><tr><td>나이</td><td>나이가 들수록 피부에서 만드는 양이 줄어듭니다</td></tr></table>"},
+        {"h2": "비타민D 말고도 햇빛이 하는 일", "html": "<p>밝은 바깥 빛은 아침에 받으면 생체시계를 맞추는 데 도움이 되고, 아이들은 바깥에 있는 시간이 근시 예방과 관련 있다는 연구가 많습니다. 이 경우 중요한 건 자외선이 아니라 <b>밝기와 바깥에 있던 시간</b>이라 흐린 날도 의미가 있습니다.</p>"},
+        {"h2": "참고한 자료", "html": "<ul><li><a href=\"https://www.nice.org.uk/guidance/ng34/chapter/supporting-information-for-practitioners\">NICE NG34: Sunlight exposure</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/29673142/\">Webb et al. (2018), Meeting Vitamin D Requirements in White Caucasians at UK Latitudes</a></li><li><a href=\"https://news.cancerresearchuk.org/2018/08/06/getting-enough-vitamin-d-you-need-far-less-sun-than-you-might-think/\">Cancer Research UK: you need far less sun than you might think</a></li></ul><p>이 글은 일반 정보이며 의료 조언이 아닙니다.</p>"}
+      ],
+      "app": "<p>햇빛바라기는 비타민D 양을 재는 앱이 아니라, <b>밖에서 밝은 빛을 받은 시간</b>을 배터리처럼 채워 보여 주는 앱입니다. 앱을 켜고 밖에 나가면 전면 카메라의 노출 정보로 주변 밝기를 재서 바깥인지 알아보고(사진은 찍지도 저장하지도 않습니다), 10~120분 사이로 정한 하루 목표를 채우면 100%가 됩니다. Apple Watch가 잰 '햇빛 아래 있었던 시간'도 건강 앱에서 받아 더하고, 나가자는 알림과 날마다의 기록을 남깁니다.</p>",
+      "app_note": " · 측정 · 목표 · 기록은 모두 무료, 위젯 · 월간 통계는 Pro",
+      "faq": [
+        {"q": "선크림을 바르면 비타민D가 안 만들어지나요?", "a": "줄어들긴 하지만 실제로는 고르게 두껍게 바르지 않아 어느 정도는 만들어진다는 의견이 많습니다. 오래 밖에 있을 때는 화상 예방이 먼저입니다."},
+        {"q": "흐린 날에도 햇빛을 쬐는 효과가 있나요?", "a": "구름이 UVB를 줄여 비타민D는 덜 만들어지지만, 바깥 밝기는 실내보다 훨씬 밝아 생체리듬에는 여전히 도움이 됩니다."},
+        {"q": "겨울에는 어떻게 하나요?", "a": "많은 나라에서 겨울철 비타민D 보충제를 권합니다. 필요 여부와 양은 의사와 상의하세요."}
+      ]
+    },
+    "en": {
+      "title": "How Much Sunlight Do You Need per Day for Vitamin D?",
+      "description": "How many minutes of sun you need for vitamin D, why it depends on skin tone, season and time of day, what to do in winter, with sources.",
+      "h1": "How much sunlight do you need per day?",
+      "answer": "<p><b>There's no single number.</b> A UK study found that from March to September, around midday with arms and lower legs uncovered, about <b>9 minutes a day for lighter skin and about 25 minutes for darker skin</b> was enough for vitamin D. Latitude, season, time of day, skin tone and how much skin is exposed change it a lot, and in <b>winter</b> sunlight alone isn't enough in many places.</p>",
+      "steps": [
+        {"name": "Go out around midday", "text": "The UVB that makes vitamin D is strongest when the sun is high. Early morning and late afternoon light is good for mood and sleep timing but makes less vitamin D."},
+        {"name": "Uncover your arms or legs", "text": "Face and hands are a small area. Short sleeves or rolled-up sleeves make more vitamin D in the same time."},
+        {"name": "Short and often", "text": "Ten to thirty minutes most days beats one long session. Head into the shade before your skin turns pink."},
+        {"name": "Windows block it", "text": "Most UVB doesn't pass through glass, so sitting by a window does little for vitamin D."},
+        {"name": "Winter or indoor life? Ask a doctor", "text": "In winter, with indoor work, or if you usually cover your skin, sunlight alone often falls short. Whether you need a supplement is a question for your doctor, ideally with a blood test."}
+      ],
+      "sections": [
+        {"h2": "Why the answer differs", "html": "<table><tr><th>Factor</th><th>Effect</th></tr><tr><td>Season and latitude</td><td>A lower sun means weaker UVB. UK guidance says sunlight isn't enough from October to March</td></tr><tr><td>Time of day</td><td>Midday is the most efficient</td></tr><tr><td>Skin tone</td><td>More melanin means longer to make the same amount</td></tr><tr><td>Skin exposed</td><td>Arms and legs make far more than the face alone</td></tr><tr><td>Age</td><td>Older skin makes less</td></tr></table>"},
+        {"h2": "Daylight does more than vitamin D", "html": "<p>Bright outdoor light in the morning helps set your body clock, and many studies link children's time outdoors with a lower risk of nearsightedness. For those, what matters is <b>brightness and time outside</b>, not UV, so cloudy days count too.</p>"},
+        {"h2": "Sources", "html": "<ul><li><a href=\"https://www.nice.org.uk/guidance/ng34/chapter/supporting-information-for-practitioners\">NICE NG34: Sunlight exposure</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/29673142/\">Webb et al. (2018), Meeting Vitamin D Requirements in White Caucasians at UK Latitudes</a></li><li><a href=\"https://news.cancerresearchuk.org/2018/08/06/getting-enough-vitamin-d-you-need-far-less-sun-than-you-might-think/\">Cancer Research UK: you need far less sun than you might think</a></li></ul><p>General information, not medical advice.</p>"}
+      ],
+      "app": "<p>Sunny Sunflower doesn't measure vitamin D. It tracks <b>time spent outside in bright light</b> and shows it as a battery. Open the app and step outside: it reads brightness from the front camera's exposure data to tell you're outdoors (it never takes or saves photos), and the battery fills toward your daily goal of 10 to 120 minutes. It can also add Apple Watch's Time in Daylight from the Health app, remind you to go out, and keep a daily log.</p>",
+      "app_note": " · tracking, goals and history are free; widgets and monthly stats are Pro",
+      "faq": [
+        {"q": "Does sunscreen stop vitamin D production?", "a": "It reduces it, but in real life people rarely apply it thickly and evenly enough to block it entirely. For long stretches outside, preventing sunburn comes first."},
+        {"q": "Does cloudy weather count?", "a": "Clouds cut UVB, so less vitamin D, but outdoor light is still far brighter than indoors and still helps your body clock."},
+        {"q": "What should I do in winter?", "a": "Many countries advise a vitamin D supplement in winter. Ask your doctor whether you need one and how much."}
+      ]
+    }
+  }
+}

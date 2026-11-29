@@ -1,0 +1,55 @@
+{
+  "app": "clipkeyboard",
+  "updated": "2026-11-30",
+  "related": ["iphone-clipboard-history", "iphone-type-address-fast"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 텍스트 대치 사용법과 안 될 때 해결법",
+      "description": "아이폰 텍스트 대치로 '주소'만 치면 집 주소가 나오게 하는 법. 설정 순서, 안 될 때 확인할 5가지, 줄바꿈이 안 되는 등 한계와 대안까지.",
+      "h1": "아이폰 텍스트 대치 설정하는 법 (안 될 때 포함)",
+      "answer": "<p><b>설정 ▸ 일반 ▸ 키보드 ▸ 텍스트 대치 ▸ +</b>에서 '문구'에 바뀔 내용을, '단축키'에 짧은 글자를 넣으면 됩니다. 이후 아무 앱에서나 단축키를 치면 키보드 위에 문구가 제안되고, <b>스페이스</b>를 누르면 바뀝니다.</p>",
+      "steps": [
+        {"name": "텍스트 대치 화면 열기", "text": "<b>설정 ▸ 일반 ▸ 키보드 ▸ 텍스트 대치</b>로 들어갑니다."},
+        {"name": "+ 눌러 새로 만들기", "text": "오른쪽 위 <b>+</b>를 누릅니다."},
+        {"name": "문구와 단축키 넣기", "text": "<b>문구</b>에는 실제로 들어갈 내용(예: 서울시 ○○구 ○○로 12, 101동 1001호), <b>단축키</b>에는 짧은 글자(예: ㅈㅅ, @@addr)를 넣고 저장합니다."},
+        {"name": "아무 앱에서 써 보기", "text": "메시지나 메모에서 단축키를 치면 키보드 위 제안 줄에 문구가 뜹니다. <b>스페이스</b>를 누르거나 제안을 탭하면 바뀝니다."},
+        {"name": "다른 기기에도 쓰기", "text": "같은 Apple 계정의 아이패드 · 맥에도 iCloud로 따라갑니다. 맥에서는 시스템 설정 ▸ 키보드 ▸ 텍스트 대치에서 관리합니다."}
+      ],
+      "sections": [
+        {"h2": "텍스트 대치가 안 될 때 확인할 5가지", "html": "<ol><li><b>예측 텍스트</b>: 설정 ▸ 일반 ▸ 키보드에서 '예측'이 켜져 있어야 제안이 잘 뜹니다.</li><li><b>단축키가 진짜 단어와 겹침</b>: 자주 쓰는 단어를 단축키로 쓰면 원치 않을 때도 바뀌거나 반대로 안 뜰 수 있습니다. <code>@@</code>, <code>;;</code> 같은 기호를 붙이세요.</li><li><b>다른 키보드를 쓰는 중</b>: 대부분의 서드파티 키보드는 텍스트 대치를 읽지 않습니다.</li><li><b>방금 만들었는데 안 뜸</b>: 키보드를 한 번 닫았다 열거나, 아이폰을 재시동해 보세요.</li><li><b>iCloud 동기화 꼬임</b>: 다른 기기에서 지운 항목이 돌아오거나 사라지면, 잠시 기다리거나 iCloud 로그아웃 · 로그인으로 해결되는 경우가 많습니다.</li></ol>"},
+        {"h2": "텍스트 대치로 안 되는 것", "html": "<ul><li>아이폰에서는 <b>줄바꿈</b>을 넣기 어렵습니다(맥에서 만들어 동기화하면 일부 됩니다).</li><li><b>이미지</b>나 서명 그림은 넣을 수 없습니다.</li><li>매번 바뀌는 부분(이름, 날짜)을 비워 두고 채우는 <b>템플릿</b>은 없습니다.</li><li>카드번호 · 여권번호를 <b>잠가 두는</b> 기능이 없어, 누구나 단축키만 치면 나옵니다.</li></ul>"}
+      ],
+      "app": "<p>클립키보드는 저장해 둔 문구를 <b>키보드에서 탭 한 번</b>으로 넣습니다. 단축키를 외울 필요가 없고, 여러 줄 · 이미지 문구도 됩니다. '○○님 안녕하세요'처럼 바뀌는 자리를 빈칸으로 두는 <b>템플릿</b>, 여권번호 · 카드번호를 <b>Face ID로 잠그는</b> 보안 문구, iCloud 백업이 있습니다. 23개 언어를 치는 키보드라 그대로 써도 되고, 쓰던 키보드가 편하면 문구만 넣고 돌아가게 둘 수 있습니다.</p>",
+      "app_note": " · 문구를 100번 넣을 때까지 모든 기능 무료",
+      "faq": [
+        {"q": "텍스트 대치 목록을 한 번에 지울 수 있나요?", "a": "아이폰에서는 하나씩 왼쪽으로 밀어 지워야 합니다. 맥의 시스템 설정 ▸ 키보드 ▸ 텍스트 대치에서는 여러 개를 골라 한 번에 지울 수 있고 iCloud로 반영됩니다."},
+        {"q": "한글 자음(ㅈㅅ)을 단축키로 써도 되나요?", "a": "됩니다. 다만 대화 중 자음을 자주 친다면 원치 않게 바뀔 수 있으니 기호를 섞는 게 안전합니다."},
+        {"q": "텍스트 대치는 몇 개까지 만들 수 있나요?", "a": "공식 개수 제한은 알려져 있지 않지만, 너무 많으면 동기화가 느려진다는 사용자가 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "iPhone Text Replacement: How to Set It Up (and Fix It When It Stops Working)",
+      "description": "Make iPhone type your full address when you type a short code. Setup steps, five fixes when text replacement doesn't work, and what it can't do.",
+      "h1": "How to use text replacement on iPhone",
+      "answer": "<p>Go to <b>Settings ▸ General ▸ Keyboard ▸ Text Replacement ▸ +</b>. Put the full text in <b>Phrase</b> and a short code in <b>Shortcut</b>. In any app, type the shortcut and the phrase appears above the keyboard; press <b>space</b> to swap it in.</p>",
+      "steps": [
+        {"name": "Open Text Replacement", "text": "Go to <b>Settings ▸ General ▸ Keyboard ▸ Text Replacement</b>."},
+        {"name": "Tap +", "text": "Tap <b>+</b> in the top-right corner."},
+        {"name": "Enter the phrase and shortcut", "text": "<b>Phrase</b> is what gets typed (for example your full address). <b>Shortcut</b> is what you type (for example <code>@@addr</code>). Save."},
+        {"name": "Try it in any app", "text": "In Messages or Notes, type the shortcut. The phrase shows in the suggestion bar; press <b>space</b> or tap it."},
+        {"name": "Use it on your other devices", "text": "It syncs through iCloud to your iPad and Mac. On a Mac, manage it in System Settings ▸ Keyboard ▸ Text Replacements."}
+      ],
+      "sections": [
+        {"h2": "Five things to check when text replacement doesn't work", "html": "<ol><li><b>Predictive text</b>: make sure Predictive is on in Settings ▸ General ▸ Keyboard.</li><li><b>The shortcut is a real word</b>: common words either trigger when you don't want them or get ignored. Add symbols, like <code>@@</code> or <code>;;</code>.</li><li><b>You're on another keyboard</b>: most third-party keyboards don't read text replacements.</li><li><b>Just created and not showing</b>: close and reopen the keyboard, or restart the iPhone.</li><li><b>iCloud sync stuck</b>: deleted entries coming back or new ones missing usually clear up after waiting, or signing out of and back into iCloud.</li></ol>"},
+        {"h2": "What text replacement can't do", "html": "<ul><li>Hard to add <b>line breaks</b> on iPhone (some work if created on a Mac).</li><li>No <b>images</b> or signature graphics.</li><li>No <b>templates</b> with blanks for a name or date that changes each time.</li><li>No way to <b>lock</b> sensitive text like a card or passport number; anyone typing the shortcut gets it.</li></ul>"}
+      ],
+      "app": "<p>Clip Keyboard puts your saved snippets <b>one tap away on the keyboard</b>, so there are no shortcuts to remember, and snippets can be multi-line or images. <b>Templates</b> leave blanks for the parts that change, <b>secure snippets</b> lock card or passport numbers behind Face ID, and everything can back up to iCloud. It's a full keyboard for 23 languages, or you can insert a snippet and jump back to your usual keyboard.</p>",
+      "app_note": " · every feature is free for your first 100 snippet inserts",
+      "faq": [
+        {"q": "Can I delete all text replacements at once?", "a": "Not on iPhone, where you swipe each one. On a Mac, in System Settings ▸ Keyboard ▸ Text Replacements, you can select several and delete them together; the change syncs."},
+        {"q": "Why does my shortcut expand when I don't want it to?", "a": "It's probably a real word or a common abbreviation. Change the shortcut to include a symbol."},
+        {"q": "Is there a limit to how many I can make?", "a": "Apple doesn't publish a limit, but some people report slower syncing with very large lists."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "app": "dalbit",
+  "updated": "2026-11-30",
+  "related": ["iphone-background-sounds", "rain-sounds-sleep"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 수면 타이머: 음악 · 유튜브 · 소리 자동으로 끄는 법",
+      "description": "아이폰 시계 앱의 '재생 중단' 하나로 음악 · 팟캐스트 · 유튜브를 정해진 시간에 끌 수 있습니다. 설정 순서와 안 꺼질 때, 갑자기 끊겨 깨는 문제까지.",
+      "h1": "아이폰 수면 타이머 설정하는 법 (음악 · 영상 자동 끄기)",
+      "answer": "<p><b>시계 앱 ▸ 타이머 ▸ 타이머 종료 시 ▸ 맨 아래 '재생 중단'</b>을 고르고 시간을 맞춘 뒤 시작하면, 타이머가 끝날 때 음악 · 팟캐스트 · 유튜브 재생이 멈춥니다. 따로 앱이 필요 없습니다.</p>",
+      "steps": [
+        {"name": "시계 앱의 타이머 열기", "text": "<b>시계</b> 앱 아래쪽 <b>타이머</b> 탭을 누릅니다."},
+        {"name": "시간 맞추기", "text": "잠들 때까지 걸리는 시간보다 조금 넉넉하게(예: 30~45분) 맞춥니다."},
+        {"name": "'타이머 종료 시'에서 재생 중단 고르기", "text": "<b>타이머 종료 시</b>를 누르고 소리 목록을 <b>맨 아래까지</b> 내려 <b>재생 중단</b>을 고른 뒤 <b>설정</b>을 누릅니다."},
+        {"name": "음악 · 영상 틀고 타이머 시작", "text": "듣고 싶은 것을 튼 다음 타이머를 <b>시작</b>합니다. 화면을 꺼도 됩니다."},
+        {"name": "다음 날 아침 알람 확인", "text": "타이머는 알람과 따로 움직입니다. '재생 중단'은 알람 소리를 바꾸지 않으니 아침 알람은 그대로 둡니다."}
+      ],
+      "sections": [
+        {"h2": "안 꺼지거나 바로 깰 때", "html": "<ul><li><b>안 꺼진다</b>: '재생 중단'이 아니라 다른 소리가 골라져 있지 않은지 다시 보세요. 일부 앱(특히 직접 소리를 내는 앱)은 이 신호를 따르지 않을 수 있습니다.</li><li><b>배경 사운드는 안 꺼진다</b>: 손쉬운 사용의 배경 사운드는 자체 타이머를 씁니다. <a href=\"../iphone-background-sounds/\">배경 사운드 켜는 법</a>을 보세요.</li><li><b>소리가 뚝 끊겨서 깬다</b>: 시계 타이머는 소리를 서서히 줄이지 않고 한 번에 멈춥니다. 잠귀가 밝다면 끝날 때 서서히 작아지는 앱이 낫습니다.</li></ul>"},
+        {"h2": "몇 분으로 맞추면 좋을까", "html": "<p>정답은 없지만 평소 잠드는 데 걸리는 시간보다 10~15분 길게 잡으면 끝나기 전에 깨는 일이 적습니다. 밤새 틀어 두는 것도 괜찮지만, 이어폰을 끼고 잔다면 음량을 작게 두세요.</p>"}
+      ],
+      "app": "<p>달빛의 수면 타이머는 달을 위로 밀면 열리고, 끝날 때 소리를 <b>서서히 줄여서</b> 멈춥니다. 화면이 꺼져도 소리는 계속되고, 가만히 두면 화면이 저절로 어두워집니다. 빗소리 · 물방울 · 새소리 · 싱잉볼을 겹쳐 내 소리로 저장해 두면 매일 밤 같은 소리로 바로 시작할 수 있습니다.</p>",
+      "app_note": " · 모든 소리는 무료, 직접 만든 소리는 3개까지 무료로 저장",
+      "faq": [
+        {"q": "유튜브도 시계 타이머로 꺼지나요?", "a": "대부분 됩니다. '재생 중단'은 지금 재생 중인 미디어를 멈추는 신호라 음악, 팟캐스트, 유튜브 같은 앱에 통합니다."},
+        {"q": "타이머가 끝나면 화면도 꺼지나요?", "a": "재생만 멈추고 화면은 평소 자동 잠금 설정대로 꺼집니다."},
+        {"q": "매일 밤 다시 설정해야 하나요?", "a": "'재생 중단' 선택은 기억되므로 다음부터는 시간만 맞추고 시작하면 됩니다."}
+      ]
+    },
+    "en": {
+      "title": "iPhone Sleep Timer: Stop Music, YouTube and Sounds Automatically",
+      "description": "The Clock app's “Stop Playing” option turns off music, podcasts and YouTube after a set time. How to set it, what to do when it doesn't stop, and how to avoid waking when sound cuts off.",
+      "h1": "How to set a sleep timer on iPhone",
+      "answer": "<p>Open <b>Clock ▸ Timers ▸ When Timer Ends</b>, scroll to the bottom, choose <b>Stop Playing</b>, set the time and start. When the timer ends, music, podcasts or YouTube stop. No app required.</p>",
+      "steps": [
+        {"name": "Open Timers in the Clock app", "text": "Open <b>Clock</b> and tap the <b>Timers</b> tab."},
+        {"name": "Set the length", "text": "Pick a bit longer than it usually takes you to fall asleep, for example 30 to 45 minutes."},
+        {"name": "Choose Stop Playing", "text": "Tap <b>When Timer Ends</b>, scroll to the <b>very bottom</b> of the sound list, tap <b>Stop Playing</b>, then <b>Set</b>."},
+        {"name": "Start your audio, then the timer", "text": "Play what you want to listen to and tap <b>Start</b>. You can lock the screen."},
+        {"name": "Your morning alarm is separate", "text": "The timer setting doesn't change your alarm sound, so your wake-up alarm still rings."}
+      ],
+      "sections": [
+        {"h2": "If it doesn't stop, or you wake up when it does", "html": "<ul><li><b>Nothing stops</b>: make sure “Stop Playing” is selected, not a ringtone. A few apps that generate their own audio may ignore it.</li><li><b>Background Sounds keeps going</b>: the accessibility Background Sounds feature has its own timer. See <a href=\"../iphone-background-sounds/\">how to use Background Sounds</a>.</li><li><b>The sudden silence wakes you</b>: the Clock timer stops audio instantly, with no fade. Light sleepers do better with an app that fades out.</li></ul>"},
+        {"h2": "How long should the timer be?", "html": "<p>There's no single right answer. Setting it 10 to 15 minutes longer than you usually need to fall asleep means it rarely ends while you're still awake. Leaving sound on all night is fine too; with earbuds, keep the volume low.</p>"}
+      ],
+      "app": "<p>In Dalbit, swipe the moon up for the sleep timer. When it ends, the sound <b>fades out slowly</b> instead of stopping dead. Sound keeps playing with the screen off, and the screen dims itself if you leave it alone. Layer rain, water drops, birdsong or a singing bowl, save it as your own mix, and start the same sound every night with one tap.</p>",
+      "app_note": " · every sound is free; save up to 3 of your own mixes for free",
+      "faq": [
+        {"q": "Does the Clock timer stop YouTube?", "a": "Usually, yes. “Stop Playing” pauses whatever media is playing, so it works with music, podcasts and video apps like YouTube."},
+        {"q": "Does the screen turn off when the timer ends?", "a": "Playback stops; the screen follows your normal Auto-Lock setting."},
+        {"q": "Do I need to set Stop Playing every night?", "a": "No. The choice is remembered, so next time just set the length and start."}
+      ]
+    }
+  }
+}

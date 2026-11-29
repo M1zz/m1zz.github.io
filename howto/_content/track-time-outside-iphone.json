@@ -1,0 +1,53 @@
+{
+  "app": "sunny",
+  "updated": "2026-11-30",
+  "related": ["apple-watch-time-in-daylight", "sunlight-per-day"],
+  "langs": {
+    "ko": {
+      "title": "아이폰으로 밖에 있던 시간 기록하는 법 (워치 없이도)",
+      "description": "하루에 바깥에 얼마나 있었는지 아이폰으로 기록하는 방법. 애플워치 햇빛 시간, 단축어 위치 자동화, 직접 기록하기의 장단점을 비교했습니다.",
+      "h1": "아이폰으로 바깥에 있던 시간 기록하기",
+      "answer": "<p><b>애플워치가 있으면</b> 건강 앱의 햇빛 시간이 가장 쉽습니다. <b>아이폰만 있다면</b> 기본 기능으로 자동 기록은 되지 않아, 단축어로 '집을 나설 때 · 돌아올 때' 시각을 남기거나 직접 적어야 합니다.</p>",
+      "steps": [
+        {"name": "워치가 있다면 건강 앱 확인", "text": "Series 6 이후 · SE(2세대) · Ultra는 햇빛 아래 시간을 자동으로 잽니다. <a href=\"../apple-watch-time-in-daylight/\">애플워치 햇빛 시간 보는 법</a>을 보세요."},
+        {"name": "단축어 앱에서 개인 자동화 만들기", "text": "<b>단축어 ▸ 자동화 ▸ +</b> ▸ <b>떠날 때</b> ▸ 위치를 집으로 정합니다. '즉시 실행'을 고르면 매번 묻지 않습니다."},
+        {"name": "시각을 메모에 남기기", "text": "동작으로 <b>현재 날짜</b> → <b>메모에 추가</b>(예: '외출 기록' 메모)를 넣고 앞에 '나감'을 붙입니다."},
+        {"name": "돌아올 때도 같은 자동화", "text": "<b>도착할 때</b> ▸ 집으로 같은 자동화를 하나 더 만들고 '들어옴'을 붙입니다. 두 시각의 차이가 바깥에 있던 시간입니다."},
+        {"name": "한계 알고 쓰기", "text": "이 방법은 '집 밖'을 재는 것이라 지하철 · 사무실 · 카페 안에 있던 시간도 바깥으로 셉니다. 햇빛을 받은 시간과는 다릅니다."}
+      ],
+      "sections": [
+        {"h2": "방법 비교", "html": "<table><tr><th>방법</th><th>좋은 점</th><th>아쉬운 점</th></tr><tr><td>애플워치 햇빛 시간</td><td>자동, 실제 밝기 기준</td><td>지원 워치 필요, 소매에 가려지면 덜 잡힘</td></tr><tr><td>단축어 위치 자동화</td><td>무료, 자동</td><td>실내에 있던 시간도 바깥으로 셈, 계산은 직접</td></tr><tr><td>직접 적기</td><td>가장 정확한 기억</td><td>잊기 쉬움</td></tr></table>"}
+      ],
+      "app": "<p>햇빛바라기는 앱을 켜고 밖에 나가면 <b>전면 카메라의 노출 정보</b>로 주변 밝기를 재서, 바깥만큼 밝은 빛이 이어질 때부터 시간을 셉니다. 그래서 실내에 있던 시간은 빠지고 실제로 밝은 곳에 있던 시간만 쌓입니다(사진은 찍지도 저장하지도 않고, 밝기 기준은 설정에서 바꿀 수 있습니다). 애플워치가 있으면 건강 앱 기록도 더해 앱을 켜 두지 않은 시간까지 채우고, 재지 못한 시간은 직접 더할 수 있습니다. 하루 기록은 캘린더에 기분 이모지 · 메모와 함께 남고 CSV로 내보낼 수 있습니다.</p>",
+      "app_note": " · 측정 · 목표 · 기록은 모두 무료, 위젯 · 월간 통계는 Pro",
+      "faq": [
+        {"q": "아이폰 혼자 햇빛 시간을 자동으로 재나요?", "a": "기본 기능으로는 재지 않습니다. 건강 앱의 햇빛 시간은 애플워치에서 오는 값입니다."},
+        {"q": "걸음 수로 바깥 시간을 알 수 있나요?", "a": "어느 정도 짐작은 되지만, 실내에서 걷는 것과 구분하지 못해 정확하지 않습니다."},
+        {"q": "카메라로 잰다는데 배터리를 많이 쓰나요?", "a": "햇빛바라기는 앱을 켜 둔 동안 밝기만 읽습니다. 화면을 오래 켜 두는 만큼 배터리를 쓰므로, 워치가 있다면 건강 앱 연동을 함께 쓰면 좋습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Track Time Spent Outside with an iPhone (Even Without a Watch)",
+      "description": "Ways to log how long you're outdoors each day with an iPhone: Apple Watch Time in Daylight, a Shortcuts location automation, or a manual log, compared.",
+      "h1": "How to track time spent outside with an iPhone",
+      "answer": "<p><b>With an Apple Watch</b>, Time in Daylight in the Health app is the easiest. <b>With an iPhone alone</b>, nothing built in records it automatically, so use a Shortcuts automation that logs when you leave and return home, or keep a log by hand.</p>",
+      "steps": [
+        {"name": "Have a watch? Check Health", "text": "Series 6 or later, SE (2nd generation) and Ultra track time in daylight automatically. See <a href=\"../apple-watch-time-in-daylight/\">Apple Watch Time in Daylight</a>."},
+        {"name": "Create a personal automation", "text": "In <b>Shortcuts ▸ Automation ▸ +</b> ▸ <b>Leave</b> ▸ set the location to Home. Choose Run Immediately so it doesn't ask each time."},
+        {"name": "Log the time to a note", "text": "Add <b>Current Date</b> → <b>Append to Note</b> (for example a note called “Outside log”) with the word “Out”."},
+        {"name": "Do the same when you arrive", "text": "Make a second automation for <b>Arrive</b> ▸ Home that logs “In”. The gap between the two is your time out."},
+        {"name": "Know the limits", "text": "This measures time away from home, so the subway, the office and cafés all count as outside. It isn't time in daylight."}
+      ],
+      "sections": [
+        {"h2": "Comparing the options", "html": "<table><tr><th>Method</th><th>Good</th><th>Not so good</th></tr><tr><td>Apple Watch Time in Daylight</td><td>Automatic, based on real brightness</td><td>Needs a supported watch; sleeves block it</td></tr><tr><td>Shortcuts location automation</td><td>Free, automatic</td><td>Counts indoor time away from home; you do the math</td></tr><tr><td>Manual log</td><td>You know exactly what you did</td><td>Easy to forget</td></tr></table>"}
+      ],
+      "app": "<p>Sunny Sunflower measures brightness from the <b>front camera's exposure data</b> while the app is open, and starts counting once outdoor-level light continues. Time spent indoors is left out, so only time in real daylight adds up (no photos are taken or saved, and you can adjust the brightness threshold). With an Apple Watch it also adds Health's Time in Daylight for the hours the app wasn't open, and you can add missed time by hand. Each day is saved to a calendar with a mood emoji and a note, and you can export it as CSV.</p>",
+      "app_note": " · tracking, goals and history are free; widgets and monthly stats are Pro",
+      "faq": [
+        {"q": "Does iPhone track daylight on its own?", "a": "No. Time in Daylight in Health comes from Apple Watch."},
+        {"q": "Can step count tell me how long I was outside?", "a": "Only roughly. It can't tell walking indoors from walking outdoors."},
+        {"q": "Doesn't using the camera drain the battery?", "a": "Sunny Sunflower only reads brightness while the app is open, so battery use is about the same as keeping the screen on. With an Apple Watch, the Health integration covers the rest."}
+      ]
+    }
+  }
+}

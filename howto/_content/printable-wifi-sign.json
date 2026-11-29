@@ -1,0 +1,53 @@
+{
+  "app": "myfi",
+  "updated": "2026-11-30",
+  "related": ["wifi-qr-code-iphone", "share-wifi-password-iphone"],
+  "langs": {
+    "ko": {
+      "title": "와이파이 안내문 만들기: QR 넣은 매장 · 숙소용 양식",
+      "description": "카페 · 숙소 · 사무실에 붙일 와이파이 안내문을 QR과 함께 만드는 법. 꼭 넣을 내용, QR 크기, 붙이는 자리, 보안까지 체크리스트로 정리했습니다.",
+      "h1": "QR 넣은 와이파이 안내문 만드는 법",
+      "answer": "<p>좋은 와이파이 안내문에는 네 가지가 들어갑니다: <b>와이파이 이름, 비밀번호 글자, 찍으면 연결되는 QR, 한 줄 안내</b>(\"카메라로 비추세요\"). QR만 두면 못 찍는 사람이, 글자만 두면 오타 내는 사람이 생깁니다.</p>",
+      "steps": [
+        {"name": "손님용 네트워크 정하기", "text": "가능하면 공유기 설정에서 <b>게스트 네트워크</b>를 따로 만드세요. 안내문은 누구나 보므로 주 네트워크 비밀번호를 붙이지 않는 게 좋습니다."},
+        {"name": "QR 만들기", "text": "아이폰(iOS 18 이상)은 암호 앱 ▸ Wi-Fi ▸ 네트워크 ▸ <b>네트워크 QR 코드 보기</b>를 스크린숏하면 됩니다. 다른 방법은 <a href=\"../wifi-qr-code-iphone/\">와이파이 QR 만들기</a>를 보세요."},
+        {"name": "글자로도 적기", "text": "와이파이 이름과 비밀번호를 크게 적습니다. <b>0과 O, 1과 l</b>처럼 헷갈리는 글자는 비밀번호에서 아예 빼는 게 가장 좋습니다."},
+        {"name": "한 장에 배치하기", "text": "위에서부터 매장 이름 → QR → 이름 · 비밀번호 → \"카메라로 비추면 연결돼요\" 순서가 읽기 쉽습니다. 키노트 · 페이지스 · 캔바 어디서든 됩니다."},
+        {"name": "인쇄해서 눈높이에 붙이기", "text": "계산대 옆, 테이블 위, 숙소 현관처럼 앉거나 서서 바로 찍을 수 있는 곳에 둡니다. 코팅하거나 아크릴 스탠드에 넣으면 오래 갑니다."}
+      ],
+      "sections": [
+        {"h2": "인쇄 전 체크리스트", "html": "<table><tr><th>항목</th><th>권장</th></tr><tr><td>QR 크기</td><td>가로세로 3cm 이상. 테이블 건너편이나 벽에서 찍는다면 더 크게</td></tr><tr><td>QR 주변 여백</td><td>QR 둘레에 흰 여백을 남겨야 잘 찍힙니다</td></tr><tr><td>색</td><td>밝은 바탕에 진한 QR. 반대로 뒤집으면 못 읽는 카메라가 있습니다</td></tr><tr><td>시험</td><td>붙이기 전에 아이폰 · 안드로이드로 한 번씩 찍어 연결까지 확인</td></tr><tr><td>비밀번호 바꿀 때</td><td>QR도 다시 만들어야 합니다. 안내문 원본 파일을 남겨 두세요</td></tr></table>"},
+        {"h2": "외국인 손님이 많다면", "html": "<p>한 줄 안내를 영어로 함께 적어 두세요: <i>“Point your camera at the QR code to connect.”</i> QR 자체는 언어와 상관없이 모든 휴대폰에서 같습니다.</p>"}
+      ],
+      "app": "<p>마이파이에서는 와이파이를 고르고 <b>7가지 테마</b> 중 하나를 고른 뒤 매장 이름 · 로고 · 영업시간 같은 문구를 넣으면 안내문이 완성됩니다. <b>카드형</b>이나 <b>A4 세로 포스터</b>로 만들어 이미지로 저장하거나 <b>AirPrint</b>로 바로 인쇄할 수 있고, 매장 · 자리마다 여러 장 만들어 두고 비밀번호가 바뀌면 고쳐 다시 뽑으면 됩니다.</p>",
+      "faq": [
+        {"q": "와이파이 안내문 QR은 무료로 만들 수 있나요?", "a": "네. 아이폰 암호 앱이나 무료 QR 생성기로 만들 수 있습니다. 와이파이 QR은 표준 형식이라 어디서 만들든 같은 결과입니다."},
+        {"q": "QR이 들어간 안내문은 안전한가요?", "a": "QR에는 비밀번호가 그대로 들어 있어 누구나 읽을 수 있습니다. 그래서 주 네트워크 대신 게스트 네트워크를 쓰고, 비밀번호를 가끔 바꾸는 게 좋습니다."},
+        {"q": "손님이 QR을 찍었는데 연결이 안 돼요.", "a": "비밀번호가 바뀌었거나, 비밀번호의 특수문자가 QR에서 잘못 처리된 경우가 많습니다. QR을 다시 만들고 직접 찍어 확인해 보세요."}
+      ]
+    },
+    "en": {
+      "title": "Printable Wi-Fi Sign with QR Code: What to Include and How to Make One",
+      "description": "Make a guest Wi-Fi sign for a café, rental or office: what to put on it, how big the QR code should be, where to place it, and how to keep your network safe.",
+      "h1": "How to make a printable Wi-Fi sign with a QR code",
+      "answer": "<p>A good Wi-Fi sign has four things: <b>the network name, the password in text, a QR code that connects on scan, and one line of instructions</b> (“Point your camera here”). A QR code alone leaves out people who can't scan; text alone invites typos.</p>",
+      "steps": [
+        {"name": "Pick the network for guests", "text": "If your router allows it, create a separate <b>guest network</b>. Everyone can read the sign, so don't print your main password."},
+        {"name": "Make the QR code", "text": "On iPhone (iOS 18 or later), open Passwords ▸ Wi-Fi ▸ the network ▸ <b>Show Network QR Code</b> and take a screenshot. Other ways: <a href=\"../wifi-qr-code-iphone/\">how to make a Wi-Fi QR code</a>."},
+        {"name": "Write it out too", "text": "Print the name and password large. Avoid look-alike characters such as <b>0 and O, 1 and l</b> in the password."},
+        {"name": "Lay it out on one page", "text": "Top to bottom: your name → QR code → network and password → “Point your camera to connect.” Keynote, Pages or Canva all work."},
+        {"name": "Print and place it at eye level", "text": "By the counter, on tables, or at the entrance of a rental: somewhere people can scan without walking up to it. Laminate it or use an acrylic stand."}
+      ],
+      "sections": [
+        {"h2": "Checklist before you print", "html": "<table><tr><th>Item</th><th>Recommendation</th></tr><tr><td>QR size</td><td>At least 3 cm (about 1.2 in) square; larger if people scan from across a table or wall</td></tr><tr><td>Margin</td><td>Leave a white border around the code so cameras can find it</td></tr><tr><td>Colors</td><td>Dark code on a light background; inverted codes fail on some cameras</td></tr><tr><td>Test</td><td>Scan it with an iPhone and an Android phone and actually join before you put it up</td></tr><tr><td>Password change</td><td>The QR code must be remade too, so keep the original file</td></tr></table>"},
+        {"h2": "Guests from abroad", "html": "<p>Add the instruction line in the languages your guests speak. The QR code itself works the same on every phone.</p>"}
+      ],
+      "app": "<p>In MyFi, pick a network, choose one of <b>7 themes</b>, add your shop name, logo and a line such as opening hours, and the sign is ready. Make it as a <b>card</b> or an <b>A4 portrait poster</b>, save it as an image or print with <b>AirPrint</b>. Keep several signs, one per shop or table, and reprint after a password change.</p>",
+      "faq": [
+        {"q": "Can I make a Wi-Fi QR sign for free?", "a": "Yes. Use the Passwords app on iPhone or any free QR generator. The Wi-Fi QR format is a standard, so the result is the same wherever you make it."},
+        {"q": "Is a Wi-Fi QR sign safe?", "a": "The code contains the password in plain text, so anyone can read it. Use a guest network instead of your main one and change the password now and then."},
+        {"q": "Guests scan the code but can't connect.", "a": "Usually the password changed, or a special character in it wasn't encoded correctly. Remake the code and test it yourself."}
+      ]
+    }
+  }
+}

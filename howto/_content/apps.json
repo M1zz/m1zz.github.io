@@ -1,0 +1,41 @@
+{
+  "_note": "앱 정보. appStoreID 는 LeeoKit/pass-apps.json 이나 레포 docs 의 App Store 링크에서 가져온다. pt(제공자 토큰)를 넣으면 모든 스토어 링크에 붙는다.",
+  "pt": "",
+  "apps": {
+    "myfi": {
+      "id": "6793472383",
+      "icon": "https://m1zz.github.io/WifiSnap/icon.png",
+      "intro": {"ko": "https://m1zz.github.io/WifiSnap/", "en": "https://m1zz.github.io/WifiSnap/en/", "ja": "https://m1zz.github.io/WifiSnap/ja/"},
+      "name": {"ko": "마이파이: 와이파이 QR", "en": "MyFi: Wi-Fi QR", "ja": "MyFi:Wi-Fi QR"},
+      "category": "UtilitiesApplication"
+    },
+    "dalbit": {
+      "id": "1626715109",
+      "icon": "https://m1zz.github.io/Dalbit/icon.png",
+      "intro": {"ko": "https://m1zz.github.io/Dalbit/", "en": "https://m1zz.github.io/Dalbit/en/", "ja": "https://m1zz.github.io/Dalbit/ja/"},
+      "name": {"ko": "달빛: 수면 백색소음과 자연의 소리", "en": "Dalbit: Sleep Sounds & Noise", "ja": "Dalbit:睡眠用ホワイトノイズ"},
+      "category": "HealthApplication"
+    },
+    "clipkeyboard": {
+      "id": "1543660502",
+      "icon": "https://m1zz.github.io/ClipKeyboard/icon.png",
+      "intro": {"ko": "https://m1zz.github.io/ClipKeyboard/ko/", "en": "https://m1zz.github.io/ClipKeyboard/en/", "ja": "https://m1zz.github.io/ClipKeyboard/ja/"},
+      "name": {"ko": "클립키보드: 상용구 키보드·자주쓰는문구", "en": "Clip Keyboard: Paste Snippets", "ja": "Clip Keyboard"},
+      "category": "UtilitiesApplication"
+    },
+    "sunny": {
+      "id": "6758931631",
+      "icon": "https://m1zz.github.io/SunlightTracker/icon.png",
+      "intro": {"ko": "https://m1zz.github.io/SunlightTracker/", "en": "https://m1zz.github.io/SunlightTracker/en/", "ja": "https://m1zz.github.io/SunlightTracker/ja/"},
+      "name": {"ko": "햇빛바라기: 햇빛 배터리", "en": "Sunny Sunflower: Sun Battery", "ja": "ひなたひまわり:日光浴バッテリー"},
+      "category": "HealthApplication"
+    },
+    "japantransit": {
+      "id": "6827173470",
+      "icon": "https://m1zz.github.io/JapanTransit/icon.png",
+      "intro": {"ko": "https://m1zz.github.io/JapanTransit/"},
+      "name": {"ko": "일본길찾기: 일본 지하철 안내"},
+      "category": "TravelApplication"
+    }
+  }
+}

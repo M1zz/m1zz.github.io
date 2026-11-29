@@ -1,0 +1,79 @@
+{
+  "app": "dalbit",
+  "updated": "2026-11-30",
+  "related": ["iphone-sleep-timer", "rain-sounds-sleep"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 백색소음 기능(배경 사운드) 켜는 법과 타이머",
+      "description": "아이폰에는 앱 없이 빗소리 · 바다 · 백색소음을 트는 '배경 사운드'가 들어 있습니다. 켜는 곳, 제어 센터에 넣는 법, 자는 동안 꺼지게 하는 타이머까지.",
+      "h1": "아이폰 백색소음(배경 사운드) 켜는 법",
+      "answer": "<p><b>설정 ▸ 손쉬운 사용 ▸ 오디오 및 시각 요소 ▸ 배경 사운드</b>를 켜고 소리를 고르면 됩니다. 빗소리 · 바다 · 시냇물 · 여러 종류의 소음이 앱 없이 무료로 나옵니다.</p><p>자는 동안 꺼지게 하려면 iOS 26 이상은 같은 화면의 <b>타이머</b>를, 그 이전 버전은 단축어를 씁니다.</p>",
+      "steps": [
+        {"name": "배경 사운드 화면 열기", "text": "<b>설정 ▸ 손쉬운 사용 ▸ 오디오 및 시각 요소 ▸ 배경 사운드</b>로 들어갑니다."},
+        {"name": "켜고 소리 고르기", "text": "<b>배경 사운드</b>를 켜고 <b>사운드</b>를 눌러 빗소리, 바다, 시냇물, 여러 소음 중 하나를 고릅니다. 처음 고를 때 소리 파일을 내려받느라 잠깐 걸릴 수 있습니다."},
+        {"name": "음량 맞추기", "text": "아래 음량 막대로 따로 맞춥니다. 잠들 때는 '들릴 듯 말 듯'하게 작게 두는 게 좋습니다."},
+        {"name": "제어 센터에 넣기", "text": "제어 센터를 열고 편집에서 <b>청각</b> 컨트롤을 더하면, 매번 설정에 들어가지 않고 귀 모양 버튼에서 바로 켜고 끕니다."},
+        {"name": "꺼지는 시간 정하기", "text": "iOS 26 이상은 배경 사운드 화면에서 <b>타이머</b>로 정해진 시간 뒤 멈추게 할 수 있습니다. '잠금 시 사운드 중단'은 꺼 둬야 화면이 꺼져도 계속 나옵니다."}
+      ],
+      "sections": [
+        {"h2": "iOS 25 이하에서 타이머 대신 쓰는 법", "html": "<p><b>단축어</b> 앱에서 새 단축어를 만들고 동작 세 개를 넣습니다: <b>배경 사운드 설정(켬)</b> → <b>대기</b>(예: 1800초) → <b>배경 사운드 설정(끔)</b>. 잠들 때 이 단축어를 실행하면 30분 뒤 꺼집니다. 다만 매번 같은 시간만 됩니다.</p>"},
+        {"h2": "배경 사운드가 꺼지거나 끊길 때", "html": "<ul><li><b>음악을 틀면 꺼진다</b>: 같은 화면의 '미디어 재생 중 사용'을 켜면 함께 나옵니다.</li><li><b>화면을 끄면 멈춘다</b>: '잠금 시 사운드 중단'이 켜져 있는지 보세요.</li><li><b>소리가 끊기며 반복된다</b>: 배경 사운드를 껐다 켜거나, 다른 소리로 바꿨다 돌아오면 대부분 나아집니다.</li></ul>"}
+      ],
+      "app": "<p>배경 사운드는 한 번에 소리 하나만 됩니다. 달빛은 빗소리 위에 물방울, 그 위에 피아노처럼 <b>여러 소리를 겹쳐</b> 소리마다 볼륨과 들리는 간격을 맞추고, 이름을 붙여 저장해 둡니다. 다음 날 밤부터는 달을 한 번 누르면 됩니다. 수면 타이머는 소리를 뚝 끊지 않고 <b>서서히 줄여서</b> 끝나는 순간에 깨지 않게 하고, 아침에는 싱잉볼 · 새소리 같은 부드러운 알람으로 깨울 수 있습니다.</p>",
+      "app_note": " · 모든 소리는 무료, 직접 만든 소리는 3개까지 무료로 저장",
+      "faq": [
+        {"q": "배경 사운드는 무료인가요?", "a": "네. iOS 15부터 들어 있는 기본 기능이라 따로 앱이나 결제가 필요 없습니다."},
+        {"q": "에어팟으로도 들리나요?", "a": "네. 연결된 이어폰이나 스피커로 나옵니다. 잠들 때는 귀가 편한 쪽을 고르세요."},
+        {"q": "백색소음이 잠에 도움이 되나요?", "a": "일정한 소리가 갑작스러운 소음(차 소리, 문소리)을 덮어 주는 효과가 있어 도움이 된다는 사람이 많습니다. 다만 사람마다 다르니 작은 음량으로 며칠 시험해 보세요."}
+      ]
+    },
+    "en": {
+      "title": "iPhone Background Sounds: How to Turn On White Noise (and Set a Timer)",
+      "description": "Your iPhone has free built-in rain, ocean and white noise called Background Sounds. Where to turn it on, how to add it to Control Center, and how to make it stop while you sleep.",
+      "h1": "How to use Background Sounds (white noise) on iPhone",
+      "answer": "<p>Go to <b>Settings ▸ Accessibility ▸ Audio & Visual ▸ Background Sounds</b>, turn it on and pick a sound. Rain, ocean, stream and several kinds of noise play for free, no app needed.</p><p>To have it stop after you fall asleep, use the <b>timer</b> on the same screen on iOS 26 or later, or a shortcut on older versions.</p>",
+      "steps": [
+        {"name": "Open Background Sounds", "text": "Go to <b>Settings ▸ Accessibility ▸ Audio & Visual ▸ Background Sounds</b>."},
+        {"name": "Turn it on and choose a sound", "text": "Switch on <b>Background Sounds</b>, tap <b>Sound</b> and pick rain, ocean, stream or one of the noises. The first time, the sound may take a moment to download."},
+        {"name": "Set the volume", "text": "Use the volume slider on that screen. For sleep, keep it barely audible."},
+        {"name": "Add it to Control Center", "text": "Edit Control Center and add the <b>Hearing</b> control. Then you can switch Background Sounds on and off from the ear button."},
+        {"name": "Choose when it stops", "text": "On iOS 26 or later, use the <b>timer</b> on the Background Sounds screen to stop after a set time. Turn off “Stop Sounds When Locked” so it keeps playing with the screen off."}
+      ],
+      "sections": [
+        {"h2": "No timer option? (iOS 25 or earlier)", "html": "<p>In the <b>Shortcuts</b> app, make a shortcut with three actions: <b>Set Background Sounds (On)</b> → <b>Wait</b> (for example 1800 seconds) → <b>Set Background Sounds (Off)</b>. Run it at bedtime and the sound stops after 30 minutes. It only works for a fixed length.</p>"},
+        {"h2": "When Background Sounds stops or cuts out", "html": "<ul><li><b>It stops when music plays</b>: turn on “Use When Media Is Playing”.</li><li><b>It stops when the screen locks</b>: check “Stop Sounds When Locked”.</li><li><b>It stutters or loops audibly</b>: toggle it off and on, or switch to another sound and back.</li></ul>"}
+      ],
+      "app": "<p>Background Sounds plays one sound at a time. Dalbit lets you <b>layer several</b>: rain, then water drops, then soft piano, each with its own volume and spacing, saved under a name. The next night, one tap on the moon brings it back. The sleep timer <b>fades out slowly</b> instead of cutting off, so the silence doesn't wake you, and a gentle alarm such as a singing bowl or birdsong can wake you in the morning.</p>",
+      "app_note": " · every sound is free; save up to 3 of your own mixes for free",
+      "faq": [
+        {"q": "Is Background Sounds free?", "a": "Yes. It's built into iOS since iOS 15. No app or purchase needed."},
+        {"q": "Does it play through AirPods?", "a": "Yes, through whatever headphones or speaker are connected. For sleep, choose whatever is comfortable."},
+        {"q": "Does white noise help you sleep?", "a": "A steady sound masks sudden noises like traffic or doors, and many people find that helps. It varies from person to person, so try it at low volume for a few nights."}
+      ]
+    },
+    "ja": {
+      "title": "iPhoneのバックグラウンドサウンド(ホワイトノイズ)の使い方とタイマー",
+      "description": "iPhoneにはアプリなしで雨音・海・ホワイトノイズを流せる「バックグラウンドサウンド」があります。設定場所、コントロールセンターへの追加、寝ている間に止めるタイマーまで。",
+      "h1": "iPhoneのバックグラウンドサウンド(ホワイトノイズ)の使い方",
+      "answer": "<p><b>設定 ▸ アクセシビリティ ▸ オーディオとビジュアル ▸ バックグラウンドサウンド</b>をオンにして音を選ぶだけです。雨・海・小川・各種ノイズがアプリなし、無料で流れます。</p><p>眠ったあとに止めたいときは、iOS 26以降なら同じ画面の<b>タイマー</b>、それより前はショートカットを使います。</p>",
+      "steps": [
+        {"name": "バックグラウンドサウンドを開く", "text": "<b>設定 ▸ アクセシビリティ ▸ オーディオとビジュアル ▸ バックグラウンドサウンド</b>を開きます。"},
+        {"name": "オンにして音を選ぶ", "text": "<b>バックグラウンドサウンド</b>をオンにし、<b>サウンド</b>から雨・海・小川・ノイズを選びます。初回はダウンロードに少し時間がかかることがあります。"},
+        {"name": "音量を調整", "text": "画面の音量スライダーで調整します。寝るときは聞こえるか聞こえないかくらいが目安です。"},
+        {"name": "コントロールセンターに追加", "text": "コントロールセンターを編集して<b>ヒアリング</b>を追加すると、耳のボタンからすぐオン・オフできます。"},
+        {"name": "止まる時間を決める", "text": "iOS 26以降はバックグラウンドサウンドの画面の<b>タイマー</b>で指定時間後に止められます。画面を消しても流したいときは「ロック時にサウンドを停止」をオフにします。"}
+      ],
+      "sections": [
+        {"h2": "タイマーがない場合(iOS 25以前)", "html": "<p><b>ショートカット</b>Appで、<b>バックグラウンドサウンドを設定(オン)</b> → <b>待機</b>(例:1800秒) → <b>バックグラウンドサウンドを設定(オフ)</b>の3つのアクションを並べます。寝る前に実行すれば30分後に止まります。時間は毎回同じになります。</p>"},
+        {"h2": "止まる・途切れるとき", "html": "<ul><li><b>音楽を流すと止まる</b>:「メディア再生中に使用」をオンに。</li><li><b>画面ロックで止まる</b>:「ロック時にサウンドを停止」を確認。</li><li><b>途切れる・ループが気になる</b>:一度オフにして戻すか、別の音に切り替えてから戻します。</li></ul>"}
+      ],
+      "app": "<p>バックグラウンドサウンドは一度にひとつの音だけです。Dalbitは雨音の上に水滴、その上にピアノのように<b>音を重ね</b>、音ごとに音量や間隔を調整して名前を付けて保存できます。次の夜からは月をタップするだけ。スリープタイマーは音をぷつりと切らずに<b>ゆっくり小さくして</b>止めるので、終わる瞬間に目が覚めにくく、朝はシンギングボウルや鳥の声のやさしいアラームで起こしてくれます。</p>",
+      "app_note": "・すべての音は無料、自作ミックスは3つまで無料で保存",
+      "faq": [
+        {"q": "バックグラウンドサウンドは無料ですか?", "a": "はい。iOS 15から入っている標準機能なので、アプリも課金も不要です。"},
+        {"q": "AirPodsでも聞けますか?", "a": "はい。接続中のイヤホンやスピーカーから流れます。"},
+        {"q": "ホワイトノイズは睡眠に効果がありますか?", "a": "一定の音が車やドアなどの突然の音を目立たなくするため、眠りやすくなると感じる人は多いです。ただし個人差があるので、小さな音量で数日試してみてください。"}
+      ]
+    }
+  }
+}

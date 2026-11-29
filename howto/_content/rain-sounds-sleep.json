@@ -1,0 +1,55 @@
+{
+  "app": "dalbit",
+  "updated": "2026-11-30",
+  "related": ["iphone-background-sounds", "iphone-sleep-timer"],
+  "langs": {
+    "ko": {
+      "title": "빗소리 들으면 잠이 오는 이유와 잘 듣는 법",
+      "description": "빗소리가 잠에 도움이 된다고 느끼는 이유(소음 덮기)와 효과를 높이는 음량 · 거리 · 타이머 설정, 피해야 할 소리를 정리했습니다.",
+      "h1": "빗소리를 들으면 왜 잠이 올까, 그리고 잘 듣는 법",
+      "answer": "<p>빗소리는 크기가 고르고 넓은 음역에 퍼져 있어서 <b>갑자기 나는 소리(차 소리, 문소리, 코골이)를 덮어</b> 줍니다. 깨우는 건 소리 자체보다 '조용하다가 갑자기 나는 소리'인 경우가 많아, 이런 배경음이 잠들기와 덜 깨기에 도움이 된다고 느끼는 사람이 많습니다. 다만 효과는 사람마다 다르고, 연구 결과도 엇갈립니다.</p>",
+      "steps": [
+        {"name": "고른 빗소리 고르기", "text": "천둥, 갑작스러운 빗방울 튀는 소리처럼 크기가 확 바뀌는 소리가 없는 것을 고릅니다. 반복 구간이 티 나지 않는 긴 소리가 좋습니다."},
+        {"name": "음량은 작게", "text": "대화 소리보다 작게, '들릴 듯 말 듯'이 기준입니다. 큰 소리는 덮는 효과보다 귀의 피로가 큽니다."},
+        {"name": "몸에서 떨어뜨리기", "text": "휴대폰 스피커라면 베개 옆보다 협탁이나 방 한쪽에 둡니다. 아기 방이라면 특히 아기와 멀리, 작게 둡니다."},
+        {"name": "끝나는 방식 정하기", "text": "밤새 틀거나, 잠든 뒤 꺼지게 합니다. 끌 거라면 뚝 끊기기보다 서서히 줄어드는 쪽이 덜 깹니다. <a href=\"../iphone-sleep-timer/\">아이폰 수면 타이머</a>를 참고하세요."},
+        {"name": "일주일은 같은 소리로", "text": "소리를 매일 바꾸기보다 같은 소리를 며칠 이어 들으면 '이 소리 = 잘 시간'이라는 습관이 생기기 쉽습니다."}
+      ],
+      "sections": [
+        {"h2": "빗소리 · 백색소음 · 핑크노이즈 차이", "html": "<table><tr><th>소리</th><th>느낌</th></tr><tr><td>백색소음</td><td>'쉬이' 하는 고른 소리. 높은 음이 많아 날카롭게 느끼는 사람도 있습니다</td></tr><tr><td>핑크 · 브라운 노이즈</td><td>낮은 음 쪽이 더 커서 폭포나 먼 바람처럼 부드럽습니다</td></tr><tr><td>빗소리</td><td>핑크노이즈에 가까운 자연의 소리. 익숙해서 거부감이 적습니다</td></tr></table><p>어느 게 낫다는 정답은 없으니 몇 밤씩 바꿔 들어 보고 편한 쪽을 고르세요.</p>"},
+        {"h2": "이럴 땐 소리보다 다른 원인을 먼저", "html": "<p>몇 주째 잠들기 어렵거나, 자는 중 숨이 멈춘다는 말을 듣거나, 낮에 계속 졸리다면 소리로 덮기보다 전문의 상담을 받아 보세요. 이 글은 생활 팁이며 의료 조언이 아닙니다.</p>"}
+      ],
+      "app": "<p>달빛은 빗소리 위에 물방울, 그 위에 잔잔한 피아노처럼 <b>소리를 겹쳐</b> 쓰는 앱입니다. 소리마다 볼륨, 들리는 간격, 들리는 자리를 맞출 수 있어 천둥 없는 고른 빗소리를 직접 만들 수 있고, 이름을 붙여 저장해 두면 매일 밤 달을 한 번 누르면 됩니다. 수면 타이머는 끝날 때 소리를 서서히 줄입니다.</p>",
+      "app_note": " · 모든 소리는 무료, 직접 만든 소리는 3개까지 무료로 저장",
+      "faq": [
+        {"q": "빗소리를 밤새 틀어도 괜찮나요?", "a": "작은 음량이라면 괜찮다는 의견이 많습니다. 이어폰을 끼고 잔다면 귀 건강을 위해 더 작게 두거나 타이머를 쓰세요."},
+        {"q": "앱 없이 빗소리를 들을 수 있나요?", "a": "아이폰의 배경 사운드 기능에 빗소리가 들어 있습니다. 설정 ▸ 손쉬운 사용 ▸ 오디오 및 시각 요소 ▸ 배경 사운드에서 켤 수 있습니다."},
+        {"q": "아기에게 빗소리를 틀어 줘도 되나요?", "a": "많은 부모가 쓰지만, 아기 귀는 예민하므로 기기를 아기에게서 멀리 두고 음량을 아주 작게 두세요. 궁금한 점은 소아과에 물어보는 게 가장 정확합니다."}
+      ]
+    },
+    "en": {
+      "title": "Why Rain Sounds Help You Sleep, and How to Use Them Well",
+      "description": "Why rain sounds feel sleep-friendly (they mask sudden noises), plus the volume, placement and timer settings that make them work better, and which sounds to avoid.",
+      "h1": "Why rain sounds help you sleep, and how to use them",
+      "answer": "<p>Rain is steady and spread across many frequencies, so it <b>masks sudden sounds</b> such as traffic, doors or snoring. What wakes people is often a noise that jumps out of silence, so a steady background makes those jumps smaller. Many people find it easier to fall and stay asleep that way, though results vary from person to person and research is mixed.</p>",
+      "steps": [
+        {"name": "Pick an even rain sound", "text": "Avoid thunder and sudden loud splashes. A long recording where you can't hear the loop point is best."},
+        {"name": "Keep it quiet", "text": "Softer than conversation; barely audible is the goal. Loud sound tires your ears more than it masks."},
+        {"name": "Keep the speaker away from you", "text": "Put the phone on a nightstand or across the room rather than by your pillow. In a baby's room, keep it far from the crib and quiet."},
+        {"name": "Decide how it ends", "text": "Leave it on all night, or let it stop after you fall asleep. If it stops, a slow fade wakes you less than a sudden cut. See <a href=\"../iphone-sleep-timer/\">iPhone sleep timer</a>."},
+        {"name": "Stick with one sound for a week", "text": "Using the same sound every night helps it become a cue that it's time to sleep."}
+      ],
+      "sections": [
+        {"h2": "Rain vs. white noise vs. pink noise", "html": "<table><tr><th>Sound</th><th>What it's like</th></tr><tr><td>White noise</td><td>An even hiss. Lots of high frequencies, which some people find harsh</td></tr><tr><td>Pink and brown noise</td><td>More weight in the low end, like a waterfall or distant wind</td></tr><tr><td>Rain</td><td>A natural sound close to pink noise, and familiar enough that few people mind it</td></tr></table><p>None is best for everyone. Try each for a few nights and keep what feels comfortable.</p>"},
+        {"h2": "When sound isn't the answer", "html": "<p>If you've struggled to fall asleep for weeks, someone says you stop breathing in your sleep, or you're sleepy all day, talk to a doctor rather than masking it. This page is general advice, not medical advice.</p>"}
+      ],
+      "app": "<p>Dalbit is built for <b>layering sounds</b>: rain, then water drops, then quiet piano. Each layer has its own volume, spacing and position, so you can build an even rain with no thunder, name it and start it every night with one tap on the moon. The sleep timer fades the sound out slowly when it ends.</p>",
+      "app_note": " · every sound is free; save up to 3 of your own mixes for free",
+      "faq": [
+        {"q": "Is it OK to play rain sounds all night?", "a": "At a low volume, most people find it fine. If you sleep with earbuds, keep it even quieter or use a timer."},
+        {"q": "Can I play rain sounds without an app?", "a": "Yes. iPhone's Background Sounds includes rain: Settings ▸ Accessibility ▸ Audio & Visual ▸ Background Sounds."},
+        {"q": "Can I play rain sounds for a baby?", "a": "Many parents do. Babies' ears are sensitive, so keep the device well away from the crib and the volume very low, and ask your pediatrician if unsure."}
+      ]
+    }
+  }
+}
