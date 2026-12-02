@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="apple-itunes-app" content="app-clip-bundle-id=com.leeo.moa.Clip, app-clip-display=card">
-  <title>보태줘</title>
+  <title>보내죠</title>
   <style>
     :root { --ink: #10323a; --muted: #5b6f73; --bg: #f3f6f5; --card: #ffffff; }
     @media (prefers-color-scheme: dark) { :root { --ink: #e8f0ef; --muted: #9fb2b4; --bg: #0d1a1d; --card: #15262a; } }
@@ -23,9 +23,9 @@
 <body>
   <main>
     <div class="mark" aria-hidden="true"></div>
-    <h1 id="title">보태줘로 사진 보내기</h1>
+    <h1 id="title">보내죠로 사진 보내기</h1>
     <p id="line1">받는 사람의 iPhone에 뜬 QR을 iPhone 카메라로 찍으면, 앱 설치 없이 바로 사진을 보낼 수 있어요.</p>
-    <p id="line2">사진을 모으려면 App Store에서 보태줘를 받으세요.</p>
+    <p id="line2">사진을 모으려면 App Store에서 보내죠를 받으세요.</p>
     <p><a id="store" href="https://apps.apple.com/app/id6815054026">App Store에서 보기</a></p>
   </main>
   <script>
@@ -34,10 +34,10 @@
     const $ = (id) => document.getElementById(id);
     if (en) {
       document.documentElement.lang = 'en';
-      document.title = 'Botaejwo';
-      $('title').textContent = name ? 'Send photos to ' + name : 'Send photos with Botaejwo';
+      document.title = 'SendMe';
+      $('title').textContent = name ? 'Send photos to ' + name : 'Send photos with SendMe';
       $('line1').textContent = "Scan the QR code on the collector's iPhone with your camera to send photos right away, with no app to install.";
-      $('line2').textContent = 'To collect photos yourself, get Botaejwo on the App Store.';
+      $('line2').textContent = 'To collect photos yourself, get SendMe on the App Store.';
       $('store').textContent = 'View on the App Store';
     } else if (name) {
       $('title').textContent = name + '에 사진 보내기';
