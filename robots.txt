@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://m1zz.github.io/sitemap.xml
+Sitemap: https://m1zz.github.io/ClipKeyboard/sitemap.xml
