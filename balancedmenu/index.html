@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>우리집 식단 — 오늘 뭐 먹지, 일주일 저녁 한 번에</title>
+<meta name="description" content="아이 있는 집을 위한 저녁 식단 앱. 버튼 한 번으로 맵지 않고 겹치지 않는 일주일 저녁을 짜 드려요.">
+<style>
+  :root { --bg:#FCF7ED; --card:#FFFFFF; --ink:#292018; --subtle:#736B63; --accent:#2a8a62; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; line-height:1.7; word-break:keep-all; }
+  .wrap { max-width:760px; margin:0 auto; padding:56px 20px 80px; text-align:center; }
+  .icon { width:112px; height:112px; border-radius:25px; box-shadow:0 8px 24px rgba(60,40,20,.15); }
+  h1 { font-size:32px; margin:18px 0 6px; }
+  .sub { color:var(--subtle); font-size:17px; margin-bottom:28px; }
+  .badge img { height:48px; }
+  .shots { display:flex; gap:14px; justify-content:center; margin:40px 0; flex-wrap:wrap; }
+  .shots img { width:220px; border-radius:22px; box-shadow:0 6px 20px rgba(60,40,20,.12); }
+  .cards { text-align:left; }
+  .card { background:var(--card); border-radius:16px; padding:20px 22px; margin-bottom:12px; box-shadow:0 2px 10px rgba(0,0,0,.04); }
+  .card h3 { font-size:17px; margin-bottom:4px; color:var(--accent); }
+  .card p { font-size:15px; color:var(--subtle); }
+  a { color:var(--accent); }
+  footer { margin-top:48px; font-size:13px; color:var(--subtle); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="icon" src="icon.png" alt="우리집 식단 아이콘">
+  <h1>우리집 식단</h1>
+  <p class="sub">오늘 뭐 먹지, 일주일 저녁 한 번에.<br>아이 있는 집을 위한 저녁 식단 앱</p>
+  <a class="badge" href="https://apps.apple.com/search?term=%EC%9A%B0%EB%A6%AC%EC%A7%91%20%EC%8B%9D%EB%8B%A8"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store에서 받기"></a>
+
+  <div class="shots">
+    <img src="shot1.jpg" alt="이번 주 식단 화면">
+    <img src="shot2.jpg" alt="오늘 메뉴 추천 화면">
+    <img src="shot3.jpg" alt="레시피 화면">
+  </div>
+
+  <div class="cards">
+    <div class="card"><h3>일주일 저녁을 버튼 한 번에</h3><p>요일 테마에 맞춰 7일 저녁을 짜고, 같은 메뉴나 비슷한 고기가 연달아 나오지 않게 섞습니다. 평일은 손이 덜 가는 메뉴로, 주말은 정성 들인 메뉴로.</p></div>
+    <div class="card"><h3>아이 있는 집은 맵지 않게</h3><p>6세 이하 아이가 있다고 켜 두면 매운 메뉴는 식단과 추천에서 저절로 빠집니다.</p></div>
+    <div class="card"><h3>오늘 기운에 맞는 메뉴</h3><p>오늘 요리할 기운을 고르면 그에 맞는 메뉴를 추천하고, 최근 먹은 메뉴는 뒤로 미룹니다.</p></div>
+    <div class="card"><h3>메뉴 200종과 레시피</h3><p>만 1세, 만 3세 아이와 한 상에서 같이 먹는 가정식을 포함한 200가지 메뉴에 재료, 만드는 순서, 아이 몫 덜어 주는 요령을 담았습니다.</p></div>
+    <div class="card"><h3>아이폰과 아이패드에서 함께</h3><p>같은 Apple ID라면 iCloud로 식단과 기록이 이어집니다. 회원가입이 없고 개인정보를 모으지 않습니다.</p></div>
+  </div>
+
+  <footer>
+    <a href="support.html">지원</a> · <a href="privacy.html">개인정보처리방침</a> · © 2026 우리집 식단
+  </footer>
+</div>
+</body>
+</html>
