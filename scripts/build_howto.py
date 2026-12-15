@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""howto/_content/*.json 으로 답변 페이지 · 언어별 목록 · sitemap.xml · robots.txt 를 만든다.
+"""howto/_content/*.json 으로 답변 페이지 · 언어별 목록 · howto/sitemap.xml 을 만든다.
+(사이트 전체 색인 sitemap.xml · robots.txt 는 scripts/build_sitemaps.py 가 만든다.)
 
     python3 scripts/build_howto.py
 
@@ -217,8 +218,7 @@ def main():
                 sm.append(f'<xhtml:link rel="alternate" hreflang="{l}" href="{au}"/>')
         sm.append("</url>")
     sm.append("</urlset>")
-    (ROOT / "sitemap.xml").write_text("\n".join(sm) + "\n")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    (OUT / "sitemap.xml").write_text("\n".join(sm) + "\n")
     print(f"{len(docs)}개 주제 · {len(urls)}개 URL 생성")
 
 

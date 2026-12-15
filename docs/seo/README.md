@@ -5,7 +5,8 @@
 
 - 주소: `https://m1zz.github.io/howto/<언어>/<slug>/` (언어별 목록: `/howto/ko/` · `/howto/en/` · `/howto/ja/`)
 - 원본: `howto/_content/<slug>.json` — HTML 은 손으로 고치지 않는다
-- 만드는 것: `python3 scripts/build_howto.py` → 페이지 · 언어별 목록 · `sitemap.xml` · `robots.txt`
+- 만드는 것: `python3 scripts/build_howto.py` → 페이지 · 언어별 목록 · `howto/sitemap.xml`
+- 사이트 전체 sitemap: `python3 scripts/build_sitemaps.py` → 색인 `sitemap.xml`(howto · 앱 소개 페이지 · 레포별 sitemap) · `sitemap-apps.xml` · `robots.txt`. 새 앱 사이트가 생기면 다시 돌린다.
 
 ## 새 페이지 하나 더하기
 
@@ -34,5 +35,5 @@
 
 ## 처음 한 번 (사람)
 
-Google Search Console 에 `https://m1zz.github.io/` 를 등록하고 `sitemap.xml` 을 제출한다.
+Google Search Console 에 `https://m1zz.github.io/` 를 등록하고 `sitemap.xml`(색인) 을 제출한다.
 (robots.txt 에도 sitemap 이 적혀 있어 결국 찾아가지만, 제출하면 빠르고 노출 · 클릭을 볼 수 있다.)
