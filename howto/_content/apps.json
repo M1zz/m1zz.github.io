@@ -1,6 +1,6 @@
 {
   "_note": "앱 정보. appStoreID 는 LeeoKit/pass-apps.json 이나 레포 docs 의 App Store 링크에서 가져온다. pt(제공자 토큰)를 넣으면 모든 스토어 링크에 붙는다.",
-  "pt": "",
+  "pt": "121139664",
   "apps": {
     "myfi": {
       "id": "6793472383",
