@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>보내죠 — QR 하나로 사진 모으기</title>
-<meta name="description" content="행사에서 QR을 보여주면, 앱을 설치하지 않은 사람도 사진을 보낼 수 있어요. 받은 사진은 원본 그대로, 찍은 시각 그대로 사진 앱에 들어가요.">
+<title>SendMe — Collect Event Photos with One QR Code</title>
+<meta name="description" content="Show a QR code at your event and guests send their photos without installing an app. Originals land in your Photos app at the moment they were taken.">
 <style>
   :root { --bg:#F3F6F5; --card:#FFFFFF; --ink:#10323A; --subtle:#5B6F73; --accent:#146070; }
   @media (prefers-color-scheme: dark) { :root { --bg:#0D1A1D; --card:#15262A; --ink:#E8F0EF; --subtle:#9FB2B4; --accent:#6FC6D6; } }
@@ -26,8 +26,8 @@
   a { color:var(--accent); }
   footer { margin-top:48px; font-size:15px; color:var(--subtle); text-align:center; }
 </style>
-<link rel="canonical" href="https://m1zz.github.io/moa/">
-<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/moa/">
+<link rel="canonical" href="https://m1zz.github.io/moa/en/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/moa/ko/">
 <link rel="alternate" hreflang="en" href="https://m1zz.github.io/moa/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/moa/zh-hans/">
 <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/moa/zh-hant/">
@@ -50,54 +50,67 @@
 <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/moa/pl/">
 <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/moa/sv/">
 <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/moa/tr/">
-<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/moa/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/moa/en/">
+<meta name="apple-itunes-app" content="app-id=6815054026">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SendMe — Collect Event Photos with One QR Code">
+<meta property="og:description" content="Show a QR code at your event and guests send their photos without installing an app. Originals land in your Photos app at the moment they were taken.">
+<meta property="og:url" content="https://m1zz.github.io/moa/en/">
+<meta property="og:image" content="https://m1zz.github.io/moa/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>.get{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:25px;background:#14606E;color:#fff;font-weight:700;text-decoration:none;margin:4px 0 20px}.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 0 12px;scroll-snap-type:x mandatory}.shots img{width:min(44vw,200px);height:auto;border-radius:22px;border:1px solid rgba(128,128,128,.3);flex:none;scroll-snap-align:start}</style>
+<script>(function(){var P={"ko": "ko/", "zh-Hans": "zh-hans/", "zh-Hant": "zh-hant/", "pl": "pl/", "vi": "vi/", "sv": "sv/", "da": "da/", "ja": "ja/", "el": "el/", "it": "it/", "cs": "cs/", "ru": "ru/", "pt-BR": "pt-br/", "nl": "nl/", "nb": "nb/", "de": "de/", "fi": "fi/", "id": "id/", "fr": "fr/", "es": "es/", "en": "en/", "th": "th/", "tr": "tr/"},w;function m(t){t=(t||"").toLowerCase();var b=t.split("-")[0],k;for(k in P)if(k.toLowerCase()===t)return k;if(b==="zh")return /hant|tw|hk|mo/.test(t)?"zh-Hant":"zh-Hans";if(b==="no"||b==="nn")b="nb";for(k in P)if(k.toLowerCase().split("-")[0]===b)return k;return null}var l=navigator.languages||[navigator.language];for(var i=0;i<l.length&&!w;i++)w=m(l[i]);if(w&&w!=="en")location.replace(P[w]+location.hash)})();</script>
 </head>
 <body>
 <div class="wrap">
-  <div class="mark" aria-hidden="true"></div>
-  <h1>보내죠</h1>
-  <p class="sub">QR 하나로 사진을 모아, 원본 그대로 · 찍은 시각 그대로 내 사진 앱에 넣어주는 앱</p>
+  <img src="icon.png" alt="" width="72" height="72" style="border-radius:17px;display:block">
+  <h1>SendMe</h1>
+  <p class="sub">Collect everyone's photos with one QR code, as originals, right where they were taken in your Photos app.</p>
+<p><a class="get" href="https://apps.apple.com/app/id6815054026?pt=121139664&amp;ct=web-landing">Get it free on the App Store</a></p>
+<div class="shots"><img src="img/en/01-qr.jpg" alt="" width="480" height="1043"><img src="img/en/02-clip.jpg" alt="" width="480" height="1043"><img src="img/en/03-grid.jpg" alt="" width="480" height="1043" loading=lazy><img src="img/en/05-list.jpg" alt="" width="480" height="1043" loading=lazy></div>
 
-  <h2>이런 앱이에요</h2>
+
+  <h2>What it does</h2>
   <div class="card">
-    <p>행사가 끝나고 “사진 좀 보내주세요” 하고 며칠을 기다리는 일이 없어지게 만들었어요. 호스트는 QR을 보여주기만 하고, 게스트는 카메라로 찍어서 그 자리에서 보내요.</p>
+    <p>No more waiting days for people to send their photos after an event. The host shows a QR code, and guests scan it with their camera and send their photos on the spot.</p>
   </div>
 
-  <h2>쓰는 순서</h2>
+  <h2>How it works</h2>
   <div class="card">
     <ul class="steps">
-      <li>호스트가 보내죠 앱에서 이벤트를 만들고 QR을 띄워요.</li>
-      <li>게스트가 iPhone 카메라로 QR을 찍어요. <strong>앱을 설치하지 않아도 돼요.</strong> App Clip이 잠깐 열려요.</li>
-      <li>게스트가 보낼 사진과 동영상을 골라요.</li>
-      <li>사진이 호스트의 사진 앱에 바로 들어가요. 이벤트 이름의 앨범에도 정리돼요.</li>
+      <li>The host creates an event in SendMe and shows its QR code.</li>
+      <li>Guests scan it with the iPhone camera. <strong>There's no app to install.</strong> An App Clip opens for a moment.</li>
+      <li>Guests pick the photos and videos they want to send.</li>
+      <li>Everything goes straight into the host's Photos app, in an album named after the event.</li>
     </ul>
   </div>
 
-  <h2>이런 점이 달라요</h2>
+  <h2>Why it's different</h2>
   <div class="card">
     <ul>
-      <li><strong>설치가 필요 없어요.</strong> 보내는 사람은 App Clip으로 보내요. 가입도 로그인도 없어요.</li>
-      <li><strong>원본 그대로 가요.</strong> HEIC와 Live Photo, 동영상을 압축하지 않고 그대로 보내요.</li>
-      <li><strong>찍은 시각 그대로 놓여요.</strong> 받은 사진이 오늘 자리가 아니라 실제로 찍은 날짜 자리에 들어가요. 내 카메라로 찍은 사진처럼 섞여요.</li>
-      <li><strong>모아 두는 서버가 없어요.</strong> 같은 Wi-Fi에 있으면 게스트의 iPhone에서 호스트의 iPhone으로 바로 가요.</li>
-      <li><strong>누가 보냈는지 보여요.</strong> 게스트가 이름을 적으면 사진마다 함께 표시돼요.</li>
+      <li><strong>Nothing to install.</strong> Guests send through an App Clip. No account, no sign in.</li>
+      <li><strong>Originals, untouched.</strong> HEIC photos, Live Photos and videos arrive without being recompressed.</li>
+      <li><strong>Right where they belong.</strong> Received photos sit at the date they were taken, not at today, so they blend in with your own shots.</li>
+      <li><strong>No server holding your photos.</strong> On the same Wi-Fi, photos go straight from the guest's iPhone to the host's.</li>
+      <li><strong>See who sent what.</strong> When guests add their name, it appears with each of their photos.</li>
     </ul>
   </div>
 
-  <h2>알아두면 좋은 것</h2>
+  <h2>Good to know</h2>
   <div class="card">
     <ul>
-      <li>호스트가 이벤트 화면을 열어 둔 동안 사진이 들어와요.</li>
-      <li>같은 Wi-Fi에서 바로 보내지 못하면, 사진을 암호화해 iCloud를 잠깐 거쳐 보내요. 호스트가 받으면 지워져요.</li>
-      <li>QR은 화면을 다시 열 때마다 새로 만들어져요. 지난 QR로는 보낼 수 없어요.</li>
+      <li>Photos arrive while the host keeps the event screen open.</li>
+      <li>If a photo can't be sent directly over Wi-Fi, it's encrypted and passes briefly through iCloud, then deleted as soon as the host receives it.</li>
+      <li>A new QR code is made each time the event screen opens. Older codes stop working.</li>
     </ul>
   </div>
 
   <footer>
-    <a href="privacy.html">개인정보 처리방침</a> ·
-    <a href="mailto:mizzking75@gmail.com">문의</a> ·
-    <a href="en/" lang="en">English</a> · <a href="zh-hans/" lang="zh-Hans">简体中文</a> · <a href="zh-hant/" lang="zh-Hant">繁體中文</a> · <a href="ja/" lang="ja">日本語</a> · <a href="ru/" lang="ru">Русский</a> · <a href="es/" lang="es">Español</a> · <a href="de/" lang="de">Deutsch</a> · <a href="fr/" lang="fr">Français</a> · <a href="it/" lang="it">Italiano</a> · <a href="pt-br/" lang="pt-BR">Português (Brasil)</a> · <a href="th/" lang="th">ไทย</a> · <a href="vi/" lang="vi">Tiếng Việt</a> · <a href="cs/" lang="cs">Čeština</a> · <a href="da/" lang="da">Dansk</a> · <a href="el/" lang="el">Ελληνικά</a> · <a href="fi/" lang="fi">Suomi</a> · <a href="id/" lang="id">Bahasa Indonesia</a> · <a href="nb/" lang="nb">Norsk bokmål</a> · <a href="nl/" lang="nl">Nederlands</a> · <a href="pl/" lang="pl">Polski</a> · <a href="sv/" lang="sv">Svenska</a> · <a href="tr/" lang="tr">Türkçe</a> ·
-    © 2026 보내죠
+    <a href="en/privacy.html">Privacy Policy</a> ·
+    <a href="mailto:mizzking75@gmail.com">Contact</a> ·
+    <a href="ko/" lang="ko">한국어</a> · <a href="zh-hans/" lang="zh-Hans">简体中文</a> · <a href="zh-hant/" lang="zh-Hant">繁體中文</a> · <a href="ja/" lang="ja">日本語</a> · <a href="ru/" lang="ru">Русский</a> · <a href="es/" lang="es">Español</a> · <a href="de/" lang="de">Deutsch</a> · <a href="fr/" lang="fr">Français</a> · <a href="it/" lang="it">Italiano</a> · <a href="pt-br/" lang="pt-BR">Português (Brasil)</a> · <a href="th/" lang="th">ไทย</a> · <a href="vi/" lang="vi">Tiếng Việt</a> · <a href="cs/" lang="cs">Čeština</a> · <a href="da/" lang="da">Dansk</a> · <a href="el/" lang="el">Ελληνικά</a> · <a href="fi/" lang="fi">Suomi</a> · <a href="id/" lang="id">Bahasa Indonesia</a> · <a href="nb/" lang="nb">Norsk bokmål</a> · <a href="nl/" lang="nl">Nederlands</a> · <a href="pl/" lang="pl">Polski</a> · <a href="sv/" lang="sv">Svenska</a> · <a href="tr/" lang="tr">Türkçe</a> ·
+    © 2026 SendMe
   </footer>
 </div>
 </body>
