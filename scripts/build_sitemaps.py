@@ -25,7 +25,7 @@ from xml.sax.saxutils import escape
 SITE = "https://m1zz.github.io"
 OWNER = "M1zz"
 ROOT = Path(__file__).resolve().parent.parent
-OWN_SITEMAPS = ["howto/sitemap.xml", "sitemap-apps.xml"]  # 이 레포가 만드는 것
+OWN_SITEMAPS = ["notes/sitemap.xml", "howto/sitemap.xml", "sitemap-apps.xml"]  # 이 레포가 만드는 것
 
 LANG = r"[a-z]{2}(?:-[A-Za-z]{2,4})?"
 LANG_DIR = re.compile(rf"^{LANG}$")
