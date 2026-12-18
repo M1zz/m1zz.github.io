@@ -12,7 +12,7 @@
 그림에 글자가 있으면 같은 이름의 한국어 그림을 img/ko/ 에 둔다. 있으면 그것을, 없으면 img/ 를 쓴다.
 초안 폴더는 <slug>/en.md · ko.md · ja.md · zh.md · es.md · img/ · img/ko/ 이고, 이 레포는 공개라 밖에 둔다.
 본문에서 쓰는 것: ## 제목 · - 목록 · > 인용 · **굵게** · `코드` · [글](주소) · ![설명](주소 "캡션")
-그림은 notes/<slug>/img/ 에 두고 {img}/이름 으로 쓴다(Medium 이 읽게 PNG · GIF). 앱으로 잇는 주소는 {app} 이라고만 쓴다. 여기서 읽으면 ct=notes-<tag>, 다른 곳에 옮겨진 글에서는 ct=medium-<tag> 로 세어진다.
+그림은 notes/<slug>/img/ 에 두고 {img}/이름 으로 쓴다(Medium 이 읽게 PNG · GIF). 앱으로 잇는 주소는 {app} 이라고만 쓴다. 캠페인 이름은 글마다가 아니라 블로그(언어)마다 하나다 — 옮겨진 글은 ct=blog-<언어>(en Medium · ko 티스토리 · ja note · es dev.to · zh 知乎), 여기서 읽으면 ct=notes. 글마다 나누면 애플이 적은 숫자를 감춰 늘 0 으로 보여서 묶었다(2026-12-18).
 """
 import html, json, re, shutil, sys
 from email.utils import format_datetime
@@ -104,7 +104,7 @@ def load(p, img=None):
 
     def finish(d, md, lang):
         d["lang"], d["url"] = lang, f"{SITE}/notes/{'' if lang == 'en' else lang + '/'}{slug}/"
-        link = f"{SITE}/{d['page']}/{'ko' if lang == 'ko' else 'en'}/?ct=medium-{d['tag']}"
+        link = f"{SITE}/{d['page']}/{'ko' if lang == 'ko' else 'en'}/?ct=blog-{lang}"
         where = lambda m: f"{SITE}/notes/{slug}/img/" + ("ko/" if lang == "ko" and (img / "ko" / m[1]).exists() else "") + m[1]
         d["html"] = body(re.sub(r"\{img\}/([^\s)]+)", where, md).replace("{app}", link))
         return d
@@ -142,7 +142,7 @@ def article(d):
 </article>
 <footer><p>{esc(bio)} <a href="{home}">{more}</a></p></footer>
 </main>
-<script>document.querySelectorAll('a[href*="ct=medium-"]').forEach(a => a.href = a.href.replace("ct=medium-", "ct=notes-"))</script>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
 </body></html>
 """
 
