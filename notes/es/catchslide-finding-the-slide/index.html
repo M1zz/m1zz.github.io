@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<title>Una diapositiva es solo un rectángulo. Lo difícil fue encontrarlo.</title>
+<meta name="description" content="Cómo una app de cámara para diapositivas de clases pasó de enderezar fotos torcidas a una pregunta más difícil. ¿Cuál de estos rectángulos es la diapositiva?">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/catchslide-finding-the-slide/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Una diapositiva es solo un rectángulo. Lo difícil fue encontrarlo.">
+<meta property="og:description" content="Cómo una app de cámara para diapositivas de clases pasó de enderezar fotos torcidas a una pregunta más difícil. ¿Cuál de estos rectángulos es la diapositiva?">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/catchslide-finding-the-slide/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SlideSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Una diapositiva es solo un rectángulo. Lo difícil fue encontrarlo.", "description": "Cómo una app de cámara para diapositivas de clases pasó de enderezar fotos torcidas a una pregunta más difícil. ¿Cuál de estos rectángulos es la diapositiva?", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/catchslide-finding-the-slide/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SlideSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CatchSlide", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790835318"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/catchslide-finding-the-slide/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/catchslide-finding-the-slide/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Una diapositiva es solo un rectángulo. Lo difícil fue encontrarlo.</h1>
+<p class="meta">Por Leeo · <time datetime="2026-12-18">18 de diciembre de 2026</time></p>
+<p>Estás en un asiento del costado. Cambia la diapositiva, levantas el teléfono y obtienes la foto de un trapecio: la diapositiva, parte de la pared y la nuca de alguien. Semanas después la necesitas, y está en algún lugar entre una selfi y un recibo.</p>
+<p>Hago <a href="https://m1zz.github.io/SlideSnap/en/?ct=medium-catchslide">CatchSlide</a>, una cámara que hace una sola cosa al respecto. Encuentra la diapositiva, la aplana y la archiva con el resto de la charla.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/straighten.gif" alt="CatchSlide convierte una diapositiva fotografiada en ángulo en una plana" loading="lazy"><figcaption>Toda la idea en cuatro segundos: la foto original y luego la diapositiva enderezada.</figcaption></figure>
+<p>Esa es la parte que cabe en una captura del App Store. Esto trata del resto: cuál creía yo que era el problema, dónde resultó que estaba equivocado y qué cambió en la app cada vez que lo descubrí.</p>
+<h2>Cinco meses, sobre todo los dos últimos</h2>
+<p>El primer commit es del 14 de julio. Aquí están todas las semanas desde entonces.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/weeks.png" alt="Commits por semana, de julio a diciembre" loading="lazy"><figcaption>244 commits. La mayor parte de lo que sigue ocurrió en el lado derecho.</figcaption></figure>
+<p>Las semanas tranquilas de la izquierda son una app que parecía terminada. Encontraba cuatro esquinas, enderezaba la imagen y agrupaba las fotos por charla. A finales de julio ya podías buscar las palabras de tus diapositivas. Tenía un widget para la pantalla de inicio.</p>
+<p>Las semanas agitadas de la derecha son lo que pasó cuando empecé a mirar con más atención dónde fallaba.</p>
+<h2>El problema con el que empecé</h2>
+<p>La primera versión trataba esto como un problema de geometría. Encontrar cuatro esquinas, llevarlas a un rectángulo, recortar la sala.</p>
+<p>Aplanar una diapositiva cuando ya conoces sus esquinas es la mitad fácil. La mitad difícil es que un aula está llena de rectángulos. Está la pantalla. Hay una ventana abierta en la pantalla. Está el mueble donde va el televisor, y el estante de abajo. Cada uno es un rectángulo perfectamente válido, y solo uno de ellos es la diapositiva.</p>
+<p>El resto de la sala tampoco coopera. La cabeza de alguien tapa el borde inferior. Estás demasiado cerca, así que una esquina queda fuera del encuadre. La diapositiva es oscura y el televisor que la rodea también, y el borde que necesitas es una línea negra sobre negro.</p>
+<p>Así que la pregunta cambió. Ya no era “¿cómo enderezo esto?”. Era “¿cuál es el rectángulo por el que viniste?”.</p>
+<h2>Construir salas donde fallar</h2>
+<p>Esto no se arregla apuntando el teléfono a tu propio escritorio y viendo si te parece que mejoró. Necesitaba salas en las que ya conociera la respuesta correcta.</p>
+<p>Así que hice que la computadora dibujara algunas. Doce aulas, cada una con algo que suele salir mal: cabezas en medio, una esquina fuera de la pantalla, un proyector deslavado, un televisor dentro de un mueble, una sala oscura llena de ruido. Como las salas están dibujadas, se conoce la posición exacta de cada esquina. Cada fotograma recibe ruido de cámara nuevo y un pequeño temblor de mano, y cuento cuántas veces el contorno de la app cae sobre la diapositiva real.</p>
+<p>El 16 de diciembre las usé para probar un detector que se esforzaba más. El anterior confiaba en el primer rectángulo decente. El nuevo ajusta una línea recta a cada borde, así que puede calcular una esquina aunque esté escondida detrás de una cabeza o fuera de la imagen. Cuando la primera suposición parece débil, reúne más candidatos y los compara.</p>
+<p>La puntuación subió.</p>
+<h2>Mejor en promedio, peor en tu mano</h2>
+<p>Después le pasé dos fotos reales: un televisor dentro de un mueble y un monitor visto en ángulo. Reproduje cada una como treinta fotogramas con ruido y temblor, tal como los vería una cámara.</p>
+<p>En las dos, la app encontró la diapositiva. En las dos, nunca tomó la foto.</p>
+<p>La captura automática espera a que el contorno se quede quieto antes de disparar. El contorno no se quedaba quieto. El detector encontraba el rectángulo correcto, luego uno apenas distinto, luego otra vez el primero. Aquí se ve lo mismo en una de mis salas dibujadas, donde la esquina inferior izquierda queda fuera del encuadre:</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/lock.gif" alt="Tres versiones del detector trabajando sobre los mismos fotogramas temblorosos" loading="lazy"><figcaption>Salida real de tres versiones del código sobre los mismos 30 fotogramas. Verde es correcto, naranja es incorrecto.</figcaption></figure>
+<p>La versión antigua, a la izquierda, es tranquila y se equivoca siempre. La del medio es mi mejora. Acierta unas dos veces de cada tres, y no para de cambiar de opinión. Desde afuera, eso es un contorno verde que parpadea y un obturador que nunca dispara.</p>
+<p>Mientras escribía esto volví a ejecutar las tres versiones, con un cuadrado por fotograma:</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/strip.png" alt="Resultados fotograma a fotograma para tres salas de prueba y tres versiones" loading="lazy"><figcaption>Tres de las doce salas. En las doce, los fotogramas correctos pasaron de 313 a 340 y a 358, sobre 360.</figcaption></figure>
+<p>Mira el grupo de abajo. La diapositiva oscura en un marco negro funcionaba bien antes de que yo tocara nada. Mi mejora la rompió, y el promedio lo ocultó, porque otras dos salas mejoraron muchísimo. Un detector con más candidatos también tiene más entre qué dudar.</p>
+<h2>El arreglo fue ser terco</h2>
+<p>El problema no era ninguna decisión en particular. El problema era tomar una nueva en cada fotograma.</p>
+<p>Una persona en una clase no hace eso. Una vez que viste dónde está la pantalla, no la buscas de nuevo cada vez que alguien tose.</p>
+<p>Así que ahora la app se aferra. Si el contorno del fotograma anterior todavía tiene detrás al menos el 85% de la evidencia, se queda. Solo se mueve cuando aparece algo claramente mejor, no apenas mejor. Esa es la versión de la derecha, y las dos fotos reales que empezaron todo esto ahora quedan fijadas al quinto fotograma y siguen fijadas.</p>
+<h2>Aferrarse a lo equivocado</h2>
+<p>Ser terco tiene un problema evidente. La foto del monitor ahora quedaba fijada, rápido y con firmeza, en una ventana brillante cerca de la parte superior de la pantalla.</p>
+<p>Así que los cambios del día siguiente preguntan otra cosa. En lugar de “¿esto parece una diapositiva?”, la app pregunta “¿podría una diapositiva real verse así desde donde estoy parado?”.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/shapes.png" alt="Cuatro contornos, dos que una diapositiva real podría producir y dos que no" loading="lazy"><figcaption>Siéntate a un lado o abajo, adelante, y obtienes uno de los dos primeros. Ningún asiento de la sala te da el tercero.</figcaption></figure>
+<p>Un rectángulo plano visto a través de un lente conocido solo puede convertirse en ciertas formas. El teléfono conoce su propio lente. Así que la app toma las cuatro esquinas, hace el cálculo hacia atrás y comprueba si un rectángulo real de proporciones sensatas pudo haberlas producido. Si una lámpara arrastró una esquina fuera de su sitio, las cuentas no cierran, y ese contorno queda descartado, por nítido que sea.</p>
+<p>Eso ayudó también con el monitor. Un contorno alrededor de una sola ventana es más ancho y más chato que cualquier pantalla. Cuando la app ve una forma así, desliza el borde tenue hacia afuera hasta que las proporciones tienen sentido, y la foto ahora sale con el monitor completo.</p>
+<p>Las mismas cuentas arreglaron un error mucho más antiguo. Las diapositivas fotografiadas desde abajo salían aplastadas. Yo había estado midiendo los lados del trapecio, cuando debía calcular la forma de la que provenía. Ahora una diapositiva 16:9 vuelve como 16:9, incluso desde la primera fila.</p>
+<h2>La parte que no tenía que ver con cámaras</h2>
+<p>Todo eso se refiere a la gente que está apuntando la app a una diapositiva. Dos semanas antes, a comienzos de diciembre, había mirado cuánta gente llega a hacerlo.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/first-day.gif" alt="De 100 dispositivos, 34 volvieron a abrir la app y unos 8 tenían una diapositiva" loading="lazy"><figcaption>De mis propios registros de uso hasta el 1 de diciembre, llevados a escala de 100 dispositivos.</figcaption></figure>
+<p>Cerca de dos tercios de los dispositivos abrieron la app una vez y nunca más. De los que sí volvieron, más o menos uno de cada cinco tenía una diapositiva guardada. Yo había estado trabajando en los casos límite de un paso al que la mayoría nunca llegaba.</p>
+<p>Un detector mejor no hace nada por alguien que no tiene una diapositiva delante. Y esa es la mayoría de la gente el día que la instala. Te enteras de la app, la descargas en el sofá, abre una cámara, y no hay nada que fotografiar.</p>
+<h2>Cuatro primeras pantallas en un día</h2>
+<p>Yo ya venía trabajando en esto desde el otro extremo. El 25 de noviembre hice la pantalla de primer uso de la app, y la reemplacé tres veces antes de que terminara el día.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/tries.png" alt="Las cuatro versiones de la pantalla de primer uso" loading="lazy"><figcaption>La cuarta es la que se publicó.</figcaption></figure>
+<p>La primera era un dibujo que ibas pasando con toques. Explicaba la app y no demostraba nada. La segunda usaba la cámara real, lo cual era honesto e inútil en un sofá. La tercera sumaba un álbum de fotos y una diapositiva de muestra como salidas, así que lo primero que encontrabas era una elección.</p>
+<p>La cuarta pone a todos en la misma aula. La vista se mece como si tuvieras el teléfono en la mano. El contorno busca, se ajusta y se fija, y atrapas la diapositiva. Lo que ves es la detección y el enderezado de la propia app funcionando sobre esa escena, no una animación que los imita. No necesitas una clase, y no necesitas elegir.</p>
+<p>Después los números de uso me mostraron que lo que venía a continuación estaba igual de vacío. Así que en diciembre la diapositiva que atrapas en esa sala se queda en la app como ejemplo, y el último paso ofrece dos puertas: tomar una ahora, o traer fotos de clases que ya tengas. Si tu carrete ya está lleno de diapositivas torcidas, no deberías tener que esperar a la próxima clase para sacarle algo a esto.</p>
+<h2>Algo que quité y volví a poner</h2>
+<p>No todos los desvíos tuvieron que ver con la detección. CatchSlide podía grabar audio mientras fotografiabas, para que más tarde tocaras una diapositiva y oyeras lo que se estaba diciendo en ese momento.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/record.png" alt="La función de grabación se añadió, se quitó y volvió en una versión más pequeña" loading="lazy"></figure>
+<p>La grabación seguía en segundo plano, y App Review puso objeciones a eso. El 9 de noviembre quité la grabación por completo.</p>
+<p>Entonces alguien escribió para preguntar cómo grabar una clase con la app. La había buscado y no la encontraba. Ocho días después de quitarla, la devolví en una forma más pequeña. Graba mientras la app está en pantalla. Si sales, cierra ese archivo, y empieza uno nuevo cuando vuelves.</p>
+<p>La regla nunca fue un no a la función. Fue un no a una parte de ella.</p>
+<h2>Volver a encontrarla</h2>
+<p>Hay una cosa que no ha cambiado desde el primer mes, y es la razón para molestarse con todo esto. No necesitas una diapositiva cuando la fotografías. La necesitas tres semanas después, cuando recuerdas una frase y nada más.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/search.gif" alt="Búsqueda de las palabras user interview (entrevista con usuarios) en todas las diapositivas guardadas" loading="lazy"><figcaption>El texto de cada diapositiva se lee en el teléfono, así que basta con una frase recordada.</figcaption></figure>
+<p>Los bordes rectos son agradables a la vista. También vuelven legibles las palabras, y eso es lo que hace que la búsqueda funcione. Acertar con el rectángulo nunca tuvo que ver realmente con el rectángulo.</p>
+<h2>Lo que todavía no sé</h2>
+<ul><li><strong>Si el nuevo primer día funciona.</strong> El cambio ya salió. Todavía no tengo suficiente para decir que movió algo.</li><li><strong>Qué pasa con las diapositivas después de la clase.</strong> Puedo contar cuántas se guardan. No puedo decirte cuántas valía la pena guardar.</li><li><strong>Cómo le va en salas que no he visto.</strong> Dos fotos reales cambiaron la app más que doce salas dibujadas. Espero que las próximas dos lo hagan de nuevo.</li></ul>
+<p>En esa última es donde puedes ayudar. Si tienes una foto de una diapositiva con la que la app se equivoca, es lo más útil que podrías enviarme.</p>
+<p><a href="https://m1zz.github.io/SlideSnap/en/?ct=medium-catchslide">CatchSlide se descarga gratis</a>, y las primeras 10 presentaciones no cuestan nada. Pruébala desde el peor asiento de la sala.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=medium-"]').forEach(a => a.href = a.href.replace("ct=medium-", "ct=notes-"))</script>
+</body></html>
