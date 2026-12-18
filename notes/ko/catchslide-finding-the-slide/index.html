@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<title>장표는 그냥 네모다. 그 네모를 찾는 일이 어려웠다.</title>
+<meta name="description" content="비뚤어진 강의 사진을 펴는 앱을 만들다가 더 어려운 질문을 만났다. 이 많은 네모 중에 어느 것이 장표일까?">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="장표는 그냥 네모다. 그 네모를 찾는 일이 어려웠다.">
+<meta property="og:description" content="비뚤어진 강의 사진을 펴는 앱을 만들다가 더 어려운 질문을 만났다. 이 많은 네모 중에 어느 것이 장표일까?">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SlideSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "장표는 그냥 네모다. 그 네모를 찾는 일이 어려웠다.", "description": "비뚤어진 강의 사진을 펴는 앱을 만들다가 더 어려운 질문을 만났다. 이 많은 네모 중에 어느 것이 장표일까?", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SlideSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CatchSlide", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790835318"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/catchslide-finding-the-slide/" hreflang="en">English</a></nav>
+<article>
+<h1>장표는 그냥 네모다. 그 네모를 찾는 일이 어려웠다.</h1>
+<p class="meta">글 Leeo · <time datetime="2026-12-18">2026년 12월 18일</time></p>
+<p>옆자리에 앉았습니다. 장표가 넘어가서 폰을 들었더니 사다리꼴이 찍힙니다. 장표와 벽 일부, 그리고 누군가의 뒤통수. 몇 주 뒤 필요해져서 찾으면 셀카와 영수증 사이 어딘가에 있습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/SlideSnap/ko/?ct=medium-catchslide">장표스냅</a>을 만듭니다. 이 문제 하나를 푸는 카메라입니다. 장표를 찾아 반듯하게 펴고, 그날 발표끼리 묶어 둡니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/straighten.gif" alt="비스듬히 찍은 장표를 반듯하게 펴는 장표스냅" loading="lazy"><figcaption>4초로 보는 전부. 찍은 사진, 그리고 편 장표.</figcaption></figure>
+<p>앱스토어 스크린샷에 들어가는 이야기는 여기까지입니다. 이 글은 나머지입니다. 처음에 무엇이 문제라고 생각했는지, 어디서 틀렸는지, 알게 될 때마다 앱이 어떻게 바뀌었는지.</p>
+<h2>다섯 달, 대부분은 마지막 두 달</h2>
+<p>첫 커밋은 7월 14일입니다. 그 뒤의 모든 주입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/weeks.png" alt="7월부터 12월까지 주마다 커밋 수" loading="lazy"><figcaption>커밋 244개. 이 글의 이야기는 대부분 오른쪽에서 일어났습니다.</figcaption></figure>
+<p>왼쪽의 조용한 주에는 다 된 것처럼 보이는 앱이 있었습니다. 네 귀퉁이를 찾고, 사진을 펴고, 발표별로 묶었습니다. 7월 말에는 장표 속 글자를 검색할 수 있었고 홈 화면 위젯도 있었습니다.</p>
+<p>오른쪽의 바쁜 주는 어디서 실패하는지 제대로 들여다본 뒤의 일입니다.</p>
+<h2>처음에 풀려던 문제</h2>
+<p>첫 버전은 이것을 도형 문제로 봤습니다. 귀퉁이 넷을 찾아 직사각형에 맞추고 나머지는 잘라 낸다.</p>
+<p>귀퉁이만 알면 펴는 것은 쉬운 절반입니다. 어려운 절반은 강의실이 네모로 가득하다는 것입니다. 화면이 있고, 화면 안에 열린 창이 있고, TV가 들어앉은 장이 있고, 그 아래 선반이 있습니다. 하나하나 흠잡을 데 없는 네모인데 장표는 그중 하나뿐입니다.</p>
+<p>강의실의 나머지도 도와주지 않습니다. 누군가의 머리가 아래쪽 변을 가립니다. 너무 가까이 앉아 귀퉁이 하나가 화면 밖으로 나갑니다. 장표도 어둡고 TV 테두리도 검어서, 찾아야 할 선이 검정 위의 검정입니다.</p>
+<p>그래서 질문이 바뀌었습니다. "이걸 어떻게 펴지?"가 아니라 "이 중에 보러 온 네모는 어느 것이지?"로요.</p>
+<h2>실패할 강의실을 짓다</h2>
+<p>책상에 폰을 대 보고 나아진 것 같다고 느끼는 방식으로는 고칠 수 없습니다. 정답을 이미 아는 강의실이 필요했습니다.</p>
+<p>그래서 컴퓨터로 그렸습니다. 강의실 열두 곳, 저마다 흔히 잘못되는 것을 하나씩 담았습니다. 가리는 머리들, 화면 밖으로 나간 귀퉁이, 빛이 바랜 프로젝터, 장 속의 TV, 노이즈 가득한 어두운 방. 그린 방이라 모든 귀퉁이의 정확한 자리를 압니다. 장면마다 카메라 노이즈와 손떨림을 새로 입히고, 앱이 그린 테두리가 진짜 장표에 몇 번 맞는지 셉니다.</p>
+<p>12월 16일에 더 열심히 찾는 방식을 여기서 시험했습니다. 예전 것은 처음 만난 그럴듯한 네모를 믿었습니다. 새것은 네 변에 각각 직선을 맞춰서, 머리에 가렸거나 사진 밖에 있는 귀퉁이도 셈해 냅니다. 첫 추측이 약해 보이면 후보를 더 모아 견줍니다.</p>
+<p>점수가 올랐습니다.</p>
+<h2>평균은 올랐는데 손에서는 나빠졌다</h2>
+<p>그다음 진짜 사진 두 장을 넣었습니다. 장 안의 TV, 그리고 비스듬히 본 모니터. 카메라가 보듯이 노이즈와 흔들림을 입힌 서른 장면으로 돌렸습니다.</p>
+<p>두 번 다 앱은 장표를 찾았습니다. 두 번 다 셔터는 눌리지 않았습니다.</p>
+<p>자동 촬영은 테두리가 가만히 멈추기를 기다립니다. 테두리가 멈추지 않았습니다. 맞는 네모를 찾았다가, 조금 다른 네모로 갔다가, 다시 처음으로 돌아왔습니다. 그린 강의실에서도 같은 일이 생깁니다. 왼쪽 아래 귀퉁이가 화면 밖에 있는 방입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/lock.gif" alt="같은 장면에 세 가지 버전을 돌린 모습" loading="lazy"><figcaption>같은 서른 장면에 코드 세 버전을 실제로 돌린 결과. 초록이 맞음, 주황이 틀림.</figcaption></figure>
+<p>왼쪽의 예전 버전은 차분하게 매번 틀립니다. 가운데가 제 개선판입니다. 셋 중 둘은 맞는데 계속 마음을 바꿉니다. 쓰는 사람에게는 초록 테두리가 깜빡이기만 하고 셔터는 안 눌리는 앱입니다.</p>
+<p>이 글을 쓰면서 세 버전을 다시 돌려 봤습니다. 네모 하나가 한 장면입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/strip.png" alt="강의실 세 곳에서 세 버전의 장면별 결과" loading="lazy"><figcaption>열두 곳 중 세 곳. 열두 곳 전체로는 360장면 중 맞은 것이 313, 340, 358로 늘었습니다.</figcaption></figure>
+<p>맨 아래 묶음을 보세요. 검은 테두리 속 어두운 장표는 손대기 전에 멀쩡했습니다. 제 개선이 망가뜨렸는데, 다른 두 방이 워낙 좋아져서 평균에는 안 보였습니다. 후보가 많아지면 망설일 거리도 많아집니다.</p>
+<h2>고집을 부리게 했다</h2>
+<p>판단 하나하나가 문제는 아니었습니다. 장면마다 처음부터 다시 판단하는 것이 문제였습니다.</p>
+<p>강의를 듣는 사람은 그러지 않습니다. 화면이 어디 있는지 한 번 봤으면, 누가 기침할 때마다 다시 찾지 않습니다.</p>
+<p>그래서 이제 앱은 붙잡고 있습니다. 바로 앞 장면의 테두리를 뒷받침하는 근거가 아직 85% 이상 남아 있으면 그대로 둡니다. 조금 나은 것이 아니라 확실히 나은 것이 나타나야 옮깁니다. 위 그림 오른쪽이 그 버전이고, 이 일의 발단이던 진짜 사진 두 장은 이제 다섯 장면 안에 잡혀서 풀리지 않습니다.</p>
+<h2>엉뚱한 것을 꽉 붙잡다</h2>
+<p>고집에는 뻔한 약점이 있습니다. 모니터 사진이 이번에는 화면 위쪽의 밝은 창 하나를 빠르고 단단하게 붙잡았습니다.</p>
+<p>그래서 이튿날의 고침은 묻는 말이 다릅니다. "장표처럼 생겼나?"가 아니라 "내가 선 자리에서 진짜 장표가 이렇게 보일 수 있나?"를 묻습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/shapes.png" alt="진짜 장표가 만들 수 있는 모양 둘과 만들 수 없는 모양 둘" loading="lazy"><figcaption>옆에 앉거나 앞에 앉으면 처음 두 모양이 나옵니다. 세 번째가 보이는 자리는 강의실 어디에도 없습니다.</figcaption></figure>
+<p>납작한 직사각형을 아는 렌즈로 보면 나올 수 있는 모양이 정해져 있습니다. 폰은 제 렌즈를 압니다. 그래서 네 귀퉁이에서 거꾸로 셈해, 그럴듯한 비율의 진짜 직사각형이 그 모양을 만들 수 있는지 봅니다. 귀퉁이 하나가 전등에 끌려갔다면 셈이 맞아떨어지지 않고, 아무리 또렷한 테두리라도 떨어집니다.</p>
+<p>모니터 사진도 이것으로 풀렸습니다. 창 하나를 두른 테두리는 어떤 화면보다 넓고 납작합니다. 그런 모양을 만나면 앱은 흐린 쪽 변을 비율이 말이 될 때까지 바깥으로 밀어냅니다. 이제 그 사진은 모니터 전체로 나옵니다.</p>
+<p>같은 셈이 오래된 실수도 고쳤습니다. 아래에서 올려 찍은 장표가 납작하게 펴지던 문제입니다. 사다리꼴의 변 길이를 재고 있었는데, 그 사다리꼴이 원래 어떤 모양이었는지를 셈해야 했습니다. 이제 16:9 장표는 맨 앞줄에서 찍어도 16:9로 돌아옵니다.</p>
+<h2>카메라와 상관없던 문제</h2>
+<p>여기까지는 모두 장표에 폰을 대고 있는 사람의 이야기입니다. 그보다 두 주 앞선 12월 초, 애초에 거기까지 가는 사람이 몇인지 세어 봤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/first-day.gif" alt="기기 100대 중 34대가 다시 열었고 8대쯤에 장표가 있었다" loading="lazy"><figcaption>12월 1일까지 제 사용 기록을 기기 100대로 환산했습니다.</figcaption></figure>
+<p>셋 중 둘쯤은 앱을 한 번 열고 다시 열지 않았습니다. 돌아온 기기 가운데 장표가 하나라도 있는 것은 다섯에 하나 정도였습니다. 대부분이 닿지도 못하는 단계의 구석을 다듬고 있었던 겁니다.</p>
+<p>눈앞에 장표가 없는 사람에게 더 좋은 인식은 아무 소용이 없습니다. 그리고 앱을 받는 날 사람들은 대개 그렇습니다. 이야기를 듣고 소파에서 받으면 카메라가 열리는데, 찍을 것이 없습니다.</p>
+<h2>하루에 네 번 바꾼 첫 화면</h2>
+<p>이 문제는 반대쪽에서 이미 건드리고 있었습니다. 11월 25일에 첫 실행 화면을 만들고, 그날이 가기 전에 세 번 갈아엎었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/tries.png" alt="첫 실행 화면 네 가지" loading="lazy"><figcaption>네 번째가 실제로 나간 화면입니다.</figcaption></figure>
+<p>첫째는 눌러 넘기는 그림이었습니다. 앱을 설명했지만 증명하지는 못했습니다. 둘째는 진짜 카메라를 썼습니다. 정직했지만 소파에서는 쓸모가 없었습니다. 셋째는 빠져나갈 길로 사진 앨범과 견본 장표를 더했더니, 처음 만나는 것이 고르는 일이 됐습니다.</p>
+<p>넷째는 모두를 같은 강의실에 앉힙니다. 폰을 든 것처럼 화면이 살짝 흔들리고, 테두리가 헤매다 좁혀지다 잠기고, 장표를 잡습니다. 흉내 낸 그림이 아니라 앱의 인식과 펴기가 그 장면에서 실제로 돌아갑니다. 강의도 필요 없고 고를 것도 없습니다.</p>
+<p>그런데 사용 기록을 보니 그다음 화면이 똑같이 비어 있었습니다. 그래서 12월에는 그 강의실에서 잡은 장표를 예시로 앱에 남기고, 마지막에 문 두 개를 두었습니다. 지금 한 장 찍기, 아니면 이미 있는 강의 사진 불러오기. 사진첩이 벌써 비뚤어진 장표로 가득하다면 다음 강의까지 기다릴 이유가 없습니다.</p>
+<h2>뺐다가 되돌린 것</h2>
+<p>헛디딘 걸음이 모두 인식 이야기는 아닙니다. 장표스냅은 찍으면서 소리를 녹음할 수 있었습니다. 나중에 장표를 누르면 그 순간 하던 말이 들리게요.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/ko/record.png" alt="녹음 기능을 넣고, 빼고, 작게 되돌린 과정" loading="lazy"></figure>
+<p>녹음은 앱을 나가도 이어졌고, 앱 심사가 그 점을 짚었습니다. 11월 9일에 녹음을 통째로 뺐습니다.</p>
+<p>그러자 강의를 어떻게 녹음하느냐고 묻는 글이 왔습니다. 찾아봤는데 없더라고요. 뺀 지 여드레 만에 더 작게 되돌렸습니다. 앱이 화면에 있는 동안만 녹음합니다. 나가면 그 파일을 닫고, 돌아오면 새로 시작합니다.</p>
+<p>심사는 기능을 안 된다고 한 적이 없었습니다. 그 기능의 한 부분이 안 된다고 한 것이었습니다.</p>
+<h2>다시 찾는 일</h2>
+<p>첫 달부터 그대로인 것이 하나 있고, 이 모든 일을 하는 까닭이기도 합니다. 장표는 찍을 때 필요한 것이 아닙니다. 3주 뒤, 말 한마디만 기억날 때 필요합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/search.gif" alt="모든 장표에서 낱말을 검색하는 모습" loading="lazy"><figcaption>장표마다 글자를 폰 안에서 읽어 두기 때문에 기억나는 한마디면 됩니다.</figcaption></figure>
+<p>반듯한 변은 보기에 좋습니다. 글자를 읽을 수 있게도 만들고, 그래야 검색이 됩니다. 네모를 제대로 찾는 일은 처음부터 네모 때문이 아니었습니다.</p>
+<h2>아직 모르는 것</h2>
+<ul><li><strong>새 첫날이 통하는지.</strong> 바꾼 것은 나갔습니다. 달라졌다고 말할 만큼 모이지는 않았습니다.</li><li><strong>강의가 끝난 뒤 장표가 어떻게 되는지.</strong> 몇 장 저장됐는지는 셀 수 있습니다. 저장할 만했던 것이 몇 장인지는 모릅니다.</li><li><strong>제가 못 본 강의실에서 어떤지.</strong> 그린 강의실 열두 곳보다 진짜 사진 두 장이 앱을 더 많이 바꿨습니다. 다음 두 장도 그럴 겁니다.</li></ul>
+<p>마지막 것은 도와주실 수 있습니다. 앱이 틀리는 장표 사진이 있다면, 보내 주실 수 있는 가장 쓸모 있는 것입니다.</p>
+<p><a href="https://m1zz.github.io/SlideSnap/ko/?ct=medium-catchslide">장표스냅은 무료로 받을 수 있고</a>, 발표 10개까지는 돈이 들지 않습니다. 그 방에서 가장 나쁜 자리에서 써 보세요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=medium-"]').forEach(a => a.href = a.href.replace("ct=medium-", "ct=notes-"))</script>
+</body></html>
