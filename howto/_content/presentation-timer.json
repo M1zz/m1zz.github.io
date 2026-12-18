@@ -1,0 +1,59 @@
+{
+  "app": "rereminder",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "발표 시간 재는 법: 발표 타이머로 시간 안 넘기기",
+      "description": "발표 시간을 넘기지 않으려면 끝날 때 한 번 울리는 타이머로는 늦습니다. 리허설로 재는 법, 구간 나누기, iPhone · Apple Watch 타이머로 미리 알림 받는 법을 정리했습니다.",
+      "h1": "발표 시간 재는 법: 시간 안 넘기는 발표 타이머 쓰기",
+      "answer": "<p><b>끝나는 순간 한 번 울리는 타이머로는 이미 늦습니다.</b> 시간을 지키는 발표는 세 가지로 됩니다. <b>소리 내어 리허설하며 재고</b>, 발표를 <b>구간으로 나눠 구간마다 끝낼 시각</b>을 정하고, 발표 중에는 <b>끝나기 5분 · 1분 전처럼 미리</b> 알 수 있게 해 두는 것입니다.</p><p>미리 알림은 iPhone 시계 앱 타이머를 여러 개 걸거나 Apple Watch 타이머로도 할 수 있습니다. 아래 순서대로 하면 앱 없이 됩니다.</p>",
+      "steps": [
+        {"name": "소리 내어 한 번 재기", "text": "머릿속으로 읽으면 실제보다 짧게 나옵니다. 슬라이드를 넘기며 실제 말투로 처음부터 끝까지 말하고, iPhone 시계 앱의 스톱워치로 잽니다. 첫 리허설이 받은 시간의 90% 를 넘으면 내용을 줄여야 합니다. 질문 · 기계 문제로 실제 발표는 리허설보다 길어지기 쉽습니다."},
+        {"name": "구간으로 나누기", "text": "도입 · 본론 · 마무리처럼 3~5개 구간으로 나누고, 구간마다 '몇 분째에 여기까지' 를 정합니다. 예를 들어 15분 발표라면 도입 2분, 본론 10분, 마무리 3분. 대본이나 발표자 노트 맨 위에 그 시각을 적어 두면 중간에 늦었는지 바로 압니다."},
+        {"name": "줄일 곳을 미리 정하기", "text": "늦어졌을 때 건너뛸 슬라이드나 예시 하나를 미리 정해 둡니다. 발표 중에 무엇을 뺄지 고민하면 그만큼 더 늦어집니다."},
+        {"name": "iPhone 타이머를 여러 개 걸기", "text": "시계 앱 ▸ 타이머에서 시간을 정하고 시작하면, 그 뒤에 타이머를 더 추가해 동시에 돌릴 수 있습니다. 15분 발표라면 10분 · 14분 · 15분 세 개를 걸고, 이름을 '5분 남음' · '1분 남음' 처럼 붙여 두면 울릴 때 무슨 뜻인지 바로 압니다. 끝날 때 울릴 소리도 고를 수 있으니 발표장에서는 무음 모드 · 소리 크기를 미리 확인하세요."},
+        {"name": "Apple Watch 로 손목에서 받기", "text": "Apple Watch 의 타이머 앱에서 추가 버튼을 눌러 시간을 정하고 시작합니다. 여러 개를 동시에 돌릴 수 있어 iPhone 과 같은 방식으로 '남은 시간' 타이머를 걸 수 있고, 청중이 모르게 손목으로 확인할 수 있습니다."},
+        {"name": "시작하는 순간 누르기", "text": "타이머는 소개를 받고 첫 마디를 꺼내는 순간 시작합니다. 미리 눌러 두면 알림이 그만큼 일찍 와서 오히려 헷갈립니다."}
+      ],
+      "sections": [
+        {"h2": "발표 시간 계산: 대본으로 얼마나 걸릴까", "html": "<p>대본 길이로 대략 짐작할 수는 있지만 말하는 속도는 사람마다 크게 다릅니다. 가장 정확한 방법은 <b>대본의 한 쪽을 소리 내어 읽고 걸린 시간을 잰 뒤, 쪽수를 곱하는 것</b>입니다. 여기에 슬라이드를 넘기고 숨 고르는 시간을 더해 10~20% 여유를 둡니다.</p><table><tr><th>받은 시간</th><th>리허설 목표</th><th>미리 알림</th></tr><tr><td>5분</td><td>4분 30초 이내</td><td>1분 전</td></tr><tr><td>10분</td><td>9분 이내</td><td>3분 · 1분 전</td></tr><tr><td>20분</td><td>18분 이내</td><td>5분 · 1분 전</td></tr><tr><td>45분 이상</td><td>질문 시간을 따로 빼고</td><td>15분 · 5분 · 1분 전</td></tr></table>"},
+        {"h2": "시간을 넘기는 흔한 이유", "html": "<ul><li><b>도입이 길다</b>: 자기소개와 배경 설명에서 시간이 가장 많이 샙니다. 도입은 전체의 10~15% 안으로.</li><li><b>슬라이드가 많다</b>: 슬라이드 수보다 '한 장에 말할 것 하나' 가 시간 지키기에 낫습니다.</li><li><b>중간 확인이 없다</b>: 끝에서야 늦은 걸 알면 마무리를 급하게 자르게 됩니다. 구간마다 시각을 확인하면 조금씩 맞출 수 있습니다.</li><li><b>질문을 발표 중에 받는다</b>: 질문은 끝에 받겠다고 처음에 말해 두면 시간을 잡기 쉽습니다.</li></ul>"}
+      ],
+      "app": "<p>두번알림은 끝나기 전에 여러 번 미리 알려 주는 발표 타이머입니다. 위에서 타이머를 여러 개 거는 일을 <b>타이머 하나</b>로 합니다. 다이얼 위에 '10분 전 · 5분 전 · 1분 전' 처럼 예비 알림을 원하는 만큼 놓고, 알림마다 '결론으로 넘어가세요' 같은 <b>메시지</b>를 붙일 수 있습니다. 남은 시간은 잠금 화면 · 다이나믹 아일랜드와 <b>Apple Watch</b> 에서 보이고, 시간이 지나도 <b>얼마나 넘었는지</b> 계속 셉니다. 끝 알림은 무음 모드에서도 알람처럼 울리게 할 수 있습니다. <b>세션 모드</b>(Pro)에서는 구간마다 이름과 대본을 적어 두면 그 구간이 될 때 대본이 저절로 펼쳐집니다.</p>",
+      "app_note": " · 예비 알림 · 알림 메시지 · Apple Watch · 초과 시간 표시는 무료, 저장 설정 무제한 · 전체 기록은 Plus, 세션 모드는 Pro",
+      "faq": [
+        {"q": "발표 중에 휴대폰 타이머가 울리면 청중이 듣지 않나요?", "a": "소리로 받으면 들립니다. 휴대폰을 무음으로 두고 진동이나 화면으로 확인하거나, Apple Watch 처럼 손목에서 받는 방법이 조용합니다."},
+        {"q": "PPT 에 타이머를 넣어야 하나요?", "a": "꼭 그럴 필요는 없습니다. 슬라이드 속 타이머는 청중에게도 보이고 슬라이드를 넘기면 다시 맞춰야 합니다. 발표자만 보는 휴대폰 · 시계 타이머가 더 간단합니다."},
+        {"q": "발표 시간을 넘기면 어떻게 하나요?", "a": "남은 내용을 빠르게 말하기보다 미리 정해 둔 줄일 곳을 건너뛰고 결론 한 장으로 바로 갑니다. 결론만 제대로 전하면 발표는 끝까지 들은 것처럼 기억됩니다."},
+        {"q": "리허설은 몇 번 해야 하나요?", "a": "최소 두 번입니다. 첫 번째로 길이를 재고 줄인 뒤, 두 번째로 줄인 내용이 받은 시간의 90% 안에 들어오는지 다시 잽니다."}
+      ]
+    },
+    "en": {
+      "title": "Presentation Timer: How to Keep Track of Time When You Present",
+      "description": "A timer that only rings at the end is too late. How to time your talk in rehearsal, split it into sections, and get early warnings from your iPhone or Apple Watch.",
+      "h1": "How to keep track of time during a presentation",
+      "answer": "<p><b>A timer that goes off when time is up is already too late.</b> Staying on time comes down to three things: <b>rehearse out loud and time it</b>, split the talk into <b>sections with a clock time for each</b>, and set things up so you get <b>a heads-up before the end</b>, such as at 5 minutes and 1 minute left.</p><p>You can get those early warnings with several timers in the iPhone Clock app or on Apple Watch. The steps below work without any extra app.</p>",
+      "steps": [
+        {"name": "Time one full run, out loud", "text": "Reading silently always comes out shorter than speaking. Talk through the whole thing at your real pace while clicking through the slides, and time it with the Stopwatch in the Clock app. If the first run takes more than 90% of your slot, cut something. Questions and technical hiccups make the real talk run longer than rehearsal."},
+        {"name": "Split it into sections", "text": "Break the talk into 3 to 5 parts, such as opening, main points and close, and give each one a finish time. For a 15-minute talk: 2 minutes of opening, 10 of content, 3 to wrap up. Write those times at the top of your notes so you know mid-talk whether you're behind."},
+        {"name": "Decide what to cut in advance", "text": "Pick one slide or example you'll skip if you fall behind. Deciding what to drop while you're on stage costs even more time."},
+        {"name": "Set several timers on iPhone", "text": "In the Clock app, tap Timers, set a duration and start it. After that you can add more timers that run at the same time. For a 15-minute talk, set 10, 14 and 15 minutes, and name them \"5 min left\" and \"1 min left\" so you know what each one means when it goes off. You can also choose the sound it plays at the end, so check Silent mode and volume before you go on."},
+        {"name": "Feel it on your wrist with Apple Watch", "text": "In the Timers app on Apple Watch, tap the Add button, set the time with the Digital Crown and tap Start. You can run several at once, the same way as on iPhone, and glance at your wrist without the audience noticing."},
+        {"name": "Start it on your first word", "text": "Start the timers when you actually begin speaking, not while you're being introduced. Starting early makes every warning arrive early, which is more confusing than helpful."}
+      ],
+      "sections": [
+        {"h2": "How long will my script take?", "html": "<p>Most people speak somewhere around 120 to 150 words per minute, but pace varies a lot from person to person. The most reliable method is to <b>read one page of your script out loud, time it, and multiply by the number of pages</b>. Then add 10 to 20% for slide changes and pauses.</p><table><tr><th>Your slot</th><th>Rehearsal target</th><th>Early warnings</th></tr><tr><td>5 min</td><td>Under 4:30</td><td>1 min left</td></tr><tr><td>10 min</td><td>Under 9:00</td><td>3 and 1 min left</td></tr><tr><td>20 min</td><td>Under 18:00</td><td>5 and 1 min left</td></tr><tr><td>45 min or more</td><td>Leave Q&amp;A time out</td><td>15, 5 and 1 min left</td></tr></table>"},
+        {"h2": "Why talks run over", "html": "<ul><li><b>The intro runs long</b>: introductions and background are where most time leaks. Keep the opening to 10 to 15% of the talk.</li><li><b>Too many slides</b>: one point per slide keeps you on time better than a low slide count.</li><li><b>No check-ins along the way</b>: if you only find out at the end, you have to chop the conclusion. Checking at each section lets you adjust a little at a time.</li><li><b>Taking questions mid-talk</b>: say up front that you'll take questions at the end.</li></ul>"}
+      ],
+      "app": "<p>Rereminder is a presentation timer that warns you several times before the end. It does everything above with <b>one timer</b> instead of several. Drag pre-alerts onto the dial wherever you want them, such as 10, 5 and 1 minute before the end, as many as you need, and attach a <b>message</b> to each one, like \"Move to the conclusion.\" The time left shows on the Lock Screen, in the Dynamic Island and on <b>Apple Watch</b>, and if you run over it keeps counting <b>how far over</b> you are. The final alert can also ring like a real alarm, even in Silent mode. In <b>Session Mode</b> (Pro) you name each section and write a script for it, and the script opens on its own when that section starts.</p>",
+      "app_note": " · Pre-alerts, alert messages, Apple Watch and overtime are free. Unlimited saved setups and full history come with Plus, Session Mode with Pro",
+      "faq": [
+        {"q": "Won't the audience hear my phone timer go off?", "a": "If it plays a sound, yes. Keep the phone on silent and watch the screen, or use Apple Watch so the alert comes to your wrist instead."},
+        {"q": "Should I put a timer in my slides?", "a": "You don't need to. A timer on a slide is visible to everyone and resets when you change slides. A phone or watch timer only you can see is simpler."},
+        {"q": "What do I do if I'm running over?", "a": "Don't speed up. Skip the part you decided to cut in advance and go straight to your conclusion slide. If the ending lands, people remember the talk as complete."},
+        {"q": "How many times should I rehearse?", "a": "At least twice: once to measure and cut, and once more to confirm the shorter version fits within 90% of your slot."}
+      ]
+    }
+  }
+}

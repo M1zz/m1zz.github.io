@@ -1,0 +1,107 @@
+{
+  "app": "catchslide",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "비스듬하게 찍은 사진 반듯하게 펴기: 아이폰 사진 원근 보정 (앱 없이)",
+      "description": "강의 슬라이드 · 모니터 · 칠판을 옆자리에서 비스듬하게 찍었다면 아이폰 사진 앱의 기울이기로 원근을 보정할 수 있습니다. 순서, 잘 안 펴질 때, 찍기 전에 쓰는 메모 앱 문서 스캔까지 정리했습니다.",
+      "h1": "비스듬하게 찍은 사진을 반듯하게 펴는 법 (아이폰 원근 보정)",
+      "answer": "<p><b>이미 찍은 사진은 사진 앱에서 됩니다.</b> 사진을 열고 <b>편집</b> ▸ <b>자르기</b> ▸ 프레임 아래의 <b>세로로 기울이기 · 가로로 기울이기</b> 버튼으로 슬라이더를 움직여 사다리꼴로 찌그러진 장표를 네모에 가깝게 맞춘 뒤, 모서리를 끌어 장표만 남기고 <b>완료</b>를 누르면 됩니다.</p><p><b>아직 찍기 전이라면</b> 메모 앱의 <b>문서 스캔</b>이 더 깔끔합니다. 네 모서리를 찾아 정면에서 본 것처럼 펴서 PDF로 저장합니다.</p>",
+      "steps": [
+        {
+          "name": "사진 앱에서 사진 열기",
+          "text": "<b>사진</b> 앱에서 비스듬하게 찍힌 장표 사진을 열고 <b>편집</b> 버튼을 누릅니다."
+        },
+        {
+          "name": "자르기 누르기",
+          "text": "화면 아래의 <b>자르기</b>를 누릅니다. 사진 아래에 수평 맞추기, 세로로 기울이기, 가로로 기울이기 버튼이 나타납니다."
+        },
+        {
+          "name": "기울기로 원근 맞추기",
+          "text": "장표 위아래 폭이 다르면 <b>세로로 기울이기</b>, 왼쪽 오른쪽 높이가 다르면 <b>가로로 기울이기</b>를 누르고 슬라이더를 끌어 장표 테두리가 네모가 되도록 맞춥니다. 화면 속 장표 테두리선을 기준으로 보면 맞추기 쉽습니다. 돌아간 것까지 있다면 <b>수평 맞추기</b>도 조금 움직입니다."
+        },
+        {
+          "name": "장표만 남기고 자르기",
+          "text": "사각형 모서리를 끌어 장표만 둘러쌉니다. 모서리가 원래 비율대로만 움직이면 오른쪽 위의 잠금을 눌러 비율을 풀면 자유롭게 자를 수 있습니다."
+        },
+        {
+          "name": "완료로 저장",
+          "text": "<b>완료</b>를 누르면 저장됩니다. 원본은 남아 있어 나중에 사진을 열고 편집 ▸ <b>복귀</b>로 되돌릴 수 있습니다."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "찍기 전이라면: 메모 앱 문서 스캔",
+          "html": "<p>강의 중에 바로 찍는 상황이면 사진 앱 대신 <b>메모</b> 앱으로 찍는 편이 훨씬 반듯하게 나옵니다.</p><ol><li>메모 앱에서 메모를 열고 <b>첨부 파일</b> 버튼 ▸ <b>문서 스캔</b>을 누릅니다.</li><li>장표가 화면에 들어오게 들고 가만히 있으면 테두리를 찾아 자동으로 찍습니다. 직접 찍으려면 자동 캡처 버튼을 끄고 촬영 버튼을 누른 뒤 <b>모서리를 조절</b>하고 <b>유지</b>를 누릅니다.</li><li>다음 장표를 이어서 찍고 완료 버튼을 누르면 메모에 PDF로 저장됩니다.</li></ol><p>문서 스캔은 카메라로 찍을 때만 쓸 수 있어, 이미 사진첩에 있는 사진은 위의 사진 앱 방법으로 펴야 합니다.</p>"
+        },
+        {
+          "h2": "사진 앱으로 잘 안 펴질 때",
+          "html": "<ul><li><b>한쪽 모서리만 유난히 찌그러져 보인다</b>: 사진 앱의 기울이기는 사진 전체를 위아래, 좌우로 기울이는 방식이라 네 모서리를 하나씩 맞추지는 못합니다. 세로 · 가로 기울이기를 번갈아 조금씩 움직여 가장 네모에 가까운 지점을 찾으세요.</li><li><b>너무 옆에서 찍었다</b>: 각도가 클수록 먼 쪽 글자가 작고 흐리게 찍혀 펴도 읽기 어렵습니다. 다음 강의부터는 가능한 한 정면에 가까운 자리에서, 장표가 화면을 꽉 채우게 확대해서 찍으세요.</li><li><b>화면에 물결무늬가 생긴다</b>: 모니터나 TV 화면을 가까이서 찍으면 생기는 무늬입니다. 조금 떨어져서 확대해 찍으면 줄어듭니다.</li></ul>"
+        }
+      ],
+      "app": "<p>장표스냅은 발표 장표만 찍는 카메라입니다. 카메라가 장표의 <b>네 모서리를 실시간으로 찾아</b> 옆자리에서 비스듬하게 찍어도 정면에서 본 것처럼 펴서 저장하고, 배경은 잘라 냅니다. 잘 잡히면 초록색으로 알려 주고, 자동 촬영을 켜 두면 알아서 담습니다. 셔터 소리가 나지 않아 강의 중에도 찍을 수 있습니다.</p><p>이미 찍어 둔 사진도 됩니다. 사진 앱에서 여러 장을 골라 장표스냅으로 공유하면 찍은 순서대로 펴서 발표 하나로 묶어 줍니다. 모서리가 어긋났으면 장표마다 <b>모서리 조정</b>으로 네 점을 직접 옮길 수 있고, 장표 속 글자를 인식해 두어 단어로 찾거나 PDF로 내보낼 수 있습니다.</p>",
+      "app_note": " · 찍기 · 펴기 · 검색 · PDF 한 장씩은 발표 10개까지 무료, 발표 무제한과 또렷하게 보정은 Plus",
+      "faq": [
+        {
+          "q": "사진 앱에서 수정하면 원본이 사라지나요?",
+          "a": "아닙니다. 편집한 사진을 다시 열고 편집 ▸ 복귀를 누르면 처음 찍은 상태로 돌아갑니다."
+        },
+        {
+          "q": "메모 앱 문서 스캔으로 이미 찍은 사진도 펼 수 있나요?",
+          "a": "문서 스캔은 카메라로 새로 찍을 때 쓰는 기능입니다. 이미 사진첩에 있는 사진은 사진 앱의 자르기와 기울이기로 맞추세요."
+        }
+      ]
+    },
+    "en": {
+      "title": "How to Straighten a Photo Taken at an Angle on iPhone (No App Needed)",
+      "description": "Took a picture of a slide, screen or whiteboard from the side? Fix the perspective with the tilt tools in the iPhone Photos app. Steps, what to do when it won't line up, and the Notes scanner for next time.",
+      "h1": "How to straighten a photo taken at an angle on iPhone",
+      "answer": "<p><b>For a photo you already took, use the Photos app.</b> Open the photo, tap <b>Edit</b> ▸ <b>Crop</b>, then use the <b>vertical and horizontal tilt</b> buttons below the frame and drag the slider until the slanted slide looks rectangular. Drag the corners to keep only the slide and tap <b>Done</b>.</p><p><b>If you haven't taken it yet</b>, <b>Scan Documents</b> in the Notes app does a cleaner job: it finds the four corners, flattens the page as if you shot it head on, and saves it as a PDF.</p>",
+      "steps": [
+        {
+          "name": "Open the photo in Photos",
+          "text": "In the <b>Photos</b> app, open the slanted photo of the slide and tap the <b>Edit</b> button."
+        },
+        {
+          "name": "Tap Crop",
+          "text": "Tap <b>Crop</b> at the bottom of the screen. Buttons to straighten, tilt vertically and tilt horizontally appear below the photo."
+        },
+        {
+          "name": "Fix the perspective with tilt",
+          "text": "If the top and bottom of the slide are different widths, use <b>vertical tilt</b>. If the left and right sides are different heights, use <b>horizontal tilt</b>. Drag the slider until the slide's border is a rectangle; lining up its edges is the easiest guide. If it's also rotated, nudge <b>straighten</b> too."
+        },
+        {
+          "name": "Crop to the slide",
+          "text": "Drag the corners of the crop box around the slide. If the box keeps the original shape, tap the lock in the top-right corner to unlock the aspect ratio."
+        },
+        {
+          "name": "Tap Done",
+          "text": "Tap <b>Done</b> to save. The original is kept, so you can open the photo later, tap Edit and choose <b>Revert</b>."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Before you shoot: scan with Notes",
+          "html": "<p>If you're taking the picture right now, the <b>Notes</b> app gives a much straighter result than the Camera.</p><ol><li>In a note, tap the <b>Attachments</b> button, then tap <b>Scan Documents</b>.</li><li>Hold your iPhone steady with the slide on screen and it captures automatically when it finds the edges. To shoot manually, turn off automatic capture, tap the shutter, <b>adjust the corners</b>, then tap <b>Keep</b>.</li><li>Scan more slides, then tap Done. They're saved as a PDF in the note.</li></ol><p>Scan Documents only works with the camera, so for photos already in your library use the Photos method above.</p>"
+        },
+        {
+          "h2": "If it still won't line up",
+          "html": "<ul><li><b>One corner still looks off</b>: the tilt tools tilt the whole photo up, down or sideways. They can't move each corner on its own. Switch between vertical and horizontal tilt in small steps to find the closest fit.</li><li><b>You shot from too far to the side</b>: the steeper the angle, the smaller and blurrier the far side gets, and straightening can't bring that detail back. Next time, sit closer to the center and zoom so the slide fills the frame.</li><li><b>Wavy patterns on a screen</b>: that's moiré from shooting a monitor or TV up close. Step back and zoom in to reduce it.</li></ul>"
+        }
+      ],
+      "app": "<p>CatchSlide is a camera just for presentation slides. It <b>finds the four corners of the slide as you aim</b>, so even from a side seat it saves the slide flattened as if you were facing it, with the room cropped away. A green frame tells you it's locked, and auto capture can take the shot for you. There's no shutter sound, so you can use it in the middle of a lecture.</p><p>It works on photos you already have, too. Select several in Photos and share them to CatchSlide: they're straightened, sorted by the time you took them and filed as one presentation. If a corner is off, <b>Adjust Corners</b> lets you move the four points yourself. The text on every slide is recognized, so you can search by a word or export a PDF.</p>",
+      "app_note": " · capturing, straightening, search and one-per-page PDF are free for up to 10 presentations; unlimited presentations and Enhance Readability are in Plus",
+      "faq": [
+        {
+          "q": "Does editing in Photos replace my original?",
+          "a": "No. Open the edited photo, tap Edit, then tap Revert to go back to the original."
+        },
+        {
+          "q": "Can Notes scan a photo that's already in my library?",
+          "a": "Scan Documents works through the camera when you take a new shot. For an existing photo, use Crop and the tilt tools in Photos."
+        }
+      ]
+    }
+  }
+}
