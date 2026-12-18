@@ -1,0 +1,86 @@
+{
+  "app": "lectureq",
+  "os": "macOS, iOS",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "강의 들으며 질문 노트 쓰는 법: 궁금한 점을 배운 점으로",
+      "description": "강의 중 떠오른 질문을 흘려보내지 않는 노트 쓰는 법. 질문 칸 만들기, 시점과 함께 적기, 끝나고 분류하기, 답을 내 말로 정리하고 복습까지, 종이와 iPhone 메모 앱으로 하는 순서입니다.",
+      "h1": "강의 들으며 질문 노트 쓰는 법",
+      "answer": "<p>필기와 <b>질문을 따로 모으는 것</b>이 핵심입니다. 강의 중에 궁금한 점이 떠오르면 그 자리에서 <b>짧게, 그때 시점(시각이나 슬라이드 번호)과 함께</b> 질문 칸에 적어 두고, 강의가 끝나면 답을 찾아 <b>내 말로 정리</b>합니다. 아직 못 푼 질문은 표시해 두었다가 복습 때 먼저 봅니다.</p><p>질문이 필기 사이에 섞이면 다시 찾지 못하고, 그대로 잊힙니다. 종이 한 장이나 iPhone 메모 앱으로 앱 없이 할 수 있습니다.</p>",
+      "steps": [
+        {"name": "노트에 질문 칸 만들기", "text": "종이라면 왼쪽에 좁은 세로 칸을 그어 질문 칸으로 두고, 오른쪽에 필기, 맨 아래에 요약 칸을 둡니다. 코넬 노트와 같은 모양입니다. 디지털 노트라면 맨 위에 '질문' 제목을 하나 만들어 질문은 그 아래에만 적습니다."},
+        {"name": "떠오른 즉시 시점과 함께 짧게", "text": "궁금한 점은 생각난 그 자리에서 한 줄로 적고 앞에 시각이나 슬라이드 번호를 붙입니다. '14:20 왜 여기서 평균 대신 중앙값?' 처럼. 시점이 있으면 나중에 그때 필기와 녹화 · 자료를 바로 찾아갈 수 있습니다."},
+        {"name": "막연한 말 대신 구체적으로", "text": "'이해 안 됨' 보다 무엇이 막혔는지를 적습니다. 왜 그런지, 다른 경우엔 어떻게 되는지, 앞에서 배운 것과 무엇이 다른지. 질문이 구체적일수록 답을 찾기 쉽고, 강의자에게 물을 때도 바로 통합니다."},
+        {"name": "끝나고 5분 안에 분류하기", "text": "강의가 끝나면 질문마다 표시를 붙입니다. 강의 중에 풀린 것, 강의자에게 물어볼 것, 직접 찾아볼 것. 바로 하지 않으면 그때의 맥락이 흐려져 질문 자체가 무슨 뜻이었는지 잊기 쉽습니다."},
+        {"name": "답을 내 말로 정리하기", "text": "교재 · 강의 자료 · 검색으로 답을 찾으면 베껴 적지 말고 내 말로 한두 줄 씁니다. 답을 쓰다 새 궁금증이 생기면 원래 질문 아래에 들여 써서 꼬리질문으로 이어 둡니다."},
+        {"name": "복습은 못 푼 질문부터", "text": "다음 복습 때는 아직 못 푼 질문을 먼저 봅니다. 그다음 필기 칸을 가리고 질문 칸만 보며 답을 말해 봅니다. 말할 수 있으면 아는 것, 막히면 다시 볼 곳입니다."}
+      ],
+      "sections": [
+        {"h2": "좋은 질문 · 막연한 질문", "html": "<table><tr><th>막연한 질문</th><th>바꿔 쓴 질문</th></tr><tr><td>이거 무슨 말이지?</td><td>정규화를 하면 왜 비교가 쉬워지나?</td></tr><tr><td>공식 이해 안 됨</td><td>이 공식에서 분모가 n 이 아니라 n-1 인 이유는?</td></tr><tr><td>예시가 어려움</td><td>예시에서 값이 음수면 결과가 어떻게 달라지나?</td></tr><tr><td>앞이랑 헷갈림</td><td>지난주 배운 방법과 오늘 방법은 언제 다르게 쓰나?</td></tr></table><p>왜 · 언제 · 만약 · 차이를 붙이면 대부분의 막연한 질문이 답할 수 있는 질문으로 바뀝니다.</p>"},
+        {"h2": "iPhone 메모 앱으로 할 때", "html": "<ul><li><b>강의마다 메모 하나</b>: 제목에 강의 이름과 날짜를 적고, 맨 위에 질문 목록을 둡니다.</li><li><b>질문은 체크리스트로</b>: 메모 앱의 체크리스트로 적으면 푼 질문을 체크해 못 푼 것만 눈에 띄게 할 수 있습니다.</li><li><b>태그로 모으기</b>: 질문이 있는 메모에 #질문 같은 태그를 붙이면 여러 강의의 질문을 한 번에 모아 봅니다.</li><li><b>녹음 · 자료와 함께</b>: 시점을 적어 두면 녹음이나 강의 자료에서 그 부분을 금방 찾습니다.</li></ul>"}
+      ],
+      "app": "<p>질문노트는 강의 중에 떠오른 질문을 흘려보내지 않게 만든 학습 노트입니다. 질문을 적으면 <b>시점이 지금 시각으로 저절로</b> 채워지고, Mac 에서는 Command Shift N 으로 입력 창을 바로 띄웁니다. 강의를 시간 블록으로 나눠 메모하면 질문이 그 시점의 메모 옆에 표시되고, 원질문 아래에 <b>꼬리질문</b>이 들여쓰기로 쌓입니다. 못 푼 질문과 푼 질문은 색으로 나뉘고 <b>못 푼 것만</b> 모아 볼 수 있습니다. 답을 찾을 때는 강의 이름과 그때 메모를 채운 <b>AI 프롬프트</b>를 클립보드에 복사해 쓰던 AI 서비스에 붙여 넣기만 하면 되고, 앱이 밖으로 보내는 것은 없습니다. 강의 요약에서는 질문 · 배운 점 · 메모만 모아 복습 노트처럼 읽습니다. 기록은 iCloud 로 Mac · iPhone · iPad 에서 이어집니다.</p>",
+      "app_note": " · 강의 10개 · 질문 · 꼬리질문 · 요약 · AI 프롬프트 두 단계는 무료, 강의 무제한 · 프롬프트 다섯 단계는 Plus, 질문 그래프 · 마크다운 가져오기는 Pro",
+      "faq": [
+        {"q": "강의 중에 질문을 적다 보면 내용을 놓치지 않나요?", "a": "한 줄로 짧게, 시점만 붙여 적으면 몇 초면 됩니다. 문장을 다듬는 일은 강의가 끝난 뒤로 미루세요."},
+        {"q": "코넬 노트 필기법과 무엇이 다른가요?", "a": "코넬 노트도 왼쪽 칸에 질문이나 핵심어를 적는 방식이라 잘 맞습니다. 여기에 시점을 함께 적고, 못 푼 질문을 따로 표시해 복습 때 먼저 보는 것을 더한 것입니다."},
+        {"q": "질문이 너무 기초적인 것 같아 적기 망설여져요.", "a": "기초적인 질문일수록 뒤에 배울 내용을 막습니다. 노트는 나만 보는 것이니 떠오른 대로 적고, 강의자에게 물을 질문만 따로 골라 다듬으면 됩니다."},
+        {"q": "온라인 강의에서도 같은 방법이 통하나요?", "a": "오히려 더 잘 맞습니다. 영상 재생 시각을 시점으로 적어 두면 그 장면으로 바로 돌아가 다시 볼 수 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Take Lecture Notes With Questions (So Nothing Slips Away)",
+      "description": "How to capture the questions that pop up in a lecture: a question column, timestamps, sorting right after class, answering in your own words, and reviewing open questions first.",
+      "h1": "How to keep question notes during a lecture",
+      "answer": "<p>The key is to <b>collect questions separately</b> from your notes. When something puzzles you mid-lecture, jot it down right away, <b>short, with a timestamp or slide number</b>, in a dedicated question space. After class, find the answer and <b>write it in your own words</b>. Mark the ones you haven't solved and look at those first when you review.</p><p>Questions buried in the middle of your notes never get found again. You can do all of this with a sheet of paper or the iPhone Notes app.</p>",
+      "steps": [
+        {"name": "Make a question column", "text": "On paper, draw a narrow column down the left side for questions, take notes on the right, and leave a summary box at the bottom, the same layout as Cornell notes. In a digital note, put a 'Questions' heading at the top and keep questions only under it."},
+        {"name": "Write it the moment it comes, with a timestamp", "text": "Write the question in one line as soon as you think of it, starting with the time or slide number, like '14:20 why median instead of mean here?' The timestamp takes you straight back to the matching notes, recording or slides later."},
+        {"name": "Be specific, not vague", "text": "Instead of 'don't get it,' write what's blocking you: why it works that way, what happens in another case, how it differs from what you learned earlier. Specific questions are easier to answer, and they work as-is if you ask the lecturer."},
+        {"name": "Sort them within five minutes of class ending", "text": "Right after the lecture, tag each question: answered during class, ask the lecturer, or look it up yourself. Wait too long and the context fades until you can't remember what the question even meant."},
+        {"name": "Answer in your own words", "text": "When you find the answer in the textbook, slides or a search, don't copy it; write one or two lines in your own words. If answering raises a new question, indent it under the original as a follow-up."},
+        {"name": "Review open questions first", "text": "Next time you review, start with the questions you haven't solved. Then cover the notes side and try to answer from the question column alone. If you can say it, you know it; if you stall, that's what to revisit."}
+      ],
+      "sections": [
+        {"h2": "Vague questions vs. useful ones", "html": "<table><tr><th>Vague</th><th>Rewritten</th></tr><tr><td>What does this mean?</td><td>Why does normalizing make the values easier to compare?</td></tr><tr><td>Don't get the formula</td><td>Why is the denominator n-1 here instead of n?</td></tr><tr><td>Example is confusing</td><td>What changes in the example if the value is negative?</td></tr><tr><td>Mixing it up with last week</td><td>When would I use last week's method instead of today's?</td></tr></table><p>Adding why, when, what if or what's the difference turns most vague questions into ones you can actually answer.</p>"},
+        {"h2": "Doing it in iPhone Notes", "html": "<ul><li><b>One note per lecture</b>: put the course name and date in the title and keep a question list at the top.</li><li><b>Use a checklist for questions</b>: format questions as a checklist so you can tick off solved ones and the open ones stand out.</li><li><b>Gather them with a tag</b>: add a tag like #questions to notes that have them, and see questions from every lecture in one place.</li><li><b>Pair with recordings and slides</b>: timestamps let you jump to the right spot in a recording or slide deck.</li></ul>"}
+      ],
+      "app": "<p>LectureQ is a study notebook built to keep lecture questions from slipping away. When you add a question, <b>the time fills in automatically</b>, and on Mac, Command Shift N opens the input window instantly. Split a lecture into time blocks for your notes and each question appears beside the note from that moment, with <b>follow-up questions</b> indented beneath the original. Unresolved and resolved questions are shown in different colors, and you can <b>filter to only the unresolved ones</b>. To find answers, it copies an <b>AI prompt</b> with the lecture name and your notes from that moment filled in, ready to paste into the AI service you already use; the app never sends anything out itself. The lecture summary gathers questions, what you learned and notes into a review sheet. Everything syncs through iCloud across Mac, iPhone and iPad.</p>",
+      "app_note": " · Ten lectures, questions, follow-ups, summaries and two AI prompt steps are free; unlimited lectures and all five prompt steps come with Plus; the question graph and Markdown import with Pro",
+      "faq": [
+        {"q": "Won't I miss the lecture while writing questions?", "a": "One short line with a timestamp takes a few seconds. Save the polishing for after class."},
+        {"q": "How is this different from Cornell notes?", "a": "It fits right in: Cornell notes already use the left column for questions and cues. This adds a timestamp to each question and a mark for open ones, so you review those first."},
+        {"q": "My questions feel too basic to write down. Should I bother?", "a": "Basic gaps are the ones that block what comes later. Your notes are just for you, so write everything down and polish only the ones you'll ask the lecturer."},
+        {"q": "Does this work for online lectures?", "a": "Even better. Use the video's playback time as the timestamp and you can jump straight back to that moment."}
+      ]
+    },
+    "ja": {
+      "title": "講義中の疑問をメモするノートの取り方:質問ノートで復習まで",
+      "description": "講義中に浮かんだ疑問を流さないためのノートの取り方。質問欄を作る、時点と一緒に書く、終わったらすぐ仕分ける、自分の言葉で答えをまとめ、未解決から復習するまでの手順です。紙とiPhoneのメモでできます。",
+      "h1": "講義を聞きながら質問ノートを取る方法",
+      "answer": "<p>ポイントは、板書のメモと<b>疑問を分けて集める</b>ことです。講義中に疑問が浮かんだら、その場で<b>短く、そのときの時刻やスライド番号と一緒に</b>質問欄へ書いておき、講義が終わったら答えを探して<b>自分の言葉でまとめ</b>ます。まだ解けていない疑問には印をつけ、復習のときに最初に見ます。</p><p>疑問がメモの間に埋もれると、二度と見つからずに忘れてしまいます。紙1枚かiPhoneのメモAppで、アプリなしでもできます。</p>",
+      "steps": [
+        {"name": "ノートに質問欄を作る", "text": "紙なら左側に細い縦の欄を引いて質問欄にし、右側にメモ、いちばん下に要約欄を置きます。コーネル式ノートと同じ形です。デジタルのノートなら、先頭に「質問」という見出しを作り、疑問はその下にだけ書きます。"},
+        {"name": "浮かんだらすぐ、時点と一緒に短く", "text": "疑問は思いついたその場で1行で書き、先頭に時刻かスライド番号をつけます。「14:20 なぜここは平均ではなく中央値?」のように。時点があれば、あとでそのときのメモや録画・資料にすぐ戻れます。"},
+        {"name": "あいまいではなく具体的に", "text": "「分からない」ではなく、何で引っかかったのかを書きます。なぜそうなるのか、別の場合はどうなるのか、前に習ったこととどう違うのか。具体的な疑問ほど答えが見つけやすく、先生に聞くときもそのまま通じます。"},
+        {"name": "終わったら5分以内に仕分ける", "text": "講義が終わったら、疑問ごとに印をつけます。講義中に解けたもの、先生に聞くもの、自分で調べるもの。すぐにやらないと、そのときの文脈が薄れて、疑問そのものの意味を忘れがちです。"},
+        {"name": "答えを自分の言葉でまとめる", "text": "教科書・講義資料・検索で答えが見つかったら、書き写さずに自分の言葉で1〜2行にまとめます。まとめるうちに新しい疑問が出たら、元の質問の下に字下げして追加の質問としてつなげておきます。"},
+        {"name": "復習は未解決の疑問から", "text": "次の復習では、まだ解けていない疑問から見ます。そのあとメモ欄を隠し、質問欄だけを見て答えを口に出してみます。言えれば分かっている所、詰まれば見直す所です。"}
+      ],
+      "sections": [
+        {"h2": "あいまいな疑問・よい疑問", "html": "<table><tr><th>あいまいな疑問</th><th>書き直した疑問</th></tr><tr><td>これってどういう意味?</td><td>正規化するとなぜ比較しやすくなるのか?</td></tr><tr><td>公式が分からない</td><td>この公式の分母がnではなくn-1なのはなぜ?</td></tr><tr><td>例が難しい</td><td>例の値がマイナスなら結果はどう変わる?</td></tr><tr><td>前回と混ざる</td><td>先週の方法と今日の方法はどう使い分ける?</td></tr></table><p>なぜ・いつ・もし・違いは、をつけるだけで、たいていのあいまいな疑問が答えられる問いに変わります。</p>"},
+        {"h2": "iPhoneのメモAppでやるとき", "html": "<ul><li><b>講義ごとにメモを1つ</b>:タイトルに講義名と日付を書き、先頭に質問の一覧を置きます。</li><li><b>疑問はチェックリストで</b>:メモAppのチェックリストで書けば、解けた疑問にチェックを入れて、未解決だけを目立たせられます。</li><li><b>タグで集める</b>:疑問のあるメモに #質問 のようなタグをつければ、複数の講義の疑問をまとめて見られます。</li><li><b>録音や資料と合わせて</b>:時点を書いておけば、録音や講義資料のその部分がすぐ見つかります。</li></ul>"}
+      ],
+      "app": "<p>LectureQは、講義中に浮かんだ疑問を流さないために作った学習ノートです。疑問を書くと<b>時点がいまの時刻で自動的に</b>入り、MacではCommand Shift Nで入力ウインドウをすぐ開けます。講義を時間ブロックに分けてメモすると、疑問はそのときのメモの横に表示され、元の質問の下に<b>追加の質問</b>が字下げして並びます。未解決と解決済みは色で見分けられ、<b>未解決だけ</b>を表示することもできます。答えを探すときは、講義名とそのときのメモを入れた<b>AIプロンプト</b>をクリップボードにコピーし、いつも使っているAIサービスに貼り付けるだけ。アプリが外部へ送信することはありません。講義のまとめでは、質問・学んだこと・メモだけを集めて復習ノートのように読めます。記録はiCloudでMac・iPhone・iPadに同期されます。</p>",
+      "app_note": " · 講義10個・質問・追加の質問・まとめ・AIプロンプト2ステップは無料、講義の無制限とプロンプト5ステップはPlus、質問グラフとMarkdownの読み込みはPro",
+      "faq": [
+        {"q": "講義中に疑問を書いていると、内容を聞き逃しませんか?", "a": "1行で短く、時点だけつけて書けば数秒で済みます。文章を整えるのは講義が終わってからにしましょう。"},
+        {"q": "コーネル式ノートとは何が違いますか?", "a": "コーネル式も左の欄に問いやキーワードを書く方法なので、よく合います。そこに時点を添え、未解決の疑問に印をつけて復習で先に見る、という点を足したものです。"},
+        {"q": "基本的すぎる疑問で、書くのをためらいます。", "a": "基本的な疑問ほど、その先の理解を止めてしまいます。ノートは自分だけが見るものなので、浮かんだまま書き、先生に聞くものだけを選んで整えれば十分です。"},
+        {"q": "オンライン講義でも同じ方法が使えますか?", "a": "むしろ向いています。動画の再生時刻を時点として書いておけば、その場面にすぐ戻って見直せます。"}
+      ]
+    }
+  }
+}

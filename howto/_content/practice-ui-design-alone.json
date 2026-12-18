@@ -1,0 +1,85 @@
+{
+  "app": "designlab",
+  "updated": "2026-12-18",
+  "related": ["dark-mode-custom-colors"],
+  "langs": {
+    "ko": {
+      "title": "UI 디자인 혼자 연습하는 법: 따라 그리기부터 사용성 확인까지",
+      "description": "UI 디자인은 혼자서도 연습할 수 있습니다. 매일 쓰는 앱 따라 그리기, 불편한 화면 고쳐 그리기, 가이드라인과 대조하기, 남에게 써 보게 하기까지 순서와 연습 과제를 정리했습니다.",
+      "h1": "UI 디자인 혼자 연습하는 법",
+      "answer": "<p><b>따라 그리기 → 이유 적기 → 고쳐 그리기 → 남에게 써 보게 하기</b>, 이 네 단계를 작은 화면 하나로 반복하면 됩니다. 혼자 하는 연습에서 가장 빠지기 쉬운 것은 <b>왜 그렇게 했는지</b>를 따지는 일과 <b>실제로 써 보는 사람</b>입니다.</p><p>예쁜 화면을 많이 그리는 것보다, 버튼 하나의 자리를 근거로 설명할 수 있게 되는 것이 실력입니다. 종이와 무료 디자인 도구만 있으면 앱 없이 할 수 있습니다.</p>",
+      "steps": [
+        {"name": "매일 쓰는 앱 화면 하나 따라 그리기", "text": "설정 · 메시지 · 지도처럼 자주 쓰는 앱의 한 화면을 스크린샷으로 찍어 Figma 같은 무료 도구나 종이에 그대로 그립니다. 여백, 글자 크기, 버튼 크기를 재 가며 그리면 눈대중으로는 몰랐던 규칙이 보입니다."},
+        {"name": "왜 그렇게 했는지 한 줄씩 적기", "text": "그 화면에서 결정 세 가지를 골라 이유를 적습니다. 왜 이 버튼은 오른쪽 위에 있는지, 왜 삭제는 빨간 글씨인지, 왜 제목이 스크롤하면 작아지는지. 이유를 모르겠는 것이 다음 공부거리입니다."},
+        {"name": "불편한 화면 하나 고쳐 그리기", "text": "쓰면서 답답했던 화면 하나를 골라 고칩니다. 목표는 하나만 잡습니다. 예를 들어 '원하는 설정을 찾는 데 걸리는 단계를 줄인다'. 여러 문제를 한 번에 고치려 하면 무엇이 나아졌는지 알 수 없습니다."},
+        {"name": "가이드라인과 대조하기", "text": "고친 화면을 Apple Human Interface Guidelines 나 Material Design 의 해당 항목과 비교합니다. 툴바 · 탭바 · 시트처럼 부품 이름으로 찾으면 됩니다. 어긋난 곳이 있으면 어긴 이유가 있는지 적어 봅니다."},
+        {"name": "다른 사람에게 5분 써 보게 하기", "text": "가족이나 친구에게 프로토타입이나 종이 화면을 주고 과제 하나만 줍니다. 설명하지 않고 어디서 멈추는지, 어디를 먼저 누르는지 지켜봅니다. 한 사람만 봐도 혼자서는 못 찾던 문제가 나옵니다."},
+        {"name": "배운 것을 한 문장으로 남기기", "text": "연습이 끝나면 '목록 화면에서 삭제는 밀어서 하게 둔다' 처럼 다음에 꺼내 쓸 문장 하나로 적습니다. 이 문장이 쌓이면 포트폴리오에서 디자인 결정을 설명하는 근거가 됩니다."}
+      ],
+      "sections": [
+        {"h2": "혼자 해 볼 만한 연습 과제", "html": "<table><tr><th>과제</th><th>확인할 것</th></tr><tr><td>탭바 다시 짜기</td><td>탭이 너무 많지 않은지, 이름만 보고 무엇이 나올지 아는지</td></tr><tr><td>삭제 흐름 만들기</td><td>실수로 지우지 않게 하는지, 되돌릴 수 있는지</td></tr><tr><td>빈 화면 디자인</td><td>처음 연 사람이 무엇을 해야 하는지 아는지</td></tr><tr><td>긴 글자 넣어 보기</td><td>이름이 길거나 글자 크기를 키워도 잘리지 않는지</td></tr><tr><td>다크 모드로 바꿔 보기</td><td>색 대비가 유지되는지, 경계가 보이는지</td></tr></table>"},
+        {"h2": "혼자 연습할 때 빠지기 쉬운 함정", "html": "<ul><li><b>보기 좋은 것만 따라 한다</b>: 공유 사이트의 화려한 화면은 실제로 동작하지 않는 경우가 많습니다. 매일 쓰는 앱이 더 좋은 교재입니다.</li><li><b>처음부터 앱 전체를 만든다</b>: 큰 프로젝트는 끝내기 어렵습니다. 화면 하나, 결정 하나 단위로 끝냅니다.</li><li><b>써 보는 사람이 없다</b>: 디자이너 본인은 이미 답을 알아서 문제를 못 봅니다. 한 명이라도 써 보게 합니다.</li><li><b>규칙을 외우기만 한다</b>: 규칙을 어긴 화면을 직접 겪어 봐야 왜 그 규칙이 있는지 남습니다.</li></ul>"}
+      ],
+      "app": "<p>앱 디자인 실습은 이 과정을 iPhone 안에서 하게 해 주는 화면 설계 워크북입니다. 레슨 한 편에 결정 하나. 일부러 규칙을 어긴 <b>표본 앱을 실제 크기로 써 보고</b>, 답을 보기 전에 느낀 것을 적고, 이유를 확인한 뒤 <b>고친 화면과 같은 자리에서 바꿔 보며</b> 비교합니다. 배운 것은 노트 탭에 쌓이고 마크다운 파일로 내보낼 수 있습니다. 툴바 · 탭바 · 시트 같은 항목 68개를 목업으로 훑는 자료, 툴바 배치 · 시트 높이를 바꿔 가며 바로 판정을 받는 <b>실습실 5종</b>, 화면을 보고 판단하는 퀴즈도 들어 있습니다.</p>",
+      "app_note": " · 레슨 3편 · 툴바 실습실 · 퀴즈 첫 장은 무료로 해 볼 수 있고, 항목 68개 · 원칙 7개 · 노트는 늘 무료",
+      "faq": [
+        {"q": "UI 디자인은 독학으로도 배울 수 있나요?", "a": "할 수 있습니다. 따라 그리기, 고쳐 그리기, 남에게 써 보게 하기를 꾸준히 하면 됩니다. 혼자서 부족해지기 쉬운 것은 피드백이라, 가끔은 다른 사람에게 꼭 보여 주세요."},
+        {"q": "어떤 도구로 연습하면 되나요?", "a": "Figma 처럼 무료로 시작할 수 있는 도구면 충분합니다. 도구보다 무엇을 왜 그렇게 놓았는지 설명하는 연습이 더 중요하고, 종이 스케치로도 시작할 수 있습니다."},
+        {"q": "하루에 얼마나 연습하면 좋을까요?", "a": "화면 하나, 30분 정도로 작게 시작해 매일 이어 가는 편이 한 번에 몰아서 하는 것보다 오래 남습니다."},
+        {"q": "포트폴리오에는 무엇을 넣어야 하나요?", "a": "완성된 그림보다 고치기 전과 후, 그리고 왜 그렇게 바꿨는지가 보이는 과정이 좋습니다. 써 본 사람의 반응을 함께 적으면 더 설득력이 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Practice UI Design on Your Own: A Simple Routine",
+      "description": "You can practice UI design alone. A step-by-step routine: copy screens from apps you use, write down why, redesign one problem, compare with design guidelines, and watch someone use it.",
+      "h1": "How to practice UI design by yourself",
+      "answer": "<p>Repeat four steps on one small screen at a time: <b>copy it, explain it, redesign it, and watch someone use it</b>. What solo practice usually misses is <b>asking why</b> a screen works the way it does, and <b>a real person trying it</b>.</p><p>Skill isn't drawing lots of pretty screens. It's being able to justify where a single button goes. Paper and a free design tool are all you need.</p>",
+      "steps": [
+        {"name": "Copy a screen from an app you use daily", "text": "Screenshot one screen from an app you use all the time, such as Settings, Messages or Maps, and recreate it in a free tool like Figma or on paper. Measure the spacing, text sizes and button sizes as you go; you'll notice rules you never saw by eye."},
+        {"name": "Write one line of why for each decision", "text": "Pick three decisions on that screen and explain them. Why is this button at the top right? Why is Delete in red? Why does the title shrink when you scroll? Anything you can't explain is your next thing to learn."},
+        {"name": "Redesign one screen that annoys you", "text": "Choose a screen that frustrated you and fix it, with one goal only, such as 'fewer steps to find the setting I want.' Fix several problems at once and you won't know what actually helped."},
+        {"name": "Compare with the guidelines", "text": "Check your redesign against the matching section of Apple's Human Interface Guidelines or Material Design. Search by component name, such as toolbars, tab bars or sheets. Where you break a rule, write down whether you had a reason."},
+        {"name": "Watch someone use it for five minutes", "text": "Give a friend or family member your prototype or paper screens and one task. Don't explain anything; just watch where they pause and what they tap first. Even one person will surface problems you can't see yourself."},
+        {"name": "Keep one sentence you learned", "text": "End each session with one reusable sentence, like 'In a list, let people swipe to delete.' Over time these become the reasoning you show in your portfolio."}
+      ],
+      "sections": [
+        {"h2": "Practice exercises to try", "html": "<table><tr><th>Exercise</th><th>What to check</th></tr><tr><td>Rework a tab bar</td><td>Not too many tabs; each label tells you what's inside</td></tr><tr><td>Design a delete flow</td><td>Hard to delete by accident; can be undone</td></tr><tr><td>Design an empty state</td><td>A first-time user knows what to do next</td></tr><tr><td>Stress it with long text</td><td>Long names and larger text sizes don't get cut off</td></tr><tr><td>Switch to Dark Mode</td><td>Contrast holds up; edges are still visible</td></tr></table>"},
+        {"h2": "Traps when you practice alone", "html": "<ul><li><b>Copying only what looks good</b>: flashy shots on design showcase sites often don't work as real screens. Apps you use every day are better teachers.</li><li><b>Starting with a whole app</b>: big projects rarely get finished. Work one screen, one decision at a time.</li><li><b>No one tries it</b>: as the designer you already know the answer, so you can't see the problem. Get at least one person to use it.</li><li><b>Memorizing rules</b>: rules stick when you've felt a screen that breaks them.</li></ul>"}
+      ],
+      "app": "<p>App Design Lab is a hands-on UI workbook that runs this routine on your iPhone. Each lesson tackles one decision: you <b>use a sample app at full size</b> that breaks a rule on purpose, write what felt off before seeing the answer, read why, then <b>switch between the broken and fixed screens in the same spot</b>. What you learn collects in the Notes tab and exports as Markdown. There's also a library of 68 topics drawn as mockups, from toolbars to tab bars and sheets, <b>five labs</b> where you adjust things like toolbar placement and sheet height and get a verdict in real time, and quizzes that ask you to judge a screen.</p>",
+      "app_note": " · Three lessons, the toolbar lab and the first quiz chapter are free to try; the 68 topics, 7 principles and your notes are always free",
+      "faq": [
+        {"q": "Can you learn UI design without a course?", "a": "Yes. Copying, redesigning and watching people use your work, done consistently, will get you far. Feedback is what solo learners lack most, so show your work to someone now and then."},
+        {"q": "What tool should I practice with?", "a": "A free tool like Figma is plenty. Being able to explain why you placed things matters more than the tool, and paper sketches are a fine place to start."},
+        {"q": "How much should I practice each day?", "a": "Start small, one screen in about 30 minutes, and keep it daily. That sticks better than a long session once a week."},
+        {"q": "What should go in a UI portfolio?", "a": "Show the before, the after and why you changed it, not just polished final screens. Notes on how a real user reacted make it far more convincing."}
+      ]
+    },
+    "ja": {
+      "title": "UIデザインを独学で練習する方法:模写から使ってもらうまで",
+      "description": "UIデザインはひとりでも練習できます。毎日使うアプリの模写、不便な画面の作り直し、ガイドラインとの照らし合わせ、人に使ってもらうまでの手順と練習課題をまとめました。",
+      "h1": "UIデザインをひとりで練習する方法",
+      "answer": "<p><b>模写する → 理由を書く → 作り直す → 人に使ってもらう</b>。この4つを小さな画面1つで繰り返すのがいちばんです。ひとりの練習で抜けやすいのは、<b>なぜそうなっているのか</b>を考えることと、<b>実際に使ってみる人</b>です。</p><p>きれいな画面をたくさん描くことより、ボタン1つの位置を根拠をもって説明できることが実力です。紙と無料のデザインツールがあれば、アプリなしでできます。</p>",
+      "steps": [
+        {"name": "毎日使うアプリの画面を1つ模写する", "text": "設定・メッセージ・マップなど、よく使うアプリの画面をスクリーンショットで撮り、Figmaのような無料ツールや紙にそのまま描きます。余白・文字サイズ・ボタンの大きさを測りながら描くと、目分量では気づかなかったルールが見えてきます。"},
+        {"name": "なぜそうなのかを1行ずつ書く", "text": "その画面の判断を3つ選んで理由を書きます。なぜこのボタンは右上なのか、なぜ削除は赤い文字なのか、なぜタイトルはスクロールすると小さくなるのか。理由が分からないものが、次に学ぶことです。"},
+        {"name": "不便な画面を1つ作り直す", "text": "使っていて困った画面を1つ選んで直します。目標は1つだけ。たとえば「目的の設定にたどり着くまでの手数を減らす」。いくつもの問題を一度に直すと、何がよくなったのか分からなくなります。"},
+        {"name": "ガイドラインと照らし合わせる", "text": "作り直した画面を、AppleのHuman Interface GuidelinesやMaterial Designの該当する項目と比べます。ツールバー・タブバー・シートのように部品の名前で探せば見つかります。外れている所があれば、外した理由があるか書いてみます。"},
+        {"name": "ほかの人に5分使ってもらう", "text": "家族や友人にプロトタイプや紙の画面を渡し、課題を1つだけ出します。説明はせず、どこで止まるか、どこを最初に押すかを見守ります。1人に見てもらうだけでも、ひとりでは見つからない問題が出てきます。"},
+        {"name": "学んだことを1文で残す", "text": "練習の終わりに「リストでの削除はスワイプでできるようにする」のように、次に使える1文を書きます。この文がたまると、ポートフォリオでデザインの判断を説明する根拠になります。"}
+      ],
+      "sections": [
+        {"h2": "ひとりでできる練習課題", "html": "<table><tr><th>課題</th><th>確認すること</th></tr><tr><td>タブバーを組み直す</td><td>タブが多すぎないか、名前だけで中身が分かるか</td></tr><tr><td>削除の流れを作る</td><td>うっかり消さないか、元に戻せるか</td></tr><tr><td>空の状態の画面</td><td>初めて開いた人が次に何をすればいいか分かるか</td></tr><tr><td>長い文字を入れてみる</td><td>長い名前や大きな文字サイズでも切れないか</td></tr><tr><td>ダークモードにしてみる</td><td>コントラストが保たれるか、境目が見えるか</td></tr></table>"},
+        {"h2": "ひとりで練習するときの落とし穴", "html": "<ul><li><b>見栄えのいいものだけ真似する</b>:作品共有サイトの華やかな画面は、実際には動かないものも多くあります。毎日使うアプリのほうがよい教材です。</li><li><b>いきなりアプリ全体を作る</b>:大きなプロジェクトは終わりません。画面1つ、判断1つの単位で終わらせます。</li><li><b>使ってみる人がいない</b>:作った本人は答えを知っているので問題が見えません。1人でも使ってもらいます。</li><li><b>ルールを暗記するだけ</b>:ルールに反した画面を自分で体験してこそ、なぜそのルールがあるのかが残ります。</li></ul>"}
+      ],
+      "app": "<p>アプリデザイン実習は、この流れをiPhoneの中でできる画面設計のワークブックです。1本のレッスンで扱う判断は1つ。あえてルールに反した<b>見本のアプリを実寸で触り</b>、答えを見る前に感じたことを書き、理由を確かめてから、<b>直した画面と同じ場所で切り替えて</b>比べます。学んだことはノートタブにたまり、Markdownファイルとして書き出せます。ツールバー・タブバー・シートなど68のトピックをモックアップで見渡せる資料、ツールバーの配置やシートの高さを変えてその場で判定を受ける<b>5つの実習室</b>、画面を見て判断するクイズも入っています。</p>",
+      "app_note": " · レッスン3本・ツールバーの実習室・クイズの第1章は無料で試せ、68のトピック・7つの原則・ノートはいつでも無料",
+      "faq": [
+        {"q": "UIデザインは独学でも身につきますか?", "a": "身につきます。模写・作り直し・人に使ってもらうことを続ければ十分です。ひとりで不足しがちなのはフィードバックなので、ときどきは必ず誰かに見せてください。"},
+        {"q": "練習にはどのツールを使えばいいですか?", "a": "Figmaのように無料で始められるツールで十分です。ツールより、なぜそこに置いたのかを説明する練習のほうが大切で、紙のスケッチから始めても構いません。"},
+        {"q": "1日にどれくらい練習すればいいですか?", "a": "画面1つ、30分ほどの小さな練習を毎日続けるほうが、週に1回まとめてやるより身につきます。"},
+        {"q": "ポートフォリオには何を載せればいいですか?", "a": "完成した画面だけでなく、直す前と後、そしてなぜそう変えたのかが分かる過程を載せるのがおすすめです。使ってもらった人の反応も書くと説得力が増します。"}
+      ]
+    }
+  }
+}

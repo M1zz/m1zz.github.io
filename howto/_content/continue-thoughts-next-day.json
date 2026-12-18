@@ -1,0 +1,85 @@
+{
+  "app": "thinkflow",
+  "updated": "2026-12-18",
+  "related": ["how-to-start-a-mood-journal", "stop-worrying-before-bed"],
+  "langs": {
+    "ko": {
+      "title": "어제 하던 생각 이어 가는 법: 끊어 둘 때 질문 한 줄 남기기",
+      "description": "다음 날 다시 앉으면 어디까지 생각했는지 기억이 안 난다면, 멈출 때 다음에 이어 갈 질문 한 줄을 남기세요. 메모 앱으로 생각을 끊고 다시 잇는 순서와 노트 틀을 정리했습니다.",
+      "h1": "생각을 다음 날 이어 가는 법",
+      "answer": "<p><b>생각을 멈출 때 '다음에 이어 갈 질문' 한 줄을 남겨 두세요.</b> 다음 날 다시 앉았을 때 그 한 줄부터 읽으면, 어디까지 갔는지 되짚느라 쓰는 시간이 크게 줄어듭니다. 글이 잘 풀릴 때 일부러 멈추고 다음 날 쓸 곳을 알고 끝냈다는, 헤밍웨이가 썼다고 알려진 방법을 생각에 옮긴 것입니다.</p><p>메모 앱 하나면 충분합니다. 생각마다 메모 하나를 두고, 맨 위에 이어 갈 질문, 그 아래에 지금까지의 핵심을 적는 틀을 지키면 됩니다.</p>",
+      "steps": [
+        {"name": "생각 하나에 메모 하나", "text": "메모 앱에서 생각 하나마다 메모를 따로 만들고, 제목에 그 생각을 질문 꼴로 적습니다. '이직할까' 보다 '지금 회사에서 더 배울 것이 있나' 처럼 구체적인 질문이 다음 날 잇기 쉽습니다."},
+        {"name": "끝까지 가기 전에 멈추기", "text": "생각이 잘 풀릴 때 조금 남겨 두고 멈춥니다. 막힐 때까지 밀어붙이고 끝내면 다음 날 막힌 자리에서 다시 시작해야 하지만, 잘 풀리던 자리에서 멈추면 바로 다시 탈 수 있습니다."},
+        {"name": "맨 위에 이어 갈 질문 한 줄", "text": "멈추기 직전에 메모 맨 위에 '다음엔: ○○ 은 왜 그럴까?' 처럼 바로 이어서 생각할 질문 한 줄을 적습니다. 요약이 아니라 질문으로 적어야 다음 날 첫 문장이 바로 나옵니다."},
+        {"name": "지금까지의 핵심 세 줄", "text": "질문 아래에 지금까지 정리된 것을 세 줄 이내로 적습니다. 매번 처음부터 다시 읽지 않아도 되도록, 오늘 쓴 긴 메모는 그 아래로 내려 둡니다."},
+        {"name": "고정하고 위젯으로 띄우기", "text": "메모 목록에서 그 메모를 오른쪽으로 쓸거나 길게 눌러 '메모 고정' 을 합니다. 홈 화면을 길게 눌러 편집 ▸ 위젯 추가 ▸ 메모 에서 메모 위젯을 놓고, 위젯을 길게 눌러 그 메모를 고르면 아침에 휴대폰을 열 때 이어 갈 질문이 먼저 보입니다."},
+        {"name": "다음 날, 질문에 답하는 것부터", "text": "다시 앉으면 이어 갈 질문을 읽고 그 답을 한 문장 쓰는 것으로 시작합니다. 핵심이 바뀌었으면 세 줄을 고치고, 끝낼 때 다시 새 질문을 남깁니다."}
+      ],
+      "sections": [
+        {"h2": "이어 가는 메모의 틀", "html": "<p>위에서 아래로 이 순서를 지키면, 어느 날 열어도 위 두 칸만 읽고 바로 이어 갈 수 있습니다.</p><table><tr><th>자리</th><th>적는 것</th><th>예</th></tr><tr><td>맨 위</td><td>다음에 이어 갈 질문 한 줄</td><td>다음엔: 배우는 것과 연봉 중 지금 더 급한 건?</td></tr><tr><td>그 아래</td><td>지금까지의 핵심 3줄 이내</td><td>팀은 좋다 / 새로 배우는 게 1년째 없다 / 이직보다 팀 이동이 먼저일 수도</td></tr><tr><td>가운데</td><td>날짜별 생각 기록</td><td>12/18 ...</td></tr><tr><td>맨 아래</td><td>찾아본 자료 · 남의 의견</td><td>링크, 읽은 글 요약</td></tr></table><p>자료는 내 생각과 섞이지 않게 아래에 따로 둡니다.</p>"},
+        {"h2": "이어지는 질문, 안 이어지는 질문", "html": "<ul><li><b>좋음</b>: '세 가지 안 중 비용이 가장 적은 건 무엇인가?' 처럼 바로 답을 쓰기 시작할 수 있는 질문.</li><li><b>좋음</b>: '방금 쓴 반론에 내가 동의하는 부분은?' 처럼 오늘 마지막 생각에 붙은 질문.</li><li><b>약함</b>: '계속 생각해 보기', '정리하기' 처럼 할 일만 있고 방향이 없는 말.</li><li><b>약함</b>: 핵심을 다시 요약한 문장. 다음 날 읽어도 무엇부터 쓸지 알려 주지 않습니다.</li></ul><p>며칠 손대지 않은 생각은 일주일에 한 번 목록을 훑어 다시 꺼내거나 닫습니다. 머릿속에 떠다니는 것은 '꺼내 두기' 메모 하나에 한 줄씩 모았다가, 이어 갈 만한 것만 새 메모로 옮깁니다.</p>"}
+      ],
+      "app": "<p>이어생각은 이 틀을 앱으로 만든 생각 노트입니다. 생각을 마칠 때 <b>끊어둔 문장</b>을 남기면, 다음에 앱을 열 때 첫 화면 '여기서 이어서' 카드에 끊어둔 문장 · 지금까지의 핵심 · 직전 생각이 함께 나와 바로 이어 쓸 수 있습니다. 적은 생각은 메모 · 정리 · 핵심 · 요약 네 단계로 다듬고, 찾아본 내용은 내 생각과 구분해 <b>자료</b>로 붙입니다. 떠다니는 생각은 <b>생각 꺼내기</b>에 한 줄씩 적었다가 탭 한 번으로 이어 갈 생각으로 만들고, 사흘 넘게 손대지 않은 생각은 <b>되살릴 생각</b>에 따로 모입니다. 모든 기록은 기기 안에만 저장되고 마크다운 · JSON 으로 내보낼 수 있습니다.</p>",
+      "app_note": " · 생각 5개까지는 끊어둔 문장부터 내보내기까지 무료, 생각 수 제한 해제 · 홈 화면 위젯 · 잠금 화면 생각 시간은 Pro",
+      "faq": [
+        {"q": "왜 요약이 아니라 질문을 남기나요?", "a": "요약은 어디까지 왔는지를 알려 주지만 다음에 무엇을 쓸지는 알려 주지 않습니다. 질문은 읽는 순간 답을 쓰기 시작할 수 있어 다시 몰입하는 데 걸리는 시간이 짧습니다."},
+        {"q": "생각이 잘 풀릴 때 멈추면 아깝지 않나요?", "a": "조금 아깝게 멈추는 것이 요점입니다. 다음 날 어디서 시작할지 이미 알고 있으면 빈 화면 앞에서 머뭇거리는 시간이 사라집니다."},
+        {"q": "종이 노트로도 되나요?", "a": "됩니다. 한 장에 생각 하나, 맨 위에 이어 갈 질문, 그 아래 핵심 세 줄이라는 틀은 같습니다. 다만 아침에 저절로 눈에 띄게 하려면 메모 위젯이 편합니다."},
+        {"q": "생각이 여러 개면 어떻게 관리하나요?", "a": "생각마다 메모를 따로 두고 지금 이어 가는 것만 고정합니다. 일주일에 한 번 목록을 훑어 오래 멈춘 생각을 다시 꺼내거나 끝냅니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Pick Up Where You Left Off Thinking: Leave a Bridge Question",
+      "description": "Sit back down and can't remember where your thinking was? Leave one question to pick up next before you stop. A simple Notes setup for pausing a train of thought and continuing it the next day.",
+      "h1": "How to continue a train of thought the next day",
+      "answer": "<p><b>Before you stop, write one question you'll pick up next.</b> When you sit down the next day and read that line first, you spend far less time working out where you were. It's the trick Hemingway is said to have used for writing, stopping while it was going well and knowing where to start tomorrow, applied to thinking.</p><p>The Notes app is enough. Keep one note per line of thought, with the next question at the top and the key points so far right under it.</p>",
+      "steps": [
+        {"name": "One note per line of thought", "text": "In Notes, make a separate note for each thing you're thinking through, and title it as a question. \"Am I learning anything more at this job?\" is much easier to continue tomorrow than \"Change jobs?\""},
+        {"name": "Stop before you run dry", "text": "Stop while it's still flowing and you have a little left. If you push until you're stuck, tomorrow starts at the stuck point. Stop at a good spot and you can jump straight back in."},
+        {"name": "Put a bridge question at the top", "text": "Just before you stop, write one line at the very top, like \"Next: why does X happen?\" Make it a question, not a summary, so the first sentence comes easily tomorrow."},
+        {"name": "Keep three lines of key points", "text": "Under the question, write what you've worked out so far in three lines or fewer. Move today's long notes below that so you never have to reread everything from the start."},
+        {"name": "Pin it and add a widget", "text": "In the notes list, swipe right on the note or touch and hold it, then choose Pin Note. Touch and hold the Home Screen, tap Edit ▸ Add Widget ▸ Notes, place the Note widget, then touch and hold it to choose that note. Your next question is the first thing you see in the morning."},
+        {"name": "Next day, start by answering it", "text": "When you sit back down, read the question and begin by writing one sentence that answers it. Update the three lines if the key points have changed, and leave a fresh question when you stop."}
+      ],
+      "sections": [
+        {"h2": "A note layout that's easy to continue", "html": "<p>Keep this order from top to bottom, and on any day you only need to read the first two parts to carry on.</p><table><tr><th>Where</th><th>What</th><th>Example</th></tr><tr><td>Top</td><td>One question to pick up next</td><td>Next: which matters more right now, learning or pay?</td></tr><tr><td>Below it</td><td>Key points so far, 3 lines max</td><td>Great team / nothing new learned in a year / maybe switch teams before switching jobs</td></tr><tr><td>Middle</td><td>Dated thinking</td><td>Dec 18 ...</td></tr><tr><td>Bottom</td><td>Sources and other people's views</td><td>Links, summaries of what you read</td></tr></table><p>Keep sources at the bottom so they don't blur into your own thinking.</p>"},
+        {"h2": "Questions that carry over, and ones that don't", "html": "<ul><li><b>Good</b>: \"Which of the three options costs the least?\" You can start answering immediately.</li><li><b>Good</b>: \"Which part of the counterargument I just wrote do I agree with?\" It hangs off today's last thought.</li><li><b>Weak</b>: \"Keep thinking\" or \"Sort this out.\" A task with no direction.</li><li><b>Weak</b>: A summary of the key points. It doesn't tell you what to write first.</li></ul><p>Once a week, skim your notes and either pick up or close the ones you haven't touched in days. Dump stray thoughts one line at a time into a single catch-all note, and move only the ones worth continuing into notes of their own.</p>"}
+      ],
+      "app": "<p>ThinkFlow is a thinking notebook built around this method. When you finish, leave a <b>bridge sentence</b>. The next time you open the app, the Continue from here card on the first screen shows that sentence, your key points so far and your last thought together, so you can keep writing right away. Refine what you write through four levels, note, refined, key point and summary, and attach what you looked up as <b>references</b>, kept apart from your own thinking. Jot stray ideas in <b>Brain dump</b> and turn any line into a thought with one tap, while thoughts you haven't touched in over three days gather under <b>Thoughts to revive</b>. Everything stays on your device and exports as Markdown or JSON.</p>",
+      "app_note": " · Up to 5 thoughts are free, from bridge sentences to export. Pro removes the limit and adds Home Screen widgets and thinking time on the Lock Screen",
+      "faq": [
+        {"q": "Why leave a question instead of a summary?", "a": "A summary tells you where you got to, but not what to write next. A question gets you writing the moment you read it, so getting back into it takes much less time."},
+        {"q": "Isn't it a waste to stop while it's going well?", "a": "Stopping a little early is the whole point. When you already know where to start tomorrow, you skip the stalling in front of a blank page."},
+        {"q": "Does this work with a paper notebook?", "a": "Yes. One page per thought, the next question at the top and three lines of key points below works the same. A Notes widget just makes it show up on its own in the morning."},
+        {"q": "How do I handle several lines of thought at once?", "a": "Keep a separate note for each and pin only the ones you're actively continuing. Once a week, skim the list and pick up or close the ones that have stalled."}
+      ]
+    },
+    "ja": {
+      "title": "考えごとを翌日に続ける方法｜やめる前に「次の問い」を一行残す",
+      "description": "翌日また考えようとしても、どこまで考えたか思い出せない。そんなときは、やめる前に次に続ける問いを一行残しましょう。メモAppで考えを区切って翌日つなぐ手順とノートの型をまとめました。",
+      "h1": "考えごとを翌日に続ける方法",
+      "answer": "<p><b>考えるのをやめるときに、「次に続ける問い」を一行残しておきましょう。</b>翌日またその一行から読めば、どこまで進んだかを思い出す時間がぐっと減ります。筆が乗っているときにあえて書くのをやめ、翌日どこから書くかを分かったうえで終えたという、ヘミングウェイのものとされる方法を「考える」ことに使うやり方です。</p><p>メモAppひとつで十分です。考えごとごとにメモを1つ作り、いちばん上に次の問い、その下にこれまでの要点を書く型を守るだけです。</p>",
+      "steps": [
+        {"name": "考えごと1つにメモ1つ", "text": "メモAppで考えごとごとに別のメモを作り、タイトルは問いの形にします。「転職する?」より「今の会社でまだ学べることはある?」のように具体的な問いのほうが翌日つなぎやすくなります。"},
+        {"name": "出し切る前にやめる", "text": "考えが進んでいるうちに、少し残してやめます。行き詰まるまで続けると翌日は行き詰まった場所から始めることになりますが、調子のいいところでやめればすぐに戻れます。"},
+        {"name": "いちばん上に次の問いを一行", "text": "やめる直前に、メモの一番上へ「次は:○○はなぜそうなる?」のように、すぐ続きを考えられる問いを一行書きます。要約ではなく問いにすると、翌日の最初の一文がすぐに出てきます。"},
+        {"name": "これまでの要点を3行で", "text": "問いの下に、これまでにまとまったことを3行以内で書きます。毎回最初から読み直さなくて済むよう、その日の長いメモは下へ回します。"},
+        {"name": "ピンで固定してウィジェットに出す", "text": "メモの一覧でそのメモを右にスワイプするか長押しして「メモをピンで固定」を選びます。ホーム画面を長押しして 編集 ▸ ウィジェットを追加 ▸ メモ からメモのウィジェットを置き、ウィジェットを長押ししてそのメモを選べば、朝スマホを開いたときに次の問いが最初に目に入ります。"},
+        {"name": "翌日は問いに答えるところから", "text": "また机に向かったら、次の問いを読み、その答えを一文書くところから始めます。要点が変わったら3行を直し、終えるときにまた新しい問いを残します。"}
+      ],
+      "sections": [
+        {"h2": "続けやすいメモの型", "html": "<p>上からこの順番を守れば、いつ開いても上の2つを読むだけで続きに入れます。</p><table><tr><th>場所</th><th>書くこと</th><th>例</th></tr><tr><td>いちばん上</td><td>次に続ける問い一行</td><td>次は:いま急ぐのは学びと年収のどっち?</td></tr><tr><td>その下</td><td>これまでの要点3行以内</td><td>チームは好き/この1年新しく学んだことがない/転職より先に異動もあり</td></tr><tr><td>真ん中</td><td>日付ごとの考え</td><td>12/18 ...</td></tr><tr><td>いちばん下</td><td>調べた資料・人の意見</td><td>リンク、読んだ記事の要約</td></tr></table><p>資料は自分の考えと混ざらないよう、下に分けて置きます。</p>"},
+        {"h2": "つながる問い、つながらない問い", "html": "<ul><li><b>よい</b>:「3つの案のうち一番コストが小さいのは?」のように、すぐ答えを書き始められる問い。</li><li><b>よい</b>:「さっき書いた反論のうち、自分が同意できるのはどこ?」のように、その日最後の考えにつながる問い。</li><li><b>弱い</b>:「引き続き考える」「整理する」のように、作業だけで方向がない言葉。</li><li><b>弱い</b>:要点をもう一度まとめた文。翌日読んでも、何から書けばいいかを教えてくれません。</li></ul><p>何日も触れていない考えは、週に一度一覧をざっと見て、また取り出すか閉じます。頭に浮かぶことは「書き出し」メモ1つに一行ずつためておき、続ける価値のあるものだけ新しいメモに移します。</p>"}
+      ],
+      "app": "<p>ThinkFlowは、この型をアプリにした思考ノートです。考え終えるときに<b>区切りの一文</b>を残すと、次にアプリを開いたとき最初の画面の「ここから続ける」カードに、区切りの一文・これまでの要点・直前の考えがまとめて表示され、すぐに書き足せます。書いた考えはメモ・整理・要点・要約の4段階で磨き、調べた内容は自分の考えと分けて<b>資料</b>として貼れます。浮かんだことは<b>考えを書き出す</b>に一行ずつ書いておき、ワンタップで続きを考えるスレッドにできます。3日以上触れていない考えは<b>よみがえらせたい考え</b>にまとまります。記録はすべて端末の中にだけ保存され、MarkdownやJSONで書き出せます。</p>",
+      "app_note": " · 考え5つまでは区切りの一文から書き出しまで無料、考えの数の上限解除・ホーム画面ウィジェット・ロック画面の思考時間はPro",
+      "faq": [
+        {"q": "なぜ要約ではなく問いを残すのですか?", "a": "要約はどこまで来たかは教えてくれますが、次に何を書くかは教えてくれません。問いなら読んだ瞬間に答えを書き始められるので、また集中するまでの時間が短くなります。"},
+        {"q": "調子がいいときにやめるのはもったいなくないですか?", "a": "少しもったいないところでやめるのがポイントです。翌日どこから始めるかが分かっていれば、白紙の前で迷う時間がなくなります。"},
+        {"q": "紙のノートでもできますか?", "a": "できます。1ページに考えごと1つ、上に次の問い、その下に要点3行という型は同じです。朝に自然と目に入るようにしたいなら、メモのウィジェットが便利です。"},
+        {"q": "考えごとがいくつもあるときは?", "a": "考えごとごとに別のメモにして、いま続けているものだけピンで固定します。週に一度一覧を見て、止まっている考えを取り出すか終わらせます。"}
+      ]
+    }
+  }
+}

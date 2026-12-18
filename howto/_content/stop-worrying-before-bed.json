@@ -1,0 +1,85 @@
+{
+  "app": "worryparking",
+  "updated": "2026-12-18",
+  "related": ["visualize-time-left-today", "continue-thoughts-next-day", "rain-sounds-sleep"],
+  "langs": {
+    "ko": {
+      "title": "자기 전 걱정 멈추는 법: 잡생각을 적어 두고 내일로 미루기",
+      "description": "누우면 걱정이 시작된다면 억지로 안 하려 하기보다 적어 두고 정해 둔 시간으로 미루는 편이 쉽습니다. 걱정 시간 정하기, 머리맡 메모, iPhone 수면 일정으로 밤을 정리하는 순서를 모았습니다.",
+      "h1": "자기 전 걱정 멈추는 법: 적어 두고 내일로 미루기",
+      "answer": "<p><b>걱정을 '그만하자' 고 밀어내면 오히려 더 또렷해집니다.</b> 잘 되는 방법은 걱정을 없애는 것이 아니라 <b>자리를 옮기는 것</b>입니다. 낮이나 이른 저녁에 <b>걱정할 시간 15분</b>을 정해 두고, 밤에 떠오르는 걱정은 <b>한 줄로 적어 그 시간으로 넘깁니다.</b> 적어 두면 잊을까 봐 붙잡고 있을 이유가 줄어듭니다.</p><p>종이 한 장과 iPhone 기본 앱만으로 됩니다. 아래는 생활 습관으로 해 볼 수 있는 방법이며, 잠 못 드는 날이 오래 이어지거나 걱정이 일상을 힘들게 하면 전문가와 상담하세요.</p>",
+      "steps": [
+        {"name": "걱정할 시간을 정하기", "text": "매일 같은 시각에 15분쯤 '걱정 시간' 을 정합니다. 잠자리에서 멀리, 저녁 식사 뒤나 퇴근길처럼 잠들기 몇 시간 전이 좋습니다. 시계 앱 ▸ 알람이나 미리 알림 앱에 반복 알림을 걸어 두면 잊지 않습니다."},
+        {"name": "머리맡에 적을 곳 두기", "text": "누운 뒤 걱정이 떠오르면 휴대폰을 켜 스크롤하기보다 종이에 한 줄로 적습니다. 휴대폰을 쓴다면 메모 앱에 '걱정 보관함' 메모 하나를 만들어 고정해 두고, 화면 밝기를 낮춘 채 적고 바로 내려놓습니다."},
+        {"name": "들리는 그대로 짧게 적기", "text": "'내일 발표 망치면 어떡하지' 처럼 머릿속 말 그대로 적고, 지금 얼마나 크게 느껴지는지 1~5로 표시해 둡니다. 해결책을 지금 찾으려 하지 않습니다. 적는 목적은 '맡겨 두기' 입니다."},
+        {"name": "다시 떠오르면 '이미 적었다' 고 말하기", "text": "같은 걱정이 또 떠오르면 내용을 다시 따라가지 말고 '이건 이미 적어 뒀어, 내일 걱정 시간에 본다' 고 짧게 말해 줍니다. 몇 번 반복될 수 있지만 그때마다 같은 말로 돌려보냅니다."},
+        {"name": "걱정 시간에 하나씩 꺼내 보기", "text": "다음 날 걱정 시간이 되면 적어 둔 것을 꺼내 15분 동안만 봅니다. 할 수 있는 작은 일이 있으면 계획 한 줄로 바꾸고, 지금 할 수 없는 일이면 내려놓거나 다시 미룹니다. 지난 걱정이 실제로 일어났는지도 표시해 두면 다음 걱정을 볼 때 참고가 됩니다."},
+        {"name": "iPhone 수면 일정으로 밤 정리하기", "text": "건강 앱 ▸ 수면 ▸ 전체 일정 및 옵션에서 수면 일정을 켜고 '취침 준비' 시간을 정하면, 정한 시각부터 수면 집중 모드로 알림이 조용해집니다. 걱정을 적는 일을 이 시간 안의 마지막 할 일로 두면 하루를 닫는 순서가 생깁니다."}
+      ],
+      "sections": [
+        {"h2": "걱정 시간과 잠자리를 나누는 이유", "html": "<p>걱정은 침대 · 샤워 · 퇴근길처럼 어디서든 튀어나옵니다. 걱정할 자리를 따로 정하면 잠자리는 '걱정하지 않는 곳' 으로 남겨 둘 수 있습니다.</p><table><tr><th>언제</th><th>할 일</th><th>하지 않을 일</th></tr><tr><td>낮 · 이른 저녁 15분</td><td>적어 둔 걱정을 하나씩 보고 계획 · 내려놓기 · 다시 미루기 중 고르기</td><td>15분을 넘겨 계속 붙잡기</td></tr><tr><td>잠들기 1시간 전</td><td>내일 할 일 적기, 화면 밝기 낮추기</td><td>뉴스 · SNS 스크롤</td></tr><tr><td>누운 뒤</td><td>떠오르면 한 줄 적고 '이미 적었다'</td><td>그 자리에서 해결책 찾기</td></tr></table>"},
+        {"h2": "잘 안 될 때 점검할 것", "html": "<ul><li><b>걱정 시간을 잠들기 직전에 잡았다</b>: 그러면 결국 침대로 걱정을 들고 갑니다. 몇 시간 앞당깁니다.</li><li><b>적은 뒤 휴대폰을 계속 본다</b>: 적는 데 휴대폰을 썼다면 바로 화면을 끕니다. 종이가 더 편하면 종이로 바꿉니다.</li><li><b>걱정 시간을 건너뛴다</b>: 미뤄 둔 걱정을 실제로 꺼내 보는 시간이 있어야 밤에 '내일 본다' 는 말이 믿어집니다.</li><li><b>며칠 해도 나아지지 않는다</b>: 이 방법은 습관을 바꾸는 작은 도구입니다. 잠이나 불안이 계속 힘들면 혼자 버티지 말고 전문가와 이야기해 보세요.</li></ul>"}
+      ],
+      "app": "<p>걱정 주차장은 이 순서를 그대로 앱 하나에 담았습니다. 걱정을 들리는 그대로 적고 1~5로 크기를 매기면 <b>주차권</b>이 되고, 주차된 걱정은 <b>흐리게 가려져</b> 다시 읽히지 않습니다. 정해 둔 <b>걱정 시간</b>이 되면 알림이 오고, 15분 동안 하나씩 꺼내 실제로 일어났는지 확인한 뒤 떠나보내거나 작은 계획을 세우거나 다시 주차합니다. 알림에는 칸 번호만 나오고 걱정 내용은 나오지 않습니다. 침대에서 휴대폰을 켜기 싫다면 <b>Apple Watch</b> 에 한 번 말해 주차하거나 Siri 에게 '걱정 주차장에 걱정 하나 주차해줘' 라고 하면 됩니다.</p>",
+      "app_note": " · 주차 칸 5개 · 걱정 시간 알림 · 출차 기록은 무료, 칸 무제한 · 출차 시간 직접 지정 · 출차 인사이트는 Pro",
+      "faq": [
+        {"q": "자기 전에 걱정을 적으면 더 생각나지 않나요?", "a": "적는 목적은 깊이 파고드는 것이 아니라 맡겨 두는 것입니다. 한 줄로 짧게 적고 '내일 걱정 시간에 본다' 고 정해 두면, 잊을까 봐 붙잡고 있을 이유가 줄어듭니다."},
+        {"q": "걱정 시간은 언제가 좋은가요?", "a": "잠들기 몇 시간 전, 매일 지킬 수 있는 시각이면 됩니다. 저녁 식사 뒤나 퇴근길처럼 이미 하루에 있는 틈에 붙이면 오래 갑니다."},
+        {"q": "같은 걱정이 밤새 계속 떠오르면요?", "a": "떠오를 때마다 다시 적을 필요는 없습니다. '이미 적었다' 고 짧게 돌려보내는 것을 반복합니다. 그래도 며칠씩 잠을 못 이룬다면 전문가와 상담하세요."},
+        {"q": "휴대폰 메모 앱에 적어도 되나요?", "a": "됩니다. 다만 적은 뒤 다른 앱으로 넘어가지 않도록 화면 밝기를 낮추고 바로 내려놓으세요. 수면 집중 모드를 켜 두면 알림 때문에 다시 손이 가는 일이 줄어듭니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Stop Worrying Before Bed: Write It Down and Postpone It",
+      "description": "Trying not to worry at night rarely works. Moving the worry does. How to set a daily worry time, keep a bedside list, and use your iPhone's Sleep schedule to close the day.",
+      "h1": "How to stop worrying at night before bed",
+      "answer": "<p><b>Telling yourself to stop worrying usually makes the worry louder.</b> What works better is not getting rid of it but <b>moving it</b>. Set aside a <b>15-minute worry time</b> earlier in the day, and when a worry shows up at night, <b>write it in one line and postpone it</b> to that slot. Once it's written down, there's less reason to keep holding on so you don't forget.</p><p>All you need is paper and the apps already on your iPhone. These are everyday habits, not medical advice. If sleepless nights keep going or worry is getting in the way of your life, talk to a professional.</p>",
+      "steps": [
+        {"name": "Pick a daily worry time", "text": "Choose about 15 minutes at the same time every day as your worry time. Keep it away from bed and a few hours before sleep, like after dinner or on the way home. Set a repeating alarm in the Clock app or a reminder in Reminders so it actually happens."},
+        {"name": "Keep something to write on by the bed", "text": "When a worry comes up after you lie down, write one line on paper instead of picking up your phone to scroll. If you'd rather use the phone, make a single \"Worry list\" note in Notes and pin it, turn the brightness down, write, and put the phone away."},
+        {"name": "Write it the way it sounds", "text": "Put it in the words your head is using, like \"What if tomorrow's presentation goes badly?\", and rate how loud it feels from 1 to 5. Don't try to solve it now. The point is to hand it off."},
+        {"name": "When it comes back, say it's already written", "text": "If the same worry returns, don't follow it again. Tell it briefly: \"That's written down. I'll look at it at worry time tomorrow.\" It may come back a few times. Send it off with the same words each time."},
+        {"name": "Open the list at worry time", "text": "At worry time the next day, go through what you wrote for 15 minutes only. If there's a small step you can take, turn it into a one-line plan. If there's nothing to do right now, let it go or postpone it again. Marking whether past worries actually happened gives you something to look back on next time."},
+        {"name": "Close the day with your iPhone Sleep schedule", "text": "In the Health app, go to Sleep ▸ Full Schedule & Options, turn on your sleep schedule and set Wind Down. From that time, the Sleep Focus quiets notifications. Make writing down your worries the last thing you do during Wind Down."}
+      ],
+      "sections": [
+        {"h2": "Why worry time and bedtime should be separate", "html": "<p>Worries pop up anywhere: in bed, in the shower, on the commute. Giving worry its own slot lets bed stay a place where you don't do it.</p><table><tr><th>When</th><th>Do</th><th>Don't</th></tr><tr><td>15 min, daytime or early evening</td><td>Go through the list and choose: plan, let go, or postpone</td><td>Keep going past 15 minutes</td></tr><tr><td>An hour before bed</td><td>Write tomorrow's to-dos, dim the screen</td><td>Scroll news or social media</td></tr><tr><td>In bed</td><td>Write one line, then \"already written\"</td><td>Try to solve it right there</td></tr></table>"},
+        {"h2": "If it isn't working", "html": "<ul><li><b>Worry time is right before bed</b>: then you carry the worry straight into bed. Move it a few hours earlier.</li><li><b>You keep using the phone after writing</b>: switch the screen off right away, or go back to paper.</li><li><b>You skip worry time</b>: \"I'll look at it tomorrow\" only feels believable at night if you actually do look at it the next day.</li><li><b>Nothing changes after a while</b>: this is a small habit tool. If sleep or anxiety keeps being hard, don't push through alone. Talk to a professional.</li></ul>"}
+      ],
+      "app": "<p>Worry Parking puts this whole routine in one app. Write the worry the way it sounds and rate it from 1 to 5, and it becomes a <b>parking ticket</b>. Parked worries stay <b>blurred</b> so you don't keep rereading them. At your <b>Worry Time</b> you get a notification, then spend 15 minutes taking them out one by one, checking whether they really happened, and letting each go, making a small plan, or parking it again. Notifications only show the spot number, never what you wrote. If you'd rather not pick up your phone in bed, say it once to your <b>Apple Watch</b> to park it, or ask Siri to \"Park a worry in Worry Parking.\"</p>",
+      "app_note": " · 5 parking spots, Worry Time alerts and the exit log are free. Unlimited spots, choosing your own exit time and exit insights come with Pro",
+      "faq": [
+        {"q": "Won't writing worries down before bed make me think about them more?", "a": "The idea isn't to dig in, it's to hand the worry off. Keep it to one line and decide you'll look at it at worry time tomorrow. Then there's less reason to hold onto it so you don't forget."},
+        {"q": "When should worry time be?", "a": "Any time a few hours before bed that you can keep every day. Attaching it to something already in your day, like after dinner or the commute home, makes it stick."},
+        {"q": "What if the same worry keeps coming back all night?", "a": "You don't need to write it again each time. Just keep sending it off with \"already written.\" If you're losing sleep for days, talk to a professional."},
+        {"q": "Is it okay to use the Notes app instead of paper?", "a": "Yes. Just dim the screen and put the phone down right after, so you don't drift into other apps. Turning on the Sleep Focus also cuts down on notifications pulling you back in."}
+      ]
+    },
+    "ja": {
+      "title": "寝る前の考え事・不安を止める方法｜書き出して明日に回す",
+      "description": "布団に入ると不安が始まるなら、考えないようにするより、書き出して決めた時間に回すほうが簡単です。心配する時間の決め方、枕元のメモ、iPhoneの睡眠スケジュールで夜を締める手順をまとめました。",
+      "h1": "寝る前の考え事・不安を止める方法",
+      "answer": "<p><b>「考えるのをやめよう」と押し込めるほど、心配ははっきりしてきます。</b>うまくいくのは、心配を消すことではなく<b>場所を移すこと</b>です。昼や夕方の早い時間に<b>15分の「心配する時間」</b>を決め、夜に浮かんだ心配は<b>一行で書き出してその時間に回します。</b>書いておけば、忘れないように抱え続ける理由が減ります。</p><p>紙一枚とiPhoneの標準アプリだけでできます。ここで紹介するのは生活習慣としての工夫で、医療的な助言ではありません。眠れない日が長く続く、心配が日常の負担になっているときは専門家に相談してください。</p>",
+      "steps": [
+        {"name": "心配する時間を決める", "text": "毎日同じ時刻に15分ほどの「心配する時間」を決めます。布団から離れた場所で、夕食後や帰り道など寝る数時間前がおすすめです。時計Appのアラームかリマインダーで繰り返し通知を設定しておくと忘れません。"},
+        {"name": "枕元に書く場所を用意する", "text": "横になってから心配が浮かんだら、スマホを開いてスクロールするのではなく紙に一行書きます。iPhoneを使うならメモAppに「心配置き場」というメモを1つ作ってピンで固定し、画面を暗くして書いたらすぐに置きます。"},
+        {"name": "頭の中の言葉のまま短く書く", "text": "「明日のプレゼンで失敗したらどうしよう」のように頭の中の言葉そのままで書き、今どのくらい大きく感じるかを1〜5で付けます。いま解決策を探す必要はありません。書く目的は「預けておく」ことです。"},
+        {"name": "また浮かんだら「もう書いた」と言う", "text": "同じ心配がまた浮かんだら中身を追いかけず、「それはもう書いた。明日の心配する時間に見る」と短く返します。何度か繰り返すことがありますが、そのたびに同じ言葉で戻します。"},
+        {"name": "心配する時間にひとつずつ見る", "text": "翌日の心配する時間になったら、書いたものを15分だけ見返します。できる小さなことがあれば一行の計画に、今できないことなら手放すか、もう一度先に回します。前の心配が実際に起きたかどうかを印しておくと、次に見るときの参考になります。"},
+        {"name": "iPhoneの睡眠スケジュールで夜を締める", "text": "ヘルスケアApp ▸ 睡眠 ▸ フルスケジュールとオプションで睡眠スケジュールをオンにして「就寝準備」の時間を決めると、その時刻から睡眠集中モードで通知が静かになります。心配を書き出すことを、この時間の最後の習慣にしておくと一日の締めくくりができます。"}
+      ],
+      "sections": [
+        {"h2": "心配する時間と寝床を分ける理由", "html": "<p>心配は布団の中、シャワー中、通勤中とどこでも出てきます。心配する場所を別に決めておけば、寝床は「心配しない場所」として残せます。</p><table><tr><th>いつ</th><th>すること</th><th>しないこと</th></tr><tr><td>昼・夕方の15分</td><td>書いた心配を見て、計画・手放す・先に回すのどれかを選ぶ</td><td>15分を過ぎても考え続ける</td></tr><tr><td>寝る1時間前</td><td>明日やることを書く、画面を暗くする</td><td>ニュースやSNSを見続ける</td></tr><tr><td>布団に入ってから</td><td>浮かんだら一行書いて「もう書いた」</td><td>その場で解決策を考える</td></tr></table>"},
+        {"h2": "うまくいかないときのチェック", "html": "<ul><li><b>心配する時間が寝る直前</b>:それでは結局布団に心配を持ち込みます。数時間前にずらします。</li><li><b>書いたあともスマホを見ている</b>:書き終えたらすぐに画面を消すか、紙に切り替えます。</li><li><b>心配する時間を飛ばしている</b>:先に回した心配を実際に見る時間があってこそ、夜の「明日見る」が信じられます。</li><li><b>しばらく続けても変わらない</b>:これは習慣を変える小さな道具です。眠りや不安がつらい状態が続くなら、ひとりで抱えず専門家に相談してください。</li></ul>"}
+      ],
+      "app": "<p>心配パーキングは、この流れをそのままアプリにしました。心配を頭の中の言葉のまま書き、1〜5で大きさを付けると<b>駐車券</b>になり、駐車した心配は<b>ぼかして隠れる</b>ので読み返さずに済みます。決めておいた<b>心配タイム</b>になると通知が届き、15分でひとつずつ取り出して、本当に起きたかを確かめ、手放す・小さな計画を立てる・もう一度駐車するを選びます。通知には区画番号だけが表示され、心配の内容は出ません。布団の中でスマホを開きたくないときは、<b>Apple Watch</b>にひとこと話して駐車できます。</p>",
+      "app_note": " · 駐車区画5つ・心配タイムの通知・出庫の記録は無料、区画無制限・出庫時刻の指定・出庫インサイトはPro",
+      "faq": [
+        {"q": "寝る前に心配を書くと、かえって考えてしまいませんか?", "a": "書く目的は深掘りではなく預けることです。一行で短く書き、「明日の心配する時間に見る」と決めておけば、忘れないように抱えておく理由が減ります。"},
+        {"q": "心配する時間はいつがいいですか?", "a": "寝る数時間前で、毎日守れる時刻なら大丈夫です。夕食後や帰り道など、すでに一日の中にあるすき間にくっつけると続きやすくなります。"},
+        {"q": "同じ心配が一晩中浮かんでくるときは?", "a": "そのたびに書き直す必要はありません。「もう書いた」と短く返すことを繰り返します。何日も眠れない状態が続くなら、専門家に相談してください。"},
+        {"q": "紙ではなくメモAppでもいいですか?", "a": "大丈夫です。ただ、書いたあとに他のアプリへ移らないよう画面を暗くしてすぐに置きましょう。睡眠集中モードをオンにしておくと、通知でまた手に取ることも減ります。"}
+      ]
+    }
+  }
+}

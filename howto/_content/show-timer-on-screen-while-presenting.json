@@ -1,0 +1,86 @@
+{
+  "app": "stickypresenter",
+  "os": "macOS",
+  "updated": "2026-12-18",
+  "related": ["presentation-timer"],
+  "langs": {
+    "ko": {
+      "title": "발표 중 화면에 타이머 띄우는 법: 대본과 남은 시간 같이 보기",
+      "description": "발표하면서 대본과 남은 시간을 함께 보려면 발표자 화면(발표자 보기)을 쓰면 됩니다. Keynote · PowerPoint · Google Slides 설정과 화면이 하나뿐일 때 · 화상 회의일 때 방법을 정리했습니다.",
+      "h1": "발표 중 화면에 타이머 띄우는 법: 대본과 남은 시간 같이 보기",
+      "answer": "<p><b>슬라이드 프로그램의 발표자 화면을 쓰면 됩니다.</b> Keynote · PowerPoint · Google Slides 는 모두 청중에게는 슬라이드만, 내 화면에는 <b>노트(대본) · 다음 슬라이드 · 시계나 타이머</b>를 보여 주는 발표자 화면이 있습니다.</p><p>다만 두 가지를 알아 두세요. 발표자 화면은 <b>화면이 두 개이고 미러링이 꺼져 있을 때</b> 제대로 나뉩니다. 그리고 타이머가 <b>흐른 시간</b>을 세는 경우가 많아, 남은 시간은 노트에 적어 둔 구간 시각과 견줘 봐야 합니다.</p>",
+      "steps": [
+        {"name": "화면을 미러링이 아니라 확장으로", "text": "노트북에 프로젝터나 모니터를 연결한 뒤 Mac 은 시스템 설정 ▸ 디스플레이에서 외장 화면을 미러링이 아닌 확장 디스플레이로 둡니다. 미러링이면 두 화면에 같은 것이 나와 대본과 타이머가 청중에게도 보입니다."},
+        {"name": "발표자 화면 켜기", "text": "Keynote 는 화면이 두 개면 재생할 때 노트북 쪽에 발표자 디스플레이가 뜹니다. PowerPoint 는 슬라이드 쇼 탭에서 발표자 보기 사용을 켜고, Google Slides 는 슬라이드쇼 옆 화살표 ▸ 발표자 보기를 고릅니다."},
+        {"name": "노트에 대본과 구간 시각 적기", "text": "슬라이드마다 노트 칸에 말할 내용을 적고, 맨 위에 '4분째까지 여기' 처럼 그 슬라이드를 끝낼 시각을 적어 둡니다. 흐른 시간만 보여 주는 타이머라도 이 숫자와 견주면 늦었는지 바로 압니다."},
+        {"name": "타이머를 남은 시간으로 맞추기", "text": "Keynote 발표자 디스플레이는 옵션에서 시계와 타이머를 켤 수 있고, 타이머를 흐른 시간 또는 남은 시간으로 고를 수 있습니다. PowerPoint · Google Slides 발표자 보기의 타이머는 흐른 시간을 셉니다. 남은 시간이 꼭 필요하면 휴대폰 타이머를 같이 씁니다."},
+        {"name": "화상 회의라면 슬라이드 창만 공유", "text": "Zoom · Google Meet · Teams 에서 화면 전체를 공유하면 발표자 화면까지 보입니다. 공유할 때 슬라이드 쇼가 뜬 창이나 그 모니터만 고르면 내 화면의 대본과 타이머는 나만 봅니다."},
+        {"name": "실제 장비로 한 번 리허설", "text": "발표장 프로젝터나 회의 앱으로 처음부터 끝까지 한 번 돌려 봅니다. 발표자 화면이 어느 쪽에 뜨는지, 청중 화면에 노트가 보이지 않는지를 이때 확인해야 당일에 당황하지 않습니다."}
+      ],
+      "sections": [
+        {"h2": "프로그램별 발표자 화면", "html": "<table><tr><th>프로그램</th><th>켜는 곳</th><th>대본</th><th>타이머</th></tr><tr><td>Keynote</td><td>화면 두 개면 재생 시 자동</td><td>발표자 노트</td><td>흐른 시간 · 남은 시간 중 선택</td></tr><tr><td>PowerPoint</td><td>슬라이드 쇼 ▸ 발표자 보기 사용</td><td>슬라이드 노트</td><td>흐른 시간 (일시 정지 · 다시 시작)</td></tr><tr><td>Google Slides</td><td>슬라이드쇼 ▸ 발표자 보기</td><td>발표자 노트</td><td>흐른 시간</td></tr></table><p>메뉴 이름과 기능은 버전에 따라 조금씩 다릅니다. 처음 쓰는 버전이면 리허설 때 확인하세요.</p>"},
+        {"h2":"화면이 하나뿐일 때", "html": "<ul><li><b>노트북 하나로 화상 발표</b>: 슬라이드는 창 하나로 띄워 그 창만 공유하고, 대본은 옆에 따로 둡니다.</li><li><b>대본을 종이로</b>: 큰 글씨로 인쇄해 구간 시각을 손으로 적어 두면 장비 문제와 상관없이 씁니다.</li><li><b>타이머는 손목이나 휴대폰</b>: 화면에 둘 자리가 없으면 Apple Watch 나 책상 위 휴대폰 타이머가 가장 단순합니다.</li><li><b>청중 화면 확인</b>: 무엇이든 띄우기 전에 청중 쪽 화면에 무엇이 보이는지 꼭 봅니다.</li></ul>"}
+      ],
+      "app": "<p>발표자 도구는 Mac 메뉴 막대에서 도는 앱으로, <b>대본 노트와 카운트다운 타이머를 전체 화면 Keynote 위에도</b> 띄워 둡니다. 발표자 화면이 없는 상황에서도 슬라이드를 벗어나지 않고 대본과 남은 시간을 한눈에 봅니다. 타이머는 5:30, 1h 20m 처럼 적어 맞추고, 끝이 다가오면 붉게 바뀌며 끝나면 알림음과 깜빡이는 테두리로 알려 줍니다. 노트는 색 · 투명도 · 글자 크기를 바꾸고 <b>잠가 두면</b> 발표 중 실수로 글이 바뀌지 않습니다. 대본을 일정한 속도로 올려 주는 <b>텔레프롬프터</b>도 있습니다. 화면 전체를 공유하면 띄운 노트도 함께 보이니, 회의 앱에서는 슬라이드 창만 공유하세요.</p>",
+      "app_note": " · Mac 앱 · 노트 5장 · 타이머 2개 · 텔레프롬프터는 무료, 노트 · 타이머 무제한은 Plus, 화면 공유용 타이머 창 · iPhone 리모컨은 Pro",
+      "faq": [
+        {"q": "발표자 보기를 켜면 청중에게도 대본이 보이나요?", "a": "화면이 확장으로 나뉘어 있으면 청중은 슬라이드만 봅니다. 미러링이거나 화상 회의에서 화면 전체를 공유하면 대본까지 보이니 리허설 때 꼭 확인하세요."},
+        {"q": "줌에서 발표자 보기를 쓰면서 슬라이드만 보여 줄 수 있나요?", "a": "됩니다. 화면 공유를 고를 때 화면 전체 대신 슬라이드 쇼가 뜬 창이나 그 모니터만 고르면 됩니다. 모니터가 하나면 슬라이드를 창 모드로 띄워 그 창을 공유합니다."},
+        {"q": "PowerPoint 발표자 보기에서 남은 시간을 볼 수 있나요?", "a": "기본 발표자 보기의 타이머는 흐른 시간을 셉니다. 노트에 슬라이드별 끝낼 시각을 적어 견주거나, 남은 시간을 알려 주는 타이머를 따로 둡니다."},
+        {"q": "대본을 화면에 띄우면 읽는 티가 나지 않나요?", "a": "문장을 통째로 적기보다 핵심 단어와 넘어갈 문장만 적으면 눈을 오래 두지 않아도 됩니다. 화면 위쪽, 카메라나 청중 쪽에 가깝게 두면 시선이 덜 떨어집니다."}
+      ]
+    },
+    "en": {
+      "title": "How to See a Timer and Your Notes While Presenting",
+      "description": "Use presenter view to keep your script and the clock in front of you while the audience sees only slides. Setup for Keynote, PowerPoint and Google Slides, plus one-screen and video call tips.",
+      "h1": "How to show a timer on screen while you present",
+      "answer": "<p><b>Use your slide app's presenter view.</b> Keynote, PowerPoint and Google Slides all have one: the audience sees only the slides, while your screen shows <b>your notes, the next slide and a clock or timer</b>.</p><p>Two catches. Presenter view only splits properly when you have <b>two displays with mirroring turned off</b>. And the timer usually counts <b>elapsed time</b>, so to know how much time is left you compare it with section times you wrote in your notes.</p>",
+      "steps": [
+        {"name": "Extend your display, don't mirror it", "text": "Connect the projector or monitor, then on a Mac go to System Settings ▸ Displays and set the external display as an extended display rather than a mirror. When mirrored, both screens show the same thing and the audience sees your notes and timer too."},
+        {"name": "Turn on presenter view", "text": "With two displays, Keynote shows the presenter display on your laptop when you play the show. In PowerPoint, turn on Use Presenter View on the Slide Show tab. In Google Slides, click the arrow next to Slideshow and choose Presenter view."},
+        {"name": "Put your script and checkpoints in the notes", "text": "Write what you'll say in each slide's notes, and add a checkpoint at the top, such as 'done by 4:00'. Even if the timer only counts up, comparing it with that number tells you at a glance whether you're behind."},
+        {"name": "Set the timer to count down", "text": "Keynote's presenter display options let you show a clock and a timer, and the timer can show either elapsed or remaining time. The timers in PowerPoint and Google Slides presenter view count elapsed time. If you really need time remaining, run a phone timer alongside."},
+        {"name": "On a video call, share only the slides", "text": "If you share your entire screen in Zoom, Google Meet or Teams, people see your presenter view too. When you start sharing, pick just the slideshow window or the display it's on, and your notes and timer stay private."},
+        {"name": "Rehearse once on the real setup", "text": "Run the whole talk once on the actual projector or meeting app. Check which screen presenter view lands on and make sure your notes don't appear on the audience screen, so nothing surprises you on the day."}
+      ],
+      "sections": [
+        {"h2": "Presenter view in each app", "html": "<table><tr><th>App</th><th>Where to turn it on</th><th>Script</th><th>Timer</th></tr><tr><td>Keynote</td><td>Automatic with two displays</td><td>Presenter notes</td><td>Elapsed or remaining</td></tr><tr><td>PowerPoint</td><td>Slide Show ▸ Use Presenter View</td><td>Speaker notes</td><td>Elapsed (pause and restart)</td></tr><tr><td>Google Slides</td><td>Slideshow ▸ Presenter view</td><td>Speaker notes</td><td>Elapsed</td></tr></table><p>Menu names and features vary a little between versions. If you're on a version you haven't used before, check during rehearsal.</p>"},
+        {"h2": "If you only have one screen", "html": "<ul><li><b>Presenting on a call from a laptop</b>: open the slides in a window, share only that window, and keep your script beside it.</li><li><b>Print your script</b>: a large-print copy with checkpoint times written in works no matter what the equipment does.</li><li><b>Keep the timer on your wrist or phone</b>: if there's no room on screen, Apple Watch or a phone timer on the lectern is the simplest option.</li><li><b>Check the audience screen</b>: before you put anything on screen, look at what the audience side actually shows.</li></ul>"}
+      ],
+      "app": "<p>StickyPresenter is a Mac menu bar app that floats <b>your script notes and a countdown timer above full-screen Keynote</b>. Even without presenter view, you can see your script and the time left without leaving your slides. Type times like 5:30 or 1h 20m; the timer turns red as time runs low, then chimes and flashes its border when time is up. Notes come in six colors with adjustable opacity and text size, and you can <b>lock</b> one so a stray click can't change it mid-talk. There's also a <b>teleprompter</b> that scrolls your script at a steady speed. If you share your entire screen, floating notes are visible too, so share only the slides window on a call.</p>",
+      "app_note": " · Mac app. Five notes, two timers and the teleprompter are free; unlimited notes and timers come with Plus; the timer window for screen sharing and the iPhone remote come with Pro",
+      "faq": [
+        {"q": "Can the audience see my notes in presenter view?", "a": "Not if your displays are extended: they only see slides. If you're mirroring, or sharing your entire screen on a call, they see everything, so check during rehearsal."},
+        {"q": "Can I use presenter view in Zoom and only show the slides?", "a": "Yes. When you share, choose the slideshow window or the display it's on instead of your whole screen. With a single monitor, run the slides in a window and share that window."},
+        {"q": "Does PowerPoint Presenter View show time remaining?", "a": "Its built-in timer counts elapsed time. Write a finish time for each slide in your notes and compare, or keep a separate countdown timer."},
+        {"q": "Won't it look like I'm reading if my script is on screen?", "a": "Write key words and transitions instead of full sentences so you only need a quick glance. Placing notes near the top of the screen, close to the camera or audience, keeps your eyes up."}
+      ]
+    },
+    "ja": {
+      "title": "プレゼン中にタイマーと原稿を画面に表示する方法",
+      "description": "発表者ツールを使えば、聴衆にはスライドだけを見せて、自分の画面に原稿と時間を表示できます。Keynote・PowerPoint・Googleスライドの設定と、画面が1つのとき・オンライン会議のときの方法です。",
+      "h1": "プレゼン中に画面へタイマーを表示する方法",
+      "answer": "<p><b>スライドアプリの発表者用の画面を使います。</b>Keynote・PowerPoint・Googleスライドにはどれも、聴衆にはスライドだけ、自分の画面には<b>ノート(原稿)・次のスライド・時計やタイマー</b>を表示する機能があります。</p><p>注意点は2つ。発表者用の画面がきちんと分かれるのは<b>ディスプレイが2つあり、ミラーリングがオフのとき</b>です。また、タイマーは<b>経過時間</b>を数えるものが多いので、残り時間はノートに書いた区切りの時刻と見比べて判断します。</p>",
+      "steps": [
+        {"name": "ミラーリングではなく拡張にする", "text": "プロジェクターやモニタをつないだら、Macではシステム設定 ▸ ディスプレイで外部ディスプレイをミラーリングではなく拡張ディスプレイにします。ミラーリングのままだと両方に同じものが映り、原稿とタイマーが聴衆にも見えてしまいます。"},
+        {"name": "発表者用の画面をオンにする", "text": "Keynoteはディスプレイが2つあれば、再生時にノートパソコン側へ発表者ディスプレイが表示されます。PowerPointはスライドショータブで発表者ツールを使用するをオンに、Googleスライドはスライドショー横の矢印 ▸ プレゼンター表示を選びます。"},
+        {"name": "ノートに原稿と区切りの時刻を書く", "text": "スライドごとのノート欄に話す内容を書き、先頭に「4分までにここ」のように終える時刻を書いておきます。経過時間しか出ないタイマーでも、この数字と比べれば遅れているかすぐ分かります。"},
+        {"name": "タイマーを残り時間にする", "text": "Keynoteの発表者ディスプレイはオプションで時計とタイマーを表示でき、タイマーは経過時間か残り時間を選べます。PowerPointとGoogleスライドの発表者用画面のタイマーは経過時間です。残り時間がどうしても必要ならスマホのタイマーを併用します。"},
+        {"name": "オンライン会議ではスライドのウインドウだけ共有", "text": "Zoom・Google Meet・Teamsで画面全体を共有すると、発表者用の画面まで映ります。共有するときにスライドショーのウインドウか、それが映っているディスプレイだけを選べば、原稿とタイマーは自分にしか見えません。"},
+        {"name": "本番の機材で一度リハーサル", "text": "会場のプロジェクターや会議アプリで最初から最後まで一度通します。発表者用の画面がどちらに出るか、聴衆側にノートが映っていないかをこのとき確かめておけば、当日あわてません。"}
+      ],
+      "sections": [
+        {"h2": "アプリごとの発表者用画面", "html": "<table><tr><th>アプリ</th><th>オンにする場所</th><th>原稿</th><th>タイマー</th></tr><tr><td>Keynote</td><td>ディスプレイ2つなら再生時に自動</td><td>発表者ノート</td><td>経過時間・残り時間を選択</td></tr><tr><td>PowerPoint</td><td>スライドショー ▸ 発表者ツールを使用する</td><td>ノート</td><td>経過時間(一時停止・リセット可)</td></tr><tr><td>Googleスライド</td><td>スライドショー ▸ プレゼンター表示</td><td>スピーカーノート</td><td>経過時間</td></tr></table><p>メニュー名や機能はバージョンによって少し異なります。初めて使うバージョンなら、リハーサルで確かめてください。</p>"},
+        {"h2": "画面が1つしかないとき", "html": "<ul><li><b>ノートパソコン1台でオンライン発表</b>:スライドをウインドウで開いてそのウインドウだけを共有し、原稿は横に置きます。</li><li><b>原稿は紙で</b>:大きな文字で印刷し、区切りの時刻を手書きしておけば機材に左右されません。</li><li><b>タイマーは手首かスマホで</b>:画面に置く場所がなければ、Apple Watchや手元のスマホのタイマーがいちばん簡単です。</li><li><b>聴衆側の画面を確認</b>:何かを表示する前に、聴衆側に何が映っているかを必ず見ます。</li></ul>"}
+      ],
+      "app": "<p>StickyPresenterはMacのメニューバーで動くアプリで、<b>原稿の付箋とカウントダウンタイマーを、フルスクリーンのKeynoteの上にも</b>浮かべて表示します。発表者用の画面がない場面でも、スライドから離れずに原稿と残り時間をひと目で確認できます。タイマーは5:30や1h 20mのように入力でき、残りわずかになると赤くなり、時間になるとチャイムが鳴って枠が点滅します。付箋は色・不透明度・文字サイズを変えられ、<b>ロック</b>しておけば発表中にうっかり内容が変わりません。原稿を一定の速さで流す<b>プロンプター</b>もあります。画面全体を共有すると浮かべた付箋も映るので、会議アプリではスライドのウインドウだけを共有してください。</p>",
+      "app_note": " · Macアプリ。付箋5枚・タイマー2つ・プロンプターは無料、付箋とタイマーの無制限はPlus、画面共有用のタイマーウインドウとiPhoneリモコンはPro",
+      "faq": [
+        {"q": "発表者ツールを使うと、聴衆にも原稿が見えますか?", "a": "ディスプレイが拡張になっていれば、聴衆に見えるのはスライドだけです。ミラーリングや、オンライン会議で画面全体を共有している場合はすべて見えるので、リハーサルで確認してください。"},
+        {"q": "Zoomで発表者ツールを使いながらスライドだけを見せられますか?", "a": "できます。共有するときに画面全体ではなく、スライドショーのウインドウかそのディスプレイだけを選びます。モニタが1つなら、スライドをウインドウ表示にしてそのウインドウを共有します。"},
+        {"q": "PowerPointの発表者ツールで残り時間は表示できますか?", "a": "標準のタイマーは経過時間です。ノートにスライドごとの終了時刻を書いて見比べるか、残り時間を数えるタイマーを別に用意します。"},
+        {"q": "原稿を画面に出すと、読んでいるのがばれませんか?", "a": "文章をそのまま書くより、キーワードと次へのつなぎだけを書けば一瞬見るだけで済みます。画面の上のほう、カメラや聴衆に近い位置に置くと目線が下がりにくくなります。"}
+      ]
+    }
+  }
+}

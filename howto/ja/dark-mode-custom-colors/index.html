@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ダークモードの配色の作り方:ブランドカラーをダーク・高コントラストに対応</title>
+<meta name="description" content="システムカラーはダークモードで自動的に変わりますが、自分で決めたブランドカラーはそのままです。ダーク用・高コントラスト用の色の決め方、コントラスト比の確認、XcodeとCSSへの入れ方をまとめました。">
+<link rel="canonical" href="https://m1zz.github.io/howto/ja/dark-mode-custom-colors/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/howto/ko/dark-mode-custom-colors/"><link rel="alternate" hreflang="en" href="https://m1zz.github.io/howto/en/dark-mode-custom-colors/"><link rel="alternate" hreflang="ja" href="https://m1zz.github.io/howto/ja/dark-mode-custom-colors/"><link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/howto/en/dark-mode-custom-colors/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ダークモードの配色の作り方:ブランドカラーをダーク・高コントラストに対応">
+<meta property="og:description" content="システムカラーはダークモードで自動的に変わりますが、自分で決めたブランドカラーはそのままです。ダーク用・高コントラスト用の色の決め方、コントラスト比の確認、XcodeとCSSへの入れ方をまとめました。">
+<meta property="og:url" content="https://m1zz.github.io/howto/ja/dark-mode-custom-colors/">
+<meta property="og:image" content="https://m1zz.github.io/tetratint/icon.png">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="Leeo">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/howto/howto.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "HowTo", "name": "独自の色をダークモードに対応させる方法", "description": "システムカラーはダークモードで自動的に変わりますが、自分で決めたブランドカラーはそのままです。ダーク用・高コントラスト用の色の決め方、コントラスト比の確認、XcodeとCSSへの入れ方をまとめました。", "inLanguage": "ja", "step": [{"@type": "HowToStep", "position": 1, "name": "色を役割で名付ける", "text": "blue500のような値の名前ではなく、brandPrimary・textSecondary・cardBackgroundのように役割で名付けます。モードごとに値が変わってもコードでは同じ名前を使うので、画面ごとに色を直す必要がなくなります。"}, {"@type": "HowToStep", "position": 2, "name": "先にダークの背景を決める", "text": "ダークモードの色は、何の上に置くかで見え方が変わります。iOSの標準のダーク背景は黒(#000000)、その上のカードやグループは#1C1C1Eです。ブランドカラーをこの2つの背景に置いて見ます。"}, {"@type": "HowToStep", "position": 3, "name": "ダーク用は少し明るく", "text": "ライトモードの色を暗い背景にそのまま置くと沈んで見えます。色相はそのままに、明るさを少し上げます。AppleのsystemBlueも、ライトモードの#007AFFがダークモードでは#0A84FFと少し明るくなります。鮮やかすぎる色は暗い背景でまぶしく感じるので、実際の画面で確かめます。"}, {"@type": "HowToStep", "position": 4, "name": "コントラスト比を測る", "text": "WCAGの基準では、本文の文字と背景は4.5:1以上、大きな文字やアイコン・枠線は3:1以上が必要です。XcodeのAccessibility Inspectorにあるカラーコントラスト計算機や、Webのコントラストチェッカーに2色を入れ、モードごとに測ります。"}, {"@type": "HowToStep", "position": 5, "name": "XcodeやCSSに入れる", "text": "XcodeではAssetsで + ▸ Color Setを作り、属性インスペクタのAppearancesをAny, Darkにして各枠に値を入れます。High Contrastにチェックを入れると、コントラストを上げる設定用の枠も増えます。コードではColor(\"brandPrimary\")で呼び出します。WebではCSS変数に標準の値を置き、@media (prefers-color-scheme: dark)の中でダーク用の値に上書きします。"}, {"@type": "HowToStep", "position": 6, "name": "実機で確かめる", "text": "設定 ▸ 画面表示と明るさでダークを選び、設定 ▸ アクセシビリティ ▸ 画面表示とテキストサイズ ▸ コントラストを上げるもオンにして見ます。画面を暗くしたときや日差しの下でも一度見ると、本当に読めるかが分かります。"}]}, {"@type": "SoftwareApplication", "name": "TetraTint：色のアクセシビリティ", "operatingSystem": "macOS", "applicationCategory": "DesignApplication", "url": "https://apps.apple.com/app/id6789206198", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ダークモードの背景は真っ黒と濃いグレー、どちらがいいですか?", "acceptedAnswer": {"@type": "Answer", "text": "どちらも使われます。iOSは基本の背景を黒、その上のカードやグループを濃いグレーにしています。どちらを選んでも、その背景に対してコントラストを測ることが大切です。"}}, {"@type": "Question", "name": "コントラスト比4.5:1は必ず守るべきですか?", "acceptedAnswer": {"@type": "Answer", "text": "WCAG 2のAA基準で、本文の文字に求められる値です。大きな文字やアイコン・枠線は3:1です。装飾だけに使う色は対象外ですが、その色で文字を書くなら満たす必要があります。"}}, {"@type": "Question", "name": "ダークモードでブランドカラーが変わって見えるのは問題では?", "acceptedAnswer": {"@type": "Answer", "text": "色相を保てば、値が少し違っても同じ色として受け取られます。Appleのシステムカラーもモードごとに値が少しずつ違います。"}}, {"@type": "Question", "name": "SwiftUIのコードだけでダークモードの色を作れますか?", "acceptedAnswer": {"@type": "Answer", "text": "作れます。ただ、アセットカタログのColor Setを使うと、ダークや高コントラストの値を1か所で見て直せるので管理が楽です。"}}]}]}</script>
+</head>
+
+<body><main>
+<nav class="crumb"><a href="https://m1zz.github.io/howto/ja/">ガイド一覧</a></nav>
+<p class="langs"><a href="https://m1zz.github.io/howto/ko/dark-mode-custom-colors/" hreflang="ko">KO</a> · <a href="https://m1zz.github.io/howto/en/dark-mode-custom-colors/" hreflang="en">EN</a> · <b>JA</b></p>
+<h1>独自の色をダークモードに対応させる方法</h1>
+<p class="meta">更新 2026-12-18 · 作成 Leeo</p>
+<div class="answer"><p><b>1つの色の名前に、モードごとに別の値を持たせるのが答えです。</b>iOSのシステムカラーはダークモードやコントラストを上げる設定で自動的に変わりますが、自分で決めたブランドカラーは何もしなければライトモードの値のままです。</p><p>ダーク用の値は色を反転したものではなく、<b>同じ色相のまま、暗い背景で見えるよう少し明るく</b>したものです。値を決めたら<b>コントラスト比(文字は4.5:1以上)</b>を測って確かめます。XcodeのColor SetやCSSのprefers-color-schemeで、ほかのツールなしでできます。</p></div>
+<h2>手順</h2><ol class="steps">
+<li><b>色を役割で名付ける</b><br>blue500のような値の名前ではなく、brandPrimary・textSecondary・cardBackgroundのように役割で名付けます。モードごとに値が変わってもコードでは同じ名前を使うので、画面ごとに色を直す必要がなくなります。</li>
+<li><b>先にダークの背景を決める</b><br>ダークモードの色は、何の上に置くかで見え方が変わります。iOSの標準のダーク背景は黒(#000000)、その上のカードやグループは#1C1C1Eです。ブランドカラーをこの2つの背景に置いて見ます。</li>
+<li><b>ダーク用は少し明るく</b><br>ライトモードの色を暗い背景にそのまま置くと沈んで見えます。色相はそのままに、明るさを少し上げます。AppleのsystemBlueも、ライトモードの#007AFFがダークモードでは#0A84FFと少し明るくなります。鮮やかすぎる色は暗い背景でまぶしく感じるので、実際の画面で確かめます。</li>
+<li><b>コントラスト比を測る</b><br>WCAGの基準では、本文の文字と背景は4.5:1以上、大きな文字やアイコン・枠線は3:1以上が必要です。XcodeのAccessibility Inspectorにあるカラーコントラスト計算機や、Webのコントラストチェッカーに2色を入れ、モードごとに測ります。</li>
+<li><b>XcodeやCSSに入れる</b><br>XcodeではAssetsで + ▸ Color Setを作り、属性インスペクタのAppearancesをAny, Darkにして各枠に値を入れます。High Contrastにチェックを入れると、コントラストを上げる設定用の枠も増えます。コードではColor("brandPrimary")で呼び出します。WebではCSS変数に標準の値を置き、@media (prefers-color-scheme: dark)の中でダーク用の値に上書きします。</li>
+<li><b>実機で確かめる</b><br>設定 ▸ 画面表示と明るさでダークを選び、設定 ▸ アクセシビリティ ▸ 画面表示とテキストサイズ ▸ コントラストを上げるもオンにして見ます。画面を暗くしたときや日差しの下でも一度見ると、本当に読めるかが分かります。</li>
+</ol>
+<h2>1色に必要な4つの値</h2><table><tr><th>モード</th><th>背景</th><th>確認すること</th></tr><tr><td>ライト</td><td>白・明るいグレー</td><td>元のブランドカラー。文字に使うなら4.5:1</td></tr><tr><td>ライト+コントラストを上げる</td><td>白</td><td>少し濃く。文字の4.5:1は必ず超える</td></tr><tr><td>ダーク</td><td>黒・#1C1C1E</td><td>少し明るく。背景に沈まないか</td></tr><tr><td>ダーク+コントラストを上げる</td><td>黒</td><td>さらに明るく、十分なコントラスト</td></tr></table><p>コントラストを上げる設定は、視力の弱い人がオンにする設定です。4つすべてを埋めれば、システムカラーと同じ水準になります。</p>
+<h2>よくある失敗</h2><ul><li><b>色を反転する</b>:反転すると色相が変わり、ブランドらしさがなくなります。色相は残し、明るさだけを調整します。</li><li><b>コードに色の値を直接書く</b>:画面ごとにhexを書くと、ダークモードで1つずつ探して直すことになります。名前付きの色にまとめます。</li><li><b>影だけで区切る</b>:暗い背景では影がほとんど見えません。ダークでは背景を一段明るくして層を分けます。</li><li><b>色だけで状態を伝える</b>:赤と緑だけで成功・失敗を分けると、色の区別が難しい人には伝わりません。アイコンや文字も添えます。</li></ul>
+<section class="app"><img src="https://m1zz.github.io/tetratint/icon.png" alt="" width="64" height="64" loading="lazy"><div><h2>もっと速い方法: TetraTint：色のアクセシビリティ</h2><p>TetraTintはデザイナーと開発者のためのMac用ツールです。ライトモードの色を1つ入れると、<b>ライト・ライト高コントラスト・ダーク・ダーク高コントラストの4つの値</b>をすぐに作り、並べて表示します。高コントラストの値は、ライト側は白背景に4.5:1、ダーク側は黒背景に7:1を超えるよう調整され、気に入らない枠はカラーピッカーで微調整できます。モードごとに<b>WCAGバッジ</b>でコントラストを示し、結果はSwiftUI・UIKitのコードやContents.jsonとしてコピーできます。使っている色の一覧を貼り付けて<b>まとめて検査</b>したり、色覚に特性のある人にどう見えるかを<b>シミュレーション</b>したりもできます。</p><p><a class="btn" href="https://apps.apple.com/app/id6789206198?pt=121139664&amp;ct=seo-dark-mode-custom-colors&amp;mt=8">App Store で入手</a> <a href="https://m1zz.github.io/tetratint/ja/">アプリの紹介</a></p><p class="small">無料でダウンロードできます · Macアプリ。4つの値の作成・1色ずつのコントラスト検査・コードのコピーは無料、まとめて検査と色覚シミュレーションはPlus、.colorset・.xcassetsの書き出しはPro</p></div></section>
+<h2>よくある質問</h2>
+<details><summary>ダークモードの背景は真っ黒と濃いグレー、どちらがいいですか?</summary><p>どちらも使われます。iOSは基本の背景を黒、その上のカードやグループを濃いグレーにしています。どちらを選んでも、その背景に対してコントラストを測ることが大切です。</p></details>
+<details><summary>コントラスト比4.5:1は必ず守るべきですか?</summary><p>WCAG 2のAA基準で、本文の文字に求められる値です。大きな文字やアイコン・枠線は3:1です。装飾だけに使う色は対象外ですが、その色で文字を書くなら満たす必要があります。</p></details>
+<details><summary>ダークモードでブランドカラーが変わって見えるのは問題では?</summary><p>色相を保てば、値が少し違っても同じ色として受け取られます。Appleのシステムカラーもモードごとに値が少しずつ違います。</p></details>
+<details><summary>SwiftUIのコードだけでダークモードの色を作れますか?</summary><p>作れます。ただ、アセットカタログのColor Setを使うと、ダークや高コントラストの値を1か所で見て直せるので管理が楽です。</p></details>
+<footer><a href="https://m1zz.github.io/howto/ja/">iPhone の使い方ガイド</a></footer></main></body></html>

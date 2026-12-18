@@ -1,0 +1,85 @@
+{
+  "app": "jujob",
+  "updated": "2026-12-18",
+  "related": ["how-to-start-a-mood-journal", "stop-worrying-before-bed"],
+  "langs": {
+    "ko": {
+      "title": "아이폰 홈 화면에 응원 문구 · 좋은 글귀 띄우는 법 (앱 없이)",
+      "description": "아이폰 홈 화면이나 잠금 화면에 응원 문구를 띄우고 싶다면 메모 위젯, 사진 위젯, 잠금 화면 사진 셔플, 단축어 알림으로 앱 없이 할 수 있습니다. 방법별 장단점과 순서를 정리했습니다.",
+      "h1": "아이폰 홈 화면에 응원 문구 띄우는 법",
+      "answer": "<p><b>앱 없이도 됩니다.</b> 문구 하나를 늘 띄워 두려면 <b>메모 위젯</b>, 여러 문구가 돌아가며 나오게 하려면 문구를 그림으로 만들어 <b>사진 위젯</b>에 앨범으로 걸면 됩니다. 잠금 화면에는 같은 그림으로 <b>사진 셔플</b> 배경을 만들 수 있고, 정해진 시각에 한 문구씩 받고 싶다면 <b>단축어 자동화</b>로 알림을 보낼 수 있습니다.</p><p>아래 순서는 iPhone 기본 앱만 씁니다. 메뉴 이름은 iOS 18 기준이며, 버전에 따라 조금 다를 수 있습니다.</p>",
+      "steps": [
+        {"name": "내 문구 목록 만들기", "text": "메모 앱에 듣고 싶은 말을 5~10개 적습니다. 남의 명언보다 '오늘도 출근한 나, 이미 반은 했다' 처럼 내 상황에 맞는 짧은 문장이 오래 갑니다. 한 문장은 위젯에 들어가게 두 줄 이내로 씁니다."},
+        {"name": "메모 위젯으로 한 문구 띄우기", "text": "문구 하나만 적은 메모를 따로 만듭니다. 홈 화면 빈 곳을 길게 눌러 편집 ▸ 위젯 추가 ▸ 메모 에서 메모 위젯을 놓고, 위젯을 길게 눌러 위젯 편집에서 그 메모를 고릅니다. 문구를 바꾸고 싶으면 메모 내용만 고치면 됩니다."},
+        {"name": "문구를 그림으로 만들기", "text": "여러 문구가 돌아가게 하려면 그림이 필요합니다. 메모나 사진 앱의 마크업으로 단색 배경에 문구를 크게 쓰고 스크린샷을 찍어, 문구마다 한 장씩 만듭니다. 사진 앱에서 '응원' 같은 새 앨범을 만들어 모두 넣습니다."},
+        {"name": "사진 위젯에 그 앨범 걸기", "text": "홈 화면에 사진 위젯을 놓고 길게 눌러 위젯 편집에서 콘텐츠를 앨범으로 바꾼 뒤 '응원' 앨범을 고릅니다(iOS 17 이상). 위젯이 그 앨범의 그림을 하루 동안 바꿔 가며 보여 줍니다."},
+        {"name": "잠금 화면은 사진 셔플로", "text": "설정 ▸ 배경화면 ▸ 새로운 배경화면 추가 ▸ 사진 셔플 에서 문구 그림을 직접 골라 넣고, 바뀌는 빈도를 탭할 때 · 잠글 때 · 매시간 · 매일 중에서 고릅니다. 휴대폰을 켤 때마다 다른 문구를 보게 됩니다."},
+        {"name": "정해진 시각에 알림으로 받기", "text": "단축어 앱 ▸ 자동화 ▸ 새로운 자동화 ▸ 특정 시간 에서 아침 시각을 정하고 '즉시 실행' 을 고릅니다. 동작으로 목록에 문구를 넣고, 목록에서 무작위 항목을 하나 가져온 뒤 알림으로 보여 주게 하면 매일 그 시각에 문구 하나가 알림으로 옵니다."}
+      ],
+      "sections": [
+        {"h2": "방법별 비교", "html": "<table><tr><th>방법</th><th>보이는 곳</th><th>문구가 바뀌나</th><th>손이 가는 정도</th></tr><tr><td>메모 위젯</td><td>홈 화면</td><td>직접 고칠 때만</td><td>가장 쉬움</td></tr><tr><td>사진 위젯 + 앨범</td><td>홈 화면</td><td>하루 동안 저절로</td><td>그림을 한 번 만들어야 함</td></tr><tr><td>사진 셔플 배경</td><td>잠금 화면</td><td>탭 · 잠금 · 매시간 · 매일</td><td>그림을 한 번 만들어야 함</td></tr><tr><td>단축어 자동화</td><td>알림</td><td>매번 무작위</td><td>처음 설정이 조금 김</td></tr></table><p>홈 화면에 위젯을 여러 개 겹쳐 놓는 스마트 스택에 넣으면 자리를 덜 차지합니다.</p>"},
+        {"h2": "오래 보게 되는 문구 쓰는 법", "html": "<ul><li><b>짧게</b>: 위젯 작은 크기에는 두 줄 남짓만 들어갑니다. 한눈에 읽히는 길이가 좋습니다.</li><li><b>내 상황에 맞게</b>: 출근길 · 시험 전 · 힘든 날처럼 언제 볼지를 떠올리고 씁니다.</li><li><b>이름을 넣기</b>: '당신' 대신 내 이름을 넣으면 같은 말도 다르게 읽힙니다.</li><li><b>가끔 바꾸기</b>: 같은 문구를 오래 두면 눈에 익어 안 보이게 됩니다. 한두 주에 한 번 목록을 새로 고칩니다.</li></ul>"}
+      ],
+      "app": "<p>오늘의 주접은 위 일을 문구 쓰기부터 대신 해 주는 위젯 앱입니다. 아침 · 출근길 · 면접 전 · 힘들 때처럼 기분과 상황에 맞춘 <b>주접 641개</b>가 들어 있고, 문구 속 '당신' 을 <b>내 이름</b>으로 바꿔 보여 줍니다. 홈 화면 <b>위젯</b>은 크기와 글꼴, 글자 색, 배경 이미지, 정렬, 행간을 꾸밀 수 있고 5분 · 15분 · 30분마다 새 문구로 바뀝니다. 잠금 화면 위젯도 있습니다. 마음에 든 문구는 별로 저장하고, 본 문구는 기록에서 다시 볼 수 있으며, 7일 · 30일 · 100일 연속으로 보면 특별한 주접이 열립니다.</p>",
+      "app_note": " · 주접 641개 · 기분 선택 · 이름 넣기 · 위젯 꾸미기가 들어 있습니다",
+      "faq": [
+        {"q": "아이폰에 명언 위젯이 기본으로 있나요?", "a": "명언을 띄워 주는 기본 위젯은 없습니다. 메모 위젯에 직접 쓴 문구를 띄우거나, 문구 그림을 앨범으로 만들어 사진 위젯에 거는 방법이 기본 기능으로 할 수 있는 길입니다."},
+        {"q": "사진 위젯이 앨범을 고르지 못하고 추천 사진만 보여 줘요.", "a": "앨범 고르기는 iOS 17 부터 됩니다. 설정 ▸ 일반 ▸ 정보에서 iOS 버전을 확인하고, 위젯을 길게 눌러 위젯 편집에서 콘텐츠를 앨범으로 바꿔 보세요."},
+        {"q": "잠금 화면에 글자만 띄울 수 있나요?", "a": "잠금 화면 위젯 자리는 작아서 긴 문장이 잘 들어가지 않습니다. 문구를 그림으로 만들어 배경화면으로 쓰는 편이 읽기 좋습니다. 사진 셔플로 여러 장을 돌릴 수 있습니다."},
+        {"q": "매일 아침 문구를 알림으로 받을 수 있나요?", "a": "단축어 앱의 특정 시간 자동화로 됩니다. '즉시 실행' 을 골라 두면 확인을 누르지 않아도 정한 시각에 알림이 옵니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Put Affirmations on Your iPhone Home Screen (No App)",
+      "description": "Show daily affirmations on your iPhone Home Screen or Lock Screen with the Notes widget, a Photos widget album, Photo Shuffle or a Shortcuts automation. How each works and which to pick.",
+      "h1": "How to put affirmations on your iPhone Home Screen",
+      "answer": "<p><b>You don't need an app.</b> To keep one line on screen, use the <b>Notes widget</b>. To have several rotate, turn your affirmations into images and point the <b>Photos widget</b> at an album of them. The same images can become a <b>Photo Shuffle</b> wallpaper on your Lock Screen, and a <b>Shortcuts automation</b> can send you one as a notification at a set time each day.</p><p>Everything below uses the apps already on your iPhone. Menu names are from iOS 18 and may differ slightly on other versions.</p>",
+      "steps": [
+        {"name": "Write your list", "text": "Write 5 to 10 lines you want to hear in a note. Short sentences that fit your life, like \"You showed up today. That's half of it,\" tend to last longer than famous quotes. Keep each one to two lines so it fits in a widget."},
+        {"name": "Show one line with the Notes widget", "text": "Make a note that contains just one affirmation. Touch and hold an empty spot on the Home Screen, tap Edit ▸ Add Widget ▸ Notes, and place the Note widget. Touch and hold it, tap Edit Widget and choose that note. To change the line, just edit the note."},
+        {"name": "Turn your lines into images", "text": "To rotate several lines you need images. Use Markup in Notes or Photos to write a line in large text on a plain background and take a screenshot, one image per line. In Photos, create a new album such as \"Affirmations\" and add them all."},
+        {"name": "Point a Photos widget at that album", "text": "Add a Photos widget to the Home Screen, touch and hold it, tap Edit Widget, switch the content to Album and choose \"Affirmations\" (iOS 17 or later). The widget cycles through the album over the day."},
+        {"name": "Use Photo Shuffle on the Lock Screen", "text": "Go to Settings ▸ Wallpaper ▸ Add New Wallpaper ▸ Photo Shuffle, select your affirmation images yourself and pick how often it changes: On Tap, On Lock, Hourly or Daily. You'll see a different line each time you pick up your phone."},
+        {"name": "Get one as a notification each morning", "text": "In the Shortcuts app, tap Automation ▸ New Automation ▸ Time of Day, set a morning time and choose Run Immediately. Add a List action with your lines, Get Item from List set to Random Item, and Show Notification. You'll get one affirmation at that time every day."}
+      ],
+      "sections": [
+        {"h2": "Which method to use", "html": "<table><tr><th>Method</th><th>Where it shows</th><th>Changes?</th><th>Effort</th></tr><tr><td>Notes widget</td><td>Home Screen</td><td>Only when you edit it</td><td>Easiest</td></tr><tr><td>Photos widget + album</td><td>Home Screen</td><td>On its own through the day</td><td>Make the images once</td></tr><tr><td>Photo Shuffle wallpaper</td><td>Lock Screen</td><td>On tap, on lock, hourly or daily</td><td>Make the images once</td></tr><tr><td>Shortcuts automation</td><td>Notification</td><td>Random each time</td><td>Longest first setup</td></tr></table><p>Put widgets in a Smart Stack to save space on your Home Screen.</p>"},
+        {"h2": "Writing affirmations you'll keep reading", "html": "<ul><li><b>Short</b>: a small widget fits about two lines. Aim for something you can read in a glance.</li><li><b>About your day</b>: think about when you'll see it, like the commute, before a test or on a rough day, and write for that moment.</li><li><b>Use your name</b>: the same line reads differently with your name in place of \"you.\"</li><li><b>Refresh now and then</b>: a line you see for weeks fades into the background. Rewrite the list every week or two.</li></ul>"}
+      ],
+      "app": "<p>Daily Gush does all of this for you, starting with the writing. It comes with <b>641 over-the-top cheers</b> sorted by mood and moment, like mornings, the commute, before an interview or a rough day, and it can swap the word \"you\" for <b>your own name</b>. The Home Screen <b>widget</b> lets you choose its size, font, text color, background image, alignment and line spacing, and it changes to a new line every 5, 15 or 30 minutes. There's a Lock Screen widget too. Star the lines you love, look back at the ones you've seen in your history, and unlock special cheers with 7-, 30- and 100-day streaks.</p>",
+      "app_note": " · Includes all 641 cheers, mood picks, your name in every line and widget styling",
+      "faq": [
+        {"q": "Does the iPhone have a built-in quote or affirmation widget?", "a": "No. The built-in ways are showing your own line in the Notes widget, or making images of your affirmations and pointing the Photos widget at that album."},
+        {"q": "My Photos widget only shows Featured Photos, not my album.", "a": "Choosing an album needs iOS 17 or later. Check your version in Settings ▸ General ▸ About, then touch and hold the widget, tap Edit Widget and switch the content to Album."},
+        {"q": "Can I show text on the Lock Screen?", "a": "Lock Screen widget spots are small and don't fit a full sentence well. Making the line into an image and using it as your wallpaper is easier to read, and Photo Shuffle can rotate several."},
+        {"q": "Can I get an affirmation as a notification every morning?", "a": "Yes, with a Time of Day automation in Shortcuts. Choose Run Immediately so it fires at that time without asking you to confirm."}
+      ]
+    },
+    "ja": {
+      "title": "iPhoneのホーム画面に応援メッセージ・名言を表示する方法(アプリなし)",
+      "description": "iPhoneのホーム画面やロック画面に応援の言葉を出したいなら、メモのウィジェット、写真ウィジェットのアルバム、写真シャッフル、ショートカットの通知でアプリなしでもできます。方法ごとの違いと手順をまとめました。",
+      "h1": "iPhoneのホーム画面に応援メッセージを表示する方法",
+      "answer": "<p><b>アプリがなくてもできます。</b>ひとことを常に表示するなら<b>メモのウィジェット</b>、いくつかの言葉を順番に出したいなら言葉を画像にして<b>写真ウィジェット</b>にアルバムを設定します。同じ画像でロック画面に<b>写真シャッフル</b>の壁紙も作れ、決まった時刻にひとことずつ受け取りたいなら<b>ショートカットのオートメーション</b>で通知を送れます。</p><p>以下はiPhoneの標準アプリだけを使います。メニュー名はiOS 18のもので、バージョンによって少し違うことがあります。</p>",
+      "steps": [
+        {"name": "自分の言葉のリストを作る", "text": "メモAppに、言ってほしい言葉を5〜10個書きます。有名な名言より「今日も出勤した自分、もう半分は終わってる」のように自分の毎日に合う短い文のほうが長続きします。ウィジェットに収まるよう、1つ2行以内にします。"},
+        {"name": "メモのウィジェットでひとこと表示", "text": "言葉を1つだけ書いたメモを作ります。ホーム画面の空いた場所を長押しして 編集 ▸ ウィジェットを追加 ▸ メモ からメモのウィジェットを置き、ウィジェットを長押しして「ウィジェットを編集」でそのメモを選びます。言葉を変えたいときはメモを書き換えるだけです。"},
+        {"name": "言葉を画像にする", "text": "いくつかの言葉を順番に出すには画像が必要です。メモや写真のマークアップで無地の背景に大きく書いてスクリーンショットを撮り、言葉ごとに1枚ずつ作ります。写真Appで「応援」などの新しいアルバムを作って全部入れます。"},
+        {"name": "写真ウィジェットにそのアルバムを設定", "text": "ホーム画面に写真ウィジェットを置き、長押しして「ウィジェットを編集」でコンテンツをアルバムに切り替え、「応援」アルバムを選びます(iOS 17以降)。ウィジェットがそのアルバムの画像を一日の中で入れ替えて表示します。"},
+        {"name": "ロック画面は写真シャッフルで", "text": "設定 ▸ 壁紙 ▸ 新しい壁紙を追加 ▸ 写真シャッフル で言葉の画像を自分で選び、切り替えの頻度をタップ時・ロック時・1時間ごと・毎日から選びます。iPhoneを手に取るたびに違う言葉が目に入ります。"},
+        {"name": "決まった時刻に通知で受け取る", "text": "ショートカットApp ▸ オートメーション ▸ 新規オートメーション ▸ 時刻 で朝の時刻を決め、「すぐに実行」を選びます。アクションで「リスト」に言葉を入れ、「リストから項目を取得」を「ランダムな項目」にして「通知を表示」すれば、毎日その時刻にひとことが通知で届きます。"}
+      ],
+      "sections": [
+        {"h2": "方法ごとの比較", "html": "<table><tr><th>方法</th><th>表示される場所</th><th>言葉は変わる?</th><th>手間</th></tr><tr><td>メモのウィジェット</td><td>ホーム画面</td><td>自分で書き換えたときだけ</td><td>いちばん簡単</td></tr><tr><td>写真ウィジェット+アルバム</td><td>ホーム画面</td><td>一日の中で自動で</td><td>最初に画像を作る</td></tr><tr><td>写真シャッフルの壁紙</td><td>ロック画面</td><td>タップ時・ロック時・1時間ごと・毎日</td><td>最初に画像を作る</td></tr><tr><td>ショートカットのオートメーション</td><td>通知</td><td>毎回ランダム</td><td>最初の設定が少し長い</td></tr></table><p>ウィジェットはスマートスタックに重ねると、ホーム画面の場所を取りません。</p>"},
+        {"h2": "見続けたくなる言葉の書き方", "html": "<ul><li><b>短く</b>:小さいウィジェットには2行ほどしか入りません。ひと目で読める長さに。</li><li><b>自分の場面に合わせて</b>:通勤中、試験前、つらい日など、いつ見るかを思い浮かべて書きます。</li><li><b>名前を入れる</b>:「あなた」の代わりに自分の名前を入れると、同じ言葉でも響き方が変わります。</li><li><b>ときどき入れ替える</b>:同じ言葉を長く置くと見慣れて目に入らなくなります。1〜2週間に一度リストを書き直します。</li></ul>"}
+      ],
+      "app": "<p>今日のほめちぎりは、言葉を考えるところから代わりにやってくれるウィジェットアプリです。朝、通勤中、面接前、つらい時など、気分とシーンに合わせた<b>641個のほめちぎり</b>が入っていて、言葉の中の「あなた」を<b>自分の名前</b>に置き換えて表示できます。ホーム画面の<b>ウィジェット</b>はサイズ、フォント、文字色、背景画像、配置、行間を自由に変えられ、5分・15分・30分ごとに新しい言葉に切り替わります。ロック画面のウィジェットもあります。気に入った言葉は星で保存し、見た言葉は履歴で見返せて、7日・30日・100日続けて見ると特別なほめちぎりが解放されます。</p>",
+      "app_note": " · 641個のほめちぎり・気分セレクト・名前入り・ウィジェットのカスタマイズが入っています",
+      "faq": [
+        {"q": "iPhoneに名言ウィジェットは標準でありますか?", "a": "名言を表示する標準のウィジェットはありません。メモのウィジェットに自分で書いた言葉を出すか、言葉の画像をアルバムにして写真ウィジェットに設定するのが、標準機能でできる方法です。"},
+        {"q": "写真ウィジェットでアルバムを選べず、おすすめの写真しか出ません。", "a": "アルバムの選択はiOS 17以降で使えます。設定 ▸ 一般 ▸ 情報でiOSのバージョンを確認し、ウィジェットを長押しして「ウィジェットを編集」でコンテンツをアルバムに切り替えてください。"},
+        {"q": "ロック画面に文字だけを出せますか?", "a": "ロック画面のウィジェット枠は小さく、長い文はあまり入りません。言葉を画像にして壁紙にするほうが読みやすく、写真シャッフルなら何枚かを切り替えられます。"},
+        {"q": "毎朝、応援の言葉を通知で受け取れますか?", "a": "ショートカットAppの「時刻」オートメーションでできます。「すぐに実行」を選んでおけば、確認なしで決めた時刻に通知が届きます。"}
+      ]
+    }
+  }
+}

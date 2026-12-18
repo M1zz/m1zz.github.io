@@ -1,0 +1,85 @@
+{
+  "app": "burningparchment",
+  "updated": "2026-12-18",
+  "related": ["stop-worrying-before-bed", "spot-busy-week-ahead", "iphone-sleep-timer"],
+  "langs": {
+    "ko": {
+      "title": "오늘 남은 시간 보는 법: 자정 말고 잘 시간까지 세기",
+      "description": "저녁이 어디로 갔는지 모르겠다면 하루를 자정이 아니라 잘 시간까지로 세어 보세요. 남은 시간을 계산하는 법, iPhone 타이머 · 단축어로 잠금 화면에 띄우는 법, 종이 막대로 보는 법을 정리했습니다.",
+      "h1": "오늘 남은 시간을 눈으로 보는 법",
+      "answer": "<p><b>하루의 끝을 자정이 아니라 내가 잠드는 시각으로 잡으면</b> 남은 시간이 훨씬 또렷해집니다. 일어난 시각부터 잘 시각까지를 '오늘' 로 두고, 지금 그중 얼마가 남았는지를 <b>숫자 대신 막대나 카운트다운</b>으로 보이는 곳에 두면 됩니다.</p><p>종이에 칸을 그려 지워 나가도 되고, iPhone 시계 앱 타이머를 잘 시각까지 걸어 두면 잠금 화면에서 남은 시간이 계속 줄어드는 것을 볼 수 있습니다. 앱 없이 하는 순서는 아래와 같습니다.</p>",
+      "steps": [
+        {"name": "오늘의 시작과 끝 정하기", "text": "일어나는 시각과 잠자리에 들 시각을 정합니다. 예를 들어 7시에 일어나 23시에 잔다면 오늘은 16시간입니다. 자정이 아니라 잘 시각을 끝으로 잡아야 '아직 시간 많다' 는 착각이 줄어듭니다."},
+        {"name": "종이에 시간 막대 그리기", "text": "깨어 있는 시간만큼 칸을 그립니다. 16시간이면 16칸입니다. 한 시간이 지날 때마다 한 칸씩 칠하거나 지우면, 남은 칸이 곧 남은 하루입니다. 책상이나 모니터 옆처럼 늘 보이는 곳에 둡니다."},
+        {"name": "잘 시각까지 타이머 걸기", "text": "저녁이 시작될 때 시계 앱 ▸ 타이머에서 잘 시각까지 남은 시간을 맞추고 시작합니다. 타이머가 도는 동안 잠금 화면과 다이나믹 아일랜드에 남은 시간이 계속 보입니다. 끝날 때 울릴 소리는 '타이머 종료 시' 에서 고릅니다."},
+        {"name": "단축어로 남은 시간 계산하기", "text": "단축어 앱에서 새 단축어를 만들고 '날짜' 동작으로 오늘 잘 시각을 정한 뒤, 동작 검색에 '날짜' 를 쳐서 나오는 두 날짜 사이의 시간을 구하는 동작으로 지금과의 차이를 시간 · 분 단위로 구하고 '결과 보기' 로 띄웁니다. 홈 화면에 추가해 두면 한 번 눌러 남은 시간을 확인할 수 있습니다."},
+        {"name": "수면 일정으로 끝을 알림 받기", "text": "건강 앱 ▸ 수면 ▸ 전체 일정 및 옵션에서 취침 시각을 정하고 '취침 준비' 시간을 켜 두면, 잘 시각 전에 수면 집중 모드로 넘어가며 하루가 끝나 간다는 신호를 받습니다."},
+        {"name": "저녁에 한 번 확인하기", "text": "퇴근 뒤나 저녁 식사 뒤처럼 하루에 한 번 정해 둔 때에 남은 시간을 봅니다. 남은 시간에 할 것 하나를 정하면 저녁이 그냥 사라지지 않습니다."}
+      ],
+      "sections": [
+        {"h2": "남은 시간 계산: 예시", "html": "<p>깨어 있는 시간을 100% 로 두고 지금 몇 % 가 남았는지 보면 감이 빨리 옵니다. 아래는 7시 기상 · 23시 취침(16시간)일 때입니다.</p><table><tr><th>지금</th><th>잘 시각까지</th><th>남은 비율</th></tr><tr><td>12:00</td><td>11시간</td><td>약 69%</td></tr><tr><td>18:00</td><td>5시간</td><td>약 31%</td></tr><tr><td>20:00</td><td>3시간</td><td>약 19%</td></tr><tr><td>22:00</td><td>1시간</td><td>약 6%</td></tr></table><p>계산: 남은 시간 ÷ 깨어 있는 시간 × 100.</p>"},
+        {"h2": "한 주 · 한 달 · 한 해도 같은 방법으로", "html": "<ul><li><b>이번 주</b>: 7칸을 그리고 지난 날을 지웁니다. 수요일 저녁이면 남은 칸이 생각보다 적습니다.</li><li><b>이번 달</b>: 달력에서 지난 날을 지워 나가면 됩니다. 월말 마감이 있다면 그 날에 표시를 해 둡니다.</li><li><b>올해</b>: 오늘이 1년 중 며칠째인지 보고 365(윤년은 366)에서 뺍니다. 단축어의 두 날짜 사이 시간을 구하는 동작으로 12월 31일까지 남은 일수를 구할 수도 있습니다.</li></ul>"}
+      ],
+      "app": "<p>불타는 내인생은 남은 시간을 숫자 대신 <b>타들어 가는 양피지</b>로 보여 줍니다. 일어난 시각부터 잘 시각까지 양피지가 천천히 타고, 같은 양피지로 <b>이번 주 · 이번 달 · 올해</b> 남은 시간도 볼 수 있습니다. 홈 화면과 잠금 화면 <b>위젯</b>, 다이나믹 아일랜드와 잠금 화면 실시간 현황에서 남은 시간과 취침 시각을 바로 확인합니다. 잠들기 30분 전부터는 양피지에 <b>숨을 불어 불을 끄며</b> 하루를 마칠 수 있고(숨의 세기만 쓰고 녹음하지 않습니다), 남은 조각 뒷면에 한 줄을 남길 수 있습니다.</p>",
+      "app_note": " · 타는 양피지 · 위젯 · 후 불어 끄기 · 회고는 무료, 불타는 자유시간 · 테마는 Plus",
+      "faq": [
+        {"q": "왜 자정이 아니라 잘 시각까지 세나요?", "a": "잠든 시간은 쓸 수 없는 시간이기 때문입니다. 자정까지로 세면 실제로 쓸 수 있는 시간보다 1~2시간 많아 보여 저녁을 느슨하게 보내기 쉽습니다."},
+        {"q": "iPhone 기본 위젯으로 남은 하루를 볼 수 있나요?", "a": "기본 위젯에는 하루가 얼마나 남았는지 막대로 보여 주는 것이 없습니다. 시계 앱 타이머를 잘 시각까지 걸어 두면 타이머가 도는 동안 잠금 화면에서 남은 시간을 볼 수 있습니다."},
+        {"q": "남은 시간을 보면 오히려 조급해지지 않나요?", "a": "목적은 재촉이 아니라 저녁이 보이게 하는 것입니다. 하루에 한두 번만 정해서 보고, 남은 시간에 할 일을 하나만 고르면 부담이 적습니다."},
+        {"q": "잘 시각이 매일 다르면 어떻게 하나요?", "a": "평일 · 주말처럼 두 가지만 정해도 충분합니다. 건강 앱 수면 일정도 요일별로 다른 시각을 정할 수 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How Much of Today Is Left? See the Time Left Until Bed",
+      "description": "If your evenings keep disappearing, count the day to bedtime, not midnight. How to work out the time left, show a countdown on your Lock Screen with the iPhone timer, and track it on paper.",
+      "h1": "How to see how much time is left in your day",
+      "answer": "<p><b>End your day at bedtime, not at midnight</b>, and the time you have left gets much clearer. Treat the hours from waking up to going to bed as \"today,\" then keep how much is left somewhere you'll see it, <b>as a bar or a countdown rather than a number</b>.</p><p>You can draw boxes on paper and fill them in, or set the iPhone Clock timer to run until bedtime so the time left keeps shrinking on your Lock Screen. Here's how to do it without any extra app.</p>",
+      "steps": [
+        {"name": "Set where your day starts and ends", "text": "Decide when you get up and when you go to bed. If you wake at 7 a.m. and go to bed at 11 p.m., today is 16 hours long. Ending at bedtime instead of midnight stops the feeling that there's still plenty of evening left."},
+        {"name": "Draw a time bar on paper", "text": "Draw one box for each waking hour, so 16 boxes for a 16-hour day. Fill one in every hour. The empty boxes are what's left of today. Keep it where you'll see it, next to your desk or monitor."},
+        {"name": "Run a timer until bedtime", "text": "When your evening starts, open the Clock app, tap Timers, set the time until bed and start it. While it runs, the time left stays on your Lock Screen and in the Dynamic Island. Pick the sound it plays under When Timer Ends."},
+        {"name": "Work it out with Shortcuts", "text": "In the Shortcuts app, create a shortcut with a Date action set to tonight's bedtime, then Get Time Between Dates to find the difference from now in hours or minutes, and Show Result. Add it to your Home Screen to check the time left with one tap."},
+        {"name": "Get a heads-up with your Sleep schedule", "text": "In the Health app, go to Sleep ▸ Full Schedule & Options, set your bedtime and turn on Wind Down. Before bed your iPhone moves into the Sleep Focus, a clear signal the day is closing."},
+        {"name": "Check once in the evening", "text": "Look at the time left once a day at a set point, like after work or dinner. Choosing one thing to do with what's left keeps the evening from slipping away."}
+      ],
+      "sections": [
+        {"h2": "Working out the time left: an example", "html": "<p>Treat your waking hours as 100% and look at the percentage left. Here's a 7 a.m. wake-up and 11 p.m. bedtime (16 hours).</p><table><tr><th>Now</th><th>Until bed</th><th>Left</th></tr><tr><td>12 p.m.</td><td>11 hours</td><td>about 69%</td></tr><tr><td>6 p.m.</td><td>5 hours</td><td>about 31%</td></tr><tr><td>8 p.m.</td><td>3 hours</td><td>about 19%</td></tr><tr><td>10 p.m.</td><td>1 hour</td><td>about 6%</td></tr></table><p>The math: hours left ÷ waking hours × 100.</p>"},
+        {"h2": "The same trick for the week, month and year", "html": "<ul><li><b>This week</b>: draw 7 boxes and cross off each day. By Wednesday evening there are fewer left than it feels like.</li><li><b>This month</b>: cross off days on a calendar, and mark any end-of-month deadline.</li><li><b>This year</b>: find which day of the year it is and subtract from 365 (366 in a leap year). Shortcuts' Get Time Between Dates can also count the days to December 31.</li></ul>"}
+      ],
+      "app": "<p>Burning Parchment shows the time you have left as <b>a sheet of parchment on fire</b> instead of a number. It burns slowly from the moment you wake up to bedtime, and the same parchment shows what's left of <b>this week, this month and this year</b>. Check the time left and your bedtime from Home Screen and Lock Screen <b>widgets</b>, the Dynamic Island and a Live Activity. From 30 minutes before bed you can <b>blow on the parchment to put the fire out</b> and close the day (only the strength of your breath is used, nothing is recorded), then write a line on the back of the piece that's left.</p>",
+      "app_note": " · The burning parchment, widgets, blow-out ritual and reflections are free. Burning free time and themes come with Plus",
+      "faq": [
+        {"q": "Why count to bedtime instead of midnight?", "a": "Because time asleep isn't time you can use. Counting to midnight makes the evening look an hour or two longer than it really is, which makes it easy to let it drift."},
+        {"q": "Is there a built-in iPhone widget that shows how much of the day is left?", "a": "The built-in widgets don't draw the day as a bar. Running a Clock timer until bedtime is the closest thing: while it runs, the time left shows on your Lock Screen."},
+        {"q": "Won't watching the time run out make me anxious?", "a": "The aim is to make the evening visible, not to rush you. Look once or twice a day at set times and pick just one thing for the time that's left."},
+        {"q": "What if my bedtime changes from day to day?", "a": "Two settings, weekdays and weekends, are usually enough. The Health app's sleep schedule also lets you set a different bedtime for different days."}
+      ]
+    },
+    "ja": {
+      "title": "今日の残り時間を見える化する方法｜0時ではなく寝る時間まで",
+      "description": "夜がいつの間にか終わっているなら、一日を0時ではなく寝る時間までで数えてみましょう。残り時間の計算、iPhoneのタイマーやショートカットでロック画面に出す方法、紙のバーで見る方法をまとめました。",
+      "h1": "今日の残り時間を目で見る方法",
+      "answer": "<p><b>一日の終わりを0時ではなく、自分が寝る時刻にする</b>と、残り時間がぐっとはっきりします。起きた時刻から寝る時刻までを「今日」とし、そのうちどれだけ残っているかを<b>数字ではなくバーやカウントダウンで</b>目に入る場所に置けばOKです。</p><p>紙にマスを描いて塗っていくだけでもいいし、iPhoneの時計Appのタイマーを寝る時刻まで動かせば、ロック画面で残り時間が減っていくのが見えます。アプリなしの手順は次のとおりです。</p>",
+      "steps": [
+        {"name": "今日の始まりと終わりを決める", "text": "起きる時刻と寝る時刻を決めます。7時に起きて23時に寝るなら、今日は16時間です。0時ではなく寝る時刻を終わりにすると、「まだ時間がある」という錯覚が減ります。"},
+        {"name": "紙に時間のバーを描く", "text": "起きている時間の数だけマスを描きます。16時間なら16マス。1時間たつごとに1マス塗れば、残ったマスが今日の残りです。机やモニターの横など、いつも見える場所に置きます。"},
+        {"name": "寝る時刻までタイマーをかける", "text": "夜が始まったら、時計App ▸ タイマーで寝る時刻までの時間を合わせて開始します。タイマーが動いている間は、ロック画面とDynamic Islandに残り時間が表示され続けます。終わったときの音は「タイマー終了時」で選べます。"},
+        {"name": "ショートカットで残り時間を計算する", "text": "ショートカットAppで新しいショートカットを作り、「日付」アクションで今夜の就寝時刻を指定し、「日付間の時間を取得」で今との差を時間・分で求め、「結果を表示」で出します。ホーム画面に追加しておけば、ワンタップで残り時間を確認できます。"},
+        {"name": "睡眠スケジュールで終わりを知らせてもらう", "text": "ヘルスケアApp ▸ 睡眠 ▸ フルスケジュールとオプションで就寝時刻を決め、「就寝準備」をオンにしておくと、寝る前に睡眠集中モードに切り替わり、一日が終わりに近づいた合図になります。"},
+        {"name": "夜に一度だけ確認する", "text": "仕事のあとや夕食のあとなど、一日に一度決めたタイミングで残り時間を見ます。残りの時間でやることをひとつ決めれば、夜がなんとなく消えていくのを防げます。"}
+      ],
+      "sections": [
+        {"h2": "残り時間の計算例", "html": "<p>起きている時間を100%として、いま何%残っているかを見ると感覚がつかみやすくなります。7時起床・23時就寝(16時間)の場合です。</p><table><tr><th>いま</th><th>寝るまで</th><th>残り</th></tr><tr><td>12:00</td><td>11時間</td><td>約69%</td></tr><tr><td>18:00</td><td>5時間</td><td>約31%</td></tr><tr><td>20:00</td><td>3時間</td><td>約19%</td></tr><tr><td>22:00</td><td>1時間</td><td>約6%</td></tr></table><p>計算:残り時間 ÷ 起きている時間 × 100。</p>"},
+        {"h2": "1週間・1か月・1年も同じやり方で", "html": "<ul><li><b>今週</b>:7マス描いて、過ぎた日を消します。水曜の夜には、思ったより残りが少ないはずです。</li><li><b>今月</b>:カレンダーで過ぎた日を消していきます。月末の締め切りがあれば印を付けておきます。</li><li><b>今年</b>:今日が1年の何日目かを調べ、365(うるう年は366)から引きます。ショートカットの「日付間の時間を取得」で12月31日までの日数を出すこともできます。</li></ul>"}
+      ],
+      "app": "<p>燃える羊皮紙は、残り時間を数字ではなく<b>燃えていく羊皮紙</b>で見せるアプリです。起きた瞬間から寝る時刻まで羊皮紙がゆっくり燃え、同じ羊皮紙で<b>今週・今月・今年</b>の残り時間も確かめられます。ホーム画面とロック画面の<b>ウィジェット</b>、Dynamic Island、ロック画面のライブアクティビティで残り時間と就寝時刻をすぐに確認できます。寝る30分前からは羊皮紙に<b>息を吹きかけて火を消し</b>、一日を締めくくれます(使うのは息の強さだけで、録音はしません)。残ったかけらの裏にはひとこと書き残せます。</p>",
+      "app_note": " · 燃える羊皮紙・ウィジェット・吹き消す儀式・振り返りは無料、燃える自由時間・テーマはPlus",
+      "faq": [
+        {"q": "なぜ0時ではなく寝る時刻まで数えるのですか?", "a": "寝ている時間は使えない時間だからです。0時まで数えると、実際に使える時間より1〜2時間長く見えて、夜をなんとなく過ごしがちになります。"},
+        {"q": "iPhoneの標準ウィジェットで今日の残りを見られますか?", "a": "標準のウィジェットには、一日の残りをバーで見せるものはありません。時計Appのタイマーを寝る時刻までかけておけば、動いている間はロック画面で残り時間を確認できます。"},
+        {"q": "残り時間を見ると、かえって焦りませんか?", "a": "目的は急かすことではなく、夜を見えるようにすることです。一日に一、二度だけ決めて見て、残りの時間でやることをひとつだけ選べば負担は少なくなります。"},
+        {"q": "寝る時刻が毎日違う場合は?", "a": "平日と週末の2パターンを決めるだけでも十分です。ヘルスケアAppの睡眠スケジュールも曜日ごとに別の時刻を設定できます。"}
+      ]
+    }
+  }
+}
