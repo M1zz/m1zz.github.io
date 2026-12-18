@@ -80,11 +80,17 @@
       "icon": "https://m1zz.github.io/RestaurantMap/icon.png",
       "intro": {
         "ko": "https://m1zz.github.io/RestaurantMap/ko/",
-        "en": "https://m1zz.github.io/RestaurantMap/en/"
+        "en": "https://m1zz.github.io/RestaurantMap/en/",
+        "vi": "https://m1zz.github.io/RestaurantMap/vi/",
+        "zh-Hans": "https://m1zz.github.io/RestaurantMap/zh-Hans/",
+        "es": "https://m1zz.github.io/RestaurantMap/es/"
       },
       "name": {
         "ko": "인생 맛집 - 맛집 기록 · 식당 리뷰",
-        "en": "Insaeng Matjip: Food Map"
+        "en": "Insaeng Matjip: Food Map",
+        "vi": "Insaeng: Bản đồ quán ăn",
+        "zh-Hans": "人生美食：餐厅地图",
+        "es": "Insaeng: mapa de restaurantes"
       },
       "category": "FoodAndDrinkApplication"
     },
@@ -119,11 +125,17 @@
       "icon": "https://m1zz.github.io/Rebound-Journal/icon.png",
       "intro": {
         "ko": "https://m1zz.github.io/Rebound-Journal/ko/",
-        "en": "https://m1zz.github.io/Rebound-Journal/en/"
+        "en": "https://m1zz.github.io/Rebound-Journal/en/",
+        "vi": "https://m1zz.github.io/Rebound-Journal/vi/",
+        "zh-Hans": "https://m1zz.github.io/Rebound-Journal/zh-Hans/",
+        "es": "https://m1zz.github.io/Rebound-Journal/es/"
       },
       "name": {
         "ko": "모찌모 - 감정 일기와 마음 챙김",
-        "en": "Mochimo: Mood Journal Pet"
+        "en": "Mochimo: Mood Journal Pet",
+        "vi": "Mochimo: nhật ký cảm xúc",
+        "zh-Hans": "Mochimo：情绪日记与正念",
+        "es": "Mochimo: diario emocional"
       },
       "category": "HealthApplication"
     },

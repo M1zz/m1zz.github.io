@@ -17,7 +17,7 @@ SITE = "https://m1zz.github.io"
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "howto" / "_content"
 OUT = ROOT / "howto"
-LANG_ORDER = ["ko", "en", "ja"]
+LANG_ORDER = ["ko", "en", "ja", "vi", "zh-Hans", "es"]
 
 UI = {
     "ko": {"steps": "따라 하기", "faster": "더 빠른 방법", "faq": "자주 묻는 질문", "related": "함께 보면 좋은 글",
@@ -29,6 +29,15 @@ UI = {
     "ja": {"steps": "手順", "faster": "もっと速い方法", "faq": "よくある質問", "related": "関連ガイド",
            "get": "App Store で入手", "more": "アプリの紹介", "hub": "iPhone の使い方ガイド", "hub_desc": "iPhone と Mac でよく検索される質問に 1 ページで答えます。",
            "updated": "更新", "by": "作成", "free": "無料でダウンロードできます", "paid": "App Store の有料アプリです", "home": "ガイド一覧"},
+    "vi": {"steps": "Các bước", "faster": "Cách nhanh hơn", "faq": "Câu hỏi thường gặp", "related": "Bài liên quan",
+           "get": "Tải trên App Store", "more": "Giới thiệu ứng dụng", "hub": "Hướng dẫn dùng iPhone", "hub_desc": "Mỗi trang trả lời một câu hỏi hay gặp khi dùng iPhone và Mac.",
+           "updated": "Cập nhật", "by": "Tác giả", "free": "Tải miễn phí", "paid": "Ứng dụng trả phí trên App Store", "home": "Tất cả hướng dẫn"},
+    "zh-Hans": {"steps": "操作步骤", "faster": "更快的方法", "faq": "常见问题", "related": "相关指南",
+           "get": "在 App Store 下载", "more": "了解这款 App", "hub": "iPhone 使用指南", "hub_desc": "用一页说清 iPhone 和 Mac 上常被问到的问题。",
+           "updated": "更新于", "by": "作者", "free": "可免费下载", "paid": "App Store 付费 App", "home": "全部指南"},
+    "es": {"steps": "Paso a paso", "faster": "Una forma más rápida", "faq": "Preguntas frecuentes", "related": "Guías relacionadas",
+           "get": "Descargar en el App Store", "more": "Sobre la app", "hub": "Guías para iPhone", "hub_desc": "Respuestas en una página a las dudas más buscadas sobre iPhone y Mac.",
+           "updated": "Actualizado", "by": "Autor", "free": "Descarga gratuita", "paid": "App de pago en el App Store", "home": "Todas las guías"},
 }
 AUTHOR = "Leeo"
 
@@ -59,7 +68,7 @@ def head(lang, title, desc, canonical, alternates, og_image, ld):
     if alternates:
         xd = alternates.get("en") or alternates.get("ko") or next(iter(alternates.values()))
         alt += f'<link rel="alternate" hreflang="x-default" href="{xd}">'
-    og_locale = {"ko": "ko_KR", "en": "en_US", "ja": "ja_JP"}[lang]
+    og_locale = {"ko": "ko_KR", "en": "en_US", "ja": "ja_JP", "vi": "vi_VN", "zh-Hans": "zh_CN", "es": "es_ES"}[lang]
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>

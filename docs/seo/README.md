@@ -3,7 +3,7 @@
 사람들이 구글에 치는 질문 하나에 한 페이지로 답하고, 끝에 그 일을 더 빨리 해 주는 내 앱을 소개한다.
 주 2~3개씩 늘린다.
 
-- 주소: `https://m1zz.github.io/howto/<언어>/<slug>/` (언어별 목록: `/howto/ko/` · `/howto/en/` · `/howto/ja/`)
+- 주소: `https://m1zz.github.io/howto/<언어>/<slug>/` (언어별 목록: `/howto/ko/` · `/howto/en/` · `/howto/ja/` · `/howto/vi/` · `/howto/zh-Hans/` · `/howto/es/`)
 - 원본: `howto/_content/<slug>.json` — HTML 은 손으로 고치지 않는다
 - 만드는 것: `python3 scripts/build_howto.py` → 페이지 · 언어별 목록 · `howto/sitemap.xml`
 - 사이트 전체 sitemap: `python3 scripts/build_sitemaps.py` → 색인 `sitemap.xml`(howto · 앱 소개 페이지 · 레포별 sitemap) · `sitemap-apps.xml` · `robots.txt`. 새 앱 사이트가 생기면 다시 돌린다.
@@ -18,7 +18,7 @@
 3. **JSON 쓰기.** 비슷한 파일 하나를 복사해 `howto/_content/<slug>.json` 으로 저장한다. slug 는 영어 소문자-하이픈, 언어가 달라도 같다.
    - `app`: `apps.json` 의 키 (새 앱이면 `apps.json` 에 먼저 더한다)
    - `related`: 서로 이어 줄 다른 slug (같은 언어에 있는 것만 링크된다)
-   - `langs.<ko|en|ja>`: `title`(검색 결과 제목) · `description`(150자 안팎) · `h1` · `answer`(첫 화면에서 바로 답) ·
+   - `langs.<ko|en|ja|vi|zh-Hans|es>`: `title`(검색 결과 제목) · `description`(150자 안팎) · `h1` · `answer`(첫 화면에서 바로 답) ·
      `steps`(앱 없이도 되는 순서) · `sections` · `app`(더 빠른 방법) · `app_note` · `faq`
    - 언어는 그 앱이 지원하는 것만. 기계번역하지 않고 그 나라 메뉴 이름으로 쓴다.
 4. **만들고 확인.** `python3 scripts/build_howto.py` → 브라우저로 `howto/ko/<slug>/index.html` 을 열어 본다.

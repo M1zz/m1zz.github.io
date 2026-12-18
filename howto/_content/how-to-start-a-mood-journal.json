@@ -9,27 +9,72 @@
       "h1": "감정일기 쓰는 법: 하루 한 줄로 시작하기",
       "answer": "<p><b>하루 한 줄이면 됩니다.</b> 매일 같은 때에 ① 오늘 기분을 1~5 중 하나로 고르고 ② 그 기분에 맞는 낱말 하나를 붙이고 ③ 왜 그랬는지 있었던 일을 한 줄 적습니다. 여유가 있으면 ④ 내일 해 볼 작은 것 하나를 더합니다.</p><p>예) <b>2 · 서운한</b> · 약속이 갑자기 취소됐다 · 내일은 먼저 연락해 보기</p>",
       "steps": [
-        {"name": "적을 곳과 시간 정하기", "text": "종이 수첩, 휴대폰 메모 앱, 달력 어느 것이든 늘 손에 닿는 곳 하나만 정합니다. 시간은 '양치하고 나서', '잠들기 전'처럼 이미 매일 하는 일 바로 뒤에 붙이면 잊지 않습니다."},
-        {"name": "기분에 점수 매기기", "text": "1(많이 힘듦)부터 5(좋음)까지 하나를 고릅니다. 오래 고민하지 말고 지금 떠오르는 숫자를 적습니다. 숫자가 쌓이면 나중에 흐름이 보입니다."},
-        {"name": "감정 낱말 하나 붙이기", "text": "'괜찮다', '별로다' 대신 서운한 · 불안한 · 지친 · 뿌듯한 · 설레는처럼 조금 더 정확한 낱말을 고릅니다. 떠오르지 않으면 아래 '감정 낱말 예시'에서 골라도 됩니다."},
-        {"name": "있었던 일 한 줄", "text": "그 기분이 든 까닭을 사실로 한 줄 적습니다. '나는 왜 이럴까'보다 '회의에서 내 의견이 묻혔다'처럼 일어난 일을 씁니다."},
-        {"name": "다음에 해 볼 것 하나 (선택)", "text": "내일 해 볼 아주 작은 것 하나를 적습니다. 못 쓰는 날이 있어도 괜찮습니다. 빈 날을 채우려 하지 말고 다음 날 그냥 이어서 씁니다."},
-        {"name": "일주일에 한 번 돌아보기", "text": "주말에 한 주 치를 훑어봅니다. 기분이 낮았던 날에 공통으로 있던 일(잠 부족, 특정 사람, 요일)이 보이면 그게 감정일기가 주는 가장 큰 쓸모입니다."}
+        {
+          "name": "적을 곳과 시간 정하기",
+          "text": "종이 수첩, 휴대폰 메모 앱, 달력 어느 것이든 늘 손에 닿는 곳 하나만 정합니다. 시간은 '양치하고 나서', '잠들기 전'처럼 이미 매일 하는 일 바로 뒤에 붙이면 잊지 않습니다."
+        },
+        {
+          "name": "기분에 점수 매기기",
+          "text": "1(많이 힘듦)부터 5(좋음)까지 하나를 고릅니다. 오래 고민하지 말고 지금 떠오르는 숫자를 적습니다. 숫자가 쌓이면 나중에 흐름이 보입니다."
+        },
+        {
+          "name": "감정 낱말 하나 붙이기",
+          "text": "'괜찮다', '별로다' 대신 서운한 · 불안한 · 지친 · 뿌듯한 · 설레는처럼 조금 더 정확한 낱말을 고릅니다. 떠오르지 않으면 아래 '감정 낱말 예시'에서 골라도 됩니다."
+        },
+        {
+          "name": "있었던 일 한 줄",
+          "text": "그 기분이 든 까닭을 사실로 한 줄 적습니다. '나는 왜 이럴까'보다 '회의에서 내 의견이 묻혔다'처럼 일어난 일을 씁니다."
+        },
+        {
+          "name": "다음에 해 볼 것 하나 (선택)",
+          "text": "내일 해 볼 아주 작은 것 하나를 적습니다. 못 쓰는 날이 있어도 괜찮습니다. 빈 날을 채우려 하지 말고 다음 날 그냥 이어서 씁니다."
+        },
+        {
+          "name": "일주일에 한 번 돌아보기",
+          "text": "주말에 한 주 치를 훑어봅니다. 기분이 낮았던 날에 공통으로 있던 일(잠 부족, 특정 사람, 요일)이 보이면 그게 감정일기가 주는 가장 큰 쓸모입니다."
+        }
       ],
       "sections": [
-        {"h2": "감정일기 양식 (그대로 베껴 쓰기)", "html": "<table><tr><th>칸</th><th>적는 것</th><th>예시</th></tr><tr><td>날짜</td><td>오늘 날짜</td><td>12월 18일 (목)</td></tr><tr><td>기분</td><td>1~5 중 하나</td><td>2</td></tr><tr><td>감정 낱말</td><td>한두 개</td><td>서운한, 지친</td></tr><tr><td>있었던 일</td><td>한 줄, 사실로</td><td>저녁 약속이 갑자기 취소됐다</td></tr><tr><td>다음에 해 볼 것</td><td>작은 것 하나</td><td>내일은 내가 먼저 연락해 보기</td></tr></table><p>메모 앱이라면 한 줄로 이렇게 적어도 충분합니다: <code>12/18 · 2 · 서운한 · 약속 취소 · 먼저 연락하기</code></p>"},
-        {"h2": "감정 낱말 예시", "html": "<ul><li><b>좋음</b>: 뿌듯한, 설레는, 편안한, 감사한, 신나는, 만족한</li><li><b>그저 그럼</b>: 무난한, 심심한, 멍한, 덤덤한</li><li><b>가라앉음</b>: 지친, 서운한, 답답한, 외로운, 걱정되는</li><li><b>많이 힘듦</b>: 불안한, 억울한, 막막한, 화난, 무너진</li></ul><p>같은 '기분 나쁨'도 지친 것인지 서운한 것인지에 따라 필요한 게 다릅니다. 낱말을 고르는 것 자체가 감정일기의 핵심입니다.</p>"},
-        {"h2": "오래 이어 가는 요령", "html": "<ul><li><b>짧게 정해 두기.</b> '한 줄'로 정해 두면 힘든 날에도 씁니다. 길게 쓰고 싶은 날만 더 씁니다.</li><li><b>잘 쓰려 하지 않기.</b> 맞춤법 · 문장은 상관없습니다. 나만 읽는 글입니다.</li><li><b>빠진 날을 탓하지 않기.</b> 연속 기록보다 다시 돌아오는 게 중요합니다.</li><li><b>좋은 일도 적기.</b> 힘든 일만 적으면 기록이 무거워집니다. 작은 좋은 일 하나도 같은 칸에 적습니다.</li></ul>"},
-        {"h2": "연구로 알려진 것", "html": "<p>감정을 낱말로 붙이는 것(정서 명명)만으로도 감정 반응을 담당하는 뇌 부위의 반응이 줄었다는 실험 결과가 있습니다(Lieberman 외, 2007). 감정과 경험을 글로 쓰는 '표현적 글쓰기'는 여러 연구에서 몸과 마음의 건강 지표가 조금 나아지는 것과 관련이 있었지만, 효과는 대체로 작고 사람마다 다릅니다(Frattaroli, 2006 메타분석). 한 번에 15분 정도, 주 3회씩 12주 동안 긍정 감정 일기를 쓴 사람들에서 불안 · 정신적 고통이 줄었다는 무작위 대조 연구도 있습니다(Smyth 외, 2018).</p><p><b>감정일기는 치료를 대신하지 않습니다.</b> 우울하거나 불안한 상태가 2주 넘게 이어지거나 일상이 힘들다면 의사나 상담 전문가와 이야기해 보세요. 스스로를 해치고 싶은 생각이 든다면 지금 바로 자살예방 상담전화 <b>109</b>(24시간) 또는 119에 연락하세요.</p>"},
-        {"h2": "참고한 자료", "html": "<ul><li><a href=\"https://doi.org/10.1111/j.1467-9280.2007.01916.x\">Lieberman et al. (2007), Putting Feelings Into Words, Psychological Science</a></li><li><a href=\"https://doi.org/10.1037/0033-2909.132.6.823\">Frattaroli (2006), Experimental disclosure and its moderators: A meta-analysis, Psychological Bulletin</a></li><li><a href=\"https://doi.org/10.2196/11290\">Smyth et al. (2018), Online Positive Affect Journaling in the Improvement of Mental Distress and Well-Being, JMIR Mental Health</a></li></ul><p>이 글은 일반 정보이며 의료 · 상담 조언이 아닙니다.</p>"}
+        {
+          "h2": "감정일기 양식 (그대로 베껴 쓰기)",
+          "html": "<table><tr><th>칸</th><th>적는 것</th><th>예시</th></tr><tr><td>날짜</td><td>오늘 날짜</td><td>12월 18일 (목)</td></tr><tr><td>기분</td><td>1~5 중 하나</td><td>2</td></tr><tr><td>감정 낱말</td><td>한두 개</td><td>서운한, 지친</td></tr><tr><td>있었던 일</td><td>한 줄, 사실로</td><td>저녁 약속이 갑자기 취소됐다</td></tr><tr><td>다음에 해 볼 것</td><td>작은 것 하나</td><td>내일은 내가 먼저 연락해 보기</td></tr></table><p>메모 앱이라면 한 줄로 이렇게 적어도 충분합니다: <code>12/18 · 2 · 서운한 · 약속 취소 · 먼저 연락하기</code></p>"
+        },
+        {
+          "h2": "감정 낱말 예시",
+          "html": "<ul><li><b>좋음</b>: 뿌듯한, 설레는, 편안한, 감사한, 신나는, 만족한</li><li><b>그저 그럼</b>: 무난한, 심심한, 멍한, 덤덤한</li><li><b>가라앉음</b>: 지친, 서운한, 답답한, 외로운, 걱정되는</li><li><b>많이 힘듦</b>: 불안한, 억울한, 막막한, 화난, 무너진</li></ul><p>같은 '기분 나쁨'도 지친 것인지 서운한 것인지에 따라 필요한 게 다릅니다. 낱말을 고르는 것 자체가 감정일기의 핵심입니다.</p>"
+        },
+        {
+          "h2": "오래 이어 가는 요령",
+          "html": "<ul><li><b>짧게 정해 두기.</b> '한 줄'로 정해 두면 힘든 날에도 씁니다. 길게 쓰고 싶은 날만 더 씁니다.</li><li><b>잘 쓰려 하지 않기.</b> 맞춤법 · 문장은 상관없습니다. 나만 읽는 글입니다.</li><li><b>빠진 날을 탓하지 않기.</b> 연속 기록보다 다시 돌아오는 게 중요합니다.</li><li><b>좋은 일도 적기.</b> 힘든 일만 적으면 기록이 무거워집니다. 작은 좋은 일 하나도 같은 칸에 적습니다.</li></ul>"
+        },
+        {
+          "h2": "연구로 알려진 것",
+          "html": "<p>감정을 낱말로 붙이는 것(정서 명명)만으로도 감정 반응을 담당하는 뇌 부위의 반응이 줄었다는 실험 결과가 있습니다(Lieberman 외, 2007). 감정과 경험을 글로 쓰는 '표현적 글쓰기'는 여러 연구에서 몸과 마음의 건강 지표가 조금 나아지는 것과 관련이 있었지만, 효과는 대체로 작고 사람마다 다릅니다(Frattaroli, 2006 메타분석). 한 번에 15분 정도, 주 3회씩 12주 동안 긍정 감정 일기를 쓴 사람들에서 불안 · 정신적 고통이 줄었다는 무작위 대조 연구도 있습니다(Smyth 외, 2018).</p><p><b>감정일기는 치료를 대신하지 않습니다.</b> 우울하거나 불안한 상태가 2주 넘게 이어지거나 일상이 힘들다면 의사나 상담 전문가와 이야기해 보세요. 스스로를 해치고 싶은 생각이 든다면 지금 바로 자살예방 상담전화 <b>109</b>(24시간) 또는 119에 연락하세요.</p>"
+        },
+        {
+          "h2": "참고한 자료",
+          "html": "<ul><li><a href=\"https://doi.org/10.1111/j.1467-9280.2007.01916.x\">Lieberman et al. (2007), Putting Feelings Into Words, Psychological Science</a></li><li><a href=\"https://doi.org/10.1037/0033-2909.132.6.823\">Frattaroli (2006), Experimental disclosure and its moderators: A meta-analysis, Psychological Bulletin</a></li><li><a href=\"https://doi.org/10.2196/11290\">Smyth et al. (2018), Online Positive Affect Journaling in the Improvement of Mental Distress and Well-Being, JMIR Mental Health</a></li></ul><p>이 글은 일반 정보이며 의료 · 상담 조언이 아닙니다.</p>"
+        }
       ],
       "app": "<p>모찌모는 빈 페이지 대신 <b>말랑한 모찌 친구가 먼저 말을 걸어</b> 하루를 돌아보게 하는 일기 앱입니다. 친구가 묻는 대로 오늘 기분을 다섯 칸 중에서 고르고, 그 칸에 맞는 감정 낱말을 누르고, 있었던 일과 다음에 해 볼 것을 답하면 위 양식이 그대로 남습니다. 적기 힘든 날엔 소리 내어 말해도 되고(기기 안에서 알아듣고 녹음은 저장하지 않습니다), 정해 둔 시간에 알림을 받을 수 있습니다. 한 주는 작은 찹쌀떡 일곱 개로 보여서 빈 날과 남긴 날이 한눈에 보입니다. 가입 · 광고가 없고, 기록은 내 기기와 내 iCloud에만 있으며 암호로 잠글 수 있습니다.</p>",
       "app_note": " · 대화 · 기록 · 알림 · 잠금은 무료, 목표 무제한 · 친구 색 · 기록 내보내기 · 한 달 돌아보기는 Pro",
       "faq": [
-        {"q": "감정일기는 언제 쓰는 게 좋나요?", "a": "정해진 시간은 없지만 하루를 정리하는 잠들기 전이나 저녁이 많이 쓰입니다. 중요한 건 매일 같은 때에 쓰는 것입니다."},
-        {"q": "매일 못 쓰면 의미가 없나요?", "a": "아닙니다. 빠진 날은 그대로 두고 다음 날 다시 쓰면 됩니다. 일주일에 몇 번만 써도 흐름은 보입니다."},
-        {"q": "감정일기와 그냥 일기는 뭐가 다른가요?", "a": "일반 일기는 있었던 일이 중심이고, 감정일기는 그때 든 기분과 그 이름이 중심입니다. 기분 점수와 감정 낱말을 꼭 적는 게 차이입니다."},
-        {"q": "힘든 감정만 적게 되는데 괜찮나요?", "a": "괜찮습니다. 다만 작은 좋은 일도 하나씩 함께 적으면 돌아볼 때 덜 무겁고, 무엇이 나를 낫게 하는지도 보입니다."}
+        {
+          "q": "감정일기는 언제 쓰는 게 좋나요?",
+          "a": "정해진 시간은 없지만 하루를 정리하는 잠들기 전이나 저녁이 많이 쓰입니다. 중요한 건 매일 같은 때에 쓰는 것입니다."
+        },
+        {
+          "q": "매일 못 쓰면 의미가 없나요?",
+          "a": "아닙니다. 빠진 날은 그대로 두고 다음 날 다시 쓰면 됩니다. 일주일에 몇 번만 써도 흐름은 보입니다."
+        },
+        {
+          "q": "감정일기와 그냥 일기는 뭐가 다른가요?",
+          "a": "일반 일기는 있었던 일이 중심이고, 감정일기는 그때 든 기분과 그 이름이 중심입니다. 기분 점수와 감정 낱말을 꼭 적는 게 차이입니다."
+        },
+        {
+          "q": "힘든 감정만 적게 되는데 괜찮나요?",
+          "a": "괜찮습니다. 다만 작은 좋은 일도 하나씩 함께 적으면 돌아볼 때 덜 무겁고, 무엇이 나를 낫게 하는지도 보입니다."
+        }
       ]
     },
     "en": {
@@ -38,27 +83,270 @@
       "h1": "How to start a mood journal (one line a day)",
       "answer": "<p><b>One line a day is enough.</b> At the same time each day: 1) rate your mood from 1 to 5, 2) name the feeling with one word, 3) write one line about what happened. If you have a moment, 4) add one small thing to try tomorrow.</p><p>Example: <b>2 · let down</b> · plans got cancelled last minute · text them first tomorrow</p>",
       "steps": [
-        {"name": "Pick one place and one time", "text": "A paper notebook, the Notes app or a calendar all work. Choose one you always have on you. Tie it to something you already do every day, like brushing your teeth or getting into bed, so you don't forget."},
-        {"name": "Rate your mood", "text": "Pick a number from 1 (really rough) to 5 (good). Don't overthink it; write the first number that comes to mind. Over time the numbers show patterns."},
-        {"name": "Name the feeling", "text": "Instead of \"fine\" or \"bad\", try a more precise word: let down, anxious, drained, proud, excited. If nothing comes, pick one from the feeling words list below."},
-        {"name": "Write one line about what happened", "text": "Write the facts behind the feeling. \"My idea got skipped in the meeting\" helps more later than \"what's wrong with me\"."},
-        {"name": "Add one thing to try (optional)", "text": "Write one tiny thing to try tomorrow. Missed a day? Don't backfill. Just pick it up again the next day."},
-        {"name": "Look back once a week", "text": "Skim the week on the weekend. If your low days share something (short sleep, a certain person, a certain weekday), that's the real payoff of a mood journal."}
+        {
+          "name": "Pick one place and one time",
+          "text": "A paper notebook, the Notes app or a calendar all work. Choose one you always have on you. Tie it to something you already do every day, like brushing your teeth or getting into bed, so you don't forget."
+        },
+        {
+          "name": "Rate your mood",
+          "text": "Pick a number from 1 (really rough) to 5 (good). Don't overthink it; write the first number that comes to mind. Over time the numbers show patterns."
+        },
+        {
+          "name": "Name the feeling",
+          "text": "Instead of \"fine\" or \"bad\", try a more precise word: let down, anxious, drained, proud, excited. If nothing comes, pick one from the feeling words list below."
+        },
+        {
+          "name": "Write one line about what happened",
+          "text": "Write the facts behind the feeling. \"My idea got skipped in the meeting\" helps more later than \"what's wrong with me\"."
+        },
+        {
+          "name": "Add one thing to try (optional)",
+          "text": "Write one tiny thing to try tomorrow. Missed a day? Don't backfill. Just pick it up again the next day."
+        },
+        {
+          "name": "Look back once a week",
+          "text": "Skim the week on the weekend. If your low days share something (short sleep, a certain person, a certain weekday), that's the real payoff of a mood journal."
+        }
       ],
       "sections": [
-        {"h2": "A simple mood journal template", "html": "<table><tr><th>Field</th><th>What to write</th><th>Example</th></tr><tr><td>Date</td><td>Today</td><td>Thu, Dec 18</td></tr><tr><td>Mood</td><td>1 to 5</td><td>2</td></tr><tr><td>Feeling</td><td>One or two words</td><td>let down, drained</td></tr><tr><td>What happened</td><td>One factual line</td><td>Dinner plans got cancelled last minute</td></tr><tr><td>Try next</td><td>One small thing</td><td>Text them first tomorrow</td></tr></table><p>In a notes app, one line does the job: <code>12/18 · 2 · let down · plans cancelled · text first</code></p>"},
-        {"h2": "Feeling words to pick from", "html": "<ul><li><b>Good</b>: proud, excited, calm, grateful, energized, content</li><li><b>Meh</b>: okay, bored, foggy, flat</li><li><b>Low</b>: drained, let down, frustrated, lonely, worried</li><li><b>Really rough</b>: anxious, overwhelmed, hopeless, angry, wronged</li></ul><p>\"Bad\" can mean drained or let down, and each needs something different. Finding the right word is the heart of mood journaling.</p>"},
-        {"h2": "How to keep it going", "html": "<ul><li><b>Keep the bar low.</b> If the rule is one line, you'll still do it on hard days. Write more only when you want to.</li><li><b>Don't aim for good writing.</b> Spelling and grammar don't matter. Nobody else reads it.</li><li><b>Don't punish missed days.</b> Coming back matters more than a streak.</li><li><b>Log the good bits too.</b> A journal of only hard days gets heavy. Add one small good thing in the same line.</li></ul>"},
-        {"h2": "What research says", "html": "<p>In one brain-imaging study, simply putting a feeling into words (affect labeling) reduced activity in the brain's alarm center (Lieberman et al., 2007). Expressive writing about feelings and experiences has been linked to small improvements in health measures across many studies, though effects are modest and vary from person to person (Frattaroli, 2006 meta-analysis). A randomized trial found that about 15 minutes of positive affect journaling, three times a week for 12 weeks, reduced anxiety and mental distress (Smyth et al., 2018).</p><p><b>A mood journal is not a substitute for treatment.</b> If low mood or anxiety lasts more than two weeks or gets in the way of daily life, talk to a doctor or counselor. If you're thinking about harming yourself, get help now: in the US call or text <b>988</b>, in the UK call Samaritans on <b>116 123</b>, or call your local emergency number.</p>"},
-        {"h2": "Sources", "html": "<ul><li><a href=\"https://doi.org/10.1111/j.1467-9280.2007.01916.x\">Lieberman et al. (2007), Putting Feelings Into Words, Psychological Science</a></li><li><a href=\"https://doi.org/10.1037/0033-2909.132.6.823\">Frattaroli (2006), Experimental disclosure and its moderators: A meta-analysis, Psychological Bulletin</a></li><li><a href=\"https://doi.org/10.2196/11290\">Smyth et al. (2018), Online Positive Affect Journaling in the Improvement of Mental Distress and Well-Being, JMIR Mental Health</a></li></ul><p>General information, not medical or mental health advice.</p>"}
+        {
+          "h2": "A simple mood journal template",
+          "html": "<table><tr><th>Field</th><th>What to write</th><th>Example</th></tr><tr><td>Date</td><td>Today</td><td>Thu, Dec 18</td></tr><tr><td>Mood</td><td>1 to 5</td><td>2</td></tr><tr><td>Feeling</td><td>One or two words</td><td>let down, drained</td></tr><tr><td>What happened</td><td>One factual line</td><td>Dinner plans got cancelled last minute</td></tr><tr><td>Try next</td><td>One small thing</td><td>Text them first tomorrow</td></tr></table><p>In a notes app, one line does the job: <code>12/18 · 2 · let down · plans cancelled · text first</code></p>"
+        },
+        {
+          "h2": "Feeling words to pick from",
+          "html": "<ul><li><b>Good</b>: proud, excited, calm, grateful, energized, content</li><li><b>Meh</b>: okay, bored, foggy, flat</li><li><b>Low</b>: drained, let down, frustrated, lonely, worried</li><li><b>Really rough</b>: anxious, overwhelmed, hopeless, angry, wronged</li></ul><p>\"Bad\" can mean drained or let down, and each needs something different. Finding the right word is the heart of mood journaling.</p>"
+        },
+        {
+          "h2": "How to keep it going",
+          "html": "<ul><li><b>Keep the bar low.</b> If the rule is one line, you'll still do it on hard days. Write more only when you want to.</li><li><b>Don't aim for good writing.</b> Spelling and grammar don't matter. Nobody else reads it.</li><li><b>Don't punish missed days.</b> Coming back matters more than a streak.</li><li><b>Log the good bits too.</b> A journal of only hard days gets heavy. Add one small good thing in the same line.</li></ul>"
+        },
+        {
+          "h2": "What research says",
+          "html": "<p>In one brain-imaging study, simply putting a feeling into words (affect labeling) reduced activity in the brain's alarm center (Lieberman et al., 2007). Expressive writing about feelings and experiences has been linked to small improvements in health measures across many studies, though effects are modest and vary from person to person (Frattaroli, 2006 meta-analysis). A randomized trial found that about 15 minutes of positive affect journaling, three times a week for 12 weeks, reduced anxiety and mental distress (Smyth et al., 2018).</p><p><b>A mood journal is not a substitute for treatment.</b> If low mood or anxiety lasts more than two weeks or gets in the way of daily life, talk to a doctor or counselor. If you're thinking about harming yourself, get help now: in the US call or text <b>988</b>, in the UK call Samaritans on <b>116 123</b>, or call your local emergency number.</p>"
+        },
+        {
+          "h2": "Sources",
+          "html": "<ul><li><a href=\"https://doi.org/10.1111/j.1467-9280.2007.01916.x\">Lieberman et al. (2007), Putting Feelings Into Words, Psychological Science</a></li><li><a href=\"https://doi.org/10.1037/0033-2909.132.6.823\">Frattaroli (2006), Experimental disclosure and its moderators: A meta-analysis, Psychological Bulletin</a></li><li><a href=\"https://doi.org/10.2196/11290\">Smyth et al. (2018), Online Positive Affect Journaling in the Improvement of Mental Distress and Well-Being, JMIR Mental Health</a></li></ul><p>General information, not medical or mental health advice.</p>"
+        }
       ],
       "app": "<p>Mochimo swaps the blank page for <b>a squishy mochi friend that speaks first</b> and walks you through your day. Pick your mood on a five-step scale, tap a feeling word that fits, then answer what happened and what you'll try next, and the template above is saved for you. On days when typing is too much, just say it out loud (speech is recognized on your device and recordings are never saved), and get a reminder at a time you choose. Each week shows up as seven little mochi, so the days you checked in and the days you missed are easy to see. No sign-up, no ads; entries stay on your device and in your own iCloud, and you can lock the app with a passcode.</p>",
       "app_note": " · chatting, entries, reminders and passcode lock are free; unlimited goals, friend colors, export and the monthly review are Pro",
       "faq": [
-        {"q": "When is the best time to write in a mood journal?", "a": "There's no right time, but evenings or just before bed are common because the day is done. What matters most is writing at the same time each day."},
-        {"q": "Is it pointless if I skip days?", "a": "No. Leave the gap and pick it up the next day. Even a few entries a week will show patterns."},
-        {"q": "How is a mood journal different from a regular diary?", "a": "A diary centers on what happened. A mood journal centers on how you felt and what to call it, so you always log a mood rating and a feeling word."},
-        {"q": "I only ever write about bad days. Is that okay?", "a": "Yes. Adding one small good thing each time makes it lighter to look back on and shows you what helps."}
+        {
+          "q": "When is the best time to write in a mood journal?",
+          "a": "There's no right time, but evenings or just before bed are common because the day is done. What matters most is writing at the same time each day."
+        },
+        {
+          "q": "Is it pointless if I skip days?",
+          "a": "No. Leave the gap and pick it up the next day. Even a few entries a week will show patterns."
+        },
+        {
+          "q": "How is a mood journal different from a regular diary?",
+          "a": "A diary centers on what happened. A mood journal centers on how you felt and what to call it, so you always log a mood rating and a feeling word."
+        },
+        {
+          "q": "I only ever write about bad days. Is that okay?",
+          "a": "Yes. Adding one small good thing each time makes it lighter to look back on and shows you what helps."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Cách viết nhật ký cảm xúc mỗi ngày: chỉ một dòng, ba phút",
+      "description": "Không cần viết dài. Chấm điểm tâm trạng, gọi tên cảm xúc, viết một dòng chuyện đã xảy ra. Mẫu nhật ký đơn giản, danh sách từ chỉ cảm xúc và mẹo để duy trì.",
+      "h1": "Cách viết nhật ký cảm xúc (mỗi ngày một dòng)",
+      "answer": "<p><b>Mỗi ngày một dòng là đủ.</b> Vào cùng một giờ mỗi ngày: 1) chấm tâm trạng từ 1 đến 5, 2) gọi tên cảm xúc bằng một từ, 3) viết một dòng về chuyện đã xảy ra. Nếu còn chút thời gian, 4) thêm một việc nhỏ muốn thử ngày mai.</p><p>Ví dụ: <b>2 · hụt hẫng</b> · bạn hủy hẹn phút chót · mai mình nhắn trước</p>",
+      "steps": [
+        {
+          "name": "Chọn một chỗ và một giờ",
+          "text": "Sổ tay, ứng dụng Ghi chú hay lịch đều được, miễn là thứ bạn luôn mang theo. Gắn nó với việc bạn đã làm hằng ngày, như đánh răng hay lên giường, để khỏi quên."
+        },
+        {
+          "name": "Chấm điểm tâm trạng",
+          "text": "Chọn một số từ 1 (rất tệ) đến 5 (tốt). Đừng nghĩ lâu, ghi con số đầu tiên hiện ra. Lâu dần các con số sẽ cho thấy quy luật."
+        },
+        {
+          "name": "Gọi tên cảm xúc",
+          "text": "Thay vì \"ổn\" hay \"tệ\", thử một từ chính xác hơn: hụt hẫng, lo lắng, kiệt sức, tự hào, háo hức. Nếu chưa nghĩ ra, chọn một từ trong danh sách bên dưới."
+        },
+        {
+          "name": "Viết một dòng về chuyện đã xảy ra",
+          "text": "Ghi sự việc đứng sau cảm xúc. \"Ý kiến của mình bị bỏ qua trong cuộc họp\" giúp ích về sau hơn là \"sao mình tệ vậy\"."
+        },
+        {
+          "name": "Thêm một việc muốn thử (không bắt buộc)",
+          "text": "Viết một việc thật nhỏ để thử ngày mai. Lỡ bỏ một ngày? Đừng viết bù, cứ tiếp tục từ hôm sau."
+        },
+        {
+          "name": "Mỗi tuần đọc lại một lần",
+          "text": "Cuối tuần đọc lướt lại. Nếu những ngày tâm trạng thấp có điểm chung (ngủ ít, một người nào đó, một ngày cố định trong tuần), đó chính là điều quý nhất nhật ký cảm xúc mang lại."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Mẫu nhật ký cảm xúc đơn giản",
+          "html": "<table><tr><th>Mục</th><th>Ghi gì</th><th>Ví dụ</th></tr><tr><td>Ngày</td><td>Hôm nay</td><td>Thứ Năm, 18/12</td></tr><tr><td>Tâm trạng</td><td>1 đến 5</td><td>2</td></tr><tr><td>Cảm xúc</td><td>Một hai từ</td><td>hụt hẫng, mệt</td></tr><tr><td>Chuyện gì</td><td>Một dòng sự việc</td><td>Bạn hủy hẹn ăn tối phút chót</td></tr><tr><td>Thử tiếp</td><td>Một việc nhỏ</td><td>Mai mình nhắn trước</td></tr></table><p>Trong ứng dụng ghi chú, một dòng là đủ: <code>18/12 · 2 · hụt hẫng · bị hủy hẹn · nhắn trước</code></p>"
+        },
+        {
+          "h2": "Từ chỉ cảm xúc để chọn",
+          "html": "<ul><li><b>Tốt</b>: tự hào, háo hức, bình yên, biết ơn, tràn năng lượng, hài lòng</li><li><b>Bình thường</b>: tạm ổn, chán, lơ mơ, nhạt</li><li><b>Thấp</b>: kiệt sức, hụt hẫng, bực bội, cô đơn, lo</li><li><b>Rất tệ</b>: lo âu, quá tải, tuyệt vọng, tức giận, oan ức</li></ul><p>\"Tệ\" có thể là kiệt sức hoặc hụt hẫng, và mỗi thứ cần một cách khác nhau. Tìm đúng từ là phần cốt lõi của nhật ký cảm xúc.</p>"
+        },
+        {
+          "h2": "Làm sao để duy trì",
+          "html": "<ul><li><b>Đặt mức thật thấp.</b> Nếu quy tắc chỉ là một dòng, ngày khó khăn bạn vẫn viết được. Muốn viết nhiều thì cứ viết.</li><li><b>Không cần viết hay.</b> Chính tả, câu cú không quan trọng, chẳng ai đọc.</li><li><b>Đừng tự phạt khi bỏ ngày.</b> Quay lại quan trọng hơn chuỗi ngày liên tục.</li><li><b>Ghi cả chuyện vui.</b> Nhật ký chỉ toàn ngày buồn sẽ nặng nề. Thêm một điều nhỏ tốt đẹp vào cùng dòng.</li></ul>"
+        },
+        {
+          "h2": "Lưu ý",
+          "html": "<p><b>Nhật ký cảm xúc không thay thế được việc điều trị.</b> Nếu tâm trạng buồn hay lo âu kéo dài hơn hai tuần hoặc ảnh hưởng tới sinh hoạt, hãy gặp bác sĩ hoặc chuyên gia tâm lý. Nếu bạn đang nghĩ tới việc làm hại bản thân, hãy tìm người giúp ngay hoặc gọi cấp cứu <b>115</b>.</p><p>Đây là thông tin chung, không phải lời khuyên y tế.</p>"
+        }
+      ],
+      "app": "<p>Mochimo thay trang giấy trắng bằng <b>một bé mochi mềm mại luôn mở lời trước</b> và cùng bạn nhìn lại một ngày. Chọn tâm trạng trên thang năm bậc, chạm vào từ chỉ cảm xúc hợp với mình, rồi trả lời chuyện gì đã xảy ra và lần sau sẽ thử gì, thế là mẫu nhật ký ở trên được lưu sẵn. Ngày ngại gõ chữ thì cứ nói thành tiếng (giọng nói được nhận dạng ngay trên máy, không lưu bản ghi âm), và đặt lời nhắc vào giờ bạn muốn. Mỗi tuần hiện thành bảy chiếc mochi nhỏ, nhìn là biết ngày nào đã ghi, ngày nào bỏ lỡ. Không cần đăng ký, không quảng cáo; dữ liệu nằm trên máy và iCloud của bạn, có thể khóa ứng dụng bằng mật mã.</p>",
+      "app_note": " · trò chuyện, nhật ký, lời nhắc và khóa mật mã miễn phí; không giới hạn mục tiêu, màu cho bé, xuất dữ liệu và tổng kết tháng là Pro",
+      "faq": [
+        {
+          "q": "Nên viết nhật ký cảm xúc lúc nào?",
+          "a": "Không có giờ đúng, nhưng buổi tối hoặc trước khi ngủ là phổ biến vì một ngày đã xong. Quan trọng nhất là viết vào cùng một giờ mỗi ngày."
+        },
+        {
+          "q": "Bỏ vài ngày thì có vô ích không?",
+          "a": "Không. Cứ để trống và tiếp tục từ hôm sau. Chỉ vài dòng mỗi tuần cũng đủ thấy quy luật."
+        },
+        {
+          "q": "Nhật ký cảm xúc khác nhật ký thường thế nào?",
+          "a": "Nhật ký thường xoay quanh chuyện đã xảy ra. Nhật ký cảm xúc xoay quanh việc bạn thấy thế nào và gọi tên nó, nên luôn có điểm tâm trạng và một từ chỉ cảm xúc."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo empezar un diario emocional: una línea al día, tres minutos",
+      "description": "No hace falta escribir páginas. Puntúa tu ánimo, ponle nombre a la emoción y escribe una línea sobre lo que pasó. Plantilla sencilla, lista de emociones y trucos para no dejarlo.",
+      "h1": "Cómo empezar un diario emocional (una línea al día)",
+      "answer": "<p><b>Con una línea al día basta.</b> Cada día a la misma hora: 1) puntúa tu ánimo del 1 al 5, 2) nombra la emoción con una palabra, 3) escribe una línea sobre lo que pasó. Si tienes un momento, 4) añade una cosa pequeña que probar mañana.</p><p>Ejemplo: <b>2 · decepcionado</b> · me cancelaron el plan a última hora · mañana le escribo yo primero</p>",
+      "steps": [
+        {
+          "name": "Elige un sitio y una hora",
+          "text": "Una libreta, la app Notas o el calendario valen. Elige algo que lleves siempre encima y átalo a algo que ya haces cada día, como lavarte los dientes o meterte en la cama."
+        },
+        {
+          "name": "Puntúa tu ánimo",
+          "text": "Elige un número del 1 (fatal) al 5 (bien). No lo pienses mucho, apunta el primero que te venga. Con el tiempo los números muestran patrones."
+        },
+        {
+          "name": "Ponle nombre a la emoción",
+          "text": "En lugar de \"bien\" o \"mal\", prueba una palabra más precisa: decepcionado, inquieto, agotado, orgulloso, ilusionado. Si no sale ninguna, elige una de la lista de abajo."
+        },
+        {
+          "name": "Escribe una línea sobre lo que pasó",
+          "text": "Apunta los hechos que hay detrás de la emoción. \"En la reunión pasaron de mi idea\" te servirá más luego que \"qué me pasa\"."
+        },
+        {
+          "name": "Añade algo que probar (opcional)",
+          "text": "Escribe una cosa mínima para mañana. ¿Te saltaste un día? No lo rellenes a posteriori, retómalo al día siguiente."
+        },
+        {
+          "name": "Relee una vez por semana",
+          "text": "Repasa la semana el fin de semana. Si tus días bajos tienen algo en común (poco sueño, cierta persona, cierto día), eso es lo más valioso que te da un diario emocional."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Plantilla sencilla de diario emocional",
+          "html": "<table><tr><th>Campo</th><th>Qué escribir</th><th>Ejemplo</th></tr><tr><td>Fecha</td><td>Hoy</td><td>jueves 18/12</td></tr><tr><td>Ánimo</td><td>Del 1 al 5</td><td>2</td></tr><tr><td>Emoción</td><td>Una o dos palabras</td><td>decepcionado, agotado</td></tr><tr><td>Qué pasó</td><td>Una línea con los hechos</td><td>Me cancelaron la cena a última hora</td></tr><tr><td>Probar</td><td>Una cosa pequeña</td><td>Mañana escribo yo primero</td></tr></table><p>En una app de notas, una línea es suficiente: <code>18/12 · 2 · decepcionado · cena cancelada · escribir yo primero</code></p>"
+        },
+        {
+          "h2": "Palabras para nombrar emociones",
+          "html": "<ul><li><b>Bien</b>: orgulloso, ilusionado, tranquilo, agradecido, con energía, satisfecho</li><li><b>Regular</b>: normal, aburrido, espeso, apático</li><li><b>Bajo</b>: agotado, decepcionado, frustrado, solo, preocupado</li><li><b>Fatal</b>: angustiado, desbordado, sin esperanza, enfadado, dolido</li></ul><p>\"Mal\" puede ser agotado o decepcionado, y cada cosa pide algo distinto. Dar con la palabra justa es el centro de un diario emocional.</p>"
+        },
+        {
+          "h2": "Cómo no dejarlo",
+          "html": "<ul><li><b>Pon el listón bajo.</b> Si la norma es una línea, la escribirás incluso los días malos. Escribe más solo si te apetece.</li><li><b>No busques escribir bien.</b> La ortografía da igual, nadie más lo lee.</li><li><b>No te castigues por los días perdidos.</b> Volver importa más que la racha.</li><li><b>Apunta también lo bueno.</b> Un diario solo de días malos pesa. Añade una cosa buena pequeña en la misma línea.</li></ul>"
+        },
+        {
+          "h2": "Importante",
+          "html": "<p><b>Un diario emocional no sustituye a un tratamiento.</b> Si el bajón o la ansiedad duran más de dos semanas o te impiden hacer tu vida, habla con tu médico o con un psicólogo. Si piensas en hacerte daño, pide ayuda ahora: en España llama al <b>024</b> o al <b>112</b>.</p><p>Información general, no es consejo médico.</p>"
+        }
+      ],
+      "app": "<p>Mochimo cambia la página en blanco por <b>un amigo mochi blandito que te habla primero</b> y repasa el día contigo. Elige tu ánimo en una escala de cinco, toca la palabra que mejor encaja y responde qué pasó y qué probarás la próxima vez: la plantilla de arriba queda guardada sola. Los días que no te apetece escribir, dilo en voz alta (la voz se reconoce en el propio dispositivo y no se guardan grabaciones), y recibe un recordatorio a la hora que elijas. Cada semana aparece como siete mochis pequeños, así ves de un vistazo qué días escribiste y cuáles no. Sin registro ni anuncios; tus entradas se quedan en tu dispositivo y en tu iCloud, y puedes bloquear la app con un código.</p>",
+      "app_note": " · charlar, entradas, recordatorios y bloqueo con código son gratis; metas ilimitadas, colores del amigo, exportar y el resumen mensual son Pro",
+      "faq": [
+        {
+          "q": "¿Cuál es el mejor momento para escribir el diario emocional?",
+          "a": "No hay uno correcto, pero la noche o justo antes de dormir es lo más habitual porque el día ya ha terminado. Lo importante es escribir siempre a la misma hora."
+        },
+        {
+          "q": "¿Sirve de algo si me salto días?",
+          "a": "Sí. Deja el hueco y sigue al día siguiente. Con unas pocas entradas por semana ya se ven patrones."
+        },
+        {
+          "q": "¿En qué se diferencia de un diario normal?",
+          "a": "Un diario normal se centra en lo que pasó. Uno emocional se centra en cómo te sentiste y cómo llamarlo, por eso siempre lleva una puntuación de ánimo y una palabra de emoción."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "情绪日记怎么写？每天一句话、三分钟就够",
+      "description": "不用写长篇。给心情打分、给情绪起个名字、写一句发生了什么。附简单模板、情绪词表和坚持下去的小方法。",
+      "h1": "情绪日记怎么写（每天一句话）",
+      "answer": "<p><b>每天一句话就够了。</b>每天固定一个时间：1）给心情打 1 到 5 分，2）用一个词说出现在的情绪，3）写一句今天发生了什么。有空的话，4）再写一件明天想试试的小事。</p><p>例子：<b>2 · 失落</b> · 约好的饭局临时取消 · 明天我先发消息</p>",
+      "steps": [
+        {
+          "name": "定一个地方、一个时间",
+          "text": "纸本、备忘录或日历都行，选一个你随身带着的。把它挂在每天都会做的事情后面，比如刷完牙、躺上床的时候，就不容易忘。"
+        },
+        {
+          "name": "给心情打分",
+          "text": "从 1（很糟）到 5（很好）选一个数，不用多想，写下第一个冒出来的数字。时间久了，数字会显出规律。"
+        },
+        {
+          "name": "给情绪起个名字",
+          "text": "别只写「还行」「不好」，试试更准确的词：失落、焦躁、累垮了、骄傲、期待。想不出来就从下面的词表里挑一个。"
+        },
+        {
+          "name": "写一句发生了什么",
+          "text": "写下情绪背后的事实。「开会时我的想法被跳过了」比「我怎么这么差」更有用。"
+        },
+        {
+          "name": "加一件想试的事（可选）",
+          "text": "写一件明天能做的小事。漏了一天也别补写，第二天接着写就好。"
+        },
+        {
+          "name": "每周回看一次",
+          "text": "周末把这一周扫一遍。如果低落的日子有共同点（睡得少、某个人、某一天），这就是情绪日记最大的收获。"
+        }
+      ],
+      "sections": [
+        {
+          "h2": "简单的情绪日记模板",
+          "html": "<table><tr><th>项目</th><th>写什么</th><th>例子</th></tr><tr><td>日期</td><td>今天</td><td>12月18日 周四</td></tr><tr><td>心情</td><td>1 到 5 分</td><td>2</td></tr><tr><td>情绪</td><td>一两个词</td><td>失落、累</td></tr><tr><td>发生了什么</td><td>一句事实</td><td>约好的晚饭临时取消</td></tr><tr><td>下次试试</td><td>一件小事</td><td>明天我先发消息</td></tr></table><p>在备忘录里写一行就行：<code>12/18 · 2 · 失落 · 饭局取消 · 先发消息</code></p>"
+        },
+        {
+          "h2": "情绪词表",
+          "html": "<ul><li><b>好</b>：骄傲、期待、平静、感激、有干劲、满足</li><li><b>一般</b>：还行、无聊、发懵、没劲</li><li><b>低落</b>：累垮了、失落、烦躁、孤单、担心</li><li><b>很糟</b>：焦虑、崩溃、绝望、生气、委屈</li></ul><p>「不好」可能是累，也可能是失落，需要的东西完全不同。找到准确的词，就是情绪日记的核心。</p>"
+        },
+        {
+          "h2": "怎么坚持下去",
+          "html": "<ul><li><b>门槛放低。</b>规定只写一句，难熬的日子也写得下去。想多写再多写。</li><li><b>不求写得好。</b>错字语法都无所谓，没人会看。</li><li><b>漏了不惩罚自己。</b>重新开始比连续打卡更重要。</li><li><b>好事也记。</b>只记坏日子会越看越沉，在同一句里加一件小小的好事。</li></ul>"
+        },
+        {
+          "h2": "注意",
+          "html": "<p><b>情绪日记不能代替治疗。</b>如果低落或焦虑持续两周以上，或者影响到日常生活，请找医生或心理咨询师聊聊。如果你有伤害自己的想法，请马上向身边的人求助，或拨打急救电话 <b>120</b>。</p><p>以上为一般信息，不构成医疗建议。</p>"
+        }
+      ],
+      "app": "<p>Mochimo 把空白的一页换成<b>一只会先开口的软糯麻薯小伙伴</b>，陪你回顾这一天。在五档里选好心情，点一个合适的情绪词，再回答发生了什么、下次想试什么，上面的模板就自动存好了。不想打字的日子直接说出来（语音在设备上识别，不保存录音），还可以在你选的时间收到提醒。每周显示成七个小麻薯，哪天写了、哪天漏了一眼就能看到。无需注册，没有广告；记录保存在你的设备和你自己的 iCloud 里，还能用密码锁住 App。</p>",
+      "app_note": " · 聊天、记录、提醒和密码锁免费；无限目标、小伙伴颜色、导出和月度回顾为 Pro",
+      "faq": [
+        {
+          "q": "什么时候写情绪日记最好？",
+          "a": "没有标准答案，晚上或睡前最常见，因为一天已经结束。最重要的是每天固定在同一个时间写。"
+        },
+        {
+          "q": "漏写几天是不是就没用了？",
+          "a": "不是。空着就好，第二天接着写。一周写几次也能看出规律。"
+        },
+        {
+          "q": "情绪日记和普通日记有什么不同？",
+          "a": "普通日记记的是发生了什么，情绪日记记的是你感觉怎样、怎么称呼它，所以每次都有心情分数和一个情绪词。"
+        }
       ]
     }
   }

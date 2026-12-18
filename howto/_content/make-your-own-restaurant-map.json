@@ -114,6 +114,180 @@
           "a": "Make two lists, such as \"Tried\" and \"Want to try\", and move a place over after you go."
         }
       ]
+    },
+    "vi": {
+      "title": "Cách lưu quán ăn ngon trên Google Maps thành bản đồ của riêng bạn",
+      "description": "Tạo danh sách trên Google Maps hoặc hướng dẫn trên Apple Maps để ghim quán ngon, thêm ghi chú, chia sẻ cho bạn bè, và những điểm danh sách bản đồ còn thiếu.",
+      "h1": "Cách tạo bản đồ quán ăn ngon của riêng bạn",
+      "answer": "<p><b>Không cần ứng dụng riêng.</b> Trên Google Maps, tạo một <b>danh sách mới</b> (ví dụ \"Quán ruột\"), rồi bấm <b>Lưu</b> ở quán bất kỳ và chọn danh sách đó. Mở danh sách ra là thấy mọi quán thành ghim trên bản đồ. Mỗi quán có thể thêm ghi chú, và cả danh sách chia sẻ được cho bạn bè.</p><p>Trên iPhone, Apple Maps cũng làm được việc này bằng <b>hướng dẫn</b>.</p>",
+      "steps": [
+        {
+          "name": "Tạo một danh sách cho quán ăn",
+          "text": "Trong ứng dụng Google Maps, mở tab <b>Bạn</b> rồi chọn <b>Danh sách mới</b>. Đặt tên, thêm mô tả nếu muốn, rồi bấm <b>Lưu</b>. Muốn tách quán đã ăn và quán muốn thử? Tạo hai danh sách."
+        },
+        {
+          "name": "Lưu quán vào danh sách",
+          "text": "Tìm tên quán hoặc chạm vào quán trên bản đồ, rồi chạm vào tên hay địa chỉ ở dưới để mở trang quán. Bấm <b>Lưu</b> và chọn danh sách. Lần sau mở danh sách, mọi quán đã lưu hiện thành ghim."
+        },
+        {
+          "name": "Ghi chú cho từng quán",
+          "text": "Vào tab <b>Bạn</b>, mở danh sách, chọn quán và bấm thêm ghi chú. Ghi món đã gọi, ngon tới đâu, có muốn quay lại không."
+        },
+        {
+          "name": "Chia sẻ cho bạn bè",
+          "text": "Ở tab <b>Bạn</b>, bấm nút thêm cạnh danh sách rồi chọn chia sẻ để lấy đường link. Muốn bạn bè cùng thêm quán, mời họ làm cộng tác viên."
+        },
+        {
+          "name": "Ăn tới đâu ghi tới đó",
+          "text": "Đừng cố làm một lần cho xong. Mỗi bữa ăn lưu một quán, viết một dòng ghi chú, vài tháng sau bạn có tấm bản đồ những quán ngon nhất mình từng ăn."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Dùng Apple Maps trên iPhone (hướng dẫn)",
+          "html": "<p>Trong Apple Maps, <b>hướng dẫn</b> dùng được như một danh sách quán.</p><ul><li><b>Tạo hướng dẫn</b>: mở Bản đồ, chạm vào mục hướng dẫn của bạn, bấm nút thêm, đặt tên rồi bấm Xong.</li><li><b>Lưu quán</b>: trên thẻ địa điểm, bấm nút thêm (···), chọn thêm vào hướng dẫn, chọn hướng dẫn rồi bấm Xong.</li><li><b>Chia sẻ</b>: mở hướng dẫn và bấm nút chia sẻ.</li></ul><p>Tên nút có thể khác đôi chút tùy phiên bản iOS và Google Maps.</p>"
+        },
+        {
+          "h2": "Danh sách trên bản đồ còn thiếu gì",
+          "html": "<table><tr><th>Bạn muốn</th><th>Danh sách trên ứng dụng bản đồ</th></tr><tr><td>Xem mọi quán trên một bản đồ</td><td>Được</td></tr><tr><td>Ghi chú cho mỗi quán</td><td>Được, mỗi quán một ghi chú</td></tr><tr><td>Mỗi lần ghé có ngày, số sao, ảnh riêng</td><td>Không hẳn, phải sửa đi sửa lại một ghi chú</td></tr><tr><td>Đã ghé mấy lần, điểm trung bình</td><td>Phải tự đếm</td></tr><tr><td>Cùng bạn bè làm chung</td><td>Được trên Google Maps</td></tr></table><p>Nếu chỉ cần bản đồ \"quán ngon\", danh sách trên ứng dụng bản đồ là đủ. Nếu hay quay lại quán quen và muốn nhớ từng bữa, một ứng dụng nhật ký ăn uống sẽ tiện hơn.</p>"
+        },
+        {
+          "h2": "Nguồn",
+          "html": "<ul><li><a href=\"https://support.google.com/maps/answer/7280933?hl=vi&amp;co=GENIE.Platform%3DiOS\">Trợ giúp Google Maps: Tạo, chia sẻ và sử dụng danh sách địa điểm</a></li><li><a href=\"https://support.apple.com/vi-vn/guide/iphone/iph0a53d4d7f/ios\">Hướng dẫn sử dụng iPhone: Sắp xếp địa điểm bằng hướng dẫn</a></li></ul>"
+        }
+      ],
+      "app": "<p>Insaeng là <b>bản đồ ẩm thực chỉ gồm những quán do chính bạn chọn</b>. Tìm quán hoặc chọn một điểm trên bản đồ để lưu, quán hiện thành con dấu ghé thăm và đầy thêm sau mỗi lần bạn đến. Tách riêng <b>Đã đến</b> và <b>Muốn đến</b>, mỗi lần ghé lưu ngày, số sao, món đã ăn, ảnh và ghi chú, nên mỗi quán tự có số lần ghé và số sao trung bình. Đến bốn lần, ứng dụng công nhận bạn là khách quen. Chỉ đường và gọi điện chỉ một chạm. Không cần đăng ký, không quảng cáo, dữ liệu nằm trên máy bạn, và xuất được danh sách quán, lượt ghé ra CSV.</p>",
+      "app_note": " · miễn phí tới 30 quán; Plus lưu không giới hạn; Pro thêm sao lưu iCloud và nhắc ghi chép sau khi ghé",
+      "faq": [
+        {
+          "q": "Người khác có xem được danh sách đã lưu trên Google Maps không?",
+          "a": "Không, trừ khi bạn chia sẻ. Danh sách là riêng tư cho đến khi bạn tạo đường link chia sẻ."
+        },
+        {
+          "q": "Apple Maps có ghi chú cho quán được không?",
+          "a": "Được. Mở thẻ địa điểm, bấm nút thêm rồi chọn thêm ghi chú."
+        },
+        {
+          "q": "Làm sao tách quán đã ăn và quán muốn thử?",
+          "a": "Tạo hai danh sách, ví dụ \"Đã ăn\" và \"Muốn thử\", ăn xong thì chuyển quán sang danh sách kia."
+        }
+      ]
+    },
+    "es": {
+      "title": "Cómo guardar restaurantes en Google Maps y crear tu propio mapa",
+      "description": "Crea una lista en Google Maps o una guía en Apple Maps para guardar tus restaurantes, añadir notas y compartirla. Y lo que estas listas no hacen bien.",
+      "h1": "Cómo crear tu propio mapa de restaurantes",
+      "answer": "<p><b>No necesitas una app especial.</b> En Google Maps crea una <b>lista nueva</b> (por ejemplo \"Sitios para repetir\"), toca <b>Guardar</b> en cualquier restaurante y elige esa lista. Al abrirla verás todos los sitios como chinchetas en el mapa. Puedes añadir una nota a cada uno y compartir la lista con tus amigos.</p><p>En iPhone puedes hacer lo mismo en Apple Maps con una <b>guía</b>.</p>",
+      "steps": [
+        {
+          "name": "Crea una lista para restaurantes",
+          "text": "En la app de Google Maps, ve a la pestaña <b>Tú</b> y toca <b>Nueva lista</b>. Ponle nombre, una descripción si quieres, y toca <b>Guardar</b>. ¿Quieres separar los sitios probados de los pendientes? Haz dos listas."
+        },
+        {
+          "name": "Guarda un restaurante en ella",
+          "text": "Busca el restaurante o tócalo en el mapa y abre su ficha desde el nombre o la dirección de abajo. Toca <b>Guardar</b> y elige tu lista. Cuando abras la lista, todos tus sitios aparecerán en el mapa."
+        },
+        {
+          "name": "Añade una nota a cada sitio",
+          "text": "En la pestaña <b>Tú</b>, abre la lista, elige un sitio y añade una nota. Apunta qué pediste, qué tal estaba y si volverías."
+        },
+        {
+          "name": "Compártela",
+          "text": "En la pestaña <b>Tú</b>, toca el botón de más opciones junto a la lista y luego compartir para obtener un enlace. Si quieres que tus amigos también añadan sitios, invítalos como colaboradores."
+        },
+        {
+          "name": "Ve añadiendo sobre la marcha",
+          "text": "No intentes hacerlo todo de una vez. Un sitio guardado y una línea de nota después de cada comida, y en unos meses tendrás el mapa de todo lo bueno que has comido en tu ciudad."
+        }
+      ],
+      "sections": [
+        {
+          "h2": "Con Apple Maps en iPhone (guías)",
+          "html": "<p>En Apple Maps, las <b>guías</b> sirven como listas de restaurantes.</p><ul><li><b>Crear una guía</b>: abre Mapas, ve a tus guías, toca el botón de añadir, escribe un nombre y toca OK.</li><li><b>Guardar un restaurante</b>: en la ficha del sitio toca el botón Más (···), elige añadir a una guía y selecciona la tuya.</li><li><b>Compartir</b>: abre la guía y toca el botón de compartir.</li></ul><p>Los nombres de los botones pueden variar un poco según la versión de iOS y de Google Maps.</p>"
+        },
+        {
+          "h2": "Lo que no hacen bien las listas del mapa",
+          "html": "<table><tr><th>Lo que quieres</th><th>Listas en la app de mapas</th></tr><tr><td>Ver tus restaurantes en un mapa</td><td>Sí</td></tr><tr><td>Una nota por sitio</td><td>Sí, una sola nota</td></tr><tr><td>Fecha, puntuación y fotos de cada visita</td><td>No del todo, reescribes la misma nota</td></tr><tr><td>Cuántas veces has ido y tu nota media</td><td>Lo cuentas tú</td></tr><tr><td>Hacerla con amigos</td><td>Sí en Google Maps, con colaboradores</td></tr></table><p>Para un mapa sencillo de \"sitios que estaban buenos\", una lista en la app de mapas es suficiente. Si vuelves a los mismos sitios y quieres recordar cada comida, una app de diario gastronómico es más cómoda.</p>"
+        },
+        {
+          "h2": "Fuentes",
+          "html": "<ul><li><a href=\"https://support.google.com/maps/answer/7280933?hl=es&amp;co=GENIE.Platform%3DiOS\">Ayuda de Google Maps: Crear, compartir y usar listas de sitios</a></li><li><a href=\"https://support.apple.com/es-es/guide/iphone/iph0a53d4d7f/ios\">Manual de uso del iPhone: Organizar sitios con guías</a></li></ul>"
+        }
+      ],
+      "app": "<p>Insaeng es <b>un mapa gastronómico hecho solo con los restaurantes que tú eliges</b>. Busca un sitio o elige un punto en el mapa para guardarlo, y aparece como un sello de visita que se llena un poco más cada vez que vas. Separa <b>Visitados</b> y <b>Por visitar</b>, y guarda cada visita con su fecha, puntuación, platos, fotos y notas, de modo que cada sitio acumula su número de visitas y su puntuación media. Ve cuatro veces y la app te reconoce como habitual. Cómo llegar y llamar están a un toque. Sin registro ni anuncios, tus datos se quedan en tu dispositivo y puedes exportar restaurantes y visitas en CSV.</p>",
+      "app_note": " · gratis hasta 30 restaurantes; ilimitados con Plus; copia en iCloud y recordatorio tras la visita con Pro",
+      "faq": [
+        {
+          "q": "¿Otras personas pueden ver mis listas guardadas en Google Maps?",
+          "a": "No, salvo que las compartas. Una lista es privada hasta que creas un enlace para compartirla."
+        },
+        {
+          "q": "¿Se pueden añadir notas a un restaurante en Apple Maps?",
+          "a": "Sí. Abre la ficha del sitio, toca el botón Más y elige añadir una nota."
+        },
+        {
+          "q": "¿Cómo separo los sitios que ya probé de los pendientes?",
+          "a": "Haz dos listas, como \"Probados\" y \"Pendientes\", y mueve el sitio cuando hayas ido."
+        }
+      ]
+    },
+    "zh-Hans": {
+      "title": "怎么做一张自己的美食地图？用 Apple 地图和高德地图收藏吃过的店",
+      "description": "不用另装 App：用 Apple 地图的「指南」或高德地图的收藏夹，把吃过和想去的餐厅标在地图上、写备注、分享给朋友，以及这种做法的不足。",
+      "h1": "怎么做一张自己的美食地图",
+      "answer": "<p><b>不需要专门的 App。</b>在 iPhone 自带的 Apple 地图里新建一个<b>指南</b>（比如「想再去的店」），把餐厅一家家加进去，打开指南就能在地图上看到所有店。高德地图的<b>收藏夹</b>也能做到同样的事。</p>",
+      "steps": [
+        {
+          "name": "新建一个指南",
+          "text": "打开「地图」App，在你的指南里点添加按钮，起个名字，点「完成」。想把吃过的和想去的分开，就建两个指南。"
+        },
+        {
+          "name": "把餐厅加进指南",
+          "text": "搜索餐厅或在地图上点它，打开地点卡片，点「更多」按钮（···），选择添加到指南，再选你的指南。"
+        },
+        {
+          "name": "给每家店写备注",
+          "text": "在地点卡片的「更多」里可以添加备注。写下点了什么、味道怎么样、还会不会再去。"
+        },
+        {
+          "name": "分享给朋友",
+          "text": "打开指南，点分享按钮，就能把整份清单发给朋友。"
+        },
+        {
+          "name": "吃一家记一家",
+          "text": "不必一次做完。每吃完一顿就收一家店、写一句话，几个月后就有一张属于你的美食地图。"
+        }
+      ],
+      "sections": [
+        {
+          "h2": "用高德地图收藏",
+          "html": "<p>在高德地图里打开餐厅详情页，点「收藏」，可以放进自己新建的收藏夹（比如「宝藏小店」「想吃清单」）。之后在「我的」里的收藏中查看，地图上也会标出收藏过的地点。</p><p>不同版本的按钮名称可能略有不同。</p>"
+        },
+        {
+          "h2": "地图收藏做不到的事",
+          "html": "<table><tr><th>你想要的</th><th>地图 App 的收藏</th></tr><tr><td>在一张地图上看所有店</td><td>可以</td></tr><tr><td>每家店写备注</td><td>可以，但每家只有一条</td></tr><tr><td>每次去都单独记日期、评分、照片</td><td>不太行，只能反复改同一条备注</td></tr><tr><td>去过几次、平均几星</td><td>要自己数</td></tr></table><p>只想要一张「好吃的店」地图，地图 App 的收藏就够了。如果常回同几家店、想记住每一顿，用美食日记类 App 会更方便。</p>"
+        },
+        {
+          "h2": "参考",
+          "html": "<ul><li><a href=\"https://support.apple.com/zh-cn/guide/iphone/iph0a53d4d7f/ios\">iPhone 使用手册：使用指南整理地点</a></li></ul>"
+        }
+      ],
+      "app": "<p>人生美食是一张<b>只收录你亲自挑选的餐厅的美食地图</b>。搜索餐厅或在地图上选点即可保存，保存的店会以到访印章显示，每去一次印章就满一些。<b>去过的</b>和<b>想去的</b>分开管理，每次到访都能记下日期、星级、点的菜、照片和备注，每家店自动累积到访次数和平均星级。同一家店去满四次就会被认定为常客。一键导航、一键拨号。无需注册，没有广告，记录保存在你的设备上，还能把餐厅和到访记录导出为 CSV。</p>",
+      "app_note": " · 30 家以内免费；Plus 无限保存；Pro 增加 iCloud 备份和到访后提醒",
+      "faq": [
+        {
+          "q": "指南别人能看到吗？",
+          "a": "不会，除非你主动分享。"
+        },
+        {
+          "q": "怎么把吃过的店和想去的店分开？",
+          "a": "建两个指南或两个收藏夹，比如「吃过」和「想吃清单」，去过之后再把店移过去。"
+        },
+        {
+          "q": "能看到每家店去过几次吗？",
+          "a": "地图 App 的收藏做不到，需要自己记；美食日记类 App 会自动统计。"
+        }
+      ]
     }
   }
 }
