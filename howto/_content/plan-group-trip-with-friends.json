@@ -1,0 +1,59 @@
+{
+  "app": "tripmates",
+  "updated": "2026-12-18",
+  "related": ["collect-event-photos"],
+  "langs": {
+    "ko": {
+      "title": "친구들과 여행 계획 짜는 법: 날짜 · 여행지 · 일정 정하는 순서",
+      "description": "친구 · 가족 여행 계획이 단톡방에서 흩어지지 않게 정하는 순서. 날짜 모으기, 여행지 고르기, 가고 싶은 곳 모으기, 예약 나눠 맡기까지 아이폰 기본 앱으로 하는 법을 정리했습니다.",
+      "h1": "친구들과 여행 계획 정하는 법: 단톡방에서 안 흩어지게",
+      "answer": "<p><b>정하는 순서를 지키면 단톡방에서 길을 잃지 않습니다.</b> 날짜 → 여행지 · 예산 → 예약 담당 → 가고 싶은 곳 → 일정표 순서로, 한 번에 하나만 정합니다. 그리고 정한 것은 대화방이 아닌 <b>모두가 함께 보는 한 곳</b>에 적어 둡니다.</p><p>아이폰 기본 앱인 메모의 공동 작업과 미리 알림의 공유 목록만으로도 충분히 됩니다.</p>",
+      "steps": [
+        {"name": "가능한 날짜부터 모으기", "text": "여행지보다 날짜가 먼저입니다. 각자 갈 수 있는 날을 받되, 모두가 같은 날 가고 오지 않아도 된다고 처음에 말해 두세요. 하루 늦게 합류하거나 먼저 돌아가는 사람이 있어도 여행은 됩니다."},
+        {"name": "여행지와 예산 범위를 같이 정하기", "text": "후보는 2~3곳으로 좁혀서 고릅니다. 이때 1인당 쓸 수 있는 돈의 범위를 함께 이야기해야 숙소 · 항공권에서 다시 다투지 않습니다."},
+        {"name": "함께 쓰는 메모 하나 만들기", "text": "메모 앱에서 새 메모를 만들고 공유 버튼 ▸ 공동 작업으로 일행을 초대합니다. 맨 위에 정해진 날짜 · 여행지 · 숙소를 적고, 아래에 각자 가고 싶은 식당 · 카페 · 볼거리를 자유롭게 적게 합니다."},
+        {"name": "예약 담당과 마감 나누기", "text": "미리 알림 앱에 '여행 준비' 목록을 만들어 공유하고, 항공권 · 숙소 · 렌터카 · 보험 같은 일을 하나씩 넣습니다. 항목마다 맡을 사람을 지정하고 마감일을 걸어 두면 알림이 갑니다."},
+        {"name": "일정표는 마지막에", "text": "모인 장소를 지도에서 가까운 것끼리 묶어 날짜별로 놓습니다. 하루에 꼭 갈 곳은 2~3곳만 두고, 나머지는 시간이 남으면 가는 후보로 남겨 두세요."},
+        {"name": "예약 확인서는 한곳에", "text": "항공권 · 숙소 예약 화면을 캡처해 공유 메모에 붙여 둡니다. 현지에서 예약 번호를 찾느라 메일함을 뒤지지 않아도 됩니다."}
+      ],
+      "sections": [
+        {"h2": "나눠 맡기 좋은 준비 목록", "html": "<table><tr><th>할 일</th><th>언제까지</th><th>메모</th></tr><tr><td>항공권</td><td>날짜가 정해지면 바로</td><td>사람마다 가는 편 · 오는 편이 다를 수 있음</td></tr><tr><td>숙소</td><td>항공권 다음</td><td>밤마다 다른 곳이면 날짜별로 적기</td></tr><tr><td>렌터카 · 교통</td><td>숙소 다음</td><td>운전할 사람과 면허 준비</td></tr><tr><td>여행자 보험 · 유심</td><td>출발 1~2주 전</td><td>각자 할지 한 사람이 할지 정하기</td></tr><tr><td>여권 · 비자 · 환전</td><td>해외라면 가장 먼저 확인</td><td>입국 조건은 공식 안내를 확인</td></tr></table>"},
+        {"h2": "다툼을 줄이는 약속", "html": "<ul><li><b>돈 나누는 방식을 먼저</b>: 공동 경비로 모을지, 쓴 사람이 나중에 나눌지 출발 전에 정합니다.</li><li><b>자유 시간 두기</b>: 하루 몇 시간은 따로 움직이는 시간으로 두면 취향이 달라도 편합니다.</li><li><b>정할 사람 정하기</b>: 의견이 갈리면 누가 마지막에 정할지 미리 정해 두면 대화가 길어지지 않습니다.</li><li><b>안 온 답은 기다리는 기한</b>: '금요일까지 답 없으면 다수 의견대로' 처럼 기한을 둡니다.</li></ul>"}
+      ],
+      "app": "<p>일행은 같이 가는 여행을 한 화면에서 정하는 플래너입니다. 각자 <b>가는 날 · 돌아오는 날</b>을 적어 늦게 합류하는 사람도 한 여행에 담기고, 가고 싶은 곳은 이름만 쳐서 계속 넣어 두었다가 <b>시간표에 끌어다 놓으면</b> 그 시간이 후보가 되어 모두가 좋다고 하면 일정이 됩니다. 항공권 · 숙소 · 렌터카 같은 <b>준비할 일</b>은 맡을 사람과 마감을 정하면 마감 전날과 당일 아침에 알려 주고, <b>예약 완료 화면 사진</b>을 넣으면 예약 번호 · 편명 · 시간을 읽어 채웁니다. 일행은 <b>6자리 초대 코드</b>로 들어오고, 바꾼 것은 서로 저절로 맞춰집니다. 가족처럼 늘 함께 다니는 사람은 그룹으로 묶을 수 있고, 같은 Apple 계정이면 iPhone · iPad · Mac 에서 이어서 봅니다.</p>",
+      "app_note": " · 가입과 광고가 없고, 지운 여행은 30일 동안 되살릴 수 있습니다",
+      "faq": [
+        {"q": "친구들 일정이 다 달라요. 날짜는 어떻게 맞추나요?", "a": "모두가 같은 날 가고 올 필요는 없습니다. 가장 많은 사람이 되는 날을 중심으로 잡고, 늦게 오거나 먼저 가는 사람은 그 날짜만 따로 적어 두면 됩니다."},
+        {"q": "단톡방 투표로 정하면 안 되나요?", "a": "날짜나 여행지처럼 하나를 고르는 데는 투표가 편합니다. 다만 정해진 결과는 대화에 묻히니, 모두가 보는 메모 한 곳에 옮겨 적어 두세요."},
+        {"q": "여행 계획은 언제부터 짜야 하나요?", "a": "항공권 · 숙소 값이 오르기 전에 날짜와 여행지만이라도 먼저 정하는 게 좋습니다. 세부 일정은 출발 몇 주 전에 해도 늦지 않습니다."},
+        {"q": "일정표를 너무 빡빡하게 짜면 어떻게 되나요?", "a": "한 곳이 늦어지면 뒤가 다 밀립니다. 하루에 꼭 갈 곳은 2~3곳으로 두고 나머지는 여유 후보로 남기면 일행 모두 덜 지칩니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Plan a Trip With Friends (Without the Group Chat Chaos)",
+      "description": "A simple order for planning a group trip with friends or family: collect dates, pick a destination, gather places to go and split the bookings, using built-in iPhone apps.",
+      "h1": "How to plan a group trip with friends",
+      "answer": "<p><b>Decide things in order, and the group chat stops going in circles.</b> Settle one thing at a time: dates, then destination and budget, then who books what, then places to go, then the schedule. Write every decision in <b>one place everyone can see</b>, not in the chat.</p><p>Shared notes in the Notes app and a shared list in Reminders are enough to do it.</p>",
+      "steps": [
+        {"name": "Start with dates", "text": "Dates come before the destination. Ask everyone when they can go, and say up front that not everyone has to arrive and leave on the same day. Someone joining a day late or leaving early can still come."},
+        {"name": "Pick the destination and a budget range together", "text": "Narrow it to two or three options before you vote. Talk about a rough budget per person at the same time, so you don't end up arguing again over flights and hotels."},
+        {"name": "Make one shared note", "text": "In the Notes app, create a note, tap the Share button, choose Collaborate and invite everyone. Put the agreed dates, destination and stay at the top, and let people add restaurants, cafés and sights they want to visit below."},
+        {"name": "Split the bookings and set deadlines", "text": "Create a Trip Prep list in Reminders and share it. Add flights, stays, car rental, insurance and so on, one item each. Assign each item to someone and add a due date so they get a reminder."},
+        {"name": "Build the schedule last", "text": "Group the places by area on a map and spread them across the days. Keep just two or three must-dos per day and leave the rest as \"if we have time.\""},
+        {"name": "Keep confirmations in one place", "text": "Screenshot flight and hotel confirmations and add them to the shared note. Nobody has to dig through email for a booking number at the airport."}
+      ],
+      "sections": [
+        {"h2": "A prep list worth splitting up", "html": "<table><tr><th>Task</th><th>When</th><th>Note</th></tr><tr><td>Flights</td><td>As soon as dates are set</td><td>People may fly in and out on different days</td></tr><tr><td>Stays</td><td>After flights</td><td>If you move around, list them by night</td></tr><tr><td>Car rental or transport</td><td>After stays</td><td>Who drives, and their license</td></tr><tr><td>Travel insurance and SIM or eSIM</td><td>1 to 2 weeks before</td><td>Decide whether each person handles their own</td></tr><tr><td>Passports, visas, currency</td><td>First thing, if going abroad</td><td>Check official entry requirements</td></tr></table>"},
+        {"h2": "Ground rules that prevent fights", "html": "<ul><li><b>Agree on money first</b>: pool a shared fund, or have whoever pays split it later. Decide before you leave.</li><li><b>Plan some free time</b>: a few hours apart each day makes different tastes easy to live with.</li><li><b>Pick a tiebreaker</b>: decide who makes the final call when opinions split, and the thread stays short.</li><li><b>Set a reply deadline</b>: \"No answer by Friday means we go with the majority.\"</li></ul>"}
+      ],
+      "app": "<p>Tripmates is a planner for trips you take together. Everyone enters <b>when they arrive and leave</b>, so someone joining late still fits in the same trip. Type places you want to go and keep adding them, then <b>drag one onto the timetable</b> to suggest a time. Once everyone agrees, it's on the schedule. For <b>bookings</b> like flights, stays and car rentals, pick who handles each and by when, and you get a reminder the day before and on the morning it's due. Add a <b>photo of a booking confirmation</b> and it reads the booking number, flight number and times for you. Friends join with a <b>6-character invite code</b>, and changes sync on their own. People who always travel together, like a family, can be grouped, and with the same Apple Account you can pick up the trip on iPhone, iPad and Mac.</p>",
+      "app_note": " · No sign-up and no ads. Deleted trips can be restored for 30 days",
+      "faq": [
+        {"q": "Everyone's schedule is different. How do we pick dates?", "a": "Not everyone has to travel on the same days. Center the trip on the dates most people can make, and note separately who arrives late or leaves early."},
+        {"q": "Can't we just vote in the group chat?", "a": "Polls work well for one-off choices like dates or destination. The result just gets buried in the chat, so copy it into the shared note."},
+        {"q": "How far ahead should we start planning?", "a": "Settle at least the dates and destination before flight and hotel prices climb. The day-by-day schedule can wait until a few weeks before you go."},
+        {"q": "What if we pack the schedule too tight?", "a": "One delay pushes everything back. Keep two or three must-dos a day and leave the rest as optional, and the whole group stays less tired."}
+      ]
+    }
+  }
+}

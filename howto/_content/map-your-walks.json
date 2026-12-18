@@ -1,0 +1,82 @@
+{
+  "app": "buktu",
+  "updated": "2026-12-18",
+  "related": ["make-your-own-restaurant-map", "track-time-outside-iphone"],
+  "langs": {
+    "ko": {
+      "title": "걸은 길 지도에 표시하는 법: 내가 걸어 본 길 기록하기",
+      "description": "동네를 걸은 길을 지도에 남기는 법. Apple Watch 걷기 운동으로 경로를 기록하고, 종이 지도에 옮겨 그려 아직 안 걸은 길을 찾는 순서를 정리했습니다.",
+      "h1": "걸은 길을 지도에 남기는 법",
+      "answer": "<p><b>걸을 때 경로를 기록하고, 그 길을 지도 한 장에 쌓아 가면 됩니다.</b> Apple Watch 가 있으면 <b>운동</b> 앱의 <b>실외 걷기</b>로 걸은 경로가 지도로 남고, iPhone <b>피트니스</b> 앱에서 다시 볼 수 있습니다.</p><p>다만 기록은 운동 한 번마다 따로 보여서, 여러 날 걸은 길을 한눈에 보려면 <b>종이 지도에 직접 옮겨 그리는 것</b>이 가장 간단합니다. 아래 순서대로 하면 앱 없이 됩니다.</p>",
+      "steps": [
+        {"name": "동네 지도를 한 장 준비하기", "text": "집 주변 걸어 다닐 만한 범위를 지도 앱에서 화면에 맞춰 스크린숏을 찍고 인쇄합니다. 골목 이름이 보일 만큼 확대하는 것이 좋습니다. 벽에 붙이거나 노트에 끼워 두면 매일 보게 됩니다."},
+        {"name": "걸을 때 경로 기록하기", "text": "Apple Watch 에서 <b>운동</b> 앱 ▸ <b>실외 걷기</b>를 시작하고 걷습니다. 끝나면 iPhone 의 <b>피트니스</b> 앱에서 그 운동을 누르면 걸은 경로가 지도로 보입니다. Apple Watch 가 없으면 GPS 경로를 기록하는 걷기 · 달리기 앱을 쓰거나, 집에 와서 기억나는 길을 바로 그립니다."},
+        {"name": "종이 지도에 옮겨 그리기", "text": "기록을 보며 걸은 길을 펜으로 따라 그립니다. <b>처음 걸은 길은 진한 색</b>, 이미 걸었던 길은 연한 색처럼 색을 나누면 내 동네가 어디까지 넓어졌는지 바로 보입니다."},
+        {"name": "들른 곳에 표시하기", "text": "카페 · 공원 · 가게처럼 멈췄던 곳에 스티커나 작은 표시를 붙입니다. 사진 앱의 <b>장소</b> 보기를 열면 그날 찍은 사진이 지도 위에 놓여 있어, 어디에 들렀는지 떠올리기 쉽습니다."},
+        {"name": "다음 산책 길 정하기", "text": "일주일에 한 번 지도를 보며 아직 칠하지 않은 길을 하나 고릅니다. 늘 같은 길만 걷던 동네에도 한 블록 옆에 처음 보는 골목이 생각보다 많습니다."}
+      ],
+      "sections": [
+        {"h2": "걸은 길 기록 방법 비교", "html": "<table><tr><th>방법</th><th>좋은 점</th><th>아쉬운 점</th></tr><tr><td>Apple Watch 실외 걷기</td><td>경로가 정확하게 남고 거리 · 시간도 함께</td><td>운동마다 따로 보여 여러 날을 겹쳐 보기 어려움</td></tr><tr><td>사진 앱 장소 보기</td><td>따로 할 일이 없음</td><td>사진을 찍은 곳만 남고 길은 안 남음</td></tr><tr><td>종이 지도에 직접 그리기</td><td>여러 날 걸은 길이 한 장에 쌓임</td><td>매번 손으로 옮겨야 함</td></tr></table>"},
+        {"h2": "기록할 때 알아 둘 것", "html": "<ul><li><b>위치 권한</b>: 경로를 기록하는 앱은 위치 접근을 허용해야 합니다. 설정 ▸ 개인정보 보호 및 보안 ▸ 위치 서비스에서 앱마다 확인할 수 있습니다.</li><li><b>배터리</b>: GPS 를 계속 쓰면 배터리가 더 듭니다. 긴 산책이라면 충분히 충전하고 나가세요.</li><li><b>공유는 조심</b>: 걸은 경로를 그대로 올리면 집 위치가 드러날 수 있습니다. 공유할 때는 출발점 근처를 잘라 내세요.</li></ul>"}
+      ],
+      "app": "<p>벅뚜벅뚜는 백지 한 장에서 시작해 <b>내 발로 걸은 곳만</b> 칠해지는 지도입니다. 차나 지하철로 지난 길은 그려지지 않고, 같은 길을 여러 번 걸어도 넓어지지 않아서 위의 '종이 지도에 처음 걸은 길 칠하기'를 저절로 해 줍니다. 오늘 걸은 길은 <b>붉은색</b>, 지난 걸음은 <b>남색</b>으로 찍히고 자주 지날수록 진해집니다. 지금 선 자리나 지도를 길게 눌러 <b>도장</b>으로 가본 곳 · 가볼 곳을 남기고, <b>오늘의 발자취</b>는 들른 곳을 시간순으로 이어 보여 줍니다. 날마다 걸은 모양은 달력에, 짧은 일기와 사진도 함께 남길 수 있고 기록은 내 iCloud 에 보관됩니다.</p>",
+      "app_note": " · 걸음 기록 · 지도 · 일기 · 달력 · GPX 내보내기는 무료(도장은 30곳까지), Plus 는 도장 제한 없음 · 간판 스티커 · 그림지도, Pro 는 위젯 · 필름 영상 내보내기 · 개척 나침반",
+      "faq": [
+        {"q": "Apple Watch 없이 아이폰만으로 걸은 경로를 기록할 수 있나요?", "a": "GPS 경로를 기록하는 걷기 · 달리기 앱을 쓰면 아이폰만으로도 됩니다. 기록하는 동안 위치 접근을 허용해야 하고, 그만큼 배터리를 더 씁니다."},
+        {"q": "걸은 길을 지도에 색칠하면 어떤 점이 좋나요?", "a": "늘 다니는 길과 한 번도 안 가 본 길이 눈에 보여서, 산책 길을 고를 때 새 길을 하나 더 넣게 됩니다. 같은 동네도 꽤 넓게 느껴집니다."},
+        {"q": "여행지에서 걸은 길도 남길 수 있나요?", "a": "네. 여행지 지도를 따로 한 장 인쇄해 같은 방법으로 그리면 하루하루 걸은 길이 여행 기록이 됩니다."},
+        {"q": "걸은 경로가 다른 사람에게 보이나요?", "a": "기록을 직접 공유하지 않는 한 보이지 않습니다. 공유할 때는 집 · 회사처럼 드러나면 안 되는 곳 근처를 빼고 올리세요."}
+      ]
+    },
+    "en": {
+      "title": "How to Map Everywhere You've Walked (Track Your Walking Routes)",
+      "description": "Keep a map of every street you've walked. Record walks with Apple Watch, trace them onto one printed map, and use it to find streets you haven't walked yet.",
+      "h1": "How to keep a map of everywhere you've walked",
+      "answer": "<p><b>Record each walk, then build up the routes on a single map.</b> With Apple Watch, an <b>Outdoor Walk</b> in the <b>Workout</b> app saves your route, and you can see it later on a map in the <b>Fitness</b> app on iPhone.</p><p>Each workout shows on its own, though, so to see weeks of walks together the simplest tool is still <b>a printed map you draw on</b>. The steps below need no extra app.</p>",
+      "steps": [
+        {"name": "Print one map of your area", "text": "In a maps app, zoom to the area you'd walk around, close enough to read street names, take a screenshot and print it. Pin it up or keep it in a notebook so you see it every day."},
+        {"name": "Record your route as you walk", "text": "On Apple Watch, open <b>Workout</b> and start an <b>Outdoor Walk</b>. When you're done, open the <b>Fitness</b> app on iPhone and tap the workout to see your route on a map. No Apple Watch? Use any walking or running app that records a GPS route, or sketch the route from memory as soon as you get home."},
+        {"name": "Trace the route onto your map", "text": "Draw over the streets you walked with a pen. Use <b>a strong color for streets you walked for the first time</b> and a lighter one for streets you've walked before, and you can see at a glance how far your area has grown."},
+        {"name": "Mark the places you stopped", "text": "Put a sticker or small mark on the cafés, parks and shops you stopped at. The <b>Places</b> view in Photos shows the pictures you took on a map, which helps you remember where you went."},
+        {"name": "Pick your next walk from the blank spots", "text": "Once a week, look at the map and choose one street you haven't colored in yet. Even in a neighborhood you think you know, there's usually a street one block over you've never walked."}
+      ],
+      "sections": [
+        {"h2": "Ways to record your walks", "html": "<table><tr><th>Method</th><th>Good at</th><th>Not so good at</th></tr><tr><td>Apple Watch Outdoor Walk</td><td>Accurate route, plus distance and time</td><td>Each walk is separate, hard to see many days together</td></tr><tr><td>Places view in Photos</td><td>Nothing extra to do</td><td>Only shows where you took photos, not the path</td></tr><tr><td>Drawing on a printed map</td><td>All your walks build up on one sheet</td><td>You copy each route by hand</td></tr></table>"},
+        {"h2": "Before you start recording", "html": "<ul><li><b>Location access</b>: apps that record routes need permission to use your location. Check each app in Settings ▸ Privacy &amp; Security ▸ Location Services.</li><li><b>Battery</b>: GPS running the whole time uses more battery, so charge up before a long walk.</li><li><b>Careful when sharing</b>: a route posted as-is can reveal where you live. Crop out the area around your starting point first.</li></ul>"}
+      ],
+      "app": "<p>Buktu Buktu is a map that starts as a blank sheet and fills in <b>only where you've walked on foot</b>. Roads you pass by car or subway aren't drawn, and walking the same road again doesn't widen the map, so it does the \"color in new streets\" step above for you. Today's walk is stamped in <b>red</b> and past walks in <b>indigo</b>, growing darker the more often you pass. Place <b>stamps</b> for places you've been or want to go, right where you stand or by long-pressing the map, and <b>Today's Footprints</b> lines up the places you stopped in order. The calendar shows the shape of each day's walk, you can keep a short diary with photos, and everything is stored in your own iCloud.</p>",
+      "app_note": " · Walk recording, map, diary, calendar and GPX export are free (up to 30 stamps). Plus adds unlimited stamps, shop sign stickers and the illustrated map. Pro adds widgets, film export and the Pioneer Compass",
+      "faq": [
+        {"q": "Can I track my walking route with just an iPhone, no Apple Watch?", "a": "Yes, with a walking or running app that records GPS routes. It needs location access while recording and uses extra battery."},
+        {"q": "Is there a way to see all the streets I've walked in my city?", "a": "A single workout only shows one route. Drawing each walk onto one printed map, or using an app that layers all your walks together, lets you see everything at once."},
+        {"q": "Can I do this for a trip?", "a": "Yes. Print a separate map of the place you're visiting and draw on it the same way. By the end, it's a record of the whole trip on foot."},
+        {"q": "Can other people see my walking routes?", "a": "Not unless you share them. When you do, leave out the area around your home or workplace."}
+      ]
+    },
+    "ja": {
+      "title": "歩いた道を地図に残す方法|散歩ルートを記録して塗りつぶす",
+      "description": "歩いた道を地図に記録する方法。Apple Watchのウォーキングでルートを残し、印刷した地図に描き写して、まだ歩いていない道を見つける手順を紹介します。",
+      "h1": "歩いた道を地図に残す方法",
+      "answer": "<p><b>歩くたびにルートを記録して、一枚の地図に重ねていけばできます。</b>Apple Watchがあれば、<b>ワークアウト</b>Appの<b>屋外ウォーキング</b>で歩いたルートが残り、iPhoneの<b>フィットネス</b>Appで地図として見返せます。</p><p>ただし記録はワークアウトごとに別々なので、何日分もの道をまとめて見るなら、<b>印刷した地図に自分で描き写す</b>のがいちばん手軽です。以下の手順ならアプリは要りません。</p>",
+      "steps": [
+        {"name": "近所の地図を一枚用意する", "text": "地図アプリで家の周りの歩ける範囲を、通りの名前が読めるくらいまで拡大してスクリーンショットを撮り、印刷します。壁に貼るかノートに挟んでおくと毎日目に入ります。"},
+        {"name": "歩きながらルートを記録する", "text": "Apple Watchで<b>ワークアウト</b>App ▸ <b>屋外ウォーキング</b>を開始して歩きます。終わったらiPhoneの<b>フィットネス</b>Appでそのワークアウトをタップすると、歩いたルートが地図で表示されます。Apple Watchがない場合は、GPSでルートを記録するウォーキング・ランニングアプリを使うか、帰ってすぐ覚えている道を描きます。"},
+        {"name": "地図に描き写す", "text": "記録を見ながら歩いた道をペンでなぞります。<b>初めて歩いた道は濃い色</b>、前にも歩いた道は薄い色のように分けると、自分の歩ける範囲がどこまで広がったかがひと目で分かります。"},
+        {"name": "立ち寄った場所に印をつける", "text": "カフェや公園、お店など立ち止まった場所にシールや小さな印をつけます。写真Appの<b>撮影地</b>(マップ表示)を開くと、その日撮った写真が地図の上に並ぶので、どこに寄ったか思い出しやすくなります。"},
+        {"name": "次の散歩道を決める", "text": "週に一度地図を眺めて、まだ塗っていない道を一本選びます。いつも同じ道ばかりの近所でも、一本となりに歩いたことのない路地が意外とあります。"}
+      ],
+      "sections": [
+        {"h2": "歩いた道の記録方法を比べる", "html": "<table><tr><th>方法</th><th>よい点</th><th>気になる点</th></tr><tr><td>Apple Watchの屋外ウォーキング</td><td>ルートが正確で、距離や時間も残る</td><td>1回ごとに別々で、何日分も重ねて見にくい</td></tr><tr><td>写真Appの撮影地</td><td>特に何もしなくていい</td><td>写真を撮った場所だけで、道は残らない</td></tr><tr><td>印刷した地図に描く</td><td>何日分もの道が一枚にたまっていく</td><td>毎回手で描き写す必要がある</td></tr></table>"},
+        {"h2": "記録する前に知っておくこと", "html": "<ul><li><b>位置情報の許可</b>:ルートを記録するアプリには位置情報の利用を許可する必要があります。設定 ▸ プライバシーとセキュリティ ▸ 位置情報サービスでアプリごとに確認できます。</li><li><b>バッテリー</b>:GPSを使い続けるとバッテリーを多く使います。長い散歩の前は充電しておきましょう。</li><li><b>共有には注意</b>:ルートをそのまま載せると自宅の場所が分かってしまうことがあります。共有するときは出発地点の周りを切り取ってください。</li></ul>"}
+      ],
+      "app": "<p>Buktu Buktuは、白紙から始まって<b>自分の足で歩いた場所だけ</b>が塗られていく地図です。車や電車で通った道は描かれず、同じ道を何度歩いても広がらないので、上の「初めて歩いた道を塗る」を自動でやってくれます。今日の道は<b>朱色</b>、これまでの足あとは<b>藍色</b>で押され、よく通るほど濃くなります。今いる場所や地図の長押しで<b>スタンプ</b>を押して行った場所・行きたい場所を残し、<b>今日の足あと</b>では立ち寄った場所を時間順にたどれます。日ごとの歩いた形はカレンダーに、短い日記や写真も一緒に残せて、記録は自分のiCloudに保存されます。</p>",
+      "app_note": " · 歩行の記録・地図・日記・カレンダー・GPX書き出しは無料(スタンプは30か所まで)。Plusはスタンプ無制限・看板ステッカー・絵地図、Proはウィジェット・フィルム動画の書き出し・開拓コンパス",
+      "faq": [
+        {"q": "Apple WatchなしでiPhoneだけで散歩ルートを記録できますか?", "a": "GPSでルートを記録するウォーキング・ランニングアプリを使えばiPhoneだけでもできます。記録中は位置情報の許可が必要で、そのぶんバッテリーを使います。"},
+        {"q": "歩いた道を地図で塗りつぶすと何がいいですか?", "a": "いつもの道と一度も歩いていない道が目に見えるので、散歩のときに新しい道を一本入れたくなります。同じ町でもぐっと広く感じられます。"},
+        {"q": "旅行先で歩いた道も残せますか?", "a": "はい。旅行先の地図を別に一枚印刷して同じように描けば、毎日歩いた道がそのまま旅の記録になります。"},
+        {"q": "歩いたルートは他の人に見られますか?", "a": "自分で共有しない限り見られません。共有するときは自宅や職場の周りを外してください。"}
+      ]
+    }
+  }
+}

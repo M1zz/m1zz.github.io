@@ -66,10 +66,12 @@
       "id": "6827173470",
       "icon": "https://m1zz.github.io/JapanTransit/icon.png",
       "intro": {
-        "ko": "https://m1zz.github.io/JapanTransit/"
+        "ko": "https://m1zz.github.io/JapanTransit/",
+        "en": "https://m1zz.github.io/JapanTransit/en/"
       },
       "name": {
-        "ko": "일본길찾기: 일본 지하철 안내"
+        "ko": "일본길찾기: 일본 지하철 안내",
+        "en": "Japan Transit: Subway Guide"
       },
       "category": "TravelApplication"
     },
@@ -150,6 +152,545 @@
         "en": "Goldweek - PTO and Vacation"
       },
       "category": "ProductivityApplication"
+    },
+    "stickypresenter": {
+      "id": "6778457299",
+      "icon": "https://m1zz.github.io/StickyPresenter/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/StickyPresenter/",
+        "ko": "https://m1zz.github.io/StickyPresenter/ko/",
+        "ja": "https://m1zz.github.io/StickyPresenter/ja/"
+      },
+      "name": {
+        "ko": "발표자 도구 - 대본 · 타이머",
+        "en": "StickyPresenter: Speaker Notes",
+        "ja": "StickyPresenter：プレゼン用カンペ"
+      },
+      "category": "ProductivityApplication"
+    },
+    "tetratint": {
+      "id": "6789206198",
+      "icon": "https://m1zz.github.io/tetratint/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/tetratint/",
+        "ko": "https://m1zz.github.io/tetratint/ko/",
+        "ja": "https://m1zz.github.io/tetratint/ja/"
+      },
+      "name": {
+        "ko": "TetraTint: 접근성 디자인 도구",
+        "en": "TetraTint: Accessible Design",
+        "ja": "TetraTint：色のアクセシビリティ"
+      },
+      "category": "DesignApplication"
+    },
+    "worryparking": {
+      "id": "6813391278",
+      "icon": "https://m1zz.github.io/WorryParking/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/WorryParking/ko/",
+        "en": "https://m1zz.github.io/WorryParking/en/",
+        "ja": "https://m1zz.github.io/WorryParking/ja/"
+      },
+      "name": {
+        "ko": "걱정 주차장 - 불안과 잡생각 정리",
+        "en": "Worry Parking: Anxiety Journal",
+        "ja": "心配パーキング：不安とモヤモヤ整理"
+      },
+      "category": "LifestyleApplication"
+    },
+    "geusaie": {
+      "id": "6793473149",
+      "icon": "https://m1zz.github.io/geusaie/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/geusaie/",
+        "en": "https://m1zz.github.io/geusaie/en/",
+        "ja": "https://m1zz.github.io/geusaie/ja/"
+      },
+      "name": {
+        "ko": "그사이에: 파스타 레시피 · 요리 타이머",
+        "en": "Geusaie: Pasta Cooking Timer",
+        "ja": "Geusaie：パスタ調理タイマー"
+      },
+      "category": "FoodAndDrinkApplication"
+    },
+    "notmytempo": {
+      "id": "6781537149",
+      "icon": "https://m1zz.github.io/HandsFreeMetronome/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/HandsFreeMetronome/",
+        "ko": "https://m1zz.github.io/HandsFreeMetronome/ko/",
+        "ja": "https://m1zz.github.io/HandsFreeMetronome/ja/"
+      },
+      "name": {
+        "ko": "낫마템포: 핸즈프리 메트로놈 · 튜너",
+        "en": "Not My Tempo: Voice Metronome",
+        "ja": "Not My Tempo: 声で操作するメトロノーム"
+      },
+      "category": "MusicApplication"
+    },
+    "ownerprofit": {
+      "id": "6843874174",
+      "icon": "https://m1zz.github.io/OwnerProfit/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/OwnerProfit/"
+      },
+      "name": {
+        "ko": "내 장사 점검: 사장님 월급 계산기"
+      },
+      "category": "BusinessApplication"
+    },
+    "moonlitarcade": {
+      "id": "6790137862",
+      "icon": "https://m1zz.github.io/MoonlitOrder/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/MoonlitOrder/",
+        "en": "https://m1zz.github.io/MoonlitOrder/en/",
+        "ja": "https://m1zz.github.io/MoonlitOrder/ja/"
+      },
+      "name": {
+        "ko": "달빛 오락실: 오프라인 파티게임 · 단체게임",
+        "en": "Moonlit Arcade: Party Games",
+        "ja": "月明かりアーケード:パーティゲーム"
+      },
+      "category": "GameApplication"
+    },
+    "dontgomart": {
+      "id": "6450387984",
+      "icon": "https://m1zz.github.io/DontGoMart/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/DontGoMart/",
+        "en": "https://m1zz.github.io/DontGoMart/en/",
+        "ja": "https://m1zz.github.io/DontGoMart/ja/"
+      },
+      "name": {
+        "ko": "돈꼬마트: 대형마트 휴무일 · 쉬는날 알림",
+        "en": "DontGoMart: Store Closed Days",
+        "ja": "DontGoMart:お店の休業日チェック"
+      },
+      "category": "ShoppingApplication"
+    },
+    "designlab": {
+      "id": "6808132576",
+      "icon": "https://m1zz.github.io/HigGym/app/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/HigGym/app/",
+        "en": "https://m1zz.github.io/HigGym/app/",
+        "ja": "https://m1zz.github.io/HigGym/app/"
+      },
+      "name": {
+        "ko": "앱 디자인 실습: UI/UX 공부",
+        "en": "App Design Lab: UI/UX Practice",
+        "ja": "アプリデザイン実習：UI/UX練習"
+      },
+      "category": "EducationalApplication"
+    },
+    "ringrong": {
+      "id": "6758373947",
+      "icon": "https://m1zz.github.io/FindMe/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/FindMe/en/",
+        "ko": "https://m1zz.github.io/FindMe/"
+      },
+      "name": {
+        "ko": "링롱 - QR 초인종 · 방문 알림",
+        "en": "RingRong - QR Doorbell"
+      },
+      "category": "UtilitiesApplication"
+    },
+    "malmun": {
+      "id": "6764088776",
+      "icon": "https://m1zz.github.io/IndonesianSmallTalk/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/IndonesianSmallTalk/",
+        "en": "https://m1zz.github.io/IndonesianSmallTalk/en/",
+        "ja": "https://m1zz.github.io/IndonesianSmallTalk/ja/"
+      },
+      "name": {
+        "ko": "말문: 6개 국어 회화 연습 · 여행 영어",
+        "en": "Malmun: Speak 6 Languages",
+        "ja": "Malmun: 6か国語の会話練習"
+      },
+      "category": "EducationalApplication"
+    },
+    "bookmarkshot": {
+      "id": "6792787106",
+      "icon": "https://m1zz.github.io/BookmarkShot/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/BookmarkShot/",
+        "en": "https://m1zz.github.io/BookmarkShot/en/",
+        "ja": "https://m1zz.github.io/BookmarkShot/ja/"
+      },
+      "name": {
+        "ko": "밑줄: 책 속 문장 스크랩 · 독서노트",
+        "en": "Bookmark Shot: Book Quotes",
+        "ja": "Bookmark Shot：本の一文を保存"
+      },
+      "category": "LifestyleApplication"
+    },
+    "buktu": {
+      "id": "6789952970",
+      "icon": "https://m1zz.github.io/FootprintDiary/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/FootprintDiary/",
+        "en": "https://m1zz.github.io/FootprintDiary/en/",
+        "ja": "https://m1zz.github.io/FootprintDiary/ja/"
+      },
+      "name": {
+        "ko": "벅뚜벅뚜: 걸어서 그리는 지도",
+        "en": "Buktu Buktu: Walking Map",
+        "ja": "Buktu Buktu: 散歩マップ"
+      },
+      "category": "LifestyleApplication"
+    },
+    "sendme": {
+      "id": "6815054026",
+      "icon": "https://m1zz.github.io/moa/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/moa/ko/",
+        "en": "https://m1zz.github.io/moa/en/",
+        "ja": "https://m1zz.github.io/moa/ja/"
+      },
+      "name": {
+        "ko": "보내죠 - 단체 사진 공유 · 결혼식 앨범",
+        "en": "SendMe: Group Photo Drop",
+        "ja": "SendMe: 写真をQRで集める"
+      },
+      "category": "PhotographyApplication"
+    },
+    "burningparchment": {
+      "id": "6758995390",
+      "icon": "https://m1zz.github.io/BurningParchment/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/BurningParchment/",
+        "en": "https://m1zz.github.io/BurningParchment/en/",
+        "ja": "https://m1zz.github.io/BurningParchment/ja/"
+      },
+      "name": {
+        "ko": "불타는 내인생: 취침 카운트다운 · 수면 루틴",
+        "en": "Burning Parchment: Bedtime",
+        "ja": "燃える羊皮紙：就寝カウントダウン"
+      },
+      "category": "LifestyleApplication"
+    },
+    "paircompass": {
+      "id": "6808478977",
+      "icon": "https://m1zz.github.io/PairCompass/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/PairCompass/en/",
+        "ko": "https://m1zz.github.io/PairCompass/"
+      },
+      "name": {
+        "ko": "서로나침반: 장거리 연애 커플",
+        "en": "PairCompass: Long Distance"
+      },
+      "category": "LifestyleApplication"
+    },
+    "juniordev": {
+      "id": "6759643878",
+      "icon": "https://m1zz.github.io/JuniorDevMistakes/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/JuniorDevMistakes/ko/",
+        "en": "https://m1zz.github.io/JuniorDevMistakes/en/",
+        "ja": "https://m1zz.github.io/JuniorDevMistakes/ja/"
+      },
+      "name": {
+        "ko": "시니어 개발자로 - 코딩 공부",
+        "en": "Road to Senior Dev: Coding",
+        "ja": "やらかし100:新人エンジニアの成長"
+      },
+      "category": "EducationalApplication"
+    },
+    "suksuk": {
+      "id": "6790130891",
+      "icon": "https://m1zz.github.io/FamilyBank/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/FamilyBank/",
+        "en": "https://m1zz.github.io/FamilyBank/en/",
+        "ja": "https://m1zz.github.io/FamilyBank/ja/"
+      },
+      "name": {
+        "ko": "쑥쑥용돈: 어린이 용돈 관리 · 경제 교육",
+        "en": "SukSuk Pocket Money",
+        "ja": "スクスクお小遣い: 家庭のお金教育"
+      },
+      "category": "FinanceApplication"
+    },
+    "kidsschedule": {
+      "id": "6789881830",
+      "icon": "https://m1zz.github.io/CalendarSnap/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/CalendarSnap/",
+        "en": "https://m1zz.github.io/CalendarSnap/en/",
+        "ja": "https://m1zz.github.io/CalendarSnap/ja/"
+      },
+      "name": {
+        "ko": "아이일정: 어린이집·유치원 일정 정리",
+        "en": "Kids Schedule: Daycare Planner",
+        "ja": "こどもスケジュール：保育園の予定管理"
+      },
+      "category": "ProductivityApplication"
+    },
+    "yeoul": {
+      "id": "6808471728",
+      "icon": "https://m1zz.github.io/Gyeol/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/Gyeol/",
+        "en": "https://m1zz.github.io/Gyeol/en/",
+        "ja": "https://m1zz.github.io/Gyeol/ja/"
+      },
+      "name": {
+        "ko": "여울: 사진 타임라인 일기 · 성장 기록",
+        "en": "Yeoul: Photo Timeline Journal",
+        "ja": "Yeoul：写真タイムライン日記"
+      },
+      "category": "LifestyleApplication"
+    },
+    "jujob": {
+      "id": "6450839961",
+      "icon": "https://m1zz.github.io/Jujob/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/Jujob/ko/",
+        "en": "https://m1zz.github.io/Jujob/en/",
+        "ja": "https://m1zz.github.io/Jujob/ja/"
+      },
+      "name": {
+        "ko": "오늘의 주접 - 칭찬 한마디 위젯",
+        "en": "Daily Gush: Affirmation Widget",
+        "ja": "今日のほめちぎり：応援名言ウィジェット"
+      },
+      "category": "LifestyleApplication",
+      "paid": true
+    },
+    "rainbow": {
+      "id": "6755280882",
+      "icon": "https://m1zz.github.io/ScheduleDensity/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/ScheduleDensity/",
+        "en": "https://m1zz.github.io/ScheduleDensity/en/",
+        "ja": "https://m1zz.github.io/ScheduleDensity/ja/"
+      },
+      "name": {
+        "ko": "욕망의 무지개 - 주간 플래너 할일",
+        "en": "Rainbow of Desire: Time Blocks",
+        "ja": "Rainbow of Desire: 週間プランナー"
+      },
+      "category": "ProductivityApplication"
+    },
+    "familycourt": {
+      "id": "6790131247",
+      "icon": "https://m1zz.github.io/FamilyCourt/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/FamilyCourt/",
+        "en": "https://m1zz.github.io/FamilyCourt/en/",
+        "ja": "https://m1zz.github.io/FamilyCourt/ja/"
+      },
+      "name": {
+        "ko": "억울해요 - 우리 집 가정법원 · 가족 놀이",
+        "en": "Family Court: Home Trials",
+        "ja": "ファミリーコート：おうち裁判"
+      },
+      "category": "EntertainmentApplication"
+    },
+    "lunarcalc": {
+      "id": "6819750108",
+      "icon": "https://m1zz.github.io/DDayCounter/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/DDayCounter/en/",
+        "ko": "https://m1zz.github.io/DDayCounter/"
+      },
+      "name": {
+        "ko": "음력 계산기: 음력 생일 디데이 · 양력 변환",
+        "en": "Lunar Calculator: Countdown"
+      },
+      "category": "UtilitiesApplication"
+    },
+    "thinkflow": {
+      "id": "6779270691",
+      "icon": "https://m1zz.github.io/ThinkFlow/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/ThinkFlow/",
+        "en": "https://m1zz.github.io/ThinkFlow/en/",
+        "ja": "https://m1zz.github.io/ThinkFlow/ja/"
+      },
+      "name": {
+        "ko": "이어생각 - 글쓰기와 아이디어 정리",
+        "en": "ThinkFlow: Idea Journal",
+        "ja": "ThinkFlow：思考整理ノート"
+      },
+      "category": "ProductivityApplication"
+    },
+    "tripmates": {
+      "id": "6846082938",
+      "icon": "https://m1zz.github.io/tripmates-site/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/tripmates-site/ko/",
+        "en": "https://m1zz.github.io/tripmates-site/en/"
+      },
+      "name": {
+        "ko": "일행: 같이 가는 여행 플래너",
+        "en": "Tripmates: Group Trip Planner"
+      },
+      "category": "TravelApplication"
+    },
+    "jomul": {
+      "id": "6843884335",
+      "icon": "https://m1zz.github.io/Jomul/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/Jomul/en/",
+        "ko": "https://m1zz.github.io/Jomul/"
+      },
+      "name": {
+        "ko": "조물조물: 아기 장난감 마을 놀이",
+        "en": "Jomul Jomul: Toy Village"
+      },
+      "category": "EntertainmentApplication"
+    },
+    "bartender": {
+      "id": "6827375122",
+      "icon": "https://m1zz.github.io/BartenderPractice/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/BartenderPractice/"
+      },
+      "name": {
+        "ko": "조주 연습: 조주기능사 실기 · 바텐더"
+      },
+      "category": "EducationalApplication"
+    },
+    "lectureq": {
+      "id": "6794597095",
+      "icon": "https://m1zz.github.io/LectureQ/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/LectureQ/",
+        "en": "https://m1zz.github.io/LectureQ/en/",
+        "ja": "https://m1zz.github.io/LectureQ/ja/"
+      },
+      "name": {
+        "ko": "질문노트 - 수업 필기와 복습 · 시험공부",
+        "en": "LectureQ: Question Notes",
+        "ja": "LectureQ：授業の疑問ノート"
+      },
+      "category": "EducationalApplication"
+    },
+    "staffsinger": {
+      "id": "6779262832",
+      "icon": "https://m1zz.github.io/StaffSinger/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/StaffSinger/",
+        "en": "https://m1zz.github.io/StaffSinger/en/",
+        "ja": "https://m1zz.github.io/StaffSinger/ja/"
+      },
+      "name": {
+        "ko": "초견 - 시창 청음 · 계이름 연습",
+        "en": "StaffSinger: Sight-Reading",
+        "ja": "StaffSinger：初見の譜面を聴く"
+      },
+      "category": "MusicApplication"
+    },
+    "cooltime": {
+      "id": "6755988507",
+      "icon": "https://m1zz.github.io/CoolTime/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/CoolTime/",
+        "en": "https://m1zz.github.io/CoolTime/en/",
+        "ja": "https://m1zz.github.io/CoolTime/ja/"
+      },
+      "name": {
+        "ko": "쿨타임 - 무지출 챌린지와 절약 · 짠테크",
+        "en": "CoolTime: Spending Cooldown",
+        "ja": "クールタイム: 衝動買いの待ち時間"
+      },
+      "category": "FinanceApplication"
+    },
+    "toesagak": {
+      "id": "6779654854",
+      "icon": "https://m1zz.github.io/FireTracker/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/FireTracker/",
+        "en": "https://m1zz.github.io/FireTracker/en/",
+        "ja": "https://m1zz.github.io/FireTracker/ja/"
+      },
+      "name": {
+        "ko": "퇴사각 - 조기 은퇴와 경제적 자유",
+        "en": "Toesagak: Retire Early",
+        "ja": "Toesagak: 早期リタイア計算"
+      },
+      "category": "FinanceApplication",
+      "paid": true
+    },
+    "palangbook": {
+      "id": "6789852144",
+      "icon": "https://m1zz.github.io/RotoscopeIPad/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/RotoscopeIPad/",
+        "en": "https://m1zz.github.io/RotoscopeIPad/en/",
+        "ja": "https://m1zz.github.io/RotoscopeIPad/ja/"
+      },
+      "name": {
+        "ko": "팔랑북: 키즈 애니메이션 그리기",
+        "en": "Palang Book: Kids Animation",
+        "ja": "Palang Book: パラパラ漫画お絵かき"
+      },
+      "category": "EntertainmentApplication"
+    },
+    "punching": {
+      "id": "6779659029",
+      "icon": "https://m1zz.github.io/StampCamera/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/StampCamera/",
+        "en": "https://m1zz.github.io/StampCamera/en/",
+        "ja": "https://m1zz.github.io/StampCamera/ja/"
+      },
+      "name": {
+        "ko": "펀칭: 움직이는 스티커 카메라 · 움짤 만들기",
+        "en": "Punching: Live Sticker Camera",
+        "ja": "Punching: 動くステッカーカメラ"
+      },
+      "category": "PhotographyApplication"
+    },
+    "skydex": {
+      "id": "6802295390",
+      "icon": "https://m1zz.github.io/SkyDex/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/SkyDex/",
+        "en": "https://m1zz.github.io/SkyDex/en/",
+        "ja": "https://m1zz.github.io/SkyDex/ja/"
+      },
+      "name": {
+        "ko": "하늘색: 오늘의 하늘 수집 · 노을 사진",
+        "en": "SkyDex: Daily Sky Palette",
+        "ja": "SkyDex: 毎日の空を集める"
+      },
+      "category": "PhotographyApplication"
+    },
+    "kora": {
+      "id": "6775176578",
+      "icon": "https://m1zz.github.io/KORA/icon.png",
+      "intro": {
+        "ko": "https://m1zz.github.io/KORA/ko/",
+        "en": "https://m1zz.github.io/KORA/en/",
+        "ja": "https://m1zz.github.io/KORA/ja/"
+      },
+      "name": {
+        "ko": "한국길찾기: 지하철 길안내 · 빠른 환승",
+        "en": "Korea Navi: Subway Routes",
+        "ja": "韓国ナビ：地下鉄ルート案内"
+      },
+      "category": "TravelApplication"
+    },
+    "hantam": {
+      "id": "6449769987",
+      "icon": "https://m1zz.github.io/PixelMe/icon.png",
+      "intro": {
+        "en": "https://m1zz.github.io/PixelMe/",
+        "ko": "https://m1zz.github.io/PixelMe/ko/",
+        "ja": "https://m1zz.github.io/PixelMe/ja/"
+      },
+      "name": {
+        "ko": "한땀: 비즈·십자수 도안 메이커 · 픽셀아트",
+        "en": "Hantam: Bead & Cross Stitch",
+        "ja": "Hantam: アイロンビーズ&クロスステッチ"
+      },
+      "category": "DesignApplication"
     }
   }
 }

@@ -22,13 +22,13 @@ LANG_ORDER = ["ko", "en", "ja"]
 UI = {
     "ko": {"steps": "따라 하기", "faster": "더 빠른 방법", "faq": "자주 묻는 질문", "related": "함께 보면 좋은 글",
            "get": "App Store 에서 받기", "more": "앱 소개 보기", "hub": "아이폰 사용법 모음", "hub_desc": "아이폰 · 맥에서 자주 찾는 질문에 한 페이지로 답합니다.",
-           "updated": "업데이트", "by": "만든 사람", "free": "무료로 받을 수 있습니다", "home": "사용법 모음"},
+           "updated": "업데이트", "by": "만든 사람", "free": "무료로 받을 수 있습니다", "paid": "App Store 유료 앱입니다", "home": "사용법 모음"},
     "en": {"steps": "Step by step", "faster": "A faster way", "faq": "FAQ", "related": "Related guides",
            "get": "Get it on the App Store", "more": "About the app", "hub": "iPhone how-to guides", "hub_desc": "One-page answers to the iPhone and Mac questions people ask most.",
-           "updated": "Updated", "by": "By", "free": "Free to download", "home": "All guides"},
+           "updated": "Updated", "by": "By", "free": "Free to download", "paid": "Paid app on the App Store", "home": "All guides"},
     "ja": {"steps": "手順", "faster": "もっと速い方法", "faq": "よくある質問", "related": "関連ガイド",
            "get": "App Store で入手", "more": "アプリの紹介", "hub": "iPhone の使い方ガイド", "hub_desc": "iPhone と Mac でよく検索される質問に 1 ページで答えます。",
-           "updated": "更新", "by": "作成", "free": "無料でダウンロードできます", "home": "ガイド一覧"},
+           "updated": "更新", "by": "作成", "free": "無料でダウンロードできます", "paid": "App Store の有料アプリです", "home": "ガイド一覧"},
 }
 AUTHOR = "Leeo"
 
@@ -110,9 +110,10 @@ def page(cfg, doc, lang, all_docs):
             "operatingSystem": doc.get("os", "iOS"),
             "applicationCategory": app["category"],
             "url": f"https://apps.apple.com/app/id{app['id']}",
-            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         },
     ]
+    if not app.get("paid"):  # 유료 앱은 값이 나라마다 달라 적지 않는다
+        graph[1]["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
     if c.get("faq"):
         graph.append({
             "@type": "FAQPage",
@@ -144,7 +145,7 @@ def page(cfg, doc, lang, all_docs):
                f'<div><h2>{ui["faster"]}: {esc(app_name)}</h2>{c["app"]}'
                f'<p><a class="btn" href="{esc(store)}">{ui["get"]}</a> '
                f'<a href="{app["intro"].get(lang) or app["intro"]["ko"]}">{ui["more"]}</a></p>'
-               f'<p class="small">{ui["free"]}{c.get("app_note", "")}</p></div></section>')
+               f'<p class="small">{ui["paid" if app.get("paid") else "free"]}{c.get("app_note", "")}</p></div></section>')
 
     if c.get("faq"):
         out.append(f'<h2>{ui["faq"]}</h2>')

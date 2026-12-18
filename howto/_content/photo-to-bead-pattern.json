@@ -1,0 +1,85 @@
+{
+  "app": "hantam",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "사진으로 비즈 도안 만드는 법: 아이롱비즈 · 펄러비즈 도안 직접 만들기",
+      "description": "우리 집 강아지나 아이 사진을 아이롱비즈(펄러비즈) 도안으로 바꾸는 법. 사진 고르기, 보드 크기 정하기, 색 줄이기, 모눈 도안 그리기와 색마다 비즈 개수 세는 법을 정리했습니다.",
+      "h1": "사진으로 비즈 도안 만드는 법: 아이롱비즈 · 펄러비즈",
+      "answer": "<p><b>사진을 정사각형으로 자르고, 보드 칸 수만큼 모눈을 그어 칸마다 한 가지 색을 정하면 도안이 됩니다.</b> 핵심은 세 가지입니다. <b>배경이 단순한 사진</b>을 고르고, 완성 크기에 맞춰 <b>칸 수</b>를 정하고, 색을 <b>실제로 가진 비즈 색 10~15가지</b>로 줄이는 것입니다.</p><p>종이와 색연필로도 됩니다. 아래 순서를 따르면 처음이어도 사진 한 장으로 도안 하나를 끝낼 수 있습니다.</p>",
+      "steps": [
+        {"name": "사진 고르기", "text": "얼굴이나 몸 전체가 화면을 크게 채우고, 배경이 단순한 사진이 좋습니다. 작은 도안에서는 눈 · 코 · 입이 몇 칸밖에 안 되므로 정면이고 밝게 찍힌 사진이 알아보기 쉽게 나옵니다."},
+        {"name": "정사각형으로 자르기", "text": "사진 앱에서 편집 ▸ 자르기 ▸ 정사각형을 골라 주인공만 남깁니다. 아이롱비즈는 정사각형 페그보드에 꽂으므로 처음부터 정사각형으로 맞추면 칸 계산이 쉬워집니다."},
+        {"name": "칸 수 정하기", "text": "흔히 쓰는 큰 정사각형 보드는 가로세로 29칸입니다. 보드 한 장이면 얼굴 정도, 2 × 2장(58칸)이면 표정까지 담깁니다. 미디 비즈는 한 알이 약 5mm 라 29칸이면 한 변이 15cm 쯤 됩니다."},
+        {"name": "모눈 긋고 색 정하기", "text": "자른 사진을 인쇄해 칸 수만큼 모눈을 긋거나, 모눈종이에 옮겨 그립니다. 칸마다 가장 많이 차지한 색 하나를 고르고, 비슷한 색은 하나로 합쳐 10~15가지 안으로 줄입니다. 윤곽은 진한 색 한 가지로 둘러 주면 작은 도안도 또렷해집니다."},
+        {"name": "색마다 개수 세기", "text": "색마다 칸 수를 세어 적어 두면 살 양을 알 수 있습니다. 잃어버리거나 녹는 알이 생기므로 10% 정도 넉넉히 준비합니다."},
+        {"name": "꽂고 다림질하기", "text": "도안을 보드 아래에 두거나 옆에 놓고 한 줄씩 꽂습니다. 다림질용 종이를 덮고 다리미로 눌러 붙인 뒤, 식으면 떼어 뒷면도 같은 방법으로 붙입니다. 아이와 함께 만들 때 다리미는 부모가 맡습니다."}
+      ],
+      "sections": [
+        {"h2": "보드 수와 완성 크기", "html": "<p>미디 비즈(약 5mm) · 29칸 정사각형 보드 기준의 대략적인 크기입니다. 비즈 종류와 다림질 정도에 따라 조금 달라집니다.</p><table><tr><th>보드</th><th>칸 수</th><th>완성 크기(한 변)</th><th>어울리는 것</th></tr><tr><td>1장</td><td>29 × 29</td><td>약 15cm</td><td>캐릭터 · 아이콘 · 단순한 얼굴</td></tr><tr><td>2 × 2장</td><td>58 × 58</td><td>약 29cm</td><td>반려동물 얼굴 · 표정</td></tr><tr><td>3 × 3장</td><td>87 × 87</td><td>약 44cm</td><td>사람 얼굴 · 배경까지</td></tr><tr><td>4 × 4장</td><td>116 × 116</td><td>약 58cm</td><td>액자용 큰 작품</td></tr></table>"},
+        {"h2": "사진이 도안으로 잘 안 나올 때", "html": "<ul><li><b>얼굴이 뭉개진다</b>: 칸 수가 너무 적습니다. 보드를 늘리거나, 얼굴 부분만 더 크게 잘라 보세요.</li><li><b>색이 지저분하다</b>: 색 수가 너무 많습니다. 그림자 색을 줄이고 큰 면을 한 색으로 합치면 깔끔해집니다.</li><li><b>배경과 섞인다</b>: 배경을 흰색이나 한 가지 색으로 비우고 주인공만 남깁니다.</li><li><b>파는 색이 없다</b>: 화면 색이 아니라 가진 비즈 색표를 보고 칸 색을 고르면 실제 작품과 차이가 줄어듭니다.</li></ul><p>Perler, Hama, Artkal 은 각 회사의 상표입니다. 한국에서는 아이롱비즈를 펄러비즈라고 부르기도 합니다.</p>"}
+      ],
+      "app": "<p>한땀은 사진 한 장을 <b>실제로 파는 비즈 색</b>으로 맞춘 도안으로 바꿉니다. Perler, Hama Midi, Artkal S 비즈 색표 가운데 하나를 고르면 칸마다 <b>색 번호</b>가 붙고, 색 목록에서 <b>색마다 몇 알이 필요한지</b> 세어 줍니다. 도안은 29 × 29 보드 단위로 나눠 경계선을 굵게 그리고, 크기와 색 수를 바꾸면 미리보기가 바로 바뀝니다. <b>배경 지우기</b>로 주인공만 남기고, 칸을 눌러 하나씩 고치거나 한 색을 다른 색으로 한꺼번에 바꿀 수 있습니다. 여유분을 더한 구매 목록도 복사할 수 있습니다. 사진은 iPhone 밖으로 나가지 않습니다.</p>",
+      "app_note": " · 보드 1장 도안 · 색 번호와 개수 · 구매 목록은 무료, 보드 4 × 4장까지 · 무제한 보관은 Plus, 인쇄용 PDF 도안은 Pro",
+      "faq": [
+        {"q": "아이롱비즈와 펄러비즈는 다른 건가요?", "a": "다리미로 녹여 붙이는 같은 종류의 비즈입니다. 펄러(Perler)는 상표 이름이고, 하마(Hama) · 아트칼(Artkal) 등 다른 회사 제품도 있습니다. 회사마다 색 이름과 번호가 다르니 도안은 가진 비즈의 색표에 맞춰 만듭니다."},
+        {"q": "보드가 한 장뿐인데 큰 도안을 만들 수 있나요?", "a": "됩니다. 도안을 29칸씩 나눠 한 구역을 다림질로 붙이고 떼어 낸 뒤, 다음 구역을 같은 보드에서 만들어 이어 붙입니다. 다만 이음매가 맞도록 앞면 다림질만 해 두고 마지막에 뒷면을 함께 붙이는 편이 쉽습니다."},
+        {"q": "색을 몇 가지까지 쓰는 게 좋나요?", "a": "보드 한 장이면 6~10가지, 여러 장이면 15가지 안팎이 다루기 쉽습니다. 색이 늘수록 비즈를 사야 할 종류가 늘고 결과도 어지러워집니다."},
+        {"q": "십자수 도안도 같은 방법으로 만드나요?", "a": "원리는 같습니다. 칸이 비즈 한 알 대신 한 땀이 되고, 천의 카운트(1인치에 몇 칸)에 따라 완성 크기가 달라집니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Make a Perler Bead Pattern from a Photo (Fuse Beads)",
+      "description": "Turn a photo of your pet, your kid or a favorite character into a fuse bead pattern. How to pick the photo, choose a pegboard size, cut down the colors, chart the grid and count beads per color.",
+      "h1": "How to turn a photo into a bead pattern for Perler and other fuse beads",
+      "answer": "<p><b>Crop the photo to a square, lay a grid over it with as many cells as your pegboard has pegs, and give each cell one color.</b> That's the whole pattern. Three things make it work: <b>a photo with a plain background</b>, <b>a grid size</b> that matches how big you want it, and <b>10 to 15 colors</b> you actually own.</p><p>You can do it with paper and colored pencils. Follow the steps below and you'll finish your first pattern from a single photo.</p>",
+      "steps": [
+        {"name": "Pick the photo", "text": "Choose one where the face or body fills most of the frame and the background is simple. In a small pattern the eyes and mouth are only a few beads, so a bright, front-facing shot reads best."},
+        {"name": "Crop it square", "text": "In Photos, tap Edit, then Crop, and choose Square so only your subject is left. Fuse beads go on square pegboards, so starting square makes the grid math easy."},
+        {"name": "Choose the grid size", "text": "A common large square pegboard is 29 by 29 pegs. One board fits a simple face; 2 by 2 boards (58 pegs across) capture expression. Midi beads are about 5 mm, so 29 beads come out roughly 15 cm (6 in) wide."},
+        {"name": "Draw the grid and pick colors", "text": "Print the cropped photo and draw a grid with that many cells, or copy it onto graph paper. Give each cell the one color that fills most of it, merge similar shades, and keep it to 10 to 15 colors. Outlining the subject in one dark color makes even a small pattern crisp."},
+        {"name": "Count beads per color", "text": "Count the cells for each color and write it down so you know how many to buy. Add about 10% extra for beads that get lost or melt badly."},
+        {"name": "Place the beads and iron", "text": "Set the pattern under or beside the pegboard and fill it row by row. Cover with ironing paper, press with a medium iron, let it cool, then peel it off and fuse the back the same way. If you're making it with kids, the grown-up handles the iron."}
+      ],
+      "sections": [
+        {"h2": "Pegboards and finished size", "html": "<p>Rough sizes for midi beads (about 5 mm) on 29-peg square boards. They vary a little by brand and how much you melt them.</p><table><tr><th>Boards</th><th>Grid</th><th>Finished width</th><th>Good for</th></tr><tr><td>1</td><td>29 × 29</td><td>About 15 cm (6 in)</td><td>Characters, icons, simple faces</td></tr><tr><td>2 × 2</td><td>58 × 58</td><td>About 29 cm (11 in)</td><td>Pet faces with expression</td></tr><tr><td>3 × 3</td><td>87 × 87</td><td>About 44 cm (17 in)</td><td>Portraits with some background</td></tr><tr><td>4 × 4</td><td>116 × 116</td><td>About 58 cm (23 in)</td><td>Large framed pieces</td></tr></table>"},
+        {"h2": "When the photo doesn't turn into a good pattern", "html": "<ul><li><b>The face turns to mush</b>: too few cells. Add boards, or crop tighter on the face.</li><li><b>The colors look messy</b>: too many colors. Drop shadow tones and merge large areas into one color.</li><li><b>The subject blends into the background</b>: clear the background to white or one solid color.</li><li><b>You can't buy that color</b>: pick each cell's color from the color chart of the beads you own, not from the screen.</li></ul><p>Perler, Hama and Artkal are trademarks of their respective companies.</p>"}
+      ],
+      "app": "<p>Hantam turns a photo into a pattern matched to <b>bead colors you can actually buy</b>. Choose the Perler, Hama Midi or Artkal S color chart and every cell gets a <b>color code</b>, while the color list counts <b>how many beads each color needs</b>. Patterns are split into 29 × 29 pegboards with bold board lines, and the preview updates as you change the size and number of colors. <b>Remove the background</b> to keep just your subject, tap cells to fix them one by one, or swap one color for another everywhere at once. You can copy a shopping list with spares added. Your photos never leave your iPhone.</p>",
+      "app_note": " · One-board patterns, color codes and counts, and the shopping list are free. Up to 4 × 4 boards and unlimited saves come with Plus, printable PDF patterns with Pro",
+      "faq": [
+        {"q": "Are Perler beads and fuse beads the same thing?", "a": "Perler is a brand of fuse beads, the kind you melt together with an iron. Hama and Artkal make them too. Each brand has its own color names and numbers, so chart your pattern against the brand you own."},
+        {"q": "Can I make a big pattern with only one pegboard?", "a": "Yes. Split the pattern into 29-peg sections, fuse one section on the front, lift it off, and build the next on the same board. It's easier to line up the seams if you fuse only the fronts first and do all the backs together at the end."},
+        {"q": "How many colors should I use?", "a": "About 6 to 10 for a single board and around 15 for multi-board pieces. More colors means more bead packs to buy and a busier result."},
+        {"q": "Does this work for cross-stitch patterns too?", "a": "The idea is the same. Each cell becomes a stitch instead of a bead, and the finished size depends on your fabric count, the number of stitches per inch."}
+      ]
+    },
+    "ja": {
+      "title": "写真からアイロンビーズの図案を作る方法(パーラービーズ・ハマビーズ)",
+      "description": "ペットや子ども、好きなキャラクターの写真をアイロンビーズの図案にする方法。写真の選び方、プレートの枚数、色の減らし方、方眼での図案づくり、色ごとのビーズの数え方をまとめました。",
+      "h1": "写真からアイロンビーズの図案を作る方法",
+      "answer": "<p><b>写真を正方形に切り抜き、プレートのピンの数だけ方眼を引いて、マスごとに1色を決めれば図案になります。</b>ポイントは3つです。<b>背景がシンプルな写真</b>を選ぶこと、仕上がりの大きさに合わせて<b>マスの数</b>を決めること、色を<b>手元にあるビーズの10〜15色</b>に減らすことです。</p><p>紙と色鉛筆でもできます。下の手順どおりに進めれば、初めてでも写真1枚から図案を1つ仕上げられます。</p>",
+      "steps": [
+        {"name": "写真を選ぶ", "text": "顔や体が画面を大きく占め、背景がシンプルな写真が向いています。小さな図案では目や口が数マスしかないので、正面から明るく撮った写真のほうが見分けやすく仕上がります。"},
+        {"name": "正方形に切り抜く", "text": "写真Appで編集 ▸ 切り取り ▸ スクエアを選び、主役だけを残します。アイロンビーズは正方形のプレートに並べるので、最初から正方形にするとマスの計算が楽になります。"},
+        {"name": "マスの数を決める", "text": "よく使われる大きな正方形プレートは縦横29マスです。1枚なら顔くらい、2 × 2枚(58マス)なら表情まで入ります。ミディサイズのビーズは1粒約5mmなので、29マスで一辺15cmほどになります。"},
+        {"name": "方眼を引いて色を決める", "text": "切り抜いた写真を印刷してマスの数だけ方眼を引くか、方眼紙に写します。マスごとにいちばん広く占めている1色を選び、似た色はまとめて10〜15色以内にします。輪郭を濃い1色で囲むと、小さな図案でもくっきりします。"},
+        {"name": "色ごとに数を数える", "text": "色ごとにマスの数を数えて書いておけば、買う量がわかります。なくしたり溶けすぎたりする粒が出るので、1割ほど多めに用意します。"},
+        {"name": "並べてアイロンをかける", "text": "図案をプレートの下か横に置き、1列ずつ並べます。アイロンペーパーをかぶせてアイロンで押さえ、冷めたら外して裏面も同じようにくっつけます。子どもと一緒に作るときは、アイロンは大人が担当します。"}
+      ],
+      "sections": [
+        {"h2": "プレートの枚数と仕上がりサイズ", "html": "<p>ミディサイズのビーズ(約5mm)と29マスの正方形プレートでのおおよそのサイズです。ビーズの種類やアイロンのかけ方で少し変わります。</p><table><tr><th>プレート</th><th>マス数</th><th>仕上がり(一辺)</th><th>向いているもの</th></tr><tr><td>1枚</td><td>29 × 29</td><td>約15cm</td><td>キャラクター・アイコン・シンプルな顔</td></tr><tr><td>2 × 2枚</td><td>58 × 58</td><td>約29cm</td><td>ペットの顔・表情</td></tr><tr><td>3 × 3枚</td><td>87 × 87</td><td>約44cm</td><td>人の顔・背景まで</td></tr><tr><td>4 × 4枚</td><td>116 × 116</td><td>約58cm</td><td>額に入れる大きな作品</td></tr></table>"},
+        {"h2": "写真がうまく図案にならないとき", "html": "<ul><li><b>顔がつぶれる</b>:マスが少なすぎます。プレートを増やすか、顔の部分をもっと大きく切り抜きます。</li><li><b>色がごちゃごちゃする</b>:色が多すぎます。影の色を減らし、広い面を1色にまとめるとすっきりします。</li><li><b>背景と混ざる</b>:背景を白か1色にして、主役だけを残します。</li><li><b>売っている色がない</b>:画面の色ではなく、手元のビーズの色見本を見てマスの色を選ぶと、実物との差が小さくなります。</li></ul><p>パーラービーズ(Perler)、ハマビーズ(Hama)、Artkalは各社の商標です。</p>"}
+      ],
+      "app": "<p>Hantamは写真1枚を、<b>実際に買えるビーズの色</b>に合わせた図案にします。Perler、Hama Midi、Artkal Sの色見本から1つを選ぶと、マスごとに<b>色番号</b>がつき、色リストで<b>色ごとに何粒いるか</b>を数えます。図案は29 × 29のプレートごとに分けて境目を太線で示し、サイズや色数を変えるとプレビューがすぐに変わります。<b>背景を消して</b>主役だけを残したり、マスをタップして1つずつ直したり、ある色を別の色にまとめて置き換えたりできます。予備の数を足した買い物リストもコピーできます。写真はiPhoneの外に出ません。</p>",
+      "app_note": " · プレート1枚分の図案・色番号と個数・買い物リストは無料、プレート4 × 4枚分まで・無制限の保存はPlus、印刷用PDF図案はPro",
+      "faq": [
+        {"q": "パーラービーズとアイロンビーズは違うものですか?", "a": "アイロンで溶かしてくっつける同じ種類のビーズです。パーラービーズは商品名で、ハマビーズやArtkalなど他社の製品もあります。メーカーごとに色名と番号が違うので、図案は手元のビーズの色見本に合わせて作ります。"},
+        {"q": "プレートが1枚しかなくても大きな図案は作れますか?", "a": "作れます。図案を29マスずつに分け、1区画をアイロンでくっつけて外し、次の区画を同じプレートで作ってつなげます。つなぎ目を合わせやすいよう、表面だけ先にかけておき、最後に裏面をまとめてかけると楽です。"},
+        {"q": "色は何色くらい使うのがいいですか?", "a": "プレート1枚なら6〜10色、複数枚なら15色前後が扱いやすい目安です。色が増えるほど買うビーズの種類が増え、仕上がりもごちゃつきます。"},
+        {"q": "クロスステッチの図案も同じ方法で作れますか?", "a": "考え方は同じです。1マスがビーズ1粒ではなく1目になり、布のカウント(1インチあたりの目数)で仕上がりサイズが変わります。"}
+      ]
+    }
+  }
+}

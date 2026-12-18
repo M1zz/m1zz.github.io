@@ -1,0 +1,85 @@
+{
+  "app": "yeoul",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "아이 성장 타임라인 만드는 법: 흩어진 사진으로 성장 기록 정리하기",
+      "description": "휴대폰에 쌓인 아이 사진을 성장 타임라인으로 정리하는 법. 사진 앱으로 아이 사진만 모으고, 남길 순간을 고르고, 날짜와 한 줄 이야기를 붙여 가족과 나누는 순서를 정리했습니다.",
+      "h1": "아이 성장 타임라인 만드는 법: 사진 정리부터 가족 공유까지",
+      "answer": "<p><b>사진을 전부 남기려 하지 말고, 순간을 골라 날짜순으로 한 줄씩 적으면 됩니다.</b> 성장 타임라인은 세 가지로 만들어집니다. <b>아이 사진만 한곳에 모으고</b>, 그중 <b>남길 순간을 한 장씩 골라</b>, 순간마다 <b>날짜와 한 줄 이야기</b>를 붙이는 것입니다.</p><p>iPhone 사진 앱만으로도 됩니다. 아래 순서대로 하면 몇 년 치 사진도 한 번에 정리할 수 있고, 그다음부터는 그때그때 한 장씩 더하면 됩니다.</p>",
+      "steps": [
+        {"name": "기준 날짜 정하기", "text": "타임라인의 첫 칸은 보통 태어난 날입니다. 출생 시각 · 몸무게처럼 그날만 알 수 있는 것을 같이 적어 두면 나중에 다시 찾지 않아도 됩니다. 둘째가 있으면 아이마다 타임라인을 따로 만드는 편이 보기 쉽습니다."},
+        {"name": "아이 사진만 모으기", "text": "사진 앱의 '사람' 모음에서 아이 얼굴에 이름을 붙이면 그 아이가 나온 사진이 한곳에 모입니다. 검색창에 아이 이름이나 '2024년 3월' 처럼 날짜를 넣어도 찾을 수 있습니다. 얼굴이 잘 안 보이는 아기 때 사진은 날짜로 찾는 편이 빠릅니다."},
+        {"name": "남길 순간 고르기", "text": "한 순간에 한 장이 원칙입니다. 비슷한 사진 열 장보다 표정이 가장 잘 나온 한 장이 타임라인을 오래 보게 만듭니다. 고른 사진은 하트(즐겨찾기)를 누르거나 '성장 기록' 같은 앨범에 넣어 둡니다."},
+        {"name": "날짜와 한 줄 이야기 붙이기", "text": "사진을 위로 쓸어 올리면 캡션을 적을 수 있습니다. '처음 혼자 앉은 날, 30초 버팀' 처럼 그날만의 이야기를 한 줄 적습니다. 사진 속 날짜가 실제와 다르면(스캔한 사진 등) 같은 화면에서 날짜를 고칠 수 있습니다."},
+        {"name": "가족과 나누기", "text": "사진 앱 ▸ 앨범 ▸ + ▸ 새로운 공유 앨범을 만들어 조부모님을 초대하면, 고른 사진만 가족이 함께 봅니다. 원본 전체를 보내지 않아도 되어 정리된 모습 그대로 전해집니다."},
+        {"name": "한 달에 한 번 이어 쓰기", "text": "매일 정리하려고 하면 금방 밀립니다. 달이 바뀔 때 그달 사진에서 한두 장만 골라 더하는 식으로 정해 두면 몇 년이 지나도 이어집니다."}
+      ],
+      "sections": [
+        {"h2": "타임라인에 남기기 좋은 순간", "html": "<p>시기는 아이마다 다르니 '몇 개월에' 보다 '처음' 을 기준으로 고르면 됩니다.</p><table><tr><th>종류</th><th>예</th></tr><tr><td>처음 해 본 것</td><td>처음 웃은 날, 처음 뒤집은 날, 첫걸음, 첫 단어</td></tr><tr><td>집안 행사</td><td>백일, 돌, 생일, 명절</td></tr><tr><td>새로운 곳</td><td>첫 여행, 어린이집 · 유치원 첫날, 입학식</td></tr><tr><td>몸이 자란 기록</td><td>키 · 몸무게를 잰 날, 첫 이가 난 날</td></tr><tr><td>그냥 좋았던 날</td><td>좋아하는 장난감이 생긴 날, 처음 그린 그림</td></tr></table>"},
+        {"h2": "사진 정리가 밀리지 않게 하는 요령", "html": "<ul><li><b>타임라인과 앨범을 나눈다</b>: 모든 사진은 사진 앱에 그대로 두고, 타임라인에는 고른 한 장만 올립니다.</li><li><b>이야기는 짧게</b>: 한 줄이면 충분합니다. 길게 쓰려 하면 다음 기록을 미루게 됩니다.</li><li><b>빈 기간을 걱정하지 않는다</b>: 몇 달 기록이 없어도 괜찮습니다. 생각날 때 지난 날짜로 넣으면 순서는 맞춰집니다.</li><li><b>백업을 켠다</b>: iCloud 사진을 켜 두거나 컴퓨터에 따로 옮겨, 휴대폰을 잃어도 사진이 남게 합니다.</li></ul>"}
+      ],
+      "app": "<p>여울은 순간 사이의 간격이 <b>실제로 흐른 시간만큼 벌어지는</b> 세로 타임라인입니다. 사흘과 닷새는 3대 5로 벌어지고, 오래 비어 있던 기간은 점선으로 접혀 '2년 4개월' 처럼 적힙니다. 순간의 날짜를 정하면 <b>그날 찍은 사진을 사진 보관함에서 찾아</b> 보여 주므로, 위에서 사진을 하나하나 찾는 일이 줄어듭니다. 아이마다 <b>타임라인을 따로</b> 만들고 이름과 색을 정할 수 있고, '#생일' 같은 <b>해시태그</b>를 달면 여러 타임라인의 같은 순간을 모아 볼 수 있습니다. 타임라인은 글로 내보내 메모나 메시지에 붙여 넣을 수 있습니다.</p>",
+      "app_note": " · 타임라인 2개 · 순간 · 사진 무제한 · 그날 사진 찾기는 무료, 타임라인 무제한 · 카드 디자인 전부는 Plus, iCloud 동기화는 Pro",
+      "faq": [
+        {"q": "육아일기 앱과 사진 앨범 중 무엇이 나을까요?", "a": "사진만 모아 두기에는 사진 앱 앨범으로 충분합니다. 날짜와 이야기를 붙여 흐름으로 보고 싶을 때 타임라인이 낫습니다. 사진 원본은 사진 앱에 두고 타임라인에는 고른 것만 올리면 둘 다 쓸 수 있습니다."},
+        {"q": "몇 년 치 사진을 한꺼번에 정리하려면 어디서부터 하나요?", "a": "최근부터 거꾸로 가기보다 태어난 날부터 큰 행사(백일 · 돌 · 생일)만 먼저 넣어 뼈대를 세우고, 그 사이를 천천히 채우는 편이 덜 지칩니다."},
+        {"q": "사진의 날짜가 실제와 다르게 찍혀 있어요.", "a": "스캔하거나 메신저로 받은 사진은 받은 날짜로 저장되는 경우가 많습니다. 사진 앱에서 사진을 위로 쓸어 올린 뒤 날짜 옆 조정을 눌러 실제 날짜로 고칠 수 있습니다."},
+        {"q": "조부모님과 같이 보려면 어떻게 하나요?", "a": "iCloud 공유 앨범을 만들어 초대하는 방법이 가장 간단합니다. 받는 분이 iPhone 이 아니어도 웹 링크로 볼 수 있게 설정할 수 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Make a Baby Growth Timeline from Your Photos",
+      "description": "Turn the thousands of kid photos on your phone into a growth timeline. Gather your child's photos, pick the moments worth keeping, add a date and one line, and share it with family.",
+      "h1": "How to make a baby growth timeline from the photos on your phone",
+      "answer": "<p><b>Don't try to keep every photo. Pick moments, put them in date order and write one line for each.</b> A growth timeline comes down to three things: <b>gather your child's photos in one place</b>, <b>choose one photo per moment</b>, and give each moment <b>a date and a short story</b>.</p><p>The iPhone Photos app is enough to do it. Follow the steps below once to catch up on years of photos, then add a photo or two as you go.</p>",
+      "steps": [
+        {"name": "Start with the birth date", "text": "The first entry is usually the day your child was born. Note the details only that day has, like the time of birth and weight, so you never have to dig for them later. With more than one child, a separate timeline for each is easier to read."},
+        {"name": "Gather your child's photos", "text": "In Photos, open People & Pets and name your child's face, and every photo they appear in gathers in one place. You can also type their name or a month like \"March 2024\" into Search. For newborn photos where the face isn't clear, searching by date is faster."},
+        {"name": "Pick one photo per moment", "text": "Ten similar shots make a timeline harder to enjoy than the single best one. Mark your picks as Favorites or add them to an album such as \"Growing Up\"."},
+        {"name": "Add a date and one line", "text": "Swipe up on a photo to add a caption. Write one line only that day has, like \"Sat up alone for 30 seconds.\" If the date is wrong, as with scanned prints, you can adjust it on the same screen."},
+        {"name": "Share it with family", "text": "In Photos, go to Albums, tap +, then New Shared Album and invite the grandparents. They see only the photos you picked, already sorted, instead of your whole camera roll."},
+        {"name": "Add to it once a month", "text": "Trying to keep up every day falls apart quickly. When the month changes, pick one or two photos from that month. That habit lasts for years."}
+      ],
+      "sections": [
+        {"h2": "Moments worth putting on the timeline", "html": "<p>Every child grows at their own pace, so go by \"firsts\" rather than by age in months.</p><table><tr><th>Kind</th><th>Examples</th></tr><tr><td>Firsts</td><td>First smile, first roll over, first steps, first word</td></tr><tr><td>Family days</td><td>Birthdays, holidays, a first big celebration</td></tr><tr><td>New places</td><td>First trip, first day of daycare or preschool, first day of school</td></tr><tr><td>Growing up</td><td>Height and weight checks, first tooth</td></tr><tr><td>Just a good day</td><td>A new favorite toy, the first drawing</td></tr></table>"},
+        {"h2": "How to keep the photo backlog from piling up", "html": "<ul><li><b>Keep timeline and library separate</b>: leave every photo in Photos and put only your pick on the timeline.</li><li><b>Keep the story short</b>: one line is enough. Long entries make you put off the next one.</li><li><b>Don't worry about gaps</b>: months without entries are fine. Add them later with the past date and the order sorts itself out.</li><li><b>Turn on a backup</b>: use iCloud Photos or copy them to a computer so a lost phone doesn't mean lost photos.</li></ul>"}
+      ],
+      "app": "<p>Yeoul is a vertical timeline where the space between events <b>grows with the time that really passed</b>. Three days and five days sit 3:5 apart, and a long gap folds into a dotted line labelled \"2 years 4 months\". Pick a date for an event and Yeoul <b>finds the photos you took that day</b> in your library, so you spend less time hunting through your camera roll. Make <b>a separate timeline</b> for each child with its own name and color, and add <b>hashtags</b> like #birthday to gather the same kind of moment from every timeline. You can also export a timeline as text to paste into Notes or Messages.</p>",
+      "app_note": " · Two timelines, unlimited events and photos, and finding photos from that day are free. Unlimited timelines and all card designs come with Plus, iCloud sync with Pro",
+      "faq": [
+        {"q": "Should I use a baby journal app or just a photo album?", "a": "An album in Photos is enough to store pictures. A timeline is better when you want dates and stories to read as a story. Keep the originals in Photos and put only your picks on the timeline, and you get both."},
+        {"q": "Where do I start with years of photos?", "a": "Start from the birth date and add only the big days first, like birthdays and holidays. That gives you a skeleton, and you can fill the gaps slowly."},
+        {"q": "Some photos show the wrong date. Can I fix it?", "a": "Scanned or messaged photos often carry the date you received them. In Photos, swipe up on the photo and tap Adjust next to the date to set the real one."},
+        {"q": "How can grandparents follow along?", "a": "A shared iCloud album is the simplest way. You can turn on a public website link so family without an iPhone can view it in a browser."}
+      ]
+    },
+    "ja": {
+      "title": "子どもの成長記録を写真でタイムラインにまとめる方法",
+      "description": "スマホにたまった子どもの写真を成長タイムラインに整理する方法。写真Appで子どもの写真を集め、残す瞬間を選び、日付とひとことを添えて家族と共有するまでの手順です。",
+      "h1": "子どもの成長記録を写真でタイムラインにまとめる方法",
+      "answer": "<p><b>全部の写真を残そうとせず、瞬間を選んで日付順にひとことずつ書けば十分です。</b>成長タイムラインは3つでできます。<b>子どもの写真を1か所に集め</b>、その中から<b>残す瞬間を1枚ずつ選び</b>、瞬間ごとに<b>日付とひとこと</b>を添えることです。</p><p>iPhoneの写真Appだけでもできます。下の手順で一度まとめれば、あとはその都度1枚ずつ足すだけです。</p>",
+      "steps": [
+        {"name": "始まりの日を決める", "text": "最初の1枚はたいてい生まれた日です。生まれた時刻や体重など、その日にしかわからないことも書いておくと、あとで探し直さずにすみます。きょうだいがいる場合は、子どもごとにタイムラインを分けると見やすくなります。"},
+        {"name": "子どもの写真を集める", "text": "写真Appの「ピープルとペット」で子どもの顔に名前を付けると、その子が写った写真が1か所に集まります。検索に名前や「2024年3月」のような日付を入れても探せます。顔がはっきりしない赤ちゃんの頃の写真は、日付で探すほうが早いです。"},
+        {"name": "1つの瞬間に1枚を選ぶ", "text": "似た写真10枚より、いちばん表情のいい1枚のほうがタイムラインを見返したくなります。選んだ写真はお気に入りに入れるか、「成長記録」などのアルバムに入れておきます。"},
+        {"name": "日付とひとことを添える", "text": "写真を上にスワイプするとキャプションを追加できます。「初めてひとりでお座り、30秒」のように、その日だけのことをひとこと書きます。スキャンした写真などで日付がずれていれば、同じ画面で調整できます。"},
+        {"name": "家族と共有する", "text": "写真App ▸ アルバム ▸ + ▸ 新規共有アルバムを作って祖父母を招待すると、選んだ写真だけを家族で一緒に見られます。カメラロール全部を送らなくても、整理した形のまま届きます。"},
+        {"name": "月に1回だけ続きを書く", "text": "毎日まとめようとするとすぐにたまります。月が変わったらその月の写真から1、2枚だけ選ぶ、と決めておけば何年でも続きます。"}
+      ],
+      "sections": [
+        {"h2": "タイムラインに残したい瞬間", "html": "<p>時期は子どもによって違うので、「生後何か月」より「初めて」を目安に選びます。</p><table><tr><th>種類</th><th>例</th></tr><tr><td>初めてのこと</td><td>初めて笑った日、寝返り、はじめの一歩、初めての言葉</td></tr><tr><td>家族の行事</td><td>お宮参り、お食い初め、誕生日、七五三</td></tr><tr><td>新しい場所</td><td>初めての旅行、保育園・幼稚園の初日、入学式</td></tr><tr><td>からだの成長</td><td>身長・体重を測った日、初めての歯</td></tr><tr><td>なんでもない良い日</td><td>お気に入りのおもちゃ、初めて描いた絵</td></tr></table>"},
+        {"h2": "写真の整理をためないコツ", "html": "<ul><li><b>タイムラインとアルバムを分ける</b>:写真はすべて写真Appに残し、タイムラインには選んだ1枚だけを載せます。</li><li><b>文章は短く</b>:ひとことで十分です。長く書こうとすると次の記録を先送りしがちです。</li><li><b>空白を気にしない</b>:数か月記録がなくても大丈夫。思い出したときに過去の日付で入れれば順番はそろいます。</li><li><b>バックアップをオンに</b>:iCloud写真を使うかパソコンに移して、スマホをなくしても写真が残るようにします。</li></ul>"}
+      ],
+      "app": "<p>Yeoulは、イベントの間隔が<b>実際に流れた時間どおりにあく</b>縦のタイムラインです。3日と5日は3:5であき、長い空白は点線に折りたたまれて「2年4か月」と表示されます。イベントの日付を決めると<b>その日に撮った写真を写真ライブラリから探して</b>表示するので、写真を1枚ずつ探す手間が減ります。子どもごとに<b>タイムラインを分けて</b>名前と色を決められ、「#誕生日」のような<b>ハッシュタグ</b>を付ければ、複数のタイムラインから同じ瞬間を集めて見られます。タイムラインはテキストで書き出して、メモやメッセージに貼り付けることもできます。</p>",
+      "app_note": " · タイムライン2本・イベントと写真は無制限・その日の写真探しは無料、タイムライン無制限・すべてのカードデザインはPlus、iCloud同期はPro",
+      "faq": [
+        {"q": "育児日記アプリと写真アルバム、どちらがいいですか?", "a": "写真をためておくだけなら写真Appのアルバムで十分です。日付とひとことを添えて流れで見たいときはタイムラインが向いています。元の写真は写真Appに残し、タイムラインには選んだものだけを載せれば両方使えます。"},
+        {"q": "何年分もの写真はどこから手をつければいいですか?", "a": "生まれた日から、誕生日などの大きな行事だけを先に入れて骨組みを作り、その間を少しずつ埋めると疲れません。"},
+        {"q": "写真の日付が実際と違っています。", "a": "スキャンした写真やメッセージで受け取った写真は、受け取った日付で保存されていることがよくあります。写真を上にスワイプし、日付の横の「調整」から正しい日付に直せます。"},
+        {"q": "祖父母にも見てもらうには?", "a": "iCloudの共有アルバムを作って招待するのがいちばん簡単です。公開Webサイトをオンにすれば、iPhoneを持っていない家族もブラウザで見られます。"}
+      ]
+    }
+  }
+}

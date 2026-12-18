@@ -1,0 +1,59 @@
+{
+  "app": "lunarcalc",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "음력 생일 양력 변환하는 법: 올해 · 내년 양력 날짜 찾기",
+      "description": "음력 생일을 양력으로 바꾸는 가장 정확한 방법은 한국천문연구원 음양력 변환입니다. 윤달 생일 고르는 법, 여러 해 날짜를 한 번에 찾는 법, iPhone 캘린더에 넣는 법을 정리했습니다.",
+      "h1": "음력 생일 양력으로 바꾸는 법",
+      "answer": "<p><b>가장 정확한 방법은 한국천문연구원 천문우주지식정보의 '음양력 변환 계산' 입니다.</b> '음력을 양력으로' 에 음력 연 · 월 · 일을 넣고 평달인지 윤달인지 고르면 그해 양력 날짜가 나옵니다. 같은 페이지의 <b>'특정 음력일 찾기'</b> 를 쓰면 여러 해의 양력 날짜를 한 번에 볼 수 있습니다.</p><p>음력 생일은 해마다 양력 날짜가 바뀌므로, 매년 다시 찾거나 몇 해 치를 미리 캘린더에 넣어 두는 것이 요령입니다.</p>",
+      "steps": [
+        {"name": "음력 생일을 정확히 확인하기", "text": "음력 몇 월 며칠인지, 그리고 <b>윤달</b>에 태어났는지까지 확인합니다. 주민등록상 생년월일은 보통 양력이라 그대로 쓰면 안 됩니다. 집안에서 '윤○월' 이라고 부르지 않았다면 평달입니다."},
+        {"name": "한국천문연구원 음양력 변환 열기", "text": "브라우저에서 <a href=\"https://astro.kasi.re.kr/life/pageView/8\">천문우주지식정보 음양력 변환 계산</a> 페이지를 엽니다. 국가 기관인 한국천문연구원이 운영하는 공식 계산기입니다."},
+        {"name": "음력을 양력으로 바꾸기", "text": "'음력을 양력으로' 칸에 올해 연도와 음력 월 · 일을 넣고 평달 · 윤달 중 하나를 고르면 양력 날짜와 요일이 나옵니다. 윤달인지 모르면 '평달인지 윤달인지 알지 못함' 을 고를 수 있습니다."},
+        {"name": "여러 해를 한 번에 찾기", "text": "같은 페이지의 '특정 음력일 찾기' 에 시작 · 끝 연도와 음력 월 · 일을 넣으면 해마다의 양력 날짜와 요일이 표로 나옵니다. 앞으로 몇 년 치를 한 번에 확인할 때 편합니다."},
+        {"name": "iPhone 캘린더에 해마다 따로 넣기", "text": "iPhone 캘린더의 반복 일정은 양력 기준이라 '매년' 으로 걸면 음력 생일과 어긋납니다. 위에서 찾은 해마다의 양력 날짜를 각각 일정으로 넣고, 하루나 일주일 전 알림을 걸어 둡니다."},
+        {"name": "음력 11 · 12월 생일은 연도 확인하기", "text": "음력 11월 · 12월은 양력으로 다음 해 1~2월에 오는 경우가 많습니다. '올해 생일' 을 찾을 때 음력 연도를 한 해 앞으로 넣어야 하는지 꼭 확인합니다."}
+      ],
+      "sections": [
+        {"h2": "윤달 생일은 어떻게 쇠나", "html": "<ul><li><b>윤달은 몇 년에 한 번만 온다</b>: 음력 1년은 약 354일로 양력보다 11일쯤 짧아, 그 차이를 메우려고 대략 19년에 7번 윤달을 넣습니다. 같은 달의 윤달이 다시 오는 해는 드뭅니다.</li><li><b>윤달이 없는 해</b>: 많은 집에서 같은 달의 평달 같은 날에 생일을 쇱니다. 다만 집안마다 다르니 가족이 정한 방식을 따릅니다.</li><li><b>30일 생일</b>: 음력 달은 29일 또는 30일이라, 그해 그 달이 29일까지면 30일이 없습니다. 이때도 그믐(29일)이나 다음 날 중 집안에서 정한 날로 쇱니다.</li></ul>"},
+        {"h2": "변환할 때 흔한 실수", "html": "<table><tr><th>실수</th><th>바로잡기</th></tr><tr><td>주민등록 생일을 음력으로 착각</td><td>가족에게 음력 날짜를 직접 확인</td></tr><tr><td>작년 양력 날짜를 올해도 그대로 씀</td><td>음력 생일은 해마다 날짜가 바뀌므로 매년 다시 찾기</td></tr><tr><td>캘린더 반복 일정을 '매년' 으로 설정</td><td>해마다 찾은 날짜로 일정을 따로 넣기</td></tr><tr><td>중국 음력 달력과 비교</td><td>한국 음력과 하루 어긋나는 해가 있으니 한국 기준으로 확인</td></tr></table>"}
+      ],
+      "app": "<p>음력 계산기는 음력 생일을 <b>한 번만 적어 두면</b> 해마다 바뀌는 양력 날짜를 알아서 찾아 줍니다. 한국 음력 표로 계산하고, <b>윤달</b>도 고를 수 있으며 그해에 윤달이 없으면 평달로 맞춰 계산합니다. 목록에는 음력 날짜와 올해 양력 날짜가 나란히 보이고, 날이 지나면 <b>바로 다음 해 날짜로 넘어가</b> 다시 남은 날을 셉니다. '엄마' · '할머니' 처럼 누구의 날인지 붙여 둘 수 있고, 태어난 해를 넣으면 몇 번째 생일인지도 알려 줍니다. 홈 화면 · 잠금 화면 위젯으로 가장 가까운 날을 보고, Siri 나 단축어로 음력 날짜를 양력으로 바로 바꿀 수도 있습니다.</p>",
+      "app_note": " · 가입 · 광고 없이 모든 기능을 무료로 씁니다",
+      "faq": [
+        {"q": "음력 생일은 왜 해마다 양력 날짜가 바뀌나요?", "a": "음력은 달의 차고 기움을 기준으로 해서 1년이 양력보다 11일쯤 짧습니다. 그래서 같은 음력 날짜가 양력으로는 해마다 앞당겨지다가, 윤달이 든 해를 지나면 다시 뒤로 밀립니다."},
+        {"q": "윤달에 태어났는데 올해는 그 윤달이 없어요.", "a": "많은 집에서 같은 달의 평달 같은 날에 생일을 쇱니다. 집안마다 다를 수 있으니 가족과 정한 날을 따르세요."},
+        {"q": "인터넷 변환기마다 날짜가 하루 다른 이유는요?", "a": "중국 음력을 쓰는 변환기는 한국 음력과 기준 시각이 달라 드물게 하루 차이가 납니다. 한국에서 쇠는 날은 한국천문연구원 계산으로 확인하는 것이 정확합니다."},
+        {"q": "iPhone 캘린더에 음력 반복 일정을 넣을 수 있나요?", "a": "기본 캘린더의 반복 일정은 양력 기준입니다. 몇 해 치 양력 날짜를 찾아 하나씩 넣거나, 음력 날짜를 기억해 주는 앱을 쓰는 방법이 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Convert a Lunar Birthday to a Solar Date",
+      "description": "A lunar birthday lands on a different solar date every year. How to convert it with an official converter, handle leap months, look up several years at once and add it to your iPhone calendar.",
+      "h1": "How to convert a lunar birthday to this year's solar date",
+      "answer": "<p><b>Use an official converter for the calendar your family follows.</b> For the Korean lunar calendar, that's the converter run by the Korea Astronomy and Space Science Institute (KASI): enter the lunar year, month and day, say whether it's a leap month, and it gives you the solar (Gregorian) date. Its yearly lookup shows the solar date for many years at once.</p><p>Because a lunar birthday moves on the solar calendar every year, the trick is to look it up again each year, or put several years on your calendar in advance.</p>",
+      "steps": [
+        {"name": "Confirm the exact lunar birthday", "text": "Find out the lunar month and day, and whether the person was born in a <b>leap month</b>. The birthday on official ID is usually the solar date, so don't convert that one. If your family never calls it a leap month, it's a regular month."},
+        {"name": "Open the KASI converter", "text": "Open <a href=\"https://astro.kasi.re.kr/life/pageView/8\">KASI's lunar and solar calendar converter</a>. The page is in Korean; your browser's translate feature makes it easy to follow. It's run by Korea's national astronomy institute."},
+        {"name": "Convert lunar to solar", "text": "In the lunar-to-solar section, enter this year and the lunar month and day, choose regular month or leap month, and you'll get the solar date and weekday. If you don't know whether it was a leap month, there's an option for that too."},
+        {"name": "Look up several years at once", "text": "The same page has a lookup for a specific lunar date: enter a start and end year plus the lunar month and day, and it lists the solar date and weekday for each year."},
+        {"name": "Add each year to your iPhone calendar", "text": "Repeating events in the iPhone Calendar follow the solar calendar, so a yearly repeat drifts away from a lunar birthday. Add each year's solar date as its own event and set an alert a day or a week before."},
+        {"name": "Watch the year for the 11th and 12th lunar months", "text": "Birthdays in the 11th and 12th lunar months often fall in January or February of the next solar year. Double-check which lunar year you need to enter to get this year's birthday."}
+      ],
+      "sections": [
+        {"h2": "Leap-month birthdays and the 30th", "html": "<ul><li><b>Leap months are rare</b>: a lunar year is about 354 days, roughly 11 days shorter than a solar year. To catch up, a leap month is added about 7 times every 19 years, so the same leap month seldom comes back.</li><li><b>Years without your leap month</b>: many families celebrate on the same day of the regular month. Customs differ, so go with what your family does.</li><li><b>Born on the 30th</b>: lunar months have 29 or 30 days. In a year when that month has only 29, families pick either the 29th or the next day.</li></ul>"},
+        {"h2": "Korean, Chinese and Vietnamese lunar dates", "html": "<table><tr><th>Calendar</th><th>Good to know</th></tr><tr><td>Korean</td><td>Calculated for Korean time. KASI is the official source.</td></tr><tr><td>Chinese</td><td>Calculated for China's time zone, so in rare years a month starts a day apart from the Korean calendar.</td></tr><tr><td>Vietnamese</td><td>Calculated for Vietnam's time zone and can also differ by a day in some years.</td></tr></table><p>If a date matters, such as a memorial day, check it against the calendar your family actually follows.</p>"}
+      ],
+      "app": "<p>Lunar Calculator <b>remembers a lunar date once</b> and finds its solar date every year. It calculates with the Korean lunar calendar, supports <b>leap months</b>, and uses the regular month in years without that leap month. Each entry shows the lunar date next to this year's solar date, and as soon as the day passes it <b>rolls over to next year</b> and counts down again. Label whose day it is, like Mom or Grandma, and add the birth year to see which birthday is coming up. Home Screen and Lock Screen widgets show the nearest date, and you can ask Siri or use Shortcuts to convert a lunar date to solar.</p>",
+      "app_note": " · Every feature is free, with no sign-up and no ads",
+      "faq": [
+        {"q": "Why does a lunar birthday change every year?", "a": "The lunar calendar follows the phases of the moon, so its year is about 11 days shorter than the solar year. The same lunar date moves earlier each solar year, then jumps later after a leap month is added."},
+        {"q": "I was born in a leap month that isn't in this year. When is my birthday?", "a": "Many families celebrate on the same day of the regular month. Customs vary, so follow the day your family agrees on."},
+        {"q": "Why do online converters sometimes disagree by a day?", "a": "Some use the Chinese calendar and others the Korean or Vietnamese one, and each is calculated for its own time zone. Use a converter for the calendar your family follows."},
+        {"q": "Can I make a lunar repeating event in the iPhone Calendar?", "a": "Repeating events in the built-in Calendar follow the solar calendar. Look up the solar dates for several years and add them one by one, or use an app that remembers the lunar date for you."}
+      ]
+    }
+  }
+}

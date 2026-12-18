@@ -1,0 +1,59 @@
+{
+  "app": "japantransit",
+  "updated": "2026-12-18",
+  "related": ["tokyo-subway-how-to", "japan-subway-transfer", "japan-subway-express"],
+  "langs": {
+    "ko": {
+      "title": "일본 지하철 출구 찾는 법: 몇 번 출구로 나가야 할까",
+      "description": "일본 지하철역은 출구가 수십 개라 잘못 나오면 한참 돌아갑니다. 목적지에 맞는 출구 번호를 미리 알아 두는 법, 노란 出口 표지와 개찰구 고르는 법, 역 주변 지도 읽는 법을 정리했습니다.",
+      "h1": "일본 지하철역에서 맞는 출구 찾는 법",
+      "answer": "<p><b>출구는 역에 도착하기 전에 정해 두는 것이 가장 빠릅니다.</b> 일본의 큰 역은 출구가 수십 개이고, 잘못 나오면 길 건너편이나 몇 블록 떨어진 곳으로 올라옵니다. 가는 곳의 공식 안내에서 <b>'○○역 A3 출구'</b> 같은 출구 이름을 먼저 찾아 두고, 역에서는 <b>노란 표지(出口)</b>에서 그 글자를 따라갑니다.</p><p>출구를 모르면 개찰구 근처의 <b>역 주변 지도</b>에서 목적지 건물과 가장 가까운 출구 번호를 찾으면 됩니다.</p>",
+      "steps": [
+        {"name": "가는 곳의 출구 이름 먼저 알아 두기", "text": "관광지 · 가게 · 호텔의 공식 사이트 '오시는 길' 안내에는 대개 'A3 출구에서 도보 2분' 처럼 출구가 적혀 있습니다. 지하철은 A1 · B2 처럼 영문자와 숫자, JR 같은 철도역은 東口(동쪽) · 西口(서쪽) · 中央口(가운데) 처럼 방향 이름을 씁니다."},
+        {"name": "내릴 때 가까운 칸 고르기", "text": "승강장 기둥이나 벽에 몇 호차 근처가 어느 계단 · 출구와 가까운지 보여 주는 안내판이 있는 역이 많습니다. 내릴 역에서 그 안내를 보고 출구 쪽 계단으로 올라가면 역 안에서 걷는 거리가 줄어듭니다."},
+        {"name": "노란 出口 표지 따라가기", "text": "일본 역의 출구 안내는 노란색 바탕입니다. 표지에 내 출구 이름(A3, 東口 등)이 보일 때까지 따라가고, 갈림길마다 다시 확인합니다. 노선을 갈아탈 때 따라가는 표지(乗換)와 색이 달라 헷갈리지 않습니다."},
+        {"name": "개찰구부터 맞게 고르기", "text": "큰 역은 개찰구가 여러 곳이고, 개찰구마다 이어지는 출구가 다릅니다. 표지에 '中央改札' · '南改札' 처럼 개찰구 이름이 적혀 있으니 내 출구 쪽 개찰구로 나갑니다. 한 번 나간 뒤 다시 들어가면 대개 새로 탄 것으로 요금이 계산됩니다."},
+        {"name": "역 주변 지도로 확인하기", "text": "개찰구 근처에는 출구 번호와 주변 건물이 그려진 지도(周辺案内図)가 있습니다. 출구를 모를 때는 여기서 목적지 건물을 찾아 가장 가까운 번호를 고르세요. 사진으로 찍어 두면 지상에서도 다시 볼 수 있습니다."},
+        {"name": "지상에 올라와서 방향 다시 보기", "text": "지하에서는 휴대폰 위치가 잘 안 잡혀 지도 앱 방향이 틀리기 쉽습니다. 밖으로 나온 뒤 잠깐 서서 지도 앱의 내 위치와 방향이 자리를 잡을 때까지 기다린 다음 걷기 시작합니다."}
+      ],
+      "sections": [
+        {"h2": "출구를 찾을 때 보이는 글자", "html": "<table><tr><th>표지 글자</th><th>뜻</th><th>쓰는 곳</th></tr><tr><td>出口</td><td>출구</td><td>노란 표지, 출구 번호와 함께</td></tr><tr><td>改札 · 改札口</td><td>개찰구</td><td>中央改札, 北改札처럼 이름이 붙음</td></tr><tr><td>東口 · 西口 · 南口 · 北口</td><td>동 · 서 · 남 · 북쪽 출구</td><td>JR 등 철도역</td></tr><tr><td>中央口</td><td>가운데 출구</td><td>철도역</td></tr><tr><td>地上</td><td>지상(밖)</td><td>계단 · 승강기 안내</td></tr><tr><td>乗換</td><td>갈아타기</td><td>출구가 아니라 다른 노선으로 가는 길</td></tr></table>"},
+        {"h2": "출구를 잘못 나오는 흔한 이유", "html": "<ul><li><b>역 이름만 보고 간다</b>: 같은 역이라도 출구에 따라 걸어야 하는 거리가 크게 다릅니다.</li><li><b>개찰구를 아무 데로 나온다</b>: 개찰구를 나온 뒤에는 반대편 출구까지 역 밖을 빙 돌아야 하는 역도 있습니다.</li><li><b>비슷한 이름의 다른 역</b>: 회사가 다른 노선은 같은 이름이라도 역이 떨어져 있을 수 있어, 그 역의 출구 번호는 맞지 않습니다.</li><li><b>지하에서 지도만 본다</b>: 위치가 튀어 반대 방향으로 걷기 쉽습니다. 역 안에서는 표지를, 밖에서는 지도를 봅니다.</li></ul>"}
+      ],
+      "app": "<p>일본길찾기는 가고 싶은 곳으로 역을 찾아 줍니다. 센소지 · 빅사이트 · 도톤보리처럼 <b>관광지 이름을 한국어로 찾으면</b> 내릴 역과 걸어가는 시간을 알려 주고, 출구 정보가 들어 있는 곳은 <b>'어느 출구로 나갈까요?'</b> 칸에 역의 노란 出口 표지와 같은 모양으로 출구 이름을 보여 줍니다. 승강장에서 볼 방면 표지 · 역 번호 · 노선 색 · 갈아타는 곳도 표지판에 적힌 그대로 보여 주고, 승강장에서 카메라로 열차 표시를 비추면 이 경로에 맞는 열차인지 알려 줍니다. 노선과 관광지 정보가 앱 안에 들어 있어 <b>인터넷 없이도</b> 길을 찾을 수 있습니다. 도쿄 · 요코하마 · 오사카 · 교토 · 고베 · 나고야 · 후쿠오카 · 삿포로 · 센다이를 지원합니다.</p>",
+      "app_note": " · 앱 안에서 파는 것이 없고, 가입 · 광고가 없습니다",
+      "faq": [
+        {"q": "출구를 잘못 나왔으면 다시 들어가서 가도 되나요?", "a": "개찰구 안으로 다시 들어가면 대개 새로 탄 것으로 요금이 나갑니다. 아직 개찰구 안이라면 표지를 따라 맞는 출구로 가고, 이미 밖이라면 지상에서 걸어가는 편이 나은 경우가 많습니다."},
+        {"q": "짐이 커서 승강기 있는 출구로 나가고 싶어요.", "a": "모든 출구에 승강기가 있지는 않습니다. 역 주변 지도나 철도 회사 사이트의 역 안내도에서 승강기 표시가 있는 출구를 먼저 확인하세요."},
+        {"q": "출구 번호가 A3a 처럼 글자가 더 붙어 있어요.", "a": "같은 번호 근처에 나눠진 출구입니다. A3 와 A3a 는 가깝지만 나오는 자리가 다르니 적힌 그대로 따라가세요."},
+        {"q": "구글 지도에 나오는 출구를 믿어도 되나요?", "a": "도움이 되지만 지하에서는 위치가 틀리기 쉽습니다. 역 안에서는 노란 出口 표지와 주변 지도로 확인하는 것이 가장 정확합니다."}
+      ]
+    },
+    "en": {
+      "title": "Which Exit Should I Take? Finding the Right Exit at Japanese Stations",
+      "description": "Big stations in Japan have dozens of exits, and the wrong one can leave you blocks away. How to look up your exit number in advance, follow the yellow exit signs and pick the right ticket gate.",
+      "h1": "How to find the right exit at a train station in Japan",
+      "answer": "<p><b>Choose your exit before you arrive.</b> Big stations in Japan have dozens of exits, and the wrong one can put you across a highway or several blocks away. Look up the exit name in your destination's official directions, something like <b>\"Exit A3, 2 min walk,\"</b> then follow the <b>yellow 出口 (exit) signs</b> in the station until you see it.</p><p>If you don't know the exit, find the <b>area map</b> near the ticket gates and pick the exit closest to your destination.</p>",
+      "steps": [
+        {"name": "Look up the exit name in advance", "text": "Official websites for sights, shops and hotels usually list the exit in their access directions, such as \"2 minutes from Exit A3.\" Subway exits use a letter and a number like A1 or B2. Railway stations such as JR use direction names like 東口 (East Exit), 西口 (West Exit) and 中央口 (Central Exit)."},
+        {"name": "Ride in the right car", "text": "Many stations have signs on platform pillars or walls showing which car numbers stop near which stairs and exits. Check them at the station where you'll get off. Taking the stairs on the exit side saves a long walk inside the station."},
+        {"name": "Follow the yellow 出口 signs", "text": "Exit signs in Japanese stations are yellow. Follow them until your exit name, like A3 or East Exit, appears, and check again at every fork. Transfer signs (乗換) are a different color, so the two are easy to tell apart."},
+        {"name": "Pick the right ticket gate", "text": "Large stations have several ticket gates, each leading to different exits. Signs name them, like 中央改札 (Central Gate) or 南改札 (South Gate). Leave through the gate on your exit's side. Once you're out, going back in usually counts as a new trip and charges a new fare."},
+        {"name": "Check the area map", "text": "Near the ticket gates you'll find a neighborhood map (周辺案内図) with exit numbers and nearby buildings. If you don't know your exit, find your destination there and pick the closest number. Snap a photo so you can check it again above ground."},
+        {"name": "Get your bearings above ground", "text": "Underground, your phone's location is often off, and map apps point the wrong way. Once outside, wait a moment for your map to settle on your position and direction before you start walking."}
+      ],
+      "sections": [
+        {"h2": "Signs you'll see while looking for the exit", "html": "<table><tr><th>Sign</th><th>Meaning</th><th>Where</th></tr><tr><td>出口</td><td>Exit</td><td>Yellow signs, with the exit number</td></tr><tr><td>改札 / 改札口</td><td>Ticket gate</td><td>Named, like 中央改札 or 北改札</td></tr><tr><td>東口 / 西口 / 南口 / 北口</td><td>East, West, South, North Exit</td><td>JR and other railway stations</td></tr><tr><td>中央口</td><td>Central Exit</td><td>Railway stations</td></tr><tr><td>地上</td><td>Street level</td><td>On stair and elevator signs</td></tr><tr><td>乗換</td><td>Transfer</td><td>The way to another line, not out</td></tr></table>"},
+        {"h2": "Why people end up at the wrong exit", "html": "<ul><li><b>Going by the station name only</b>: the walk can be very different depending on the exit.</li><li><b>Leaving through any gate</b>: at some stations, getting to the far exit from outside means walking all the way around.</li><li><b>Same name, different station</b>: lines run by different companies can have separate stations with the same name, and their exit numbers don't match.</li><li><b>Trusting the map underground</b>: your location jumps around and it's easy to head the wrong way. Use signs inside, the map outside.</li></ul>"}
+      ],
+      "app": "<p>Japan Transit finds stations by where you want to go. <b>Search a place</b> like Senso-ji, Big Sight or Dotonbori and it tells you which station to get off at and how long the walk is. For places with exit data, a <b>Which exit?</b> card shows the exit name styled like the station's yellow 出口 sign. It also shows the platform direction signs, station numbers, line colors and transfer points exactly as they appear in the station, and on the platform you can point your camera at a train's display to check it's the right one for your route. Routes and places are built into the app, so it <b>works offline</b>. It covers Tokyo, Yokohama, Osaka, Kyoto, Kobe, Nagoya, Fukuoka, Sapporo and Sendai.</p>",
+      "app_note": " · No in-app purchases, no sign-up and no ads",
+      "faq": [
+        {"q": "I took the wrong exit. Should I go back in?", "a": "Going back through the ticket gate usually counts as a new trip with a new fare. If you're still inside the gates, follow the signs to the right exit. If you're already outside, walking above ground is often easier."},
+        {"q": "I have big luggage. How do I find an exit with an elevator?", "a": "Not every exit has one. Check the area map or the station map on the railway company's website for exits marked with an elevator before you head up."},
+        {"q": "My exit is A3a. Is that the same as A3?", "a": "It's a separate exit near A3. They're close but come out in different spots, so follow the exact name."},
+        {"q": "Can I trust the exit Google Maps suggests?", "a": "It helps, but your position is unreliable underground. Inside the station, the yellow 出口 signs and the area map are the most accurate guide."}
+      ]
+    }
+  }
+}

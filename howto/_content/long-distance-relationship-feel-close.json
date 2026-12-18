@@ -1,0 +1,59 @@
+{
+  "app": "paircompass",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "장거리 연애, 같이 있는 느낌 내는 법: 아이폰으로 할 수 있는 것",
+      "description": "롱디 커플이 멀리 있어도 같이 있는 느낌을 내는 방법. 시차 맞추기, 같이 영화 보기, 공유 앨범 · 캘린더, 위치 공유를 할 때 서로 동의하고 정해 둘 것까지 아이폰 기본 기능으로 정리했습니다.",
+      "h1": "장거리 연애에서 같이 있는 느낌 내는 법",
+      "answer": "<p><b>같이 있는 느낌은 연락의 양보다 '같은 시간에 같은 것을 하는 순간' 에서 나옵니다.</b> 정해진 시간에 통화하기, 같은 영화를 동시에 보기, 서로의 하루를 사진으로 나누기, 다음에 만날 날을 달력에 적어 두기가 그런 순간을 만듭니다.</p><p>아이폰 기본 앱만으로 다 됩니다. 위치 공유처럼 사생활과 닿는 기능은 <b>둘이 함께 정하고, 언제든 끌 수 있다는 것</b>을 전제로 씁니다.</p>",
+      "steps": [
+        {"name": "서로의 시간을 늘 보이게 하기", "text": "시계 앱 ▸ 세계 시계 ▸ + 에서 상대가 있는 도시를 더합니다. 홈 화면에 시계 위젯을 두면 지금 상대가 몇 시인지 앱을 열지 않고도 압니다. 자는 시간에 연락하는 실수가 줄어듭니다."},
+        {"name": "매일 같은 시간을 하나 정하기", "text": "길게 통화하지 못하는 날도 '내 밤 11시 = 너의 아침 10시' 처럼 둘이 겹치는 시간 하나를 정해 짧게라도 연락합니다. 횟수보다 약속을 지키는 것이 더 오래 갑니다."},
+        {"name": "같은 영화를 동시에 보기", "text": "FaceTime 통화를 걸어 둔 채 SharePlay 를 지원하는 앱에서 영상을 틀면, 둘이 같은 장면을 같은 순간에 보며 이야기할 수 있습니다. 지원하는 앱과 콘텐츠는 앱마다 다릅니다."},
+        {"name": "하루를 사진으로 나누기", "text": "사진 앱에서 둘만의 공유 앨범을 만들어, 먹은 것 · 걸은 길 · 본 하늘을 그날그날 올립니다. 긴 설명 없이도 상대의 하루가 이어서 보입니다."},
+        {"name": "다음 만날 날을 달력에 적기", "text": "캘린더 앱에서 iCloud 캘린더 하나를 상대와 공유하고, 다음에 만날 날 · 통화 약속 · 서로의 중요한 일정을 적습니다. 기다릴 날이 눈에 보이면 떨어져 있는 시간이 덜 막막합니다."},
+        {"name": "위치 공유는 둘이 정해서", "text": "원한다면 나의 찾기 앱 ▸ 사람 ▸ + ▸ 나의 위치 공유 로 서로 위치를 볼 수 있습니다. 1시간 · 오늘 하루 · 무기한 중 고를 수 있고 언제든 멈출 수 있습니다. 한 사람이 원하지 않으면 켜지 않는 것이 맞습니다."}
+      ],
+      "sections": [
+        {"h2": "아이폰 기본 기능으로 할 수 있는 것", "html": "<table><tr><th>하고 싶은 것</th><th>기능</th><th>알아 둘 것</th></tr><tr><td>상대 시간 보기</td><td>시계 앱 세계 시계 · 위젯</td><td>서머타임이 있는 나라는 시차가 바뀜</td></tr><tr><td>같이 보기 · 듣기</td><td>FaceTime SharePlay</td><td>지원하는 앱에서만, 둘 다 볼 권한 필요</td></tr><tr><td>일상 나누기</td><td>사진 앱 공유 앨범</td><td>사진이 줄어 저장됨</td></tr><tr><td>만날 날 · 약속</td><td>캘린더 공유</td><td>iCloud 캘린더여야 함</td></tr><tr><td>어디쯤 있는지</td><td>나의 찾기 위치 공유</td><td>정확한 위치가 보임, 기간을 고를 수 있음</td></tr></table>"},
+        {"h2": "위치를 나누기 전에 둘이 정할 것", "html": "<ul><li><b>왜 켜는지</b>: '도착했는지 걱정돼서' 처럼 이유를 말로 나눕니다. 확인하려는 마음이 커지면 오히려 다툼이 됩니다.</li><li><b>얼마나 정확하게</b>: 정확한 위치가 필요한지, 어느 도시쯤인지만 알면 되는지 정합니다.</li><li><b>언제 끌지</b>: 끄고 싶을 때 이유를 묻지 않기로 미리 약속합니다.</li><li><b>혼자 정하지 않기</b>: 상대 몰래 켜거나 켜 달라고 조르지 않습니다. 동의는 언제든 거둘 수 있습니다.</li></ul>"}
+      ],
+      "app": "<p>서로나침반은 그 사람이 있는 <b>방향</b>을 화살표로 보여 주는 앱입니다. 지구의 가장 짧은 길을 따라 방향을 계산해서, 둘이 각자 화살표 쪽으로 돌아서면 멀리서도 서로를 마주보게 되고, <b>동시에 마주보면 두 폰이 함께 울립니다</b>. 마주보는 동안 버튼을 누르면 상대 폰에 빛과 진동이 전해지고, 상대가 앱을 열지 않았다면 알림으로 마주보자고 부를 수 있습니다. 마주본 날은 내 폰에만 기록됩니다. <b>정확한 위치는 보내지 않습니다</b>. 평소에는 약 500m 단위로 흐린 위치만, 그룹 사람이 2km 안에 있을 때만 약 25m 단위로 나누고, 방향 나누기를 끄거나 그룹을 나가면 내 위치를 바로 지웁니다. 계정 없이 코드를 아는 사람만 들어오며(최대 4명), 두 사람 모두 앱을 열고 있어야 방향이 실시간으로 바뀝니다.</p>",
+      "app_note": " · 나침반 · 마주보기 · 마주본 날은 무료, 상대가 바라본 기록 모아 보기 · 위젯 · 여러 그룹 · 바라보고 있다고 알리기는 Pro",
+      "faq": [
+        {"q": "장거리 연애에서 연락은 얼마나 자주 해야 하나요?", "a": "정해진 답은 없습니다. 횟수보다 둘이 기대하는 정도를 맞추는 것이 중요합니다. '매일 짧게 한 번, 주말엔 길게' 처럼 둘만의 약속을 정해 두면 서운함이 줄어듭니다."},
+        {"q": "시차가 크면 언제 통화하나요?", "a": "세계 시계로 둘의 시간을 나란히 놓고, 한 사람의 아침 · 다른 사람의 밤처럼 둘 다 깨어 있는 시간을 찾습니다. 서머타임이 있는 나라는 계절마다 시차가 바뀌니 다시 확인하세요."},
+        {"q": "연인과 위치 공유를 하는 게 괜찮을까요?", "a": "둘이 원하고 언제든 끌 수 있다면 안심을 주는 도구가 됩니다. 다만 한쪽이 불편해하면 켜지 않는 것이 맞고, 확인하거나 감시하는 데 쓰기 시작하면 관계에 부담이 됩니다."},
+        {"q": "떨어져 있어도 같이 할 수 있는 일은 뭐가 있나요?", "a": "같은 영화 동시에 보기, 같은 책을 읽고 이야기하기, 같은 메뉴로 각자 요리하기, 통화하며 같이 산책하기처럼 '같은 시간에 같은 것' 을 하는 일이 좋습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Feel Close in a Long-Distance Relationship (iPhone Ideas)",
+      "description": "Ways to feel together in a long-distance relationship using built-in iPhone features: time zones, watching together, shared albums and calendars, and what to agree on before sharing location.",
+      "h1": "How to feel close in a long-distance relationship",
+      "answer": "<p><b>Feeling together comes less from how much you text and more from moments when you do the same thing at the same time.</b> A standing call time, watching the same movie at once, trading photos of your day, and having the next visit on a calendar all create those moments.</p><p>Built-in iPhone apps cover all of it. For anything that touches privacy, like location sharing, start from <b>a decision you make together, that either of you can undo anytime</b>.</p>",
+      "steps": [
+        {"name": "Keep their time in view", "text": "Open Clock ▸ World Clock ▸ + and add your partner's city. Put a Clock widget on your Home Screen and you'll always know what time it is for them without opening an app. Fewer accidental 3 a.m. texts."},
+        {"name": "Pick one shared time a day", "text": "Even on busy days, choose one window that overlaps, like \"my 11 p.m., your 10 a.m.,\" and check in, however briefly. Keeping the promise matters more than how often you talk."},
+        {"name": "Watch the same thing at the same moment", "text": "Start a FaceTime call, then play something in an app that supports SharePlay. You both see the same scene at the same time and can talk over it. Supported apps and content vary."},
+        {"name": "Share your day in photos", "text": "Create a shared album for just the two of you in Photos and add what you ate, where you walked, what the sky looked like. Their day becomes something you can follow without long explanations."},
+        {"name": "Put the next visit on a calendar", "text": "Share an iCloud calendar in the Calendar app and add your next visit, call plans and each other's big days. A date you can see makes the time apart feel less open-ended."},
+        {"name": "Share location only if you both want to", "text": "If you choose to, open Find My ▸ People ▸ + ▸ Share My Location. You can share for one hour, until the end of the day, or indefinitely, and stop anytime. If one of you doesn't want it, don't turn it on."}
+      ],
+      "sections": [
+        {"h2": "What built-in iPhone features can do", "html": "<table><tr><th>You want to</th><th>Feature</th><th>Good to know</th></tr><tr><td>See their time</td><td>Clock app World Clock and widget</td><td>Daylight saving time can shift the gap</td></tr><tr><td>Watch or listen together</td><td>FaceTime SharePlay</td><td>Supported apps only, both need access to the content</td></tr><tr><td>Share everyday moments</td><td>Shared albums in Photos</td><td>Photos are stored at reduced size</td></tr><tr><td>Plan visits and calls</td><td>Shared calendar</td><td>Needs an iCloud calendar</td></tr><tr><td>Know roughly where they are</td><td>Find My location sharing</td><td>Shows an exact location, with a choice of duration</td></tr></table>"},
+        {"h2": "Talk about these before sharing location", "html": "<ul><li><b>Why</b>: say the reason out loud, like \"I worry until I know you got home.\" When it turns into checking up, it starts fights instead.</li><li><b>How precise</b>: decide whether you need an exact spot or just the city.</li><li><b>When to turn it off</b>: agree that either of you can stop without having to explain.</li><li><b>Never one-sided</b>: don't turn it on secretly or push the other person into it. Consent can be taken back at any time.</li></ul>"}
+      ],
+      "app": "<p>PairCompass shows the <b>direction</b> of the person you miss with an arrow. It follows the shortest path across the globe, so when you each turn toward your arrow you're truly facing each other, and <b>when you both face each other at the same time, both phones ring</b>. While facing, tap a button to send light and a vibration to their phone, and if they don't have the app open, send a notification inviting them to face you. The days you faced each other are counted on your phone only. <b>It never sends your exact location</b>: normally only a blurred position on a grid of about 500 m, and about 25 m only when someone in the group is within 2 km. Turn off direction sharing or leave the group and your location is deleted right away. There are no accounts. Only people with your code can join (up to 4), and both of you need the app open for the direction to update live.</p>",
+      "app_note": " · The compass, facing each other and your days together are free. Look history, widgets, multiple groups and letting them know you're looking come with Pro",
+      "faq": [
+        {"q": "How often should we talk in a long-distance relationship?", "a": "There's no right number. What matters is matching expectations. A simple agreement like \"a quick check-in every day, a long call on weekends\" prevents a lot of hurt feelings."},
+        {"q": "How do we handle a big time difference?", "a": "Put both cities side by side in World Clock and look for the hours when you're both awake, like one person's morning and the other's evening. If either country observes daylight saving time, check again when the clocks change."},
+        {"q": "Is it OK to share locations with a partner?", "a": "When you both want it and either can turn it off, it can be reassuring. If one of you feels uneasy, skip it. Once it's used to check up on someone, it puts strain on the relationship."},
+        {"q": "What can we do together while apart?", "a": "Anything that's the same thing at the same time: watch a movie together, read the same book and talk about it, cook the same recipe, or take a walk while on a call."}
+      ]
+    }
+  }
+}

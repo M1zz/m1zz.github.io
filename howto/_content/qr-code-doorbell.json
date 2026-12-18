@@ -1,0 +1,59 @@
+{
+  "app": "ringrong",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "QR 초인종 만드는 법: 자리를 비워도 누가 왔는지 알기",
+      "description": "연구실 · 사무실 · 상담실 문에 QR 초인종을 붙이는 법. 문자로 연결되는 QR 을 아이폰 단축어로 만드는 순서, 문패에 적을 것, 번호를 드러내지 않는 방법까지 정리했습니다.",
+      "h1": "QR 초인종 만드는 법: 문에 붙여 두고 방문 알림 받기",
+      "answer": "<p><b>QR 초인종은 '찍으면 나에게 연락이 오는 QR' 을 문에 붙여 두는 것입니다.</b> 가장 간단한 방법은 찍으면 <b>내 번호로 문자 쓰기 화면이 열리는 QR</b> 을 만들어 문패와 함께 붙이는 것입니다. 아이폰 기본 앱인 <b>단축어</b>로 QR 을 만들 수 있어 따로 돈이 들지 않습니다.</p><p>다만 이 방법은 방문자에게 내 전화번호가 보입니다. 번호를 감추고 싶다면 아래 표의 다른 방법이나 끝의 '더 빠른 방법' 을 보세요.</p>",
+      "steps": [
+        {"name": "찍으면 무엇이 열릴지 정하기", "text": "QR 은 링크 하나를 담습니다. 문자로 받으려면 <code>sms:01012345678</code>, 전화로 받으려면 <code>tel:01012345678</code> 처럼 적습니다(번호는 내 번호로). 메신저 대화방이나 온라인 양식으로 받고 싶다면 그 주소를 넣으면 됩니다."},
+        {"name": "단축어로 QR 만들기", "text": "단축어 앱 ▸ + 를 눌러 새 단축어를 만들고, 동작 검색창에 'QR' 을 쳐서 QR 코드를 만드는 동작을 넣습니다. 그 칸에 1단계의 링크를 적고, 결과를 보여 주는 동작(훑어보기)을 더해 실행하면 QR 이 화면에 나옵니다. 공유 버튼으로 사진에 저장합니다. 인터넷의 무료 QR 만들기 사이트를 써도 같습니다."},
+        {"name": "문패 만들기", "text": "QR 위에 '자리에 없으면 QR 을 찍어 주세요' 처럼 할 일을 한 줄로 크게 적고, 장소 이름(예: 305호 연구실)을 함께 넣습니다. 메모 앱이나 Pages 에 사진을 붙여 A5 나 A4 로 인쇄하면 충분합니다."},
+        {"name": "다른 휴대폰으로 시험하기", "text": "붙이기 전에 다른 사람 휴대폰 카메라로 찍어 봅니다. 링크가 바로 뜨는지, 문자 화면에 내 번호가 맞게 들어가는지, 내 휴대폰에 알림이 실제로 오는지까지 확인합니다."},
+        {"name": "눈높이에 붙이기", "text": "카메라를 들이대기 쉬운 눈높이에, 빛이 반사되지 않게 붙입니다. 손을 많이 타는 자리라면 코팅하거나 투명 파일에 넣어 두면 오래 갑니다."},
+        {"name": "알림이 묻히지 않게 하기", "text": "집중 모드나 방해 금지가 켜져 있으면 연락이 와도 소리가 나지 않을 수 있습니다. 근무 시간에 쓰는 집중 모드라면 그 경로(문자 · 전화)는 허용해 두세요."}
+      ],
+      "sections": [
+        {"h2": "방법별로 비교하면", "html": "<table><tr><th>방법</th><th>좋은 점</th><th>주의할 점</th></tr><tr><td>문자 · 전화 QR</td><td>돈이 들지 않고 누구나 바로 씀</td><td>내 번호가 방문자에게 보임</td></tr><tr><td>메신저 대화방 링크</td><td>번호를 감출 수 있음</td><td>방문자도 그 메신저가 있어야 함</td></tr><tr><td>온라인 양식 링크</td><td>이름 · 용건을 적게 할 수 있음</td><td>알림이 메일로 와서 늦게 볼 수 있음</td></tr><tr><td>QR 초인종 앱</td><td>번호 없이 바로 알림, 답장까지</td><td>앱마다 방문자 조건이 다름</td></tr></table>"},
+        {"h2": "문패에 적어 두면 좋은 것", "html": "<ul><li><b>무엇을 하면 되는지</b>: 'QR 을 찍어 주세요' 한 줄. QR 만 붙어 있으면 지나치기 쉽습니다.</li><li><b>장소 이름</b>: 같은 층에 비슷한 방이 많으면 누가 어디서 불렀는지 헷갈립니다.</li><li><b>보통 돌아오는 시간</b>: '점심 12~1시 자리 비움' 처럼 적어 두면 기다릴지 다시 올지 정하기 쉽습니다.</li><li><b>QR 을 못 쓰는 사람을 위한 방법</b>: 노크 · 옆방 문의처럼 다른 길도 한 줄 남겨 둡니다.</li></ul>"}
+      ],
+      "app": "<p>링롱은 문에 붙이는 QR 초인종 앱입니다. 장소 이름만 적으면 <b>QR 과 문패 그림</b>이 바로 나오고, 사진에 저장하거나 그대로 <b>인쇄</b>할 수 있습니다. 방문자는 iPhone 카메라로 찍고 한 번 누르면 되고, <b>앱을 설치하지 않아도</b> 앱 클립으로 열립니다. 누르면 내 아이폰에 장소와 방문자 이름이 담긴 알림이 오고, 알림에서 바로 '지금 나갈게요' · '30분 후에 가능해요' · '문 앞에 두고 가세요' 같은 <b>답장</b>을 고르면 방문자 화면에 나타납니다. 내 번호는 방문자에게 보이지 않습니다. 지원하는 iPhone 에서는 초인종을 <b>NFC 카드</b>에 써 넣을 수도 있고, 설정에서 알림이 잘 오는지 시험해 볼 수 있습니다.</p>",
+      "app_note": " · 앱 안에서 파는 것이 없습니다",
+      "faq": [
+        {"q": "QR 초인종을 아이폰 기본 기능만으로 만들 수 있나요?", "a": "됩니다. 단축어 앱으로 문자나 전화 링크를 담은 QR 을 만들어 붙이면, 찍은 사람의 휴대폰에서 내 번호로 연락하는 화면이 열립니다. 다만 번호가 보이는 것은 감안해야 합니다."},
+        {"q": "방문자가 안드로이드 폰이면 어떻게 되나요?", "a": "문자 · 전화 QR 은 대부분의 휴대폰 카메라로 열립니다. 링롱의 초인종은 iPhone 의 앱 클립으로 울리므로, iPhone 이 아닌 방문자를 위해 문패에 노크나 다른 연락 방법을 함께 적어 두세요."},
+        {"q": "QR 은 얼마나 크게 인쇄해야 하나요?", "a": "문 앞 한 걸음 거리에서 찍는다면 가로 5cm 정도면 넉넉합니다. 멀리서도 찍게 하려면 더 크게 하고, 붙이기 전에 실제 거리에서 찍어 보세요."},
+        {"q": "택배 기사님에게도 쓸 수 있나요?", "a": "QR 을 찍어 주는 분이라면 됩니다. 다만 늘 찍어 준다고 기대하기는 어려우니, 택배는 문 앞에 두라는 안내를 문패에 함께 적어 두는 편이 확실합니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Make a QR Code Doorbell for Your Office Door",
+      "description": "Away from your desk a lot? Put a QR code doorbell on your door. How to make one with the iPhone Shortcuts app, what to write on the sign, and how to avoid sharing your number.",
+      "h1": "How to make a QR code doorbell for your door",
+      "answer": "<p><b>A QR code doorbell is a QR code on your door that contacts you when someone scans it.</b> The simplest version opens <b>a text message to your number</b>. You can make the code for free with <b>Shortcuts</b>, which comes with iPhone, and print it with a short sign.</p><p>The catch: visitors see your phone number. If you'd rather keep it private, see the comparison table below or the faster way at the end.</p>",
+      "steps": [
+        {"name": "Decide what the code opens", "text": "A QR code holds one link. To get a text, use <code>sms:+15551234567</code>. To get a call, use <code>tel:+15551234567</code> (with your own number). If you'd rather get a message in a chat app or a web form, use that link instead."},
+        {"name": "Make the QR code in Shortcuts", "text": "Open the Shortcuts app, tap + to create a shortcut, search for the Generate QR Code action and add it. Type your link into it, add Quick Look after it, and run the shortcut. The code appears on screen. Use the Share button to save it to Photos. Any free QR code generator website does the same job."},
+        {"name": "Make the sign", "text": "Above the code, write what to do in large letters, like \"Not here? Scan to let me know,\" and add the room name. Drop the image into Pages or a note and print it at half-letter or letter size."},
+        {"name": "Test it on another phone", "text": "Before you put it up, scan it with someone else's phone. Check that the link opens right away, that your number fills in correctly, and that the alert actually reaches you."},
+        {"name": "Put it at eye level", "text": "Place it where a camera is easy to point, away from glare. If many hands will touch it, laminate it or slip it into a clear sleeve."},
+        {"name": "Make sure alerts get through", "text": "With a Focus or Do Not Disturb on, messages may arrive silently. If you use a work Focus, allow the channel your doorbell uses, whether that's texts or calls."}
+      ],
+      "sections": [
+        {"h2": "Your options compared", "html": "<table><tr><th>Method</th><th>Good</th><th>Watch out</th></tr><tr><td>Text or call QR code</td><td>Free, works for almost anyone</td><td>Visitors see your number</td></tr><tr><td>Chat app link</td><td>Keeps your number private</td><td>Visitors need that chat app</td></tr><tr><td>Web form link</td><td>Visitors can leave a name and reason</td><td>Replies land in email, often seen late</td></tr><tr><td>QR doorbell app</td><td>Instant alert without your number, you can reply</td><td>Requirements for visitors vary by app</td></tr></table>"},
+        {"h2": "What to put on the sign", "html": "<ul><li><b>What to do</b>: one line, like \"Scan to ring.\" A bare QR code is easy to walk past.</li><li><b>The room name</b>: on a floor full of similar rooms, it tells you who rang where.</li><li><b>When you're usually back</b>: \"Lunch 12 to 1\" helps visitors decide whether to wait.</li><li><b>Another way in</b>: for people who can't scan, add \"or knock\" or the front desk.</li></ul>"}
+      ],
+      "app": "<p>RingRong is a QR doorbell app for your door. Type a place name and you get <b>a QR code and a door sign</b> right away, ready to save to Photos or <b>print</b>. Visitors scan it with the iPhone Camera and tap once, and it opens as an App Clip, so <b>they don't install anything</b>. You get a notification with the place and the visitor's name, and you can pick a <b>reply</b> right from it, like \"I'm coming out,\" \"Free in 30 minutes\" or \"Leave it at the door,\" which shows up on the visitor's screen. Your number is never shown. On supported iPhones you can also write the doorbell to an <b>NFC card</b>, and you can send yourself a test ring in Settings.</p>",
+      "app_note": " · No in-app purchases",
+      "faq": [
+        {"q": "Can I make a QR doorbell with just my iPhone?", "a": "Yes. Use the Shortcuts app to make a QR code with a text or call link. Whoever scans it gets a screen to contact your number. Just keep in mind that they'll see the number."},
+        {"q": "What if a visitor has an Android phone?", "a": "Text and call QR codes open on most phone cameras. RingRong rings through an iPhone App Clip, so add a knock or another way to reach you on the sign for visitors without an iPhone."},
+        {"q": "How big should the QR code be?", "a": "For scanning from a step away, about 2 inches across is plenty. Make it larger if people will scan from farther back, and test it from the real distance before you put it up."},
+        {"q": "Will delivery drivers use it?", "a": "Some will, but don't count on it. A line like \"Leave packages at the door\" on the sign is more reliable."}
+      ]
+    }
+  }
+}

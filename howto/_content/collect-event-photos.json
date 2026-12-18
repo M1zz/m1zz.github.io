@@ -1,0 +1,85 @@
+{
+  "app": "sendme",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "결혼식 · 모임 사진 한 번에 모으는 법 (원본 화질 그대로)",
+      "description": "결혼식 하객 사진, 돌잔치 · 동창회 사진을 단체방에서 조르지 않고 한 번에 모으는 법. 공유 앨범 · iCloud 링크 · AirDrop 을 언제 쓰는지와 화질이 줄지 않게 받는 요령을 정리했습니다.",
+      "h1": "결혼식 · 모임 사진을 한 번에 모으는 법",
+      "answer": "<p><b>사진을 모을 곳을 행사 전에 하나로 정하고, 그 방법을 미리 알려 두는 것</b>이 핵심입니다. 행사가 끝난 뒤 '사진 보내 주세요' 를 단체방에 올리면 몇 명만 보내고, 그마저 화질이 줄어 옵니다.</p><p>아이폰끼리라면 기본 기능으로 됩니다. 가볍게 많이 모을 때는 <b>공유 앨범</b>, 원본 화질이 필요하면 <b>iCloud 링크</b>, 그 자리에서 바로 받을 때는 <b>AirDrop</b> 입니다.</p>",
+      "steps": [
+        {"name": "모을 방법을 하나로 정하기", "text": "아래 표를 보고 하나만 고릅니다. 방법이 여러 개면 사람들이 헷갈려 아무 데도 안 보냅니다. 하객이 아이폰 · 안드로이드로 섞여 있다면 누구나 열 수 있는 링크 방식을 함께 준비합니다."},
+        {"name": "공유 앨범 만들기", "text": "설정 ▸ 앱 ▸ 사진 에서 공유 앨범을 켭니다. 사진 앱에서 새 공유 앨범을 만들고 이름을 '○○ 결혼식' 처럼 붙인 뒤 사람을 초대합니다. 초대받은 사람은 그 앨범에 직접 사진을 더할 수 있습니다."},
+        {"name": "원본이 필요하면 iCloud 링크로 받기", "text": "공유 앨범은 사진을 줄여 저장합니다. 원본을 받으려면 보내는 사람이 사진 앱에서 사진을 고르고 공유 ▸ 'iCloud 링크 복사' 로 링크를 만들어 보내 달라고 하세요. iCloud 사진이 켜져 있어야 하고, 링크는 30일 동안 열립니다."},
+        {"name": "행사 전에 미리 알리기", "text": "청첩장 · 초대 메시지나 단체방에 '사진은 여기로' 와 방법을 한 줄로 남깁니다. 행사장 입구나 테이블에 안내를 붙여 두면 그 자리에서 보내는 사람이 늘어납니다."},
+        {"name": "그 자리에서는 AirDrop", "text": "가까이 있는 아이폰끼리는 사진 앱에서 사진을 고르고 공유 ▸ AirDrop 으로 받으면 원본 그대로 옵니다. 받는 쪽은 제어 센터나 설정 ▸ 일반 ▸ AirDrop 에서 받기를 열어 둡니다."},
+        {"name": "받은 사진 정리하기", "text": "모인 사진은 행사 이름 앨범 하나에 넣고, 흔들린 사진 · 원치 않는 사진은 그때 바로 지웁니다. 나중에 하려면 사진이 다른 사진들에 섞여 찾기 어려워집니다."}
+      ],
+      "sections": [
+        {"h2": "방법별로 비교하면", "html": "<table><tr><th>방법</th><th>화질</th><th>보내는 사람</th><th>잘 맞는 때</th></tr><tr><td>공유 앨범</td><td>줄어듦</td><td>Apple 계정 필요, 초대받아야 올림</td><td>가족 · 친한 사람끼리 오래 모을 때</td></tr><tr><td>iCloud 링크</td><td>원본</td><td>아이폰 사용자가 링크를 보냄</td><td>사진작가 · 몇몇에게 원본을 받을 때</td></tr><tr><td>AirDrop</td><td>원본</td><td>아이폰 · 맥, 가까이 있어야 함</td><td>행사 현장에서 바로</td></tr><tr><td>단체 대화방</td><td>보통 줄어듦</td><td>누구나</td><td>화질보다 빠름이 중요할 때</td></tr></table>"},
+        {"h2": "사진이 덜 모이는 흔한 이유", "html": "<ul><li><b>행사가 끝나고 부탁한다</b>: 집에 가면 잊습니다. 현장에서 보내게 하는 게 가장 많이 모입니다.</li><li><b>방법이 번거롭다</b>: 가입 · 설치가 필요하면 대부분 그만둡니다.</li><li><b>무엇을 보내야 할지 모른다</b>: '흔들려도 좋으니 다 보내 주세요' 처럼 기준을 말해 주면 더 보냅니다.</li><li><b>찍은 날짜가 사라진다</b>: 대화방을 거친 사진은 받은 날로 저장되는 경우가 많아 앨범 순서가 뒤섞입니다.</li></ul>"}
+      ],
+      "app": "<p>보내죠는 행사 사진을 QR 하나로 그 자리에서 모으는 앱입니다. 이벤트를 만들어 QR 을 화면에 띄우면, 하객은 iPhone 카메라로 찍고 사진 · 동영상을 고르기만 하면 됩니다. 보내는 사람은 <b>앱을 설치하거나 가입하지 않아도</b> 앱 클립으로 보냅니다. 사진은 HEIC · 라이브 포토 · 동영상까지 <b>원본 그대로</b> 오고, 받은 날이 아니라 <b>찍은 날짜 자리</b>에 들어가며, 이벤트 이름의 앨범이 사진 앱에 저절로 생깁니다. 받은 사진은 먼저 앱 안에서 살펴보고 원하지 않는 사진은 빼고 담을 수 있고, 보낸 사람 이름도 사진마다 보입니다. 같은 와이파이가 아니어도 암호화해 iCloud 를 잠깐 거쳐 보낼 수 있습니다.</p>",
+      "app_note": " · 앱 안에서 파는 것이 없습니다. 보내는 사람도 iPhone 이어야 합니다",
+      "faq": [
+        {"q": "공유 앨범에 올리면 화질이 떨어지나요?", "a": "네, 공유 앨범은 사진을 줄여 저장합니다. 크게 인쇄하거나 보정할 사진은 iCloud 링크나 AirDrop 으로 원본을 받으세요."},
+        {"q": "안드로이드 하객 사진은 어떻게 받나요?", "a": "아이폰 기능인 공유 앨범 · AirDrop 으로는 올리기 어렵습니다. 구글 드라이브처럼 누구나 여는 클라우드 폴더 링크를 함께 안내하거나, 메신저로 원본 화질 옵션을 골라 보내 달라고 하세요."},
+        {"q": "결혼식 하객에게 사진을 부탁해도 실례가 아닐까요?", "a": "대부분 기꺼이 보내 줍니다. 부담을 줄이려면 '찍으신 사진이 있으면' 처럼 가볍게 부탁하고, 보내는 방법을 한 번에 끝나게 만들어 두는 것이 좋습니다."},
+        {"q": "받은 사진이 오늘 날짜로 저장돼요. 고칠 수 있나요?", "a": "사진 앱에서 사진을 열고 정보(i) 버튼 ▸ 조정 으로 날짜와 시간을 바꿀 수 있습니다. 여러 장을 골라 한꺼번에 바꿀 수도 있습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Collect Photos From Wedding Guests (in Full Quality)",
+      "description": "How to gather everyone's photos from a wedding, party or reunion without chasing people afterward. When to use Shared Albums, iCloud links or AirDrop, and how to keep full quality.",
+      "h1": "How to collect everyone's photos from a wedding or event",
+      "answer": "<p><b>Pick one place for photos before the event, and tell people about it ahead of time.</b> Asking \"send me your photos!\" in a group chat afterward gets you a handful, usually compressed.</p><p>If your guests use iPhone, the built-in tools cover it: a <b>Shared Album</b> for lots of casual photos, an <b>iCloud link</b> when you need originals, and <b>AirDrop</b> to grab photos on the spot.</p>",
+      "steps": [
+        {"name": "Choose one method", "text": "Use the table below and pick just one. Give people several options and most will use none. If your guests are a mix of iPhone and Android, also set up a link anyone can open."},
+        {"name": "Create a Shared Album", "text": "Go to Settings ▸ Apps ▸ Photos and turn on Shared Albums. In the Photos app, create a new shared album, name it something like \"Sam and Alex's Wedding,\" and invite people. Invited guests can add their own photos to it."},
+        {"name": "Ask for an iCloud link when you need originals", "text": "Shared Albums store smaller versions of photos. For full quality, ask guests to select their photos in Photos, tap Share ▸ Copy iCloud Link, and send you the link. iCloud Photos needs to be on, and the link works for 30 days."},
+        {"name": "Tell guests before the event", "text": "Put one line about where photos go in the invitation or group chat. A small sign at the entrance or on the tables gets far more people sending photos while they're still there."},
+        {"name": "Use AirDrop on the day", "text": "For iPhones nearby, select photos in Photos and tap Share ▸ AirDrop. They arrive in original quality. On your end, open Control Center or Settings ▸ General ▸ AirDrop and allow receiving."},
+        {"name": "Sort as they come in", "text": "Keep everything in one album named after the event and delete blurry or unwanted shots right away. Leave it for later and the photos get lost among everything else in your library."}
+      ],
+      "sections": [
+        {"h2": "Your options compared", "html": "<table><tr><th>Method</th><th>Quality</th><th>Who can send</th><th>Best for</th></tr><tr><td>Shared Album</td><td>Reduced</td><td>Invited people with an Apple Account</td><td>Family and close friends, over time</td></tr><tr><td>iCloud link</td><td>Original</td><td>iPhone users send a link</td><td>Getting originals from a photographer or a few guests</td></tr><tr><td>AirDrop</td><td>Original</td><td>iPhone and Mac, nearby</td><td>Right at the venue</td></tr><tr><td>Group chat</td><td>Usually reduced</td><td>Anyone</td><td>When speed matters more than quality</td></tr></table>"},
+        {"h2": "Why you end up with so few photos", "html": "<ul><li><b>You ask after the event</b>: once people get home, they forget. Collecting on the spot gets the most.</li><li><b>It takes effort</b>: if guests need to sign up or install something, most won't.</li><li><b>They don't know what you want</b>: saying \"send everything, even blurry ones\" gets you more.</li><li><b>Dates get lost</b>: photos passed through chat apps often save with the day you received them, which scrambles your album.</li></ul>"}
+      ],
+      "app": "<p>SendMe collects event photos with one QR code, right at the venue. Create an event and show its QR code. Guests scan it with the iPhone Camera and pick their photos and videos. They send through an App Clip, so <b>there's nothing to install and no account</b>. Everything arrives <b>in original quality</b>, including HEIC, Live Photos and video, lands <b>on the date it was taken</b> rather than the day you got it, and goes into an album named after the event. You can review photos in the app first and leave out the ones you don't want, and each photo shows who sent it. Guests don't need to be on your Wi-Fi: photos can travel encrypted through iCloud briefly.</p>",
+      "app_note": " · No in-app purchases. Guests need an iPhone to send",
+      "faq": [
+        {"q": "Do Shared Albums reduce photo quality?", "a": "Yes. Shared Albums keep smaller versions. For photos you'll print large or edit, get the originals through an iCloud link or AirDrop."},
+        {"q": "How do I get photos from guests with Android phones?", "a": "Shared Albums and AirDrop are Apple features. Share a cloud folder link anyone can upload to, such as Google Drive, or ask guests to send with the original-quality option in their messaging app."},
+        {"q": "Is it rude to ask wedding guests for photos?", "a": "Most guests are happy to share. Keep the ask light, like \"if you took any,\" and make sending as easy as one step."},
+        {"q": "The photos I got show today's date. Can I fix that?", "a": "Yes. Open a photo in Photos, tap the Info button, then Adjust to change the date and time. You can select several photos and change them all at once."}
+      ]
+    },
+    "ja": {
+      "title": "結婚式・イベントの写真をまとめて集める方法(元の画質のまま)",
+      "description": "結婚式のゲストや同窓会の写真を、あとから催促せずにまとめて集める方法。共有アルバム、iCloudリンク、AirDropの使い分けと、画質を落とさずに受け取るコツをまとめました。",
+      "h1": "結婚式・イベントの写真をまとめて集める方法",
+      "answer": "<p><b>イベントの前に写真を集める場所をひとつに決め、先に伝えておくこと</b>がいちばん大切です。終わってからグループトークで「写真ください」と頼んでも、送ってくれるのは数人で、画質も落ちがちです。</p><p>iPhone同士なら標準機能で集められます。気軽にたくさん集めるなら<b>共有アルバム</b>、元の画質が必要なら<b>iCloudリンク</b>、その場で受け取るなら<b>AirDrop</b>です。</p>",
+      "steps": [
+        {"name": "集め方をひとつに決める", "text": "下の表を見て、ひとつだけ選びます。方法がいくつもあると迷って誰も送りません。ゲストにiPhoneとAndroidが混ざっているなら、誰でも開けるリンクも用意します。"},
+        {"name": "共有アルバムを作る", "text": "設定 ▸ アプリ ▸ 写真 で共有アルバムをオンにします。写真アプリで新しい共有アルバムを作り、「○○の結婚式」のような名前を付けて参加者を招待します。招待された人は自分でアルバムに写真を追加できます。"},
+        {"name": "元の画質ならiCloudリンクで", "text": "共有アルバムは写真を小さくして保存します。元の画質で受け取りたいときは、送る人に写真アプリで写真を選び、共有 ▸「iCloudリンクをコピー」でリンクを作って送ってもらいます。iCloud写真がオンである必要があり、リンクは30日間有効です。"},
+        {"name": "イベントの前に伝えておく", "text": "招待状やグループトークに「写真はこちらへ」と方法を一行で書いておきます。受付やテーブルに案内を置くと、その場で送ってくれる人がぐっと増えます。"},
+        {"name": "当日はAirDrop", "text": "近くにいるiPhone同士なら、写真アプリで写真を選んで共有 ▸ AirDrop。元の画質のまま届きます。受け取る側はコントロールセンターか 設定 ▸ 一般 ▸ AirDrop で受信を許可しておきます。"},
+        {"name": "届いたらすぐ整理する", "text": "集まった写真はイベント名のアルバムひとつにまとめ、ブレた写真や不要な写真はその場で消します。後回しにすると、ほかの写真に紛れて探しにくくなります。"}
+      ],
+      "sections": [
+        {"h2": "方法ごとの違い", "html": "<table><tr><th>方法</th><th>画質</th><th>送る人</th><th>向いている場面</th></tr><tr><td>共有アルバム</td><td>小さくなる</td><td>Appleアカウントがあり、招待された人</td><td>家族や親しい人と長く集めるとき</td></tr><tr><td>iCloudリンク</td><td>元のまま</td><td>iPhoneの人がリンクを送る</td><td>カメラマンや数人から元画像をもらうとき</td></tr><tr><td>AirDrop</td><td>元のまま</td><td>近くにいるiPhone・Mac</td><td>会場でその場で</td></tr><tr><td>グループトーク</td><td>多くは小さくなる</td><td>誰でも</td><td>画質より早さを優先するとき</td></tr></table>"},
+        {"h2": "写真があまり集まらない理由", "html": "<ul><li><b>終わってから頼む</b>: 家に帰ると忘れます。会場で送ってもらうのがいちばん集まります。</li><li><b>手間がかかる</b>: 登録やインストールが必要だと、ほとんどの人はやめてしまいます。</li><li><b>何を送ればいいか分からない</b>: 「ブレていても全部ください」と伝えると、たくさん届きます。</li><li><b>撮影日が消える</b>: メッセージアプリを通した写真は受け取った日で保存されることが多く、アルバムの順番がばらばらになります。</li></ul>"}
+      ],
+      "app": "<p>SendMeは、イベントの写真をQRコードひとつでその場で集めるアプリです。イベントを作ってQRコードを画面に出すと、ゲストはiPhoneのカメラで読み取って写真や動画を選ぶだけ。App Clipで送るので、<b>アプリのインストールも登録もいりません</b>。HEIC、Live Photos、動画まで<b>元の画質のまま</b>届き、受け取った日ではなく<b>撮影した日付の位置</b>に入り、イベント名のアルバムが写真アプリに自動でできます。届いた写真はまずアプリの中で確認して、いらない写真を外してから保存でき、送った人の名前も写真ごとに表示されます。同じWi-Fiにいなくても、暗号化してiCloudを一時的に経由して送れます。</p>",
+      "app_note": " · アプリ内課金はありません。送る人もiPhoneが必要です",
+      "faq": [
+        {"q": "共有アルバムに入れると画質は落ちますか?", "a": "はい、共有アルバムは写真を小さくして保存します。大きくプリントしたり編集したりする写真は、iCloudリンクかAirDropで元の画像を受け取りましょう。"},
+        {"q": "Androidのゲストの写真はどう集めればいいですか?", "a": "共有アルバムやAirDropはApple製品の機能です。Googleドライブのように誰でもアップロードできるフォルダのリンクを案内するか、メッセージアプリでオリジナル画質を選んで送ってもらいましょう。"},
+        {"q": "結婚式のゲストに写真をお願いするのは失礼ですか?", "a": "ほとんどの人は喜んで送ってくれます。「撮った写真があれば」と軽くお願いし、送る手順を一回で済むようにしておくと気軽に送ってもらえます。"},
+        {"q": "届いた写真が今日の日付になっています。直せますか?", "a": "写真アプリで写真を開き、情報ボタン ▸ 調整 から日付と時刻を変えられます。複数枚を選んでまとめて変えることもできます。"}
+      ]
+    }
+  }
+}

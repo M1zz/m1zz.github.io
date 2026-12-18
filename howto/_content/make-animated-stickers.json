@@ -1,0 +1,82 @@
+{
+  "app": "punching",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "아이폰 움직이는 스티커 만들기 (라이브 포토로 · 앱 없이)",
+      "description": "아이폰 사진 앱에서 라이브 포토로 움직이는 스티커를 만드는 법. iOS 17 이상 스티커 추가 순서, 메시지 · 키보드에서 보내는 법, 잘 안 오려질 때 해결법을 정리했습니다.",
+      "h1": "아이폰으로 움직이는 스티커 만드는 법",
+      "answer": "<p><b>iOS 17 이상이면 사진 앱에서 바로 됩니다.</b> <b>라이브 포토</b>로 찍은 사진을 열고 사람 · 반려동물 · 물건을 길게 누른 뒤 <b>스티커 추가</b>를 누르면, 그 대상만 오려진 <b>움직이는 스티커</b>가 만들어집니다.</p><p>만든 스티커는 메시지 앱의 스티커 모음과 이모지 키보드의 스티커 칸에 들어가 바로 보낼 수 있습니다. 아래 순서대로 하면 앱 없이 됩니다.</p>",
+      "steps": [
+        {"name": "라이브 포토로 찍기", "text": "카메라 앱에서 화면 위의 <b>라이브 포토</b> 버튼(동그라미가 겹친 모양)이 켜져 있는지 확인하고 찍습니다. 라이브 포토는 셔터 앞뒤의 짧은 움직임을 함께 담아서, 이걸로 만든 스티커가 움직입니다. 대상이 배경과 잘 구분되도록 단순한 배경에서 찍으면 깔끔하게 오려집니다."},
+        {"name": "대상을 길게 눌러 스티커 추가", "text": "사진 앱에서 그 사진을 열고 오려 낼 대상을 <b>길게 누릅니다</b>. 대상 둘레가 빛나며 메뉴가 뜨면 <b>스티커 추가</b>를 누릅니다. 라이브 포토라면 움직이는 스티커로 저장됩니다."},
+        {"name": "효과 고르기", "text": "스티커를 추가하면 스티커 모음이 열립니다. 방금 만든 스티커를 길게 누르고 <b>효과 추가</b>를 누르면 테두리 같은 효과를 입힐 수 있습니다. 필요 없으면 그대로 둡니다."},
+        {"name": "메시지에서 보내기", "text": "메시지 앱에서 대화를 열고 입력창 옆 <b>+</b> 버튼 ▸ <b>스티커</b>를 누르면 만든 스티커가 보입니다. 눌러서 보내거나, 길게 끌어 말풍선 위에 붙일 수 있습니다."},
+        {"name": "다른 앱에서도 쓰기", "text": "만든 스티커는 <b>이모지 키보드</b>의 스티커 칸에서도 고를 수 있어 메모 · 메일 같은 다른 앱에 붙일 수 있습니다. 받는 앱에 따라 멈춘 그림으로 붙기도 합니다."}
+      ],
+      "sections": [
+        {"h2": "잘 안 될 때", "html": "<ul><li><b>길게 눌러도 스티커 추가가 안 뜬다</b>: iOS 17 이상인지(설정 ▸ 일반 ▸ 정보), 그리고 iPhone XS 이후 기기인지 확인하세요. 대상 오려 내기는 그 뒤 기기에서 됩니다.</li><li><b>스티커가 안 움직인다</b>: 라이브 포토가 아니라 일반 사진으로 찍힌 경우입니다. 사진 왼쪽 위에 'LIVE' 표시가 있는지 보세요.</li><li><b>대상이 덜 오려지거나 배경이 섞인다</b>: 대상과 배경 색이 비슷하거나 여러 대상이 겹친 경우입니다. 대상만 크게, 단순한 배경에서 다시 찍어 보세요.</li><li><b>풍경을 스티커로 만들고 싶다</b>: 사진 앱은 오려 낼 대상이 있어야 스티커가 만들어집니다. 하늘 · 거리 같은 풍경은 대상으로 잡히지 않습니다.</li></ul>"},
+        {"h2": "움직이는 그림을 만드는 방법 비교", "html": "<table><tr><th>방법</th><th>결과</th><th>쓰기 좋은 곳</th></tr><tr><td>사진 앱 ▸ 스티커 추가</td><td>대상만 오려진 움직이는 스티커</td><td>메시지 · 이모지 키보드</td></tr><tr><td>사진 앱 라이브 포토 효과 ▸ 루프 · 바운스</td><td>사진 전체가 반복해서 움직임</td><td>사진 앨범 · 공유</td></tr><tr><td>단축어 앱의 GIF 만들기 동작</td><td>GIF 파일</td><td>GIF 를 받는 웹 · 앱</td></tr></table>"}
+      ],
+      "app": "<p>펀칭은 찍는 순간 바로 움직이는 스티커가 나오는 카메라입니다. 화면 가운데 펀칭기 창에 장면을 맞추고 <b>꾹 누르면</b> 누르기 전후의 짧은 움직임까지 담긴 스티커가 나옵니다. 사람 · 반려동물 · 물건이 있으면 그 모습만 <b>오려 내고</b>, 풍경처럼 대상이 없으면 <b>톱니 테두리 우표 모양</b>으로 뜯어서 위에서 안 되던 풍경도 스티커가 됩니다. 뜯은 스티커는 메시지 앱 스티커 서랍과 <b>펀칭 키보드</b>에서 골라 보낼 수 있고, 꾹 눌러 복사해 어디에나 붙여 넣을 수 있습니다. 뜯은 뒤에도 오려낸 모양 · 우표 모양, 움직임 · 멈춤을 바꿀 수 있고 원본 사진은 그대로 보관됩니다. 예전에 찍은 사진도 가져와 스티커로 만들 수 있습니다.</p>",
+      "app_note": " · 스티커 뜯기 · 메시지와 키보드로 보내기 · 복사는 무료(수집함 5권 · 속지 3종 · 색감 3종), Plus 는 수집함 무제한 · 속지 10종 · 색감 6종, Pro 는 인쇄용 스티커 시트(PDF)",
+      "faq": [
+        {"q": "라이브 포토가 아닌 사진으로도 스티커를 만들 수 있나요?", "a": "네. 일반 사진도 같은 방법으로 스티커가 되고, 움직이지 않는 스티커로 만들어집니다."},
+        {"q": "만든 스티커는 어디서 지우나요?", "a": "메시지 앱 ▸ + ▸ 스티커에서 지울 스티커를 길게 누르고 삭제를 누르면 됩니다."},
+        {"q": "안드로이드 친구에게 보내도 움직이나요?", "a": "받는 쪽 기기와 앱에 따라 다릅니다. 움직이지 않는 그림으로 보이거나 사진으로 도착할 수 있습니다."},
+        {"q": "반려동물도 잘 오려지나요?", "a": "대부분 잘 됩니다. 털 색이 배경과 비슷하면 경계가 덜 깔끔할 수 있으니, 배경과 색이 다른 곳에서 찍어 보세요."}
+      ]
+    },
+    "en": {
+      "title": "How to Make Animated Stickers on iPhone (From Live Photos)",
+      "description": "Turn a Live Photo into a moving sticker right in the Photos app on iOS 17 or later. Step by step, how to send it in Messages and other apps, and what to do when the cutout fails.",
+      "h1": "How to make animated stickers on iPhone",
+      "answer": "<p><b>On iOS 17 or later you can do it right in Photos.</b> Open a <b>Live Photo</b>, touch and hold a person, pet or object, then tap <b>Add Sticker</b>. You get an <b>animated sticker</b> with just that subject cut out.</p><p>Your stickers show up in the sticker drawer in Messages and in the sticker section of the emoji keyboard, ready to send. The steps below need no extra app.</p>",
+      "steps": [
+        {"name": "Shoot a Live Photo", "text": "In the Camera app, make sure the <b>Live Photos</b> button (concentric circles) at the top is on, then take the shot. A Live Photo keeps the short moment before and after the shutter, and that's what makes the sticker move. A plain background helps the subject cut out cleanly."},
+        {"name": "Touch and hold the subject, then Add Sticker", "text": "Open the photo in Photos and <b>touch and hold</b> the subject you want. When its outline glows and a menu appears, tap <b>Add Sticker</b>. If it's a Live Photo, the sticker is saved as an animated one."},
+        {"name": "Choose an effect", "text": "After you add it, your stickers open. Touch and hold the new sticker and tap <b>Add Effect</b> to give it a look such as an outline. Or leave it as it is."},
+        {"name": "Send it in Messages", "text": "In a Messages conversation, tap the <b>+</b> button next to the text field ▸ <b>Stickers</b>. Tap a sticker to send it, or drag it onto a message bubble to stick it there."},
+        {"name": "Use it in other apps", "text": "Your stickers are also in the sticker section of the <b>emoji keyboard</b>, so you can paste them into apps like Notes or Mail. Depending on the app, it may arrive as a still image."}
+      ],
+      "sections": [
+        {"h2": "When it doesn't work", "html": "<ul><li><b>No Add Sticker option</b>: check you're on iOS 17 or later (Settings ▸ General ▸ About) and using iPhone XS or later, which is required for lifting subjects from photos.</li><li><b>The sticker doesn't move</b>: the photo was taken as a regular photo, not a Live Photo. Look for the LIVE badge in the top-left corner of the photo.</li><li><b>Parts are missing or the background bleeds in</b>: the subject and background are similar in color, or several subjects overlap. Try again with the subject larger and a simpler background.</li><li><b>You want a sticker of a view or landscape</b>: Photos needs a subject to lift. Skies and streets on their own aren't picked up.</li></ul>"},
+        {"h2": "Ways to make a moving picture on iPhone", "html": "<table><tr><th>Method</th><th>Result</th><th>Best for</th></tr><tr><td>Photos ▸ Add Sticker</td><td>An animated sticker of just the subject</td><td>Messages and the emoji keyboard</td></tr><tr><td>Live Photo effects in Photos ▸ Loop or Bounce</td><td>The whole photo plays on repeat</td><td>Your library and sharing</td></tr><tr><td>The Make GIF action in Shortcuts</td><td>A GIF file</td><td>Websites and apps that take GIFs</td></tr></table>"}
+      ],
+      "app": "<p>Punching is a camera that gives you a moving sticker the moment you shoot. Line up the scene in the hole-puncher window in the middle of the screen and <b>press and hold</b>: the sticker captures the short motion just before and after your press. If there's a person, pet or object, only that subject is <b>cut out</b>; if there isn't, like a landscape, it's punched out as a <b>stamp with a perforated edge</b>, so even the views Photos can't lift become stickers. Send them from the sticker drawer in Messages or the <b>Punching keyboard</b>, or touch and hold to copy and paste anywhere. You can switch between cut-out and stamp shapes, and between motion and still, even after punching, and the original photo is kept. You can also turn older photos into stickers.</p>",
+      "app_note": " · Punching stickers, sending from Messages and the keyboard, and copying are free (5 books, 3 page styles, 3 looks). Plus unlocks unlimited books, 10 page styles and 6 looks. Pro adds printable sticker sheets (PDF)",
+      "faq": [
+        {"q": "Can I make a sticker from a regular photo, not a Live Photo?", "a": "Yes. The same steps work, and you get a still sticker instead of a moving one."},
+        {"q": "How do I delete a sticker I made?", "a": "In Messages, tap + ▸ Stickers, touch and hold the sticker and tap Delete."},
+        {"q": "Will it still move if I send it to someone on Android?", "a": "It depends on their phone and app. It may show up as a still image or arrive as a photo."},
+        {"q": "Does it work on pets?", "a": "Usually, yes. If the fur color is close to the background, the edges may be rough, so try a spot where your pet stands out."}
+      ]
+    },
+    "ja": {
+      "title": "iPhoneで動くステッカーを作る方法(Live Photosから・アプリ不要)",
+      "description": "iOS 17以降なら写真AppでLive Photosから動くステッカーを作れます。ステッカーを追加する手順、メッセージやキーボードで送る方法、うまく切り抜けないときの対処を紹介します。",
+      "h1": "iPhoneで動くステッカーを作る方法",
+      "answer": "<p><b>iOS 17以降なら写真Appですぐにできます。</b><b>Live Photos</b>で撮った写真を開き、人やペット、モノを長押しして<b>ステッカーを追加</b>をタップすると、その被写体だけを切り抜いた<b>動くステッカー</b>ができます。</p><p>作ったステッカーはメッセージAppのステッカーと、絵文字キーボードのステッカー欄に入り、すぐに送れます。以下の手順ならアプリは要りません。</p>",
+      "steps": [
+        {"name": "Live Photosで撮る", "text": "カメラAppで画面上部の<b>Live Photos</b>ボタン(同心円のアイコン)がオンになっているか確認して撮ります。Live Photosはシャッター前後の短い動きも記録するので、これで作ったステッカーが動きます。背景がシンプルな場所で撮るときれいに切り抜けます。"},
+        {"name": "被写体を長押ししてステッカーを追加", "text": "写真Appでその写真を開き、切り抜きたい被写体を<b>長押し</b>します。輪郭が光ってメニューが出たら<b>ステッカーを追加</b>をタップします。Live Photosなら動くステッカーとして保存されます。"},
+        {"name": "エフェクトを選ぶ", "text": "追加するとステッカーの一覧が開きます。作ったステッカーを長押しして<b>エフェクトを追加</b>をタップすると、縁取りなどのエフェクトをかけられます。不要ならそのままで大丈夫です。"},
+        {"name": "メッセージで送る", "text": "メッセージAppで会話を開き、入力欄の横の<b>+</b>ボタン ▸ <b>ステッカー</b>をタップすると作ったステッカーが表示されます。タップして送るか、ドラッグして吹き出しの上に貼れます。"},
+        {"name": "ほかのアプリでも使う", "text": "作ったステッカーは<b>絵文字キーボード</b>のステッカー欄からも選べるので、メモやメールなどほかのアプリにも貼れます。アプリによっては止まった画像として貼られます。"}
+      ],
+      "sections": [
+        {"h2": "うまくいかないとき", "html": "<ul><li><b>長押ししても「ステッカーを追加」が出ない</b>:iOS 17以降か(設定 ▸ 一般 ▸ 情報)、iPhone XS以降の機種かを確認してください。被写体の切り抜きはそれ以降の機種で使えます。</li><li><b>ステッカーが動かない</b>:Live Photosではなく通常の写真で撮られています。写真の左上に「LIVE」の表示があるか見てください。</li><li><b>うまく切り抜けない・背景が混ざる</b>:被写体と背景の色が近いか、複数の被写体が重なっています。被写体を大きく、シンプルな背景で撮り直してみてください。</li><li><b>風景をステッカーにしたい</b>:写真Appは切り抜く被写体がないとステッカーを作れません。空や街並みだけでは被写体として認識されません。</li></ul>"},
+        {"h2": "動く画像を作る方法を比べる", "html": "<table><tr><th>方法</th><th>できるもの</th><th>向いている使い道</th></tr><tr><td>写真App ▸ ステッカーを追加</td><td>被写体だけを切り抜いた動くステッカー</td><td>メッセージ・絵文字キーボード</td></tr><tr><td>写真AppのLive Photosエフェクト ▸ ループ・バウンス</td><td>写真全体がくり返し動く</td><td>アルバム・共有</td></tr><tr><td>ショートカットAppのGIF作成アクション</td><td>GIFファイル</td><td>GIFを受け付けるサイトやアプリ</td></tr></table>"}
+      ],
+      "app": "<p>Punchingは、撮った瞬間に動くステッカーができるカメラアプリです。画面中央のパンチの窓に場面を合わせて<b>長押し</b>すると、押す前後の短い動きまで記録されたステッカーができます。人やペット、モノがあればその姿だけを<b>切り抜き</b>、風景のように被写体がなければ<b>ギザギザの縁の切手の形</b>ではがすので、写真Appでは作れない風景もステッカーになります。はがしたステッカーはメッセージのステッカーパネルや<b>Punchingキーボード</b>から選んで送れ、長押しでコピーしてどこにでも貼れます。はがしたあとでも切り抜きと切手の形、動きと静止を切り替えられ、元の写真はそのまま残ります。前に撮った写真もステッカーにできます。</p>",
+      "app_note": " · ステッカー作り・メッセージとキーボードで送る・コピーは無料(ブック5冊・台紙3種・色合い3種)。Plusはブック無制限・台紙10種・色合い6種、Proは印刷用ステッカーシート(PDF)",
+      "faq": [
+        {"q": "Live Photosでない写真でもステッカーを作れますか?", "a": "はい。同じ手順でステッカーになり、動かないステッカーとして作られます。"},
+        {"q": "作ったステッカーはどこで削除できますか?", "a": "メッセージApp ▸ + ▸ ステッカーで、削除したいステッカーを長押しして削除をタップします。"},
+        {"q": "Androidの友だちに送っても動きますか?", "a": "相手の機種やアプリによります。止まった画像や写真として届くことがあります。"},
+        {"q": "ペットもきれいに切り抜けますか?", "a": "たいていきれいにできます。毛の色が背景と近いと輪郭が粗くなることがあるので、背景と色が違う場所で撮ってみてください。"}
+      ]
+    }
+  }
+}

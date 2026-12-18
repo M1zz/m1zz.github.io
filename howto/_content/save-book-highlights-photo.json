@@ -1,0 +1,82 @@
+{
+  "app": "bookmarkshot",
+  "updated": "2026-12-18",
+  "related": ["straighten-photo-taken-at-angle"],
+  "langs": {
+    "ko": {
+      "title": "책 밑줄 문장 사진으로 저장하는 법 (아이폰 라이브 텍스트)",
+      "description": "종이책에서 마음에 든 문장을 사진으로 찍어 글자로 옮기는 법. 아이폰 라이브 텍스트로 문장만 복사하고, 책 제목 · 쪽수와 함께 메모 앱에 모아 두는 순서를 정리했습니다.",
+      "h1": "종이책 밑줄 문장을 사진으로 모으는 법",
+      "answer": "<p><b>아이폰 기본 기능으로 됩니다.</b> 페이지를 찍은 뒤 <b>사진</b> 앱에서 문장 위를 길게 누르면 글자가 선택되고(<b>라이브 텍스트</b>), 그대로 <b>복사</b>해 메모 앱에 붙여 넣으면 됩니다. 한국어 글자 인식은 iOS 16 이상에서 됩니다.</p><p>나중에 다시 찾으려면 문장만 모으지 말고 <b>책 제목 · 쪽수 · 날짜</b>를 한 줄 같이 적어 두는 것이 핵심입니다. 아래 순서대로 하면 앱 없이 됩니다.</p>",
+      "steps": [
+        {"name": "페이지를 반듯하게 찍기", "text": "밝은 곳에서 책을 펴고, 손가락이나 그림자가 문장 위에 걸리지 않게 위에서 똑바로 찍습니다. 책이 휘어 글자가 비스듬하면 메모 앱 ▸ 새 메모 ▸ 첨부(클립) 버튼 ▸ <b>문서 스캔</b>으로 찍으면 종이처럼 반듯하게 펴 줍니다."},
+        {"name": "문장만 골라 복사하기", "text": "사진 앱에서 그 사진을 열고 문장의 첫 글자를 <b>길게 누른 뒤</b> 파란 손잡이를 끌어 원하는 곳까지 넓힙니다. 뜨는 메뉴에서 <b>복사</b>를 누릅니다. 찍기 전에 카메라 앱을 글자에 비추고 오른쪽 아래 <b>라이브 텍스트</b> 버튼(네모 안 글줄 모양)을 눌러도 바로 고를 수 있습니다."},
+        {"name": "메모 앱에 책별로 붙여 넣기", "text": "메모 앱에 책마다 메모 하나를 만들고(제목은 책 이름), 복사한 문장을 붙여 넣은 뒤 아래에 <b>쪽수 · 날짜 · 한 줄 생각</b>을 적습니다. 읽은 책이 늘면 '독서' 폴더 하나로 묶어 두면 찾기 쉽습니다."},
+        {"name": "인식이 틀린 글자 고치기", "text": "붙여 넣은 뒤 한 번 소리 내어 읽으며 확인합니다. 줄바꿈 자리에서 단어가 붙거나 띄어쓰기가 빠지는 일이 흔하고, 작은 글씨 · 굵은 강조 글씨는 다른 글자로 읽히기도 합니다."},
+        {"name": "원본 사진을 한곳에 모으기", "text": "사진 앱에서 '밑줄' 같은 앨범을 만들어 찍은 페이지를 넣어 둡니다. 사진 앱 검색은 사진 속 글자도 찾아 주므로, 문장의 한 단어만 기억나도 검색창에 쳐서 그 페이지를 다시 찾을 수 있습니다."}
+      ],
+      "sections": [
+        {"h2": "라이브 텍스트가 안 될 때", "html": "<ul><li><b>글자를 길게 눌러도 선택이 안 된다</b>: 설정 ▸ 일반 ▸ 언어 및 지역 ▸ <b>라이브 텍스트</b>가 켜져 있는지 확인하세요. iPhone XS 이후 기기에서 됩니다.</li><li><b>한국어만 안 읽힌다</b>: 한국어 인식은 iOS 16 이상부터입니다. 설정 ▸ 일반 ▸ 정보에서 버전을 확인하세요.</li><li><b>일부 줄만 잡힌다</b>: 페이지가 휘었거나 기울어진 경우가 대부분입니다. 책을 눌러 펴고 다시 찍거나 문서 스캔을 쓰세요.</li><li><b>형광펜 그은 부분만 뽑고 싶다</b>: 라이브 텍스트는 밑줄 · 형광펜을 따로 알아보지 않습니다. 그은 문장을 손으로 골라 복사해야 합니다.</li></ul>"},
+        {"h2": "어디에 모을까: 방법별 비교", "html": "<table><tr><th>모으는 곳</th><th>좋은 점</th><th>아쉬운 점</th></tr><tr><td>사진 앱 앨범만</td><td>찍기만 하면 끝, 글자 검색도 됨</td><td>문장 · 쪽수가 정리되지 않음</td></tr><tr><td>메모 앱 (책마다 메모 하나)</td><td>검색 · 수정이 쉽고 iCloud 로 맥과 함께 봄</td><td>복사 · 붙여 넣기 · 쪽수 적기를 매번 손으로</td></tr><tr><td>종이 독서 노트에 필사</td><td>쓰면서 한 번 더 읽게 됨</td><td>시간이 걸리고 검색이 안 됨</td></tr></table>"}
+      ],
+      "app": "<p>밑줄은 위의 찍기 · 고르기 · 정리하기를 한 화면에서 합니다. 페이지를 찍고 네 모서리를 맞추면 비스듬한 사진을 <b>반듯하게 펴 주고</b>, 원하는 문장 위를 손가락으로 <b>형광펜처럼 문지르면</b> 그 단어들만 글자로 옮겨 담습니다. 사진 가장자리에서 <b>쪽수를 찾아 자동으로</b> 적고, 책은 <b>표지 한 장</b>을 찍으면 제목과 저자를 읽어 옵니다. 모은 문장은 책별로 정리돼 검색 · 즐겨찾기가 되고, 매일 하나를 <b>오늘의 문장</b>으로 다시 보여 주며 홈 화면 · 잠금화면 위젯으로도 볼 수 있습니다. 글자 인식은 모두 기기 안에서 처리됩니다.</p>",
+      "app_note": " · 책 10권 · 문장 100개까지 무료, Plus 는 제한 없음, Pro 는 여기에 iCloud 동기화. 위젯 · 텍스트 내보내기는 누구나 무료",
+      "faq": [
+        {"q": "책 페이지를 찍어서 공유해도 되나요?", "a": "혼자 간직하려고 찍는 것은 괜찮지만, 페이지 사진을 그대로 온라인에 올리면 저작권 문제가 될 수 있습니다. 공유할 때는 짧은 문장을 인용하고 책 제목과 저자를 함께 적는 편이 안전합니다."},
+        {"q": "도서관 책에서도 쓸 수 있나요?", "a": "네. 책에 직접 줄을 긋지 않고 사진으로 남기는 방법이라 빌린 책에도 좋습니다. 찍을 때 책을 너무 세게 펴지 않도록 조심하세요."},
+        {"q": "영어 원서도 되나요?", "a": "됩니다. 라이브 텍스트는 영어를 비롯한 여러 언어를 읽습니다. 한 페이지에 한국어와 영어가 섞여 있어도 대부분 함께 읽힙니다."},
+        {"q": "전자책은 어떻게 모으나요?", "a": "전자책은 대부분 앱 안에 하이라이트 · 메모 기능이 있어 그쪽이 더 정확합니다. 이 방법은 종이책에 맞춘 것입니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Save Quotes From a Physical Book With Your iPhone",
+      "description": "Snap a page and copy just the sentence you liked with iPhone Live Text, then keep it in Notes with the book title and page number. Step by step, no app needed.",
+      "h1": "How to save quotes and highlights from a paper book with your iPhone",
+      "answer": "<p><b>Your iPhone can already do this.</b> Take a photo of the page, open it in <b>Photos</b>, touch and hold the sentence to select it (that's <b>Live Text</b>), tap <b>Copy</b> and paste it into Notes.</p><p>The part people skip is the one that matters later: write down the <b>book title, page number and date</b> next to every quote. The steps below work without any extra app.</p>",
+      "steps": [
+        {"name": "Take a flat, clear photo of the page", "text": "Open the book in good light and shoot straight down, keeping fingers and shadows off the text. If the page curves and the lines come out slanted, use Notes ▸ new note ▸ attachment (paperclip) button ▸ <b>Scan Documents</b> instead. It flattens the page like a scan."},
+        {"name": "Select and copy just the sentence", "text": "Open the photo in Photos, <b>touch and hold</b> the first word, then drag the blue handles to the end of the passage and tap <b>Copy</b>. You can also point the Camera app at the page and tap the <b>Live Text</b> button (lines inside a frame) in the corner to select text before you even take the photo."},
+        {"name": "Paste it into one note per book", "text": "Make a note in Notes for each book, titled with the book's name. Paste the quote, then add the <b>page number, date and a one-line thought</b> underneath. Keep all your book notes in a single Reading folder so they're easy to browse."},
+        {"name": "Proofread the text", "text": "Read the pasted quote once against the page. Words often run together where a line breaks, hyphenated words stay split, and small or italic type can be misread."},
+        {"name": "Keep the original photos together", "text": "Make an album in Photos, such as Quotes, and add the page photos to it. Search in Photos also finds text inside pictures, so typing one word you remember brings that page back."}
+      ],
+      "sections": [
+        {"h2": "When Live Text doesn't work", "html": "<ul><li><b>Touch and hold doesn't select anything</b>: make sure <b>Live Text</b> is turned on in Settings ▸ General ▸ Language &amp; Region. It works on iPhone XS and later.</li><li><b>Only some lines get picked up</b>: the page is usually curved or tilted. Press the book flatter and shoot again, or use Scan Documents.</li><li><b>You want only what you highlighted</b>: Live Text doesn't recognize underlines or highlighter marks, so you have to select the passage yourself.</li><li><b>Text in another language</b>: Live Text reads many languages, but not all. Check Apple's list for your language if a page won't select.</li></ul>"},
+        {"h2": "Where to keep your quotes", "html": "<table><tr><th>Where</th><th>Good at</th><th>Not so good at</th></tr><tr><td>A Photos album only</td><td>Fastest, and the text is searchable</td><td>Quotes and page numbers aren't organized</td></tr><tr><td>Notes, one note per book</td><td>Easy to search and edit, syncs to your Mac with iCloud</td><td>Copy, paste and page numbers are all by hand</td></tr><tr><td>A handwritten commonplace book</td><td>Writing it out makes you reread it</td><td>Slow, and you can't search it</td></tr></table>"}
+      ],
+      "app": "<p>Bookmark Shot does the shooting, picking and organizing on one screen. Take a page, line up the four corners and even a slanted photo is <b>flattened like paper</b>. Then <b>rub a finger over a sentence like a highlighter</b> and only those words are turned into text. The <b>page number is found</b> along the edge of the photo and filled in for you, and one <b>cover photo</b> is enough to add a book with its title and author. Quotes are sorted by book with search and favorites, one comes back each day as <b>Today's Quote</b>, and you can keep it on a Home Screen or Lock Screen widget. All text recognition happens on your device.</p>",
+      "app_note": " · Free for up to 10 books and 100 quotes. Plus removes the limits, Pro adds iCloud sync. Widgets and text export are free for everyone",
+      "faq": [
+        {"q": "Is it okay to share photos of book pages?", "a": "Keeping them for yourself is fine, but posting whole pages online can run into copyright. When you share, quote a short passage and credit the title and author."},
+        {"q": "Can I do this with library books?", "a": "Yes, and it's a good fit: you keep the lines you like without writing in a book that isn't yours. Just don't force the spine flat when you shoot."},
+        {"q": "What if the quote runs across two pages?", "a": "Take a photo of each page, copy the two parts separately and join them in the same note. Write both page numbers, such as pp. 112–113."},
+        {"q": "What about e-books?", "a": "E-book apps usually have their own highlight and notes features, which are more accurate. This method is meant for paper books."}
+      ]
+    },
+    "ja": {
+      "title": "本の好きな一文を写真で保存する方法(iPhoneのテキスト認識表示)",
+      "description": "紙の本で心に残った一文を写真から文字にする方法。iPhoneのテキスト認識表示で文だけをコピーし、書名・ページ数と一緒にメモAppにまとめる手順を紹介します。",
+      "h1": "紙の本の好きな一文を写真で集める方法",
+      "answer": "<p><b>iPhoneの標準機能でできます。</b>ページを撮影して<b>写真</b>Appで開き、文を長押しすると文字を選択できます(<b>テキスト認識表示</b>)。そのまま<b>コピー</b>してメモAppに貼り付ければ完了です。日本語の認識はiOS 16以降で使えます。</p><p>あとで見返すために、一文だけでなく<b>書名・ページ数・日付</b>を一行添えておくのがコツです。以下の手順ならアプリは要りません。</p>",
+      "steps": [
+        {"name": "ページをまっすぐ撮る", "text": "明るい場所で本を開き、指や影が文字にかからないよう真上から撮ります。ページが反って行が斜めになるときは、メモApp ▸ 新規メモ ▸ 添付(クリップ)ボタン ▸ <b>書類をスキャン</b>で撮ると、紙のように平らに補正してくれます。"},
+        {"name": "文だけを選んでコピー", "text": "写真Appで写真を開き、文の最初の文字を<b>長押し</b>して青いハンドルを文の終わりまでドラッグし、<b>コピー</b>をタップします。撮影前にカメラを文字に向け、隅の<b>テキスト認識表示</b>ボタン(枠の中に行が並んだアイコン)をタップしても選べます。"},
+        {"name": "本ごとのメモに貼り付ける", "text": "メモAppで本ごとにメモを一つ作り(タイトルは書名)、コピーした文を貼り付けて、その下に<b>ページ数・日付・ひとことの感想</b>を書きます。読書用のフォルダを一つ作ってまとめておくと探しやすくなります。"},
+        {"name": "誤認識を直す", "text": "貼り付けたら一度ページと見比べます。行の変わり目で言葉がつながったり、ルビや小さな文字が別の字に読まれたりすることがあります。"},
+        {"name": "元の写真もまとめておく", "text": "写真Appで「読書」などのアルバムを作り、撮ったページを入れておきます。写真Appの検索は写真の中の文字も探すので、覚えている言葉を一つ入れればそのページがまた見つかります。"}
+      ],
+      "sections": [
+        {"h2": "テキスト認識表示がうまくいかないとき", "html": "<ul><li><b>長押ししても選択できない</b>:設定 ▸ 一般 ▸ 言語と地域 ▸ <b>テキスト認識表示</b>がオンか確認してください。iPhone XS以降で使えます。</li><li><b>日本語だけ読まれない</b>:日本語の認識はiOS 16以降です。設定 ▸ 一般 ▸ 情報でバージョンを確認してください。</li><li><b>一部の行しか拾われない</b>:ページの反りや傾きが原因のことがほとんどです。本を押さえて撮り直すか、書類をスキャンを使ってください。</li><li><b>線を引いた所だけ取り出したい</b>:テキスト認識表示は傍線やマーカーを区別しません。引いた文を自分で選んでコピーします。</li></ul>"},
+        {"h2": "どこにまとめる?方法別の比較", "html": "<table><tr><th>まとめる場所</th><th>よい点</th><th>気になる点</th></tr><tr><td>写真Appのアルバムだけ</td><td>撮るだけで済み、文字検索もできる</td><td>文やページ数が整理されない</td></tr><tr><td>メモApp(本ごとにメモ一つ)</td><td>検索・修正がしやすく、iCloudでMacでも見られる</td><td>コピー・貼り付け・ページ数の記入が毎回手作業</td></tr><tr><td>手書きの読書ノート</td><td>書き写すことでもう一度読み込める</td><td>時間がかかり、検索できない</td></tr></table>"}
+      ],
+      "app": "<p>Bookmark Shotは、撮る・選ぶ・整理するをひとつの画面で行います。ページを撮って四隅を合わせれば、斜めの写真も<b>紙のようにまっすぐ</b>に。好きな文の上を<b>蛍光ペンのように指でなぞる</b>と、その言葉だけが文字になります。<b>ページ番号</b>は写真の端から見つけて自動で記入し、本は<b>表紙を一枚撮る</b>だけで書名と著者を読み取ります。集めた文は本ごとに整理され、検索やお気に入りができ、毎日ひとつを<b>今日の一文</b>として見せてくれます。ホーム画面・ロック画面のウィジェットにも置けます。文字認識はすべて端末の中で行われます。</p>",
+      "app_note": " · 本10冊・文100個まで無料。Plusは上限なし、Proはさらに iCloud 同期。ウィジェットとテキスト書き出しは誰でも無料",
+      "faq": [
+        {"q": "本のページを撮ってSNSに載せてもいいですか?", "a": "自分用に残すのは問題ありませんが、ページの写真をそのまま公開すると著作権の問題になることがあります。共有するときは短い一文を引用し、書名と著者を添えるのが安心です。"},
+        {"q": "図書館の本でも使えますか?", "a": "はい。本に線を引かずに写真で残す方法なので、借りた本にも向いています。撮るときに本を無理に開きすぎないよう気をつけてください。"},
+        {"q": "洋書でもできますか?", "a": "できます。テキスト認識表示は英語をはじめ多くの言語を読み取ります。"},
+        {"q": "電子書籍はどうすればいいですか?", "a": "電子書籍はたいていアプリにハイライトやメモの機能があり、そちらのほうが正確です。この方法は紙の本向けです。"}
+      ]
+    }
+  }
+}
