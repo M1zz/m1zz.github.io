@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/catchslide-finding-the-slide/">
+<title>スライドはただの四角形。難しかったのは、それを見つけることでした。</title>
+<meta name="description" content="講義スライド用のカメラアプリが、曲がった写真をまっすぐにする話から、もっと難しい問いへ進んだ経緯です。この四角形のうち、どれがスライドなのか。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="スライドはただの四角形。難しかったのは、それを見つけることでした。">
+<meta property="og:description" content="講義スライド用のカメラアプリが、曲がった写真をまっすぐにする話から、もっと難しい問いへ進んだ経緯です。この四角形のうち、どれがスライドなのか。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SlideSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "スライドはただの四角形。難しかったのは、それを見つけることでした。", "description": "講義スライド用のカメラアプリが、曲がった写真をまっすぐにする話から、もっと難しい問いへ進んだ経緯です。この四角形のうち、どれがスライドなのか。", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/catchslide-finding-the-slide/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SlideSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CatchSlide", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790835318"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/catchslide-finding-the-slide/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/catchslide-finding-the-slide/" hreflang="ko">한국어</a></nav>
+<article>
+<h1>スライドはただの四角形。難しかったのは、それを見つけることでした。</h1>
+<p class="meta">文 Leeo · <time datetime="2026-12-18">2026年12月18日</time></p>
+<p>端の席に座っています。スライドが切り替わり、スマートフォンを持ち上げると、撮れるのは台形の写真です。スライドと、壁の一部と、誰かの後頭部。何週間かたって必要になったとき、それは自撮りとレシートのあいだのどこかに埋もれています。</p>
+<p>私は<a href="https://m1zz.github.io/SlideSnap/en/?ct=medium-catchslide">CatchSlide</a>というアプリを作っています。この問題についてひとつのことだけをするカメラです。スライドを見つけ、平らにし、その講演のほかのスライドと一緒にまとめます。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/straighten.gif" alt="斜めから撮ったスライドを平らにするCatchSlide" loading="lazy"><figcaption>4秒でわかる全体像。元の写真、そしてまっすぐになったスライド。</figcaption></figure>
+<p>App Storeのスクリーンショットに収まるのは、ここまでです。この記事は残りの部分の話です。何が問題だと思っていたのか、それがどこで間違っていたのか、そして気づくたびにアプリの何が変わったのか。</p>
+<h2>5か月、ほとんどは最後の2か月</h2>
+<p>最初のコミットは7月14日です。それ以降のすべての週がこれです。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/weeks.png" alt="7月から12月までの週ごとのコミット数" loading="lazy"><figcaption>コミットは244件。このあとの話は、ほとんどが右側で起きたことです。</figcaption></figure>
+<p>左側の静かな週にあるのは、完成したように見えるアプリです。4つの角を見つけ、写真をまっすぐにし、講演ごとにまとめていました。7月の終わりにはスライド内の言葉を検索でき、ホーム画面のウィジェットもありました。</p>
+<p>右側の忙しい週は、どこで失敗しているのかをもっと真剣に見はじめてからのことです。</p>
+<h2>最初に取り組んだ問題</h2>
+<p>最初のバージョンは、これを幾何の問題として扱いました。4つの角を見つけ、長方形に対応させ、部屋の部分を切り落とす。</p>
+<p>角さえわかれば、スライドを平らにするのは簡単なほうの半分です。難しいほうの半分は、講義室が四角形だらけだということです。スクリーンがあります。スクリーンのなかに開いたウインドウがあります。テレビが収まっているキャビネットがあり、その下に棚があります。どれも申し分のない四角形で、スライドはそのうちのひとつだけです。</p>
+<p>部屋のほかの要素も協力してくれません。誰かの頭が下の辺を隠します。近すぎて、角がひとつフレームの外に出ます。スライドは暗く、まわりのテレビも暗く、必要な境界線は黒の上の黒い線です。</p>
+<p>それで、問いが変わりました。もう「これをどうまっすぐにするか」ではありません。「あなたが見に来た四角形はどれか」です。</p>
+<h2>失敗するための部屋を作る</h2>
+<p>自分の机にスマートフォンを向けて、良くなった気がするかどうかを確かめるやり方では、これは直せません。正解があらかじめわかっている部屋が必要でした。</p>
+<p>そこで、コンピュータに描かせました。講義室を12室、それぞれにうまくいかなくなりがちな要素をひとつずつ入れます。邪魔になる頭、画面の外に出た角、白っぽく飛んだプロジェクター、キャビネットのなかのテレビ、ノイズだらけの暗い部屋。描いた部屋なので、すべての角の正確な位置がわかっています。フレームごとに新しいカメラノイズと少しの手ぶれを加え、アプリの枠が本物のスライドに何回重なるかを数えます。</p>
+<p>12月16日、もっと念入りに働く検出器をこれで試しました。古いほうは、最初に見つけたそれらしい四角形を信じていました。新しいほうは各辺に直線を当てはめるので、角が頭の後ろに隠れていても、写真の外にあっても、その位置を割り出せます。最初の推測が弱そうなときは、候補をさらに集めて比べます。</p>
+<p>スコアは上がりました。</p>
+<h2>平均では良くなり、手のなかでは悪くなった</h2>
+<p>次に、本物の写真を2枚通してみました。キャビネットのなかのテレビと、斜めから見たモニターです。それぞれを、カメラから見えるのと同じように、ノイズと揺れを加えた30フレームとして再生しました。</p>
+<p>どちらでも、アプリはスライドを見つけました。どちらでも、一度も撮影しませんでした。</p>
+<p>自動撮影は、枠が静止するのを待ってからシャッターを切ります。その枠が静止していなかったのです。検出器は正しい四角形を見つけ、次に少し違う四角形を見つけ、また最初のものに戻ります。描いた部屋のひとつでも同じことが起きます。左下の角がフレームの外にある部屋です。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/lock.gif" alt="同じ揺れるフレームに対して動かした3つのバージョンの検出器" loading="lazy"><figcaption>同じ30フレームに対する、コードの3つのバージョンの実際の出力。緑が正解、オレンジが不正解。</figcaption></figure>
+<p>左の古いバージョンは落ち着いていて、毎回間違えます。真ん中が私の改良版です。3回に2回ほどは正しく、そして考えをころころ変えます。外から見れば、ちらつく緑の枠と、決して切れないシャッターです。</p>
+<p>この記事を書きながら、3つのバージョンをもう一度すべて動かしてみました。四角ひとつが1フレームです。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/strip.png" alt="3つのテスト用の部屋と3つのバージョンの、フレームごとの結果" loading="lazy"><figcaption>12室のうちの3室。12室全体では、360フレーム中の正解が313、340、358と増えました。</figcaption></figure>
+<p>いちばん下のグループを見てください。黒い枠のなかの暗いスライドは、私が手を入れる前は問題ありませんでした。私の改良がそれを壊し、平均はそれを隠しました。ほかの2室が大きく良くなったからです。候補が増えた検出器は、迷う先も増えるのです。</p>
+<h2>直し方は、頑固になること</h2>
+<p>個々の判断が問題だったわけではありません。問題は、フレームごとに一から判断し直していたことでした。</p>
+<p>講義を聞いている人は、そんなことをしません。スクリーンがどこにあるか一度見たら、誰かが咳をするたびに探し直したりはしません。</p>
+<p>そこで、いまのアプリは持ちこたえます。前のフレームの枠を裏づける根拠がまだ85%以上残っていれば、枠はそのままです。動くのは、少し良いものではなく、明らかに良いものが現れたときだけです。それが右のバージョンで、すべての発端になった2枚の本物の写真は、いまでは5フレーム目までにロックし、そのまま外れません。</p>
+<h2>間違ったものを離さない</h2>
+<p>頑固であることには、わかりやすい問題があります。モニターの写真は今度は、画面の上のほうにある明るいウインドウひとつに、すばやく、しっかりとロックするようになりました。</p>
+<p>そこで翌日の変更では、尋ねることを変えました。「これはスライドに見えるか」ではなく、「自分が立っている場所から、本物のスライドがこう見えることはあり得るか」とアプリは尋ねます。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/shapes.png" alt="4つの輪郭。本物のスライドから生じ得るものが2つ、生じ得ないものが2つ" loading="lazy"><figcaption>横の席や前の低い位置に座ると、最初の2つのどちらかになります。3つめになる席は、部屋のどこにもありません。</figcaption></figure>
+<p>平らな長方形を既知のレンズ越しに見たとき、なり得る形は限られています。スマートフォンは自分のレンズを知っています。そこでアプリは4つの角から逆算して、まともな縦横比を持つ本物の長方形がそれを作り得たかどうかを確かめます。角のひとつが照明に引っぱられていれば計算が合わず、その輪郭は、どれほどくっきりしていても落とされます。</p>
+<p>これはモニターにも効きました。ウインドウひとつを囲む輪郭は、どんな画面よりも横長で平たいのです。そういう形を見つけると、アプリはぼんやりしたほうの辺を、縦横比が妥当になるまで外へずらします。いまではその写真は、ディスプレイ全体として出てきます。</p>
+<p>同じ計算が、もっと古い間違いも直しました。下から撮ったスライドが、つぶれて出てきていたのです。私は台形の辺の長さを測っていましたが、求めるべきだったのは、その台形のもとになった形でした。いまは16:9のスライドは、最前列から撮っても16:9で戻ってきます。</p>
+<h2>カメラとは関係のなかった部分</h2>
+<p>ここまではすべて、アプリをスライドに向けている人の話です。その2週間前、12月の初めに、そもそもそこまで行く人がどれだけいるのかを見ていました。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/first-day.gif" alt="100台のうち34台がアプリをもう一度開き、およそ8台にスライドがあった" loading="lazy"><figcaption>12月1日までの私自身の利用記録を、100台あたりに換算したもの。</figcaption></figure>
+<p>およそ3分の2の端末は、アプリを一度開いたきりでした。戻ってきた端末のうち、スライドが保存されていたのはおよそ5台に1台です。私は、ほとんどの人がたどり着きもしない段階の、細かな例外を磨いていたわけです。</p>
+<p>目の前にスライドがない人に、より良い検出器は何の役にも立ちません。そしてインストールしたその日は、ほとんどの人がそうです。アプリの話を聞き、ソファでダウンロードし、開くとカメラが出てきて、撮るものが何もありません。</p>
+<h2>1日に4つの最初の画面</h2>
+<p>この問題には、すでに反対側から取り組んでいました。11月25日にアプリの初回起動画面を作り、その日のうちに3回作り替えました。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/tries.png" alt="初回起動画面の4つのバージョン" loading="lazy"><figcaption>4つめが、実際に出荷したものです。</figcaption></figure>
+<p>1つめは、タップして進めていくイラストでした。アプリを説明はしても、何も証明しません。2つめは本物のカメラを使いました。正直ですが、ソファの上では役に立ちません。3つめは抜け道として写真アルバムとサンプルのスライドを加えたので、最初に出会うものが選択になりました。</p>
+<p>4つめは、全員を同じ講義室に座らせます。スマートフォンを手に持っているかのように、景色が揺れます。枠が探し、絞り込み、ロックして、スライドをつかまえます。見えているのは、その場面に対して実際に動いているアプリ自身の検出と補正で、それを真似たアニメーションではありません。講義は要りませんし、選ぶ必要もありません。</p>
+<p>ところが利用の数字を見ると、そのあとに来る画面も同じように空っぽでした。そこで12月には、その部屋でつかまえたスライドを見本としてアプリに残し、最後のステップに2つの扉を用意しました。いま1枚撮るか、すでに持っている講義の写真を取り込むか。カメラロールがもう曲がったスライドでいっぱいなら、このアプリから何かを得るために次の講義を待つ必要はないはずです。</p>
+<h2>外して、戻したもの</h2>
+<p>道を間違えたのは、検出の話だけではありません。CatchSlideは撮影しながら音声を録音できました。あとでスライドをタップすると、その瞬間に話されていたことが聞ける、というものです。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/record.png" alt="録音機能は追加され、外され、小さくなって戻ってきた" loading="lazy"></figure>
+<p>録音はバックグラウンドでも続き、App Reviewがそこを問題にしました。11月9日、私は録音をまるごと外しました。</p>
+<p>すると、このアプリで講義を録音するにはどうすればいいのか、と尋ねる連絡が届きました。探したけれど見つからなかったそうです。外してから8日後、小さな形にして戻しました。アプリが画面に出ているあいだだけ録音します。離れるとそのファイルを閉じ、戻ってくると新しいファイルを始めます。</p>
+<p>あのルールは、機能そのものへの「だめ」だったことは一度もありません。その一部への「だめ」でした。</p>
+<h2>もう一度見つける</h2>
+<p>最初の月から変わっていないことがひとつあり、それがこのすべてに手間をかける理由です。スライドが必要なのは、撮影するときではありません。必要になるのは3週間後、ひとつのフレーズだけを覚えていて、ほかは何も思い出せないときです。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-finding-the-slide/img/search.gif" alt="保存したすべてのスライドから user interview という言葉を検索する様子" loading="lazy"><figcaption>すべてのスライドの文字をスマートフォン上で読み取っているので、覚えているフレーズひとつで足ります。</figcaption></figure>
+<p>まっすぐな辺は、見ていて気持ちのいいものです。それは文字を読めるようにもしてくれて、検索が働くのはそのおかげです。四角形を正しく捉えることは、本当のところ、四角形のためではありませんでした。</p>
+<h2>まだわかっていないこと</h2>
+<ul><li><strong>新しい初日がうまくいっているかどうか。</strong> 変更は出ています。何かが動いたと言えるだけのデータは、まだありません。</li><li><strong>講義のあと、スライドがどうなるのか。</strong> 何枚保存されたかは数えられます。そのうち何枚が保存する価値のあるものだったかは、お伝えできません。</li><li><strong>見たことのない部屋でどう働くのか。</strong> 描いた12の部屋よりも、2枚の本物の写真のほうがアプリを大きく変えました。次の2枚もそうなると思っています。</li></ul>
+<p>最後のひとつは、あなたに手伝ってもらえるところです。アプリがうまく処理できないスライドの写真があれば、それが私に送ってもらえるもののなかでいちばん役に立ちます。</p>
+<p><a href="https://m1zz.github.io/SlideSnap/en/?ct=medium-catchslide">CatchSlideは無料でダウンロードでき</a>、最初の10件のプレゼンテーションには費用がかかりません。部屋でいちばん悪い席から試してみてください。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=medium-"]').forEach(a => a.href = a.href.replace("ct=medium-", "ct=notes-"))</script>
+</body></html>
