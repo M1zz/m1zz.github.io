@@ -1,0 +1,85 @@
+{
+  "app": "staffsinger",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "악보 소리로 들어 보는 법: 헷갈리는 두 마디 재생해 보기",
+      "description": "처음 보는 악보의 박자와 음이 헷갈릴 때, 머릿속으로 세지 말고 소리로 확인하세요. 계이름 적기, 박수로 리듬 잡기, iPhone GarageBand 로 두 마디를 쳐서 들어 보는 순서를 정리했습니다.",
+      "h1": "악보 두 마디를 소리로 들어 보는 법",
+      "answer": "<p><b>헷갈리는 곳만 잘라서 듣습니다.</b> 악보 전체가 아니라 막히는 <b>두 마디</b>만 골라 <b>음이름을 적고</b>, <b>박자를 손뼉으로 먼저 잡은 뒤</b>, 건반으로 메트로놈에 맞춰 쳐서 들어 보면 됩니다.</p><p>건반이 없어도 iPhone 의 GarageBand 키보드와 메트로놈으로 녹음해 다시 들을 수 있습니다. 아래 순서대로 하면 별도 앱 없이 됩니다.</p>",
+      "steps": [
+        {"name": "음자리표 · 조표 · 박자표 확인", "text": "줄 맨 앞의 음자리표(높은음 · 낮은음 · 가온음), 그 옆의 조표(♯ · ♭ 개수), 박자표(4/4, 6/8 등)를 먼저 봅니다. 조표에 있는 음은 마디 안 어디에 나와도 올리거나 내려서 칩니다."},
+        {"name": "음이름을 연필로 적기", "text": "두 마디의 음표 아래에 도레미(또는 C D E)를 작게 적습니다. 임시표(♯ · ♭ · ♮)는 그 마디 끝까지 이어진다는 것도 함께 표시해 둡니다."},
+        {"name": "리듬만 손뼉으로 치기", "text": "음높이는 잠시 잊고 '하나 둘 셋 넷' 을 세며 리듬만 손뼉으로 칩니다. 점음표와 셋잇단음표가 있는 곳은 박을 더 잘게(하나-그리고) 세면 정확해집니다."},
+        {"name": "GarageBand 키보드 열기", "text": "iPhone 에서 GarageBand 를 열고 키보드 악기를 고릅니다. 위쪽 설정에서 메트로놈과 카운트인을 켜고 템포를 느리게 맞춥니다. 처음에는 원래 템포의 절반쯤이 편합니다."},
+        {"name": "녹음하며 쳐 보기", "text": "녹음 버튼을 누르고 카운트인이 끝나면 적어 둔 음이름대로 한 음씩 칩니다. 틀려도 멈추지 말고 두 마디를 끝까지 갑니다."},
+        {"name": "다시 듣고 따라 부르기", "text": "재생으로 들으면서 악보를 눈으로 따라갑니다. 소리와 악보가 맞으면 템포를 조금씩 올리고, 마지막에는 반주 없이 소리 내어 불러 봅니다."}
+      ],
+      "sections": [
+        {"h2": "음표 길이 빨리 보기 (4/4 기준)", "html": "<table><tr><th>음표</th><th>박</th><th>세는 법</th></tr><tr><td>온음표</td><td>4박</td><td>하나 둘 셋 넷</td></tr><tr><td>2분음표</td><td>2박</td><td>하나 둘</td></tr><tr><td>4분음표</td><td>1박</td><td>하나</td></tr><tr><td>8분음표</td><td>1/2박</td><td>'하나-그리고' 중 하나</td></tr><tr><td>16분음표</td><td>1/4박</td><td>8분음표를 다시 반으로</td></tr><tr><td>점4분음표</td><td>1과 1/2박</td><td>하나 둘-그리고</td></tr><tr><td>셋잇단 8분음표</td><td>세 개가 1박</td><td>한 박에 세 번 고르게</td></tr></table>"},
+        {"h2": "초견이 막히는 흔한 곳", "html": "<ul><li><b>조표를 잊는다</b>: 처음 몇 마디는 맞다가 조표 음에서 틀립니다. 음이름을 적을 때 조표 음에 동그라미를 칩니다.</li><li><b>쉼표를 건너뛴다</b>: 쉼표도 박입니다. 손뼉 대신 손을 펴서 쉼을 셉니다.</li><li><b>붙임줄과 이음줄을 헷갈린다</b>: 같은 높이를 잇는 붙임줄은 한 음으로 길게, 다른 높이를 잇는 이음줄은 부드럽게 이어 칩니다.</li><li><b>너무 빨리 시작한다</b>: 틀리지 않는 템포에서 시작해야 귀가 맞는 소리를 기억합니다.</li></ul>"}
+      ],
+      "app": "<p>초견은 헷갈리는 두 마디를 오선지에 옮겨 적으면 박자와 음높이 그대로 들려주는 앱입니다. 오선을 길게 눌러 음높이를 고르거나 <b>2옥타브 건반</b>을 눌러 음표를 넣고, 온음표부터 16분음표 · 점음표 · 셋잇단음표 · 쉼표까지 고릅니다. 같은 박에 음을 쌓으면 화음이 되고, 조표와 높은음 · 가온음 · 낮은음자리표를 지원합니다. 재생하면 <b>카운트인 뒤 메트로놈에 맞춰</b> 연주하고 지금 울리는 음표를 색으로 짚어 줍니다. 보고 있는 악보를 <b>참고 사진</b>으로 찍어 옆에 띄워 놓고 옮겨 적을 수 있고, 박에 맞춰 도레미를 말하면 음표로 받아 적는 <b>계이름 받아쓰기</b>, 인쇄된 한 줄 선율을 카메라로 비추면 음표를 읽어 주는 기능도 있습니다. 카메라로 읽은 결과는 확신이 없는 음을 표시해 주니 확인하고 고쳐 씁니다.</p>",
+      "app_note": " · 음표 입력 · 재생 · 화음 · 참고 사진은 무료, 계이름 받아쓰기와 카메라로 악보 읽기는 Pro(각각 세 번 무료로 써 볼 수 있음)",
+      "faq": [
+        {"q": "악보 사진만 찍으면 바로 소리로 들을 수 있나요?", "a": "인쇄된 악보를 읽어 주는 앱이 있지만, 손글씨 · 화음 · 흐린 사진은 틀리기 쉽습니다. 짧은 두 마디라면 직접 적어서 듣는 편이 정확하고, 적는 동안 악보도 더 잘 읽게 됩니다."},
+        {"q": "건반을 칠 줄 몰라도 되나요?", "a": "됩니다. 한 음씩 천천히 녹음해도 재생은 고르게 들립니다. GarageBand 키보드에는 건반마다 음이름을 보이게 하는 설정도 있어 찾기 쉽습니다."},
+        {"q": "6/8 박자는 어떻게 세나요?", "a": "8분음표 여섯 개를 '하나 둘 셋 넷 다섯 여섯' 으로 세되, 첫째와 넷째에 힘을 주어 크게 두 박으로 느끼면 자연스럽습니다."},
+        {"q": "합창 파트 연습에도 쓸 수 있나요?", "a": "네. 내 파트 두 마디를 먼저 듣고, 다음에는 다른 파트를 쳐서 들으며 내 음을 불러 보면 화음 속에서 음을 잡는 연습이 됩니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Hear Sheet Music Played Back: Check Two Tricky Bars",
+      "description": "Stuck on a rhythm or a run of notes in a new score? Stop counting in your head and hear it. Write out the note names, clap the rhythm, then play two bars in GarageBand on iPhone.",
+      "h1": "How to hear two bars of sheet music played out loud",
+      "answer": "<p><b>Cut out just the part you're stuck on and listen to it.</b> Pick the <b>two bars</b> that trip you up, <b>write the note names</b> under them, <b>clap the rhythm first</b>, then play them on a keyboard with a metronome and listen back.</p><p>No keyboard? GarageBand on iPhone has one, with a metronome and recording built in. The steps below need no other app.</p>",
+      "steps": [
+        {"name": "Check the clef, key and time signature", "text": "Look at the start of the line: the clef (treble, bass or alto), the key signature (how many sharps or flats) and the time signature (4/4, 6/8 and so on). Notes in the key signature are sharp or flat everywhere they appear."},
+        {"name": "Pencil in the note names", "text": "Write C D E (or do re mi) lightly under each note in the two bars. Mark any accidentals too, and remember they last until the end of the bar."},
+        {"name": "Clap only the rhythm", "text": "Forget pitch for a moment. Count \"1, 2, 3, 4\" out loud and clap the rhythm. Where there are dotted notes or triplets, count in smaller pieces (\"1 and 2 and\") to get them right."},
+        {"name": "Open the GarageBand keyboard", "text": "Open GarageBand on your iPhone and choose the Keyboard instrument. In the settings at the top, turn on the metronome and count-in and set a slow tempo. About half the written tempo is a comfortable start."},
+        {"name": "Record yourself playing it", "text": "Tap Record and, after the count-in, play the notes you wrote down one at a time. If you hit a wrong note, keep going to the end of the second bar."},
+        {"name": "Listen back and sing along", "text": "Play it back while you follow the score with your eyes. Once sound and page match, nudge the tempo up, and finally sing it without the recording."}
+      ],
+      "sections": [
+        {"h2": "Note lengths at a glance (in 4/4)", "html": "<table><tr><th>Note</th><th>Beats</th><th>Count</th></tr><tr><td>Whole</td><td>4</td><td>1 2 3 4</td></tr><tr><td>Half</td><td>2</td><td>1 2</td></tr><tr><td>Quarter</td><td>1</td><td>1</td></tr><tr><td>Eighth</td><td>1/2</td><td>1 and</td></tr><tr><td>Sixteenth</td><td>1/4</td><td>1 e and a</td></tr><tr><td>Dotted quarter</td><td>1 1/2</td><td>1 2 and</td></tr><tr><td>Eighth-note triplet</td><td>3 in 1 beat</td><td>1 trip let</td></tr></table>"},
+        {"h2": "Where sight-reading usually breaks down", "html": "<ul><li><b>Forgetting the key signature</b>: the first bars are fine, then a key-signature note goes wrong. Circle those notes when you write the names.</li><li><b>Skipping rests</b>: rests are beats too. Open your hands instead of clapping to count them.</li><li><b>Mixing up ties and slurs</b>: a tie joins two notes of the same pitch into one long note; a slur connects different pitches smoothly.</li><li><b>Starting too fast</b>: begin at a tempo you can play cleanly so your ear remembers the right sound.</li></ul>"}
+      ],
+      "app": "<p>StaffSinger plays back whatever you copy onto its staff, with the exact rhythm and pitch. Press and hold the staff to choose a pitch, or tap the <b>two-octave piano keyboard</b>, and pick anything from whole notes to sixteenths, dotted notes, triplets and rests. Stack notes on one beat for a chord; key signatures and treble, alto and bass clefs are supported. Playback starts <b>after a count-in, in time with a metronome</b>, and highlights the note that's sounding. You can snap a <b>reference photo</b> of the score to keep beside you while you copy it, say the note names on the beat to have them written down with <b>solfege dictation</b>, or hold the camera over a printed single-line melody to have it read. The camera marks the notes it's unsure of, so check and fix them before you play.</p>",
+      "app_note": " · Note entry, playback, chords and reference photos are free. Solfege dictation and reading a score with the camera come with Pro, and each can be tried three times for free",
+      "faq": [
+        {"q": "Can I just take a photo of sheet music and hear it?", "a": "Some apps read printed scores, but handwriting, chords and blurry photos often come out wrong. For two short bars, writing them in yourself is more accurate, and you'll read the score better for having done it."},
+        {"q": "Do I need to know how to play piano?", "a": "No. Record one note at a time as slowly as you like; playback still comes out even. GarageBand's keyboard can also show note names on the keys."},
+        {"q": "How do I count 6/8?", "a": "Count six eighth notes, \"1 2 3 4 5 6,\" but lean on 1 and 4 so it feels like two big beats per bar."},
+        {"q": "Does this help with choir parts?", "a": "Yes. Listen to your own part for two bars first, then play another part and sing yours against it. That's practice for holding your note inside the harmony."}
+      ]
+    },
+    "ja": {
+      "title": "楽譜を音で聴く方法｜わからない2小節を再生して確認",
+      "description": "初見の楽譜でリズムや音がわからないときは、頭の中で数えずに音で確かめましょう。音名を書く、手拍子でリズムを取る、iPhoneのGarageBandで2小節を弾いて聴く手順をまとめました。",
+      "h1": "楽譜の2小節を音にして聴く方法",
+      "answer": "<p><b>つまずく部分だけ切り出して聴きます。</b>楽譜全体ではなく、わからない<b>2小節</b>だけを選んで<b>音名を書き込み</b>、<b>先にリズムを手拍子で取ってから</b>、鍵盤でメトロノームに合わせて弾いて聴けば確かめられます。</p><p>鍵盤がなくても、iPhoneのGarageBandのキーボードとメトロノームで録音して聴き直せます。下の手順なら別のアプリは要りません。</p>",
+      "steps": [
+        {"name": "音部記号・調号・拍子記号を確認", "text": "段の最初にある音部記号(ト音・ヘ音・ハ音)、その隣の調号(♯・♭の数)、拍子記号(4/4、6/8など)を先に見ます。調号にある音は、小節のどこに出てきても上げたり下げたりして弾きます。"},
+        {"name": "音名を鉛筆で書き込む", "text": "2小節の音符の下にドレミ(またはCDE)を小さく書きます。臨時記号(♯・♭・♮)はその小節の終わりまで続くことも書き添えておきます。"},
+        {"name": "リズムだけを手拍子で", "text": "音の高さはいったん忘れ、「1、2、3、4」と数えながらリズムだけを手拍子します。付点音符や3連符のところは「1と2と」のように細かく数えると正確になります。"},
+        {"name": "GarageBandのキーボードを開く", "text": "iPhoneでGarageBandを開き、キーボードの楽器を選びます。上部の設定でメトロノームとカウントインをオンにし、テンポを遅めにします。最初は書かれたテンポの半分くらいが弾きやすいです。"},
+        {"name": "録音しながら弾く", "text": "録音ボタンを押し、カウントインが終わったら書き込んだ音名どおりに1音ずつ弾きます。間違えても止めずに2小節の最後まで弾き切ります。"},
+        {"name": "聴き直して歌ってみる", "text": "再生しながら楽譜を目で追います。音と楽譜が合ったらテンポを少しずつ上げ、最後は録音なしで声に出して歌ってみます。"}
+      ],
+      "sections": [
+        {"h2": "音符の長さ早見表(4/4拍子)", "html": "<table><tr><th>音符</th><th>拍</th><th>数え方</th></tr><tr><td>全音符</td><td>4拍</td><td>1 2 3 4</td></tr><tr><td>2分音符</td><td>2拍</td><td>1 2</td></tr><tr><td>4分音符</td><td>1拍</td><td>1</td></tr><tr><td>8分音符</td><td>1/2拍</td><td>1 と</td></tr><tr><td>16分音符</td><td>1/4拍</td><td>8分をさらに半分</td></tr><tr><td>付点4分音符</td><td>1拍半</td><td>1 2 と</td></tr><tr><td>8分音符の3連符</td><td>3つで1拍</td><td>タ・タ・タ</td></tr></table>"},
+        {"h2": "初見でつまずきやすいところ", "html": "<ul><li><b>調号を忘れる</b>：最初は合っていても調号の音で間違えます。音名を書くときに調号の音に丸を付けます。</li><li><b>休符を飛ばす</b>：休符も拍です。手拍子の代わりに手を開いて休みを数えます。</li><li><b>タイとスラーを混同する</b>：同じ高さをつなぐタイは1つの長い音、違う高さをつなぐスラーはなめらかにつなげて弾きます。</li><li><b>速く始めすぎる</b>：ミスなく弾けるテンポで始めると、耳が正しい音を覚えます。</li></ul>"}
+      ],
+      "app": "<p>StaffSingerは、わかりにくい2小節を五線に書き写すと、リズムと音の高さそのままに再生するアプリです。五線を長押しして音の高さを選ぶか、<b>2オクターブのピアノ鍵盤</b>をタップして音符を入れ、全音符から16分音符、付点音符、3連符、休符まで選べます。同じ拍に音を重ねれば和音になり、調号とト音・ハ音・ヘ音記号に対応しています。再生すると<b>カウントインのあとメトロノームに合わせて</b>演奏し、鳴っている音符を色で示します。見ている楽譜を<b>参考写真</b>として撮って横に表示しながら書き写せるほか、拍に合わせて階名を声に出すと音符になる<b>階名ディクテーション</b>、印刷された1段のメロディにカメラを向けると音符を読み取る機能もあります。カメラの読み取り結果は自信のない音に印が付くので、確認して直してから再生します。</p>",
+      "app_note": " · 音符の入力、再生、和音、参考写真は無料。階名ディクテーションとカメラでの楽譜読み取りはProで、それぞれ3回まで無料で試せます",
+      "faq": [
+        {"q": "楽譜の写真を撮るだけで音で聴けますか？", "a": "印刷された楽譜を読み取るアプリもありますが、手書き・和音・ぼやけた写真は間違えやすいです。短い2小節なら自分で書き写して聴くほうが正確で、書き写す間に譜読みも上達します。"},
+        {"q": "ピアノが弾けなくても大丈夫ですか？", "a": "大丈夫です。1音ずつゆっくり録音しても、再生すれば聴き取れます。GarageBandのキーボードには鍵盤に音名を表示する設定もあり、探しやすくなります。"},
+        {"q": "6/8拍子はどう数えますか？", "a": "8分音符6つを「1 2 3 4 5 6」と数えながら、1と4に重みを置いて大きな2拍として感じると自然です。"},
+        {"q": "合唱のパート練習にも使えますか？", "a": "使えます。まず自分のパートの2小節を聴き、次にほかのパートを弾いて聴きながら自分の音を歌うと、和音の中で音を取る練習になります。"}
+      ]
+    }
+  }
+}

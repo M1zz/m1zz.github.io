@@ -1,0 +1,85 @@
+{
+  "app": "malmun",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "인도네시아 여행 회화: 첫마디로 쓰는 인도네시아어 표현 모음",
+      "description": "발리 · 자카르타 여행에서 바로 쓰는 인도네시아어 첫마디. 인사, 감사, 가격 묻기와 흥정, 식당 · 택시 표현, 숫자 읽는 법까지 상황별로 정리했습니다.",
+      "h1": "여행 인도네시아어 첫마디: 상황별로 바로 쓰는 표현",
+      "answer": "<p><b>인사 하나, 감사 하나, 부탁 하나면 시작할 수 있습니다.</b> <b>Permisi</b>(실례합니다)로 말을 걸고, <b>Terima kasih</b>(감사합니다)로 끝내고, 그 사이에 <b>Berapa harganya?</b>(얼마예요?) · <b>Di mana toilet?</b>(화장실 어디예요?) 같은 짧은 문장을 넣으면 됩니다.</p><p>인도네시아어는 알파벳으로 쓰고 거의 적힌 대로 읽어서, 처음 배우는 사람도 따라 하기 쉽습니다. 아래 순서대로 상황별로 몇 문장만 입에 붙이세요.</p>",
+      "steps": [
+        {"name": "말 거는 말과 감사부터", "text": "<b>Permisi</b>(실례합니다)는 사람을 부를 때도, 지나갈 때도 씁니다. 끝에는 <b>Terima kasih</b>(감사합니다), 더 고마우면 <b>Terima kasih banyak</b>. 상대가 <b>Sama-sama</b>(천만에요)라고 답합니다. 실수했을 때는 <b>Maaf</b>(미안합니다)."},
+        {"name": "호칭을 붙이기", "text": "나이 든 남성에게는 <b>Pak</b>, 여성에게는 <b>Bu</b> 를 붙이면 공손합니다. 젊은 직원에게는 <b>Mas</b>(남성) · <b>Mbak</b>(여성)을 많이 씁니다. 'Permisi, Pak' 처럼 말하면 자연스럽습니다."},
+        {"name": "숫자를 '천' 단위로 익히기", "text": "가격은 대부분 천 루피아 단위입니다. <b>ribu</b> 가 천이라서 <b>dua puluh ribu</b> 는 2만, <b>lima puluh ribu</b> 는 5만, <b>seratus ribu</b> 는 10만 루피아입니다. 1부터 10까지만 알면 대부분의 가격을 알아듣습니다."},
+        {"name": "장면마다 두세 문장 고르기", "text": "식당 · 택시 · 가게 · 숙소처럼 이번 여행에서 실제로 갈 장면을 정하고, 장면마다 두세 문장만 메모 앱에 적습니다. 많이 외우는 것보다 몇 문장을 바로 꺼내는 쪽이 현지에서 쓸모 있습니다."},
+        {"name": "소리 내어 들어 보고 따라 하기", "text": "iPhone 번역 앱에서 인도네시아어를 고를 수 있으면, 적어 둔 문장을 넣고 재생 버튼으로 발음을 들어 봅니다. 들은 대로 세 번씩 소리 내어 따라 말합니다."},
+        {"name": "현지에서는 짧게, 웃으며", "text": "문장이 틀려도 괜찮습니다. 단어 하나에 <b>ya</b> 를 붙여 부드럽게 말하면(<b>Tidak pedas, ya</b>) 충분히 통합니다. 못 알아들으면 <b>Bisa bahasa Inggris?</b>(영어 하실 수 있어요?)로 바꿔도 됩니다."}
+      ],
+      "sections": [
+        {"h2": "상황별 첫마디", "html": "<table><tr><th>장면</th><th>인도네시아어</th><th>뜻</th></tr><tr><td>인사</td><td>Halo! Apa kabar?</td><td>안녕하세요! 잘 지내세요?</td></tr><tr><td>인사</td><td>Selamat pagi</td><td>좋은 아침이에요</td></tr><tr><td>길 묻기</td><td>Di mana toilet?</td><td>화장실이 어디예요?</td></tr><tr><td>식당</td><td>Saya mau pesan.</td><td>주문할게요</td></tr><tr><td>식당</td><td>Tidak pedas, ya.</td><td>안 맵게 해 주세요</td></tr><tr><td>식당</td><td>Boleh minta air putih?</td><td>물 좀 주시겠어요?</td></tr><tr><td>계산</td><td>Bisa pakai kartu kredit?</td><td>신용카드 되나요?</td></tr><tr><td>가게</td><td>Ini harganya berapa?</td><td>이거 얼마예요?</td></tr><tr><td>가게</td><td>Boleh kurang?</td><td>좀 깎아 주실 수 있어요?</td></tr><tr><td>택시</td><td>Tolong antar ke ...</td><td>...로 가 주세요</td></tr><tr><td>택시</td><td>Pakai argo, ya?</td><td>미터기로 가 주세요</td></tr><tr><td>긴급</td><td>Tolong!</td><td>도와주세요!</td></tr></table>"},
+        {"h2": "알아 두면 덜 당황하는 것", "html": "<ul><li><b>nggak</b>: 일상 대화에서 tidak(아니다) 대신 많이 씁니다. 'Pedas nggak?' 는 '매워요?' 라는 뜻입니다.</li><li><b>ya · dong</b>: 문장 끝의 ya 는 말투를 부드럽게, dong 은 '~해 줘요' 처럼 부탁을 가볍게 만듭니다.</li><li><b>읽는 법</b>: 대부분 적힌 대로 읽습니다. c 는 우리말 'ㅉ' 에 가까운 소리라 cari(찾다)는 '짜리' 처럼 들립니다.</li><li><b>Saya dari Korea</b>: '한국에서 왔어요'. 여행 중 가장 많이 받는 질문 '어디서 왔어요?' 에 답이 됩니다.</li></ul>"}
+      ],
+      "app": "<p>말문은 고르고, 듣고, 직접 말하며 익히는 회화 연습 앱입니다. 배울 언어로 인도네시아어를 고르면 기본 표현 · 일상 대화 · 식당 · 교통 · 공항 · 호텔 · 쇼핑 · 관광 · 긴급 상황까지 <b>상황별 회화 53개</b>가 들어 있고, 어떤 답을 고르느냐에 따라 대화가 갈래로 이어집니다. 문장을 누르면 소리 내어 읽어 주고, 음성 모드에서는 내가 말하면 가장 가까운 답을 찾아 줍니다. <b>발음 연습</b>은 점수와 함께 맞게 말한 단어와 놓친 단어를 색으로 보여 줍니다. 인도네시아어에는 현지 분위기를 알려 주는 <b>코치 팁</b>, 스몰토크 시나리오, 반둥 여행의 하루 같은 하루 코스가 더 있습니다. 운전 중에는 화면 없이 귀로만 연습하는 퇴근길 모드도 있습니다.</p>",
+      "app_note": " · 기본 표현 · 일상 대화 · 발음 연습 · 인도네시아어 하루 코스는 무료, 공항 · 식당 · 교통 같은 상황별 회화 53개 전체는 Plus, 퇴근길 모드 무제한은 Pro",
+      "faq": [
+        {"q": "발리에서는 영어만으로도 되지 않나요?", "a": "관광지에서는 영어가 많이 통합니다. 그래도 인사와 감사를 인도네시아어로 하면 분위기가 훨씬 부드러워지고, 시장 · 작은 식당 · 택시처럼 영어가 덜 통하는 곳에서 도움이 됩니다."},
+        {"q": "Terima kasih 는 어떻게 읽나요?", "a": "적힌 대로 '뜨리마 까시' 에 가깝게 읽습니다. 끝을 올리지 않고 담백하게 말하면 됩니다."},
+        {"q": "흥정해도 되나요?", "a": "시장이나 노점에서는 흔합니다. Ini harganya berapa?(얼마예요?)로 묻고 Boleh kurang?(깎아 주실 수 있어요?)으로 부드럽게 말해 보세요. 가격이 붙은 가게나 식당에서는 보통 흥정하지 않습니다."},
+        {"q": "tidak 과 nggak 은 어떻게 다른가요?", "a": "뜻은 같고, tidak 이 표준 · 공손한 말, nggak 은 일상 대화에서 쓰는 말입니다. 여행자는 tidak 을 쓰면 어디서든 무난합니다."}
+      ]
+    },
+    "en": {
+      "title": "Basic Indonesian Phrases for Travel: What to Say First",
+      "description": "The first Indonesian words you'll actually use in Bali or Jakarta: greetings, thank you, asking prices and bargaining, restaurant and taxi phrases, and how to read rupiah prices.",
+      "h1": "Basic Indonesian phrases for travelers",
+      "answer": "<p><b>One greeting, one thank-you and one request get you started.</b> Open with <b>Permisi</b> (excuse me), close with <b>Terima kasih</b> (thank you), and in between use short questions like <b>Berapa harganya?</b> (how much is it?) or <b>Di mana toilet?</b> (where's the toilet?).</p><p>Indonesian uses the Latin alphabet and is read almost exactly as it's written, so it's one of the easier languages to pick up a few phrases in. Learn a handful per situation, as below.</p>",
+      "steps": [
+        {"name": "Start with excuse me and thank you", "text": "<b>Permisi</b> (excuse me) works to get someone's attention and to squeeze past. End with <b>Terima kasih</b> (thank you), or <b>Terima kasih banyak</b> (thank you very much); the reply is <b>Sama-sama</b> (you're welcome). If you bump into someone, say <b>Maaf</b> (sorry)."},
+        {"name": "Add a polite title", "text": "Call an older man <b>Pak</b> and an older woman <b>Bu</b>. Young staff are often addressed as <b>Mas</b> (men) or <b>Mbak</b> (women). \"Permisi, Pak\" sounds natural and polite."},
+        {"name": "Learn numbers in thousands", "text": "Most prices are in thousands of rupiah. <b>Ribu</b> means thousand, so <b>dua puluh ribu</b> is 20,000, <b>lima puluh ribu</b> is 50,000 and <b>seratus ribu</b> is 100,000. With one to ten (satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh) you can follow most prices."},
+        {"name": "Pick two or three phrases per scene", "text": "Choose the places you'll really be: restaurants, taxis, shops, your hotel. Write two or three phrases for each in the Notes app. Being able to pull out a few phrases instantly beats memorizing a long list."},
+        {"name": "Listen, then say it out loud", "text": "If Indonesian is available in the Translate app on your iPhone, type in your phrases and tap play to hear them. Repeat each one out loud three times."},
+        {"name": "Keep it short and friendly", "text": "Mistakes are fine. A word or two softened with <b>ya</b> at the end (<b>Tidak pedas, ya</b>: not spicy, please) gets you a long way. If you're lost, switch with <b>Bisa bahasa Inggris?</b> (do you speak English?)."}
+      ],
+      "sections": [
+        {"h2": "First phrases by situation", "html": "<table><tr><th>Situation</th><th>Indonesian</th><th>Meaning</th></tr><tr><td>Greeting</td><td>Halo! Apa kabar?</td><td>Hello! How are you?</td></tr><tr><td>Greeting</td><td>Selamat pagi</td><td>Good morning</td></tr><tr><td>Directions</td><td>Di mana toilet?</td><td>Where is the toilet?</td></tr><tr><td>Restaurant</td><td>Saya mau pesan.</td><td>I'd like to order.</td></tr><tr><td>Restaurant</td><td>Tidak pedas, ya.</td><td>Not spicy, please.</td></tr><tr><td>Restaurant</td><td>Boleh minta air putih?</td><td>Could I have some water?</td></tr><tr><td>Paying</td><td>Bisa pakai kartu kredit?</td><td>Can I pay by credit card?</td></tr><tr><td>Shopping</td><td>Ini harganya berapa?</td><td>How much is this?</td></tr><tr><td>Shopping</td><td>Boleh kurang?</td><td>Could you go a bit lower?</td></tr><tr><td>Taxi</td><td>Tolong antar ke ...</td><td>Please take me to ...</td></tr><tr><td>Taxi</td><td>Pakai argo, ya?</td><td>With the meter, please?</td></tr><tr><td>Emergency</td><td>Tolong!</td><td>Help!</td></tr></table>"},
+        {"h2": "Things that help you follow along", "html": "<ul><li><b>nggak</b>: everyday speech for tidak (no, not). \"Pedas nggak?\" means \"Is it spicy?\"</li><li><b>ya and dong</b>: ya at the end softens a sentence; dong turns it into a light, friendly request.</li><li><b>Pronunciation</b>: mostly as written. C sounds like the \"ch\" in \"church\", so cari (to look for) is \"chah-ree\".</li><li><b>Saya dari ...</b>: \"I'm from ...\". You'll be asked where you're from a lot, and this is the answer.</li></ul>"}
+      ],
+      "app": "<p>Malmun is a conversation trainer where you choose a reply, listen, and say it yourself. Choose Indonesian and you get <b>53 situational conversations</b> covering basics, everyday chat, restaurants, transport, airports, hotels, shopping, sightseeing and emergencies, and the dialogue branches depending on the reply you pick. Tap a sentence to hear it read aloud, or switch to voice mode and just speak: the app finds the closest reply. <b>Pronunciation practice</b> gives you a score and colors the words you got and the ones you missed. Indonesian also comes with <b>coach tips</b> on how things are said locally, small-talk scenarios and day courses such as a day trip in Bandung. There's also a hands-free audio mode for practicing on the commute.</p>",
+      "app_note": " · Basics, everyday chat, pronunciation practice and the Indonesian day courses are free. All 53 situations, including airport, restaurant and transport, come with Plus; unlimited commute mode with Pro",
+      "faq": [
+        {"q": "Isn't English enough in Bali?", "a": "In tourist areas English goes a long way. Greeting and thanking people in Indonesian still warms things up, and it helps at markets, small eateries and taxis where English is thinner."},
+        {"q": "How do you pronounce terima kasih?", "a": "Roughly \"tuh-REE-mah KAH-see\". Say it evenly, without rising at the end."},
+        {"q": "Is bargaining OK?", "a": "At markets and street stalls it's normal. Ask Ini harganya berapa? (how much is this?) and then Boleh kurang? (could you go lower?) with a smile. Shops with price tags and restaurants usually don't bargain."},
+        {"q": "What's the difference between tidak and nggak?", "a": "Same meaning. Tidak is standard and polite; nggak is casual. As a traveler, tidak is safe everywhere."}
+      ]
+    },
+    "ja": {
+      "title": "旅行で使えるインドネシア語｜最初のひと言フレーズ集",
+      "description": "バリやジャカルタ旅行ですぐ使えるインドネシア語のひと言。あいさつ、お礼、値段の聞き方と値切り方、レストラン・タクシーの表現、ルピアの数字の読み方を場面別にまとめました。",
+      "h1": "旅行で使うインドネシア語の最初のひと言",
+      "answer": "<p><b>あいさつ、お礼、お願いがひとつずつあれば始められます。</b><b>Permisi</b>(すみません)で声をかけ、<b>Terima kasih</b>(ありがとう)で締めて、その間に<b>Berapa harganya?</b>(いくらですか？)や<b>Di mana toilet?</b>(トイレはどこですか？)のような短い文を入れれば十分です。</p><p>インドネシア語はアルファベットで書き、ほぼ書いたとおりに読むので、初めてでもまねしやすい言語です。下の手順で、場面ごとに数文だけ口に慣らしましょう。</p>",
+      "steps": [
+        {"name": "声のかけ方とお礼から", "text": "<b>Permisi</b>(すみません)は人を呼ぶときにも、前を通るときにも使えます。最後は<b>Terima kasih</b>(ありがとう)、とても感謝しているなら<b>Terima kasih banyak</b>。返事は<b>Sama-sama</b>(どういたしまして)です。ぶつかったときなどは<b>Maaf</b>(ごめんなさい)。"},
+        {"name": "呼びかけの言葉を付ける", "text": "年上の男性には<b>Pak</b>、女性には<b>Bu</b>を付けると丁寧です。若い店員さんには<b>Mas</b>(男性)、<b>Mbak</b>(女性)がよく使われます。「Permisi, Pak」のように言えば自然です。"},
+        {"name": "数字を「千」単位で覚える", "text": "値段の多くは千ルピア単位です。<b>ribu</b>が千なので、<b>dua puluh ribu</b>は2万、<b>lima puluh ribu</b>は5万、<b>seratus ribu</b>は10万ルピアです。1から10(satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh)がわかれば、ほとんどの値段を聞き取れます。"},
+        {"name": "場面ごとに2〜3文を選ぶ", "text": "レストラン、タクシー、お店、ホテルなど、今回の旅行で実際に行く場面を決め、場面ごとに2〜3文だけメモAppに書いておきます。たくさん覚えるより、数文をすぐ口に出せるほうが現地で役立ちます。"},
+        {"name": "音で聞いて、声に出してまねる", "text": "iPhoneの翻訳Appでインドネシア語を選べる場合は、メモした文を入れて再生ボタンで発音を聞きます。聞いたとおりに3回ずつ声に出してまねます。"},
+        {"name": "現地では短く、笑顔で", "text": "間違えても大丈夫です。単語に<b>ya</b>を付けてやわらかく言えば(<b>Tidak pedas, ya</b>：辛くしないでね)十分通じます。わからなくなったら<b>Bisa bahasa Inggris?</b>(英語は話せますか？)に切り替えても構いません。"}
+      ],
+      "sections": [
+        {"h2": "場面別の最初のひと言", "html": "<table><tr><th>場面</th><th>インドネシア語</th><th>意味</th></tr><tr><td>あいさつ</td><td>Halo! Apa kabar?</td><td>こんにちは！元気ですか？</td></tr><tr><td>あいさつ</td><td>Selamat pagi</td><td>おはようございます</td></tr><tr><td>道を聞く</td><td>Di mana toilet?</td><td>トイレはどこですか？</td></tr><tr><td>レストラン</td><td>Saya mau pesan.</td><td>注文したいです</td></tr><tr><td>レストラン</td><td>Tidak pedas, ya.</td><td>辛くしないでください</td></tr><tr><td>レストラン</td><td>Boleh minta air putih?</td><td>お水をいただけますか？</td></tr><tr><td>支払い</td><td>Bisa pakai kartu kredit?</td><td>クレジットカードは使えますか？</td></tr><tr><td>買い物</td><td>Ini harganya berapa?</td><td>これはいくらですか？</td></tr><tr><td>買い物</td><td>Boleh kurang?</td><td>少し安くなりますか？</td></tr><tr><td>タクシー</td><td>Tolong antar ke ...</td><td>…まで行ってください</td></tr><tr><td>タクシー</td><td>Pakai argo, ya?</td><td>メーターでお願いします</td></tr><tr><td>緊急</td><td>Tolong!</td><td>助けて！</td></tr></table>"},
+        {"h2": "知っておくと慌てないこと", "html": "<ul><li><b>nggak</b>：日常会話でtidak(〜ない)の代わりによく使われます。「Pedas nggak?」は「辛いですか？」という意味です。</li><li><b>yaとdong</b>：文末のyaは口調をやわらかくし、dongは「〜してね」のような軽いお願いにします。</li><li><b>読み方</b>：ほぼ書いたとおりに読みます。cは「チャ行」の音で、cari(探す)は「チャリ」に近い音です。</li><li><b>Saya dari Jepang</b>：「日本から来ました」。旅行中によく聞かれる「どこから来たの？」への答えです。</li></ul>"}
+      ],
+      "app": "<p>Malmunは、返事を選び、聞いて、自分で話して覚える会話練習アプリです。学ぶ言語にインドネシア語を選ぶと、基本表現・日常会話・レストラン・交通・空港・ホテル・買い物・観光・緊急時まで<b>場面別の会話53本</b>が入っていて、選んだ返事によって会話が枝分かれして続きます。文をタップすると読み上げ、音声モードでは話すと一番近い返事を見つけてくれます。<b>発音練習</b>ではスコアとともに、言えた単語と言えなかった単語を色で示します。インドネシア語には現地の雰囲気を教えてくれる<b>コーチのヒント</b>、スモールトークのシナリオ、バンドン旅行の一日のような一日コースもあります。通勤中に画面を見ずに耳だけで練習するモードもあります。</p>",
+      "app_note": " · 基本表現、日常会話、発音練習、インドネシア語の一日コースは無料。空港・レストラン・交通など場面別会話53本すべてはPlus、通勤モードの無制限はPro",
+      "faq": [
+        {"q": "バリなら英語だけで大丈夫では？", "a": "観光地では英語がよく通じます。それでもあいさつやお礼をインドネシア語で言うと場がなごみますし、市場や小さな食堂、タクシーなど英語が通じにくい場所で役立ちます。"},
+        {"q": "Terima kasihはどう読みますか？", "a": "書いたとおり「トゥリマ カシ」に近い音で読みます。語尾を上げず、さらっと言えば大丈夫です。"},
+        {"q": "値切ってもいいですか？", "a": "市場や屋台ではよくあることです。Ini harganya berapa?(これはいくら？)と聞いて、Boleh kurang?(少し安くなりますか？)と笑顔で言ってみましょう。値札のある店やレストランでは、ふつう値切りません。"},
+        {"q": "tidakとnggakはどう違いますか？", "a": "意味は同じで、tidakは標準的で丁寧な言い方、nggakはくだけた言い方です。旅行者はtidakを使えばどこでも無難です。"}
+      ]
+    }
+  }
+}

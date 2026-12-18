@@ -1,0 +1,85 @@
+{
+  "app": "kora",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "en": {
+      "title": "How to Read Seoul Subway Signs: Line Colors, Directions and Exits",
+      "description": "Seoul subway signs make sense once you know four things: line colors, station numbers, the direction a train is bound for, and exit numbers. A visitor's guide to reading them on the platform.",
+      "h1": "How to read Seoul subway signs",
+      "answer": "<p><b>Read the line color first, then the direction, then the exit.</b> Every line has its own color and number, every platform tells you the <b>next station and the direction</b> the trains run, every train shows where it is <b>bound for</b>, and when you arrive, <b>numbered exits</b> lead to different streets.</p><p>Most signs in Seoul are written in Korean and English, so you can get around without reading Korean. Here's what to look at, in order.</p>",
+      "steps": [
+        {"name": "Follow your line's color and number", "text": "Each line is a color with a number in a circle: Line 2 is green, Line 4 is sky blue, and so on. In the station, follow signs in your line's color to reach the right platform. Lines without a number, such as AREX to the airport, have their own color and name."},
+        {"name": "Check the station number", "text": "Stations on Lines 1 to 9 in central Seoul have a three-digit number whose first digit is the line, so Gangnam on Line 2 is 222 and Myeongdong on Line 4 is 424. Matching numbers is quicker than matching spellings, and many route apps show them too."},
+        {"name": "Find the platform going your way", "text": "Before the gates or on the stairs down, signs list the stations ahead in each direction. Look for your destination, or the next station toward it, in that list. Pick that side. Transfer stations can have several platforms, so check the line color too."},
+        {"name": "Read the train's \"bound for\" sign", "text": "The platform screen and the front of the train show the last stop of that train, written \"bound for\" in English. If your destination is between here and that last stop, you're on the right train. Some trains end early, so check this even on the right platform."},
+        {"name": "Watch for express trains", "text": "Some lines, Line 9 for example, run express trains that skip stations. The sign or screen marks them as Express. If your stop isn't an express stop, wait for the local train."},
+        {"name": "Use the exit number to come out on the right street", "text": "Big stations can have more than ten exits, and they come up on different streets. Exit signs show the exit number and the main places near it. Directions to shops and hotels in Seoul are often given as \"Exit 3\", so note the number before you leave the platform."}
+      ],
+      "sections": [
+        {"h2": "Seoul subway line colors", "html": "<table><tr><th>Line</th><th>Color</th></tr><tr><td>Line 1</td><td>Dark blue</td></tr><tr><td>Line 2</td><td>Green</td></tr><tr><td>Line 3</td><td>Orange</td></tr><tr><td>Line 4</td><td>Sky blue</td></tr><tr><td>Line 5</td><td>Purple</td></tr><tr><td>Line 6</td><td>Brown</td></tr><tr><td>Line 7</td><td>Olive green</td></tr><tr><td>Line 8</td><td>Pink</td></tr><tr><td>Line 9</td><td>Gold</td></tr><tr><td>AREX (airport)</td><td>Light blue</td></tr><tr><td>Shinbundang Line</td><td>Red</td></tr><tr><td>Suin-Bundang Line</td><td>Yellow</td></tr><tr><td>Gyeongui-Jungang Line</td><td>Teal</td></tr></table>"},
+        {"h2": "Signs that confuse visitors", "html": "<ul><li><b>Line 2 is a loop</b>: instead of a last stop, its trains are marked Inner Loop (clockwise) or Outer Loop (counterclockwise). Use the list of next stations on the platform sign to choose.</li><li><b>Same name, different line</b>: at transfer stations the same station has a platform for each line. Follow the transfer signs in the color of the line you're changing to.</li><li><b>Short-running trains</b>: a train on the right line may end before your stop. The \"bound for\" station tells you.</li><li><b>Station names</b>: signs show the Korean name with a romanized spelling, so a station can look different from the spelling in your guidebook. The station number settles it.</li></ul>"}
+      ],
+      "app": "<p>Korea Navi shows the train to take exactly the way its destination sign reads. Choose your start and destination to see transfers, the number of stops, the estimated time and the boarding direction. <b>Point your camera</b> at the platform sign or the train's destination display and it tells you right away whether that's your way; the text is read on your iPhone. While you ride, it follows your station, tells you <b>which side the doors will open</b>, and buzzes with \"Prepare to get off\" and \"Get off now\" as your stop approaches, on the Lock Screen and on <b>Apple Watch</b>. Station names always show the Korean original next to the romanized spelling on the signs, so you can match them on the platform. It covers about 930 stations in the Seoul area plus Busan, Daegu, Gwangju and Daejeon, and route search works offline.</p>",
+      "app_note": " · Route search, boarding direction, real-time arrivals and the camera direction check are free. Lock Screen tracking, announcement recognition and get-off alerts are free for three journeys, then come with a one-time Korea Navi Pro purchase, which also adds the exit guide, last train alerts and luggage mode",
+      "faq": [
+        {"q": "Are Seoul subway signs in English?", "a": "Yes. Station names, directions, exits and transfer signs have English alongside Korean, and announcements on trains are made in Korean and English."},
+        {"q": "How do I know which side of the platform to stand on?", "a": "Look at the sign listing the next stations in each direction and find your destination, or a station on the way to it. On Line 2, choose Inner Loop or Outer Loop the same way."},
+        {"q": "What does the exit number mean?", "a": "Each station has numbered exits that come out on different streets. Places in Seoul often give directions as \"Exit 5\", so find that number on the yellow exit signs."},
+        {"q": "Do I tap my card when I leave?", "a": "Yes. Tap your transit card at the gate when you enter and again when you exit. The fare depends on distance, so skipping the exit tap can cause problems next time."}
+      ]
+    },
+    "ja": {
+      "title": "ソウル地下鉄の案内表示の見方｜路線色・行き先・出口番号",
+      "description": "ソウルの地下鉄は、路線の色、駅番号、電車の行き先、出口番号の4つがわかれば迷いません。ホームや改札で案内表示をどう読むかを、旅行者向けに順番にまとめました。",
+      "h1": "ソウル地下鉄の案内表示の見方",
+      "answer": "<p><b>路線の色、方面、出口の順に見ます。</b>路線ごとに色と番号があり、ホームには<b>次の駅と方面</b>、電車には<b>行き先</b>が表示され、降りたら<b>番号の付いた出口</b>がそれぞれ違う通りにつながっています。</p><p>ソウルの案内表示はほとんどが韓国語と英語で書かれていて、駅名には漢字が添えられていることもあります。下の順番で見れば、韓国語が読めなくても移動できます。</p>",
+      "steps": [
+        {"name": "路線の色と番号をたどる", "text": "路線は丸の中の番号と色で表されます。2号線は緑、4号線は水色といった具合です。駅の中では、自分の路線の色の案内をたどればホームに着きます。空港鉄道(AREX)のように番号のない路線も、それぞれの色と名前があります。"},
+        {"name": "駅番号を確かめる", "text": "ソウル中心部の1〜9号線の駅には3桁の番号があり、最初の数字が路線を表します。2号線の江南は222、4号線の明洞は424です。つづりを見比べるより番号を合わせるほうが早く、多くの乗換アプリにも表示されます。"},
+        {"name": "行きたい方面のホームを選ぶ", "text": "改札の前やホームへの階段には、方面ごとに先の駅が並んだ案内があります。その中に目的地か、目的地へ向かう途中の駅があるほうを選びます。乗換駅ではホームがいくつもあるので、路線の色もあわせて確認します。"},
+        {"name": "電車の行き先表示を読む", "text": "ホームの画面と電車の前面には、その電車の終点が「行き」として表示されます(英語ではbound for)。目的地がここから終点までの間にあれば、その電車で合っています。途中止まりの電車もあるので、正しいホームでも一度確認します。"},
+        {"name": "急行に気をつける", "text": "9号線など一部の路線には、駅を飛ばす急行があります。表示にExpress(急行)と出ます。降りたい駅が急行の停車駅でなければ、各駅停車を待ちます。"},
+        {"name": "出口番号で正しい通りに出る", "text": "大きな駅には出口が10以上あり、それぞれ違う通りに出ます。出口の案内には番号と近くの主な場所が書かれています。ソウルのお店やホテルの道案内は「3番出口」のように書かれていることが多いので、ホームを出る前に番号を確認しておきます。"}
+      ],
+      "sections": [
+        {"h2": "ソウル地下鉄の路線色", "html": "<table><tr><th>路線</th><th>色</th></tr><tr><td>1号線</td><td>紺</td></tr><tr><td>2号線</td><td>緑</td></tr><tr><td>3号線</td><td>オレンジ</td></tr><tr><td>4号線</td><td>水色</td></tr><tr><td>5号線</td><td>紫</td></tr><tr><td>6号線</td><td>茶色</td></tr><tr><td>7号線</td><td>オリーブ</td></tr><tr><td>8号線</td><td>ピンク</td></tr><tr><td>9号線</td><td>金色</td></tr><tr><td>空港鉄道(AREX)</td><td>明るい青</td></tr><tr><td>新盆唐線</td><td>赤</td></tr><tr><td>水仁・盆唐線</td><td>黄色</td></tr><tr><td>京義・中央線</td><td>青緑</td></tr></table>"},
+        {"h2": "旅行者が迷いやすい表示", "html": "<ul><li><b>2号線は環状線</b>：終点の代わりに「内回り(時計回り)」「外回り(反時計回り)」で表示されます。ホームの案内にある次の駅の並びで選びます。</li><li><b>同じ駅名でも路線が違う</b>：乗換駅には路線ごとにホームがあります。乗り換えたい路線の色の乗換案内をたどります。</li><li><b>途中止まりの電車</b>：正しい路線でも、目的地の手前で終わる電車があります。行き先の駅名で確かめます。</li><li><b>駅名のつづり</b>：案内は韓国語とローマ字のつづりで、ガイドブックのカタカナ表記と見た目が違うことがあります。駅番号で確かめると確実です。</li></ul>"}
+      ],
+      "app": "<p>韓国ナビは、乗る電車を行き先表示そのままの形で見せてくれます。出発駅と目的地を選ぶと、乗り換え、駅数、所要時間、乗る方向がわかります。ホームの案内や電車の行き先表示に<b>カメラを向ける</b>と、その方向で合っているかをすぐに教えてくれます。文字の読み取りはiPhoneの中で行われます。乗車中は今いる駅を追いかけ、<b>どちら側のドアが開くか</b>も伝え、降りる駅が近づくと「降りる準備」「今降りて」と振動で知らせます。ロック画面や<b>Apple Watch</b>でも確認できます。駅名はいつも韓国語の原文の横にカタカナ・漢字・ローマ字を並べて表示するので、ホームの表示と見比べられます。ソウル首都圏の約930駅と釜山・大邱・光州・大田に対応し、ルート検索はオフラインでも使えます。</p>",
+      "app_note": " · ルート検索、乗る方向、リアルタイム到着、カメラでの方向確認は無料。ロック画面での追跡、車内放送の認識、降車の振動通知は3回の乗車まで無料で、その後は買い切りの韓国ナビProで使えます。Proには出口案内、終電通知、荷物モードも入っています",
+      "faq": [
+        {"q": "ソウルの地下鉄に日本語の案内はありますか？", "a": "案内表示の基本は韓国語と英語で、駅名には漢字が添えられていることもあります。主な駅では日本語や中国語の表示が見られる場所もありますが、駅によって違います。"},
+        {"q": "ホームのどちら側に立てばいいですか？", "a": "方面ごとに次の駅が並んだ案内を見て、目的地か途中の駅があるほうを選びます。2号線では内回り・外回りを同じように選びます。"},
+        {"q": "出口番号は何のためにありますか？", "a": "駅ごとに出口に番号が付いていて、それぞれ違う通りに出ます。ソウルでは「5番出口」のように道案内されることが多いので、黄色の出口案内でその番号を探します。"},
+        {"q": "降りるときもカードをタッチしますか？", "a": "はい。交通カードは入るときと出るときの両方で改札にタッチします。運賃は距離で決まるので、出るときのタッチを忘れると次に使うときに困ることがあります。"}
+      ]
+    },
+    "ko": {
+      "title": "외국인에게 서울 지하철 표지판 읽는 법 알려 주기: 노선색 · 방면 · 출구",
+      "description": "한국에 온 외국인 친구나 손님이 지하철에서 헤매지 않게 알려 줄 것들. 노선 색과 번호, 역 번호, 방면과 행선지, 출구 번호를 영어 표기와 함께 보는 법을 정리했습니다.",
+      "h1": "외국인 친구에게 서울 지하철 표지판 읽는 법 알려 주기",
+      "answer": "<p><b>노선 색 → 방면 → 출구 순서로 보라고 알려 주면 됩니다.</b> 노선마다 색과 번호가 있고, 승강장에는 <b>다음 역과 방면</b>이, 열차에는 <b>행선지</b>가 나오고, 내린 뒤에는 <b>번호가 붙은 출구</b>가 서로 다른 길로 이어집니다.</p><p>서울 지하철 표지판은 대부분 한국어와 영어가 함께 적혀 있어서, 한국어를 못 읽어도 이 순서만 알면 다닐 수 있습니다. 알려 줄 때 영어 표기를 같이 짚어 주세요.</p>",
+      "steps": [
+        {"name": "노선 색과 번호를 따라가게 하기", "text": "노선은 동그라미 안의 번호와 색으로 표시됩니다. 2호선은 초록, 4호선은 하늘색처럼요. 역 안에서는 자기 노선 색의 안내판만 따라가면 승강장에 닿는다고 알려 줍니다. 공항철도처럼 번호가 없는 노선도 고유한 색과 이름이 있습니다."},
+        {"name": "역 번호로 맞춰 보게 하기", "text": "서울 시내 1~9호선 역에는 세 자리 번호가 있고 첫 숫자가 노선입니다. 2호선 강남은 222, 4호선 명동은 424. 외국인에게는 로마자 철자보다 번호를 맞춰 보는 쪽이 훨씬 빠릅니다."},
+        {"name": "가는 방향 승강장 고르기", "text": "개찰구 앞이나 승강장으로 내려가는 계단에는 방면마다 앞으로 지날 역이 적혀 있습니다. 그 목록에 목적지나 목적지로 가는 길의 역이 있는 쪽을 고르면 됩니다. 영어로는 역 이름 목록과 화살표로 보입니다."},
+        {"name": "열차의 행선지 읽기", "text": "승강장 화면과 열차 앞에는 그 열차의 종착역이 'OO행', 영어로는 'bound for OO' 로 나옵니다. 목적지가 지금 역과 종착역 사이에 있으면 맞는 열차입니다. 중간에 끝나는 열차도 있으니 한 번 더 확인하라고 알려 줍니다."},
+        {"name": "급행 열차 조심하기", "text": "9호선처럼 일부 노선은 역을 건너뛰는 급행이 다닙니다. 표지와 화면에 급행(Express)으로 표시되니, 내릴 역이 급행 정차역이 아니면 일반 열차를 기다리라고 알려 줍니다."},
+        {"name": "출구 번호로 약속 장소 정하기", "text": "큰 역은 출구가 열 개가 넘고 출구마다 다른 길로 나옵니다. 출구 안내판에는 번호와 근처 주요 장소가 적혀 있습니다. 만날 곳을 알려 줄 때는 '강남역 11번 출구' 처럼 역 이름과 출구 번호를 함께 보내 주는 게 가장 확실합니다."}
+      ],
+      "sections": [
+        {"h2": "서울 지하철 노선 색 (영어 표기와 함께)", "html": "<table><tr><th>노선</th><th>영어 표기</th><th>색</th></tr><tr><td>1호선</td><td>Line 1</td><td>남색</td></tr><tr><td>2호선</td><td>Line 2</td><td>초록</td></tr><tr><td>3호선</td><td>Line 3</td><td>주황</td></tr><tr><td>4호선</td><td>Line 4</td><td>하늘색</td></tr><tr><td>5호선</td><td>Line 5</td><td>보라</td></tr><tr><td>6호선</td><td>Line 6</td><td>갈색</td></tr><tr><td>7호선</td><td>Line 7</td><td>올리브색</td></tr><tr><td>8호선</td><td>Line 8</td><td>분홍</td></tr><tr><td>9호선</td><td>Line 9</td><td>금색</td></tr><tr><td>공항철도</td><td>AREX</td><td>밝은 파랑</td></tr><tr><td>신분당선</td><td>Shinbundang Line</td><td>빨강</td></tr><tr><td>수인분당선</td><td>Suin-Bundang Line</td><td>노랑</td></tr><tr><td>경의중앙선</td><td>Gyeongui-Jungang Line</td><td>청록</td></tr></table>"},
+        {"h2": "외국인이 자주 헷갈리는 표지", "html": "<ul><li><b>2호선 순환</b>: 종착역 대신 내선순환(Inner Loop, 시계 방향) · 외선순환(Outer Loop, 시계 반대 방향)으로 나옵니다. 승강장 안내판의 다음 역 순서로 고르면 된다고 알려 줍니다.</li><li><b>같은 역, 다른 노선</b>: 환승역에는 노선마다 승강장이 따로 있습니다. 갈아탈 노선 색의 환승(Transfer) 안내를 따라가면 됩니다.</li><li><b>중간에 끝나는 열차</b>: 맞는 노선이어도 목적지 전에 끝나는 열차가 있습니다. 행선지 역 이름으로 확인합니다.</li><li><b>역 이름 철자</b>: 표지판은 한국어와 로마자로 적혀 있어 여행 책자의 철자와 다르게 보일 수 있습니다. 역 번호로 맞춰 보면 확실합니다.</li></ul>"}
+      ],
+      "app": "<p>한국길찾기는 외국인 친구에게 그대로 권하기 좋은 지하철 길안내 앱입니다. 앱 전체를 영어 · 일본어 · 중국어 등 23개 언어로 쓸 수 있고, 역 이름은 늘 한국어 원문 옆에 표지판에 적힌 로마자 · 가타카나 · 한자를 나란히 보여 줍니다. 출발역과 도착역을 고르면 환승 · 정거장 수 · 예상 시간과 함께 <b>타는 방향을 열차 행선지 표시 그대로</b> 보여 주고, 승강장 안내판이나 열차 행선지에 <b>카메라를 비추면</b> 그 방향이 맞는지 바로 알려 줍니다. 타고 있는 동안에는 지금 역을 따라가며 <b>어느 쪽 문이 열리는지</b>도 알려 주고, 내릴 역이 다가오면 진동으로 알려 줍니다. 잠금 화면과 Apple Watch 에서도 보입니다. 서울 수도권 약 930개 역과 부산 · 대구 · 광주 · 대전을 지원하고, 길찾기는 인터넷 없이도 됩니다.</p>",
+      "app_note": " · 길찾기 · 타는 방향 · 실시간 도착 · 카메라 방향 확인은 무료, 잠금 화면 추적 · 안내방송 인식 · 하차 진동은 세 번 무료로 쓴 뒤 한 번 결제하는 한국길찾기 Pro(출구 안내 · 막차 알림 · 짐 모드 포함)",
+      "faq": [
+        {"q": "서울 지하철에 영어 안내가 있나요?", "a": "네. 역 이름 · 방면 · 출구 · 환승 표지에 영어가 함께 적혀 있고, 열차 안 안내방송도 한국어와 영어로 나옵니다."},
+        {"q": "외국인 친구에게 만날 장소를 어떻게 알려 주면 좋나요?", "a": "역 이름의 영어 표기, 역 번호, 출구 번호를 함께 보내 주세요. 예를 들어 'Gangnam (222), Exit 11' 처럼 보내면 표지판과 바로 맞춰 볼 수 있습니다."},
+        {"q": "교통카드는 내릴 때도 찍어야 하나요?", "a": "네. 들어갈 때와 나갈 때 모두 개찰구에 찍어야 합니다. 요금이 거리에 따라 정해지기 때문에, 나갈 때 찍지 않으면 다음에 쓸 때 문제가 생길 수 있다고 알려 주세요."},
+        {"q": "출구 안내판은 어떻게 찾나요?", "a": "승강장과 통로의 노란색 출구 안내판에 출구 번호와 근처 장소가 적혀 있습니다. 출구 번호만 알면 그 안내판을 따라가면 됩니다."}
+      ]
+    }
+  }
+}

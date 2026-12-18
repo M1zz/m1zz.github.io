@@ -1,0 +1,85 @@
+{
+  "app": "notmytempo",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "핸즈프리 메트로놈: 연주하면서 손 안 대고 템포 바꾸는 법",
+      "description": "연주 중에 템포를 바꾸려고 악기에서 손을 떼지 않아도 됩니다. iPhone 음성 제어, 블루투스 페달, 템포를 미리 짜 두는 연습법으로 손 안 대고 메트로놈을 쓰는 방법을 정리했습니다.",
+      "h1": "손 안 대고 메트로놈 쓰는 법: 연주 중에 템포 바꾸기",
+      "answer": "<p><b>방법은 세 가지입니다.</b> 연습 전에 <b>템포 순서를 미리 짜 두고</b> 한 템포씩 끝까지 치거나, iPhone 의 <b>음성 제어</b>로 메트로놈 앱의 버튼을 말로 누르거나, <b>블루투스 페이지 넘김 페달</b>을 발로 밟는 것입니다.</p><p>앞의 두 가지는 따로 사는 것 없이 iPhone 만으로 됩니다. 아래 순서대로 준비하면 연주 중에 악기를 놓지 않아도 됩니다.</p>",
+      "steps": [
+        {"name": "템포 순서를 미리 적기", "text": "느린 템포에서 시작해 목표 템포까지 몇 단계로 올릴지 정합니다. 예를 들어 80 · 88 · 96 · 104 처럼 적어 두고, 한 템포에서 몇 번 틀리지 않고 치면 다음으로 넘어갈지 기준도 정합니다. 바꿀 때만 손을 쓰면 되니 연주 흐름이 덜 끊깁니다."},
+        {"name": "기기를 눈높이에 두기", "text": "보면대나 거치대에 iPhone · iPad 를 세우고, 자동 잠금 때문에 화면이 꺼지지 않는지 확인합니다. 설정 ▸ 디스플레이 및 밝기 ▸ 자동 잠금에서 연습하는 동안만 시간을 늘릴 수 있습니다."},
+        {"name": "음성 제어 켜기", "text": "설정 ▸ 손쉬운 사용 ▸ 음성 제어를 켭니다. 켜면 화면 위에 마이크 표시가 뜨고, 화면의 버튼 이름을 말해서 누를 수 있습니다. 쓸 수 있는 언어는 iOS 버전마다 다르니 같은 화면의 언어 항목에서 확인하세요."},
+        {"name": "메트로놈 버튼을 말로 누르기", "text": "쓰던 메트로놈 앱을 열고 버튼 이름을 말합니다. 버튼 이름을 모르면 화면의 버튼마다 번호를 띄우는 명령(영어로는 'Show numbers')을 쓰고 그 번호를 말하면 됩니다. 음악 소리가 크면 잘못 알아들을 수 있으니 쉬는 마디에 말하는 것이 좋습니다."},
+        {"name": "블루투스 페달 연결하기", "text": "페이지 넘김 페달은 대부분 키보드처럼 연결됩니다. 설정 ▸ Bluetooth 에서 페달을 연결한 뒤, 메트로놈 앱이 방향키 · 스페이스 같은 키 입력을 받는지 확인합니다. 받지 않는 앱이면 페달은 악보 넘기기에만 쓰입니다."},
+        {"name": "끝나면 음성 제어 끄기", "text": "음성 제어가 켜져 있으면 평소 대화도 명령으로 들릴 수 있습니다. 연습이 끝나면 같은 설정에서 끄거나, 손쉬운 사용 단축키에 넣어 측면 버튼 세 번으로 켜고 끄게 해 둡니다."}
+      ],
+      "sections": [
+        {"h2": "방법별 비교", "html": "<table><tr><th>방법</th><th>준비물</th><th>좋은 점</th><th>아쉬운 점</th></tr><tr><td>템포 미리 짜기</td><td>종이 · 메모</td><td>아무 앱이나 됨</td><td>바꿀 때는 손을 써야 함</td></tr><tr><td>iPhone 음성 제어</td><td>설정만</td><td>버튼을 말로 누름</td><td>버튼 이름을 알아야 하고, 연주 소리에 섞이면 잘 못 알아들음</td></tr><tr><td>블루투스 페달</td><td>페달</td><td>발로 바로, 소리와 상관없음</td><td>앱이 키 입력을 받아야 함</td></tr></table>"},
+        {"h2": "템포를 올리는 연습의 기본", "html": "<ul><li><b>틀리지 않는 템포에서 시작</b>: 느려도 깨끗하게 칠 수 있는 템포가 출발점입니다.</li><li><b>조금씩 올리기</b>: 한 번에 크게 올리면 틀린 채로 손에 익습니다. 몇 BPM 씩 나눠 올립니다.</li><li><b>마디 첫 박을 크게</b>: 강박이 들리면 어디가 밀리는지 알기 쉽습니다.</li><li><b>잘게 나눠 듣기</b>: 셋잇단 · 16분음표처럼 박을 나눠 들으면 빠른 패시지가 고르게 됩니다.</li></ul>"}
+      ],
+      "app": "<p>낫마템포는 말로 조종하는 메트로놈입니다. 앱이 직접 마이크로 듣기 때문에 iOS 음성 제어를 켜지 않아도 됩니다. <b>start · stop</b> 으로 켜고 끄고, <b>faster · slower</b> 로 5씩, <b>up · down</b> 으로 1씩, <b>tempo 120</b> 처럼 숫자를 말하면 그 템포로 바로 맞춥니다. 명령은 영어가 기본이고, 설정에서 '시작 · 빠르게 · 템포 120' 같은 한국어로 바꿀 수 있습니다. 생각나지 않으면 <b>help</b> 라고 말하면 쓸 수 있는 말이 화면에 뜹니다. 악기로 짧은 음을 연주해 시작 · 정지하는 신호도 정할 수 있습니다. iPad 에서는 블루투스 페이지 넘김 페달의 오른쪽이 빠르게, 왼쪽이 느리게, 스페이스 · 리턴이 시작과 정지이고, <b>Apple Watch</b> 는 소리 없이 손목 진동으로 박을 주며 Digital Crown 으로 템포를 바꿉니다.</p>",
+      "app_note": " · 음성 조작과 메트로놈 기본 기능은 무료, 템포를 자동으로 올리는 연습 모드 · 악센트 에디터 · 크로매틱 튜너는 Pro",
+      "faq": [
+        {"q": "연주 소리 때문에 음성 명령을 못 알아듣지 않나요?", "a": "소리가 아주 큰 악기나 합주 중에는 잘 못 알아들을 수 있습니다. 쉬는 마디에 짧게 말하거나, 소리와 상관없는 블루투스 페달을 같이 쓰면 확실합니다."},
+        {"q": "Siri 로 메트로놈을 켤 수 있나요?", "a": "iPhone 기본 앱에는 메트로놈이 없어서 Siri 만으로는 안 됩니다. 메트로놈 앱이 Siri 단축어를 지원하는지 확인하거나, 음성 제어로 앱의 버튼을 누르는 방법을 씁니다."},
+        {"q": "페이지 넘김 페달은 아무거나 되나요?", "a": "대부분의 페달은 키보드처럼 방향키나 Page Up · Page Down 을 보냅니다. 다만 메트로놈 앱이 그 키를 받아야 템포를 바꿀 수 있으니 앱의 설명을 먼저 확인하세요."},
+        {"q": "소리 없이 박만 느낄 수 있나요?", "a": "진동으로 박을 주는 메트로놈을 쓰면 됩니다. Apple Watch 를 차면 손목으로 박을 받을 수 있어 녹음 중이나 조용해야 할 때 좋습니다."}
+      ]
+    },
+    "en": {
+      "title": "Hands-Free Metronome: Change Tempo Without Stopping to Tap",
+      "description": "You don't have to take your hands off the instrument to change tempo. How to use iPhone Voice Control, a Bluetooth page-turn pedal or a planned tempo ladder to run a metronome hands-free.",
+      "h1": "How to use a metronome hands-free while you play",
+      "answer": "<p><b>There are three ways.</b> <b>Plan your tempo steps in advance</b> and play each one through, use iPhone's <b>Voice Control</b> to press the buttons of your metronome app by voice, or step on a <b>Bluetooth page-turn pedal</b>.</p><p>The first two need nothing but your iPhone. Set things up as below and you won't have to put your instrument down mid-practice.</p>",
+      "steps": [
+        {"name": "Write down your tempo ladder", "text": "Decide where you'll start and how you'll climb to your target, for example 80, 88, 96, 104. Also decide the rule for moving up, such as three clean run-throughs. You only reach for the screen between steps, so the flow breaks less."},
+        {"name": "Put the device at eye level", "text": "Stand your iPhone or iPad on the music stand and make sure it won't lock mid-piece. You can lengthen the time under Settings > Display & Brightness > Auto-Lock while you practice."},
+        {"name": "Turn on Voice Control", "text": "Go to Settings > Accessibility > Voice Control and turn it on. A microphone icon appears at the top of the screen, and you can press any on-screen button by saying its name."},
+        {"name": "Press the metronome's buttons by voice", "text": "Open your metronome app and say \"Tap\" plus the button name, such as \"Tap Start.\" If you don't know a button's name, say \"Show numbers\" to put a number on every button, then say the number. Loud playing can confuse it, so speak during a rest."},
+        {"name": "Pair a Bluetooth pedal", "text": "Most page-turn pedals connect like a keyboard. Pair it in Settings > Bluetooth, then check whether your metronome app responds to arrow keys or the space bar. If it doesn't, the pedal will only turn pages in your score app."},
+        {"name": "Turn Voice Control off afterward", "text": "With Voice Control on, ordinary conversation can be heard as commands. Switch it off when you finish, or add it to the Accessibility Shortcut so a triple-click of the side button toggles it."}
+      ],
+      "sections": [
+        {"h2": "The three methods compared", "html": "<table><tr><th>Method</th><th>You need</th><th>Good</th><th>Not so good</th></tr><tr><td>Tempo ladder</td><td>Paper or Notes</td><td>Works with any app</td><td>Still uses your hands between steps</td></tr><tr><td>iPhone Voice Control</td><td>Just a setting</td><td>Presses buttons by voice</td><td>You need the button names; loud playing gets in the way</td></tr><tr><td>Bluetooth pedal</td><td>A pedal</td><td>Instant, and noise doesn't matter</td><td>The app has to accept key presses</td></tr></table>"},
+        {"h2": "Basics of speeding up a passage", "html": "<ul><li><b>Start where it's clean</b>: the right starting tempo is the fastest one you can play without mistakes.</li><li><b>Go up in small steps</b>: big jumps teach your hands the mistakes. Climb a few BPM at a time.</li><li><b>Accent beat one</b>: hearing the downbeat makes it obvious where you drift.</li><li><b>Hear the subdivisions</b>: eighths, triplets or sixteenths in the click even out fast passages.</li></ul>"}
+      ],
+      "app": "<p>Not My Tempo is a metronome you run with your voice. It listens through its own microphone, so there's no need to turn on Voice Control. Say <b>\"start\"</b> and <b>\"stop\"</b>, <b>\"faster\"</b> and <b>\"slower\"</b> to move 5 BPM, <b>\"up\"</b> and <b>\"down\"</b> to move 1, or <b>\"tempo 120\"</b> to jump straight there. Forget a command and say <b>\"help\"</b> to see every phrase on screen. You can also record a short phrase on your instrument and play it to start or stop the click. On iPad, the right side of a Bluetooth page-turn pedal speeds up, the left slows down, and space or return starts and stops. On <b>Apple Watch</b> you feel the beat as silent taps and turn the Digital Crown to change the tempo.</p>",
+      "app_note": " · Voice control and the full metronome are free. Practice mode (automatic speed trainer), the accent editor and the chromatic tuner come with Pro",
+      "faq": [
+        {"q": "Won't my playing drown out the voice commands?", "a": "With a very loud instrument or a full band it can. Say the command in a rest, or pair a Bluetooth pedal, which doesn't care about noise."},
+        {"q": "Can Siri run a metronome?", "a": "iPhone has no built-in metronome, so Siri alone can't. Check whether your metronome app offers Siri shortcuts, or use Voice Control to press its buttons."},
+        {"q": "Will any page-turn pedal work?", "a": "Most send arrow keys or Page Up and Page Down like a keyboard. Your metronome app has to respond to those keys, so check its description first."},
+        {"q": "Can I feel the beat without hearing it?", "a": "Yes, with a metronome that vibrates. On Apple Watch the beat comes as taps on your wrist, which helps when recording or when you need to stay quiet."}
+      ]
+    },
+    "ja": {
+      "title": "ハンズフリーのメトロノーム｜演奏中に手を離さずテンポを変える方法",
+      "description": "演奏中にテンポを変えるために楽器から手を離す必要はありません。iPhoneの音声コントロール、Bluetoothペダル、テンポを先に決める練習法で、ハンズフリーでメトロノームを使う方法をまとめました。",
+      "h1": "手を使わずにメトロノームを操作する方法",
+      "answer": "<p><b>方法は3つあります。</b>練習前に<b>テンポの段階を決めておき</b>ひとつずつ通して弾く、iPhoneの<b>音声コントロール</b>でメトロノームAppのボタンを声で押す、<b>Bluetoothのページめくりペダル</b>を足で踏む、の3つです。</p><p>最初の2つはiPhoneだけでできます。下の手順で準備すれば、練習中に楽器を置かずに済みます。</p>",
+      "steps": [
+        {"name": "テンポの段階を書き出す", "text": "遅いテンポから目標テンポまで、何段階で上げるかを決めます。たとえば80・88・96・104のように書き出し、何回ミスなく弾けたら次に進むかも決めておきます。手を使うのは切り替えのときだけなので、流れが途切れにくくなります。"},
+        {"name": "端末を目の高さに置く", "text": "譜面台やスタンドにiPhone・iPadを立て、途中で画面が消えないか確認します。練習中だけ、設定 ▸ 画面表示と明るさ ▸ 自動ロックで時間を延ばせます。"},
+        {"name": "音声コントロールをオンにする", "text": "設定 ▸ アクセシビリティ ▸ 音声コントロールをオンにします。画面上部にマイクのマークが出て、画面のボタン名を声で言うと押せるようになります。使える言語はiOSのバージョンによって違うので、同じ画面の言語の項目で確認してください。"},
+        {"name": "メトロノームのボタンを声で押す", "text": "いつものメトロノームAppを開き、ボタン名を声で言います。ボタン名がわからないときは、各ボタンに番号を表示するコマンドを使い、その番号を言えば押せます。演奏の音が大きいと聞き間違えることがあるので、休符のところで話すのがコツです。"},
+        {"name": "Bluetoothペダルをつなぐ", "text": "ページめくりペダルの多くはキーボードとして接続されます。設定 ▸ Bluetoothでペダルをつなぎ、メトロノームAppが矢印キーやスペースキーに反応するか確かめます。反応しないAppでは、ペダルは楽譜めくり専用になります。"},
+        {"name": "終わったら音声コントロールをオフに", "text": "音声コントロールがオンのままだと、普段の会話もコマンドとして聞き取られることがあります。練習後は同じ設定でオフにするか、ショートカットに登録してサイドボタンのトリプルクリックで切り替えられるようにしておきます。"}
+      ],
+      "sections": [
+        {"h2": "3つの方法の比較", "html": "<table><tr><th>方法</th><th>用意するもの</th><th>良い点</th><th>気になる点</th></tr><tr><td>テンポを先に決める</td><td>紙・メモ</td><td>どのAppでもできる</td><td>切り替えには手が要る</td></tr><tr><td>iPhoneの音声コントロール</td><td>設定だけ</td><td>ボタンを声で押せる</td><td>ボタン名を知る必要があり、演奏音に紛れると聞き取りにくい</td></tr><tr><td>Bluetoothペダル</td><td>ペダル</td><td>足ですぐ操作、音に左右されない</td><td>Appがキー入力に対応している必要がある</td></tr></table>"},
+        {"h2": "テンポを上げる練習の基本", "html": "<ul><li><b>ミスなく弾けるテンポから</b>：遅くてもきれいに弾けるテンポが出発点です。</li><li><b>少しずつ上げる</b>：一度に大きく上げると、間違えたまま手が覚えます。数BPMずつ上げます。</li><li><b>小節の1拍目を強く</b>：強拍が聞こえると、どこでずれるかがわかりやすくなります。</li><li><b>細かく分けて聞く</b>：3連符や16分音符で拍を分けると、速いパッセージがそろいます。</li></ul>"}
+      ],
+      "app": "<p>Not My Tempoは声で操作するメトロノームです。App自身がマイクで聞き取るので、iOSの音声コントロールをオンにする必要はありません。<b>start・stop</b>で開始と停止、<b>faster・slower</b>で5ずつ、<b>up・down</b>で1ずつ、<b>tempo 120</b>のように数字を言えばそのテンポにすぐ合わせます。コマンドは英語が基本で、設定で「スタート・速く・テンポ120」のような日本語に切り替えられます。思い出せないときは<b>help</b>と言えば、話せる言葉が画面に出ます。楽器で短いフレーズを弾いて開始・停止する合図も登録できます。iPadではBluetoothのページめくりペダルの右側で速く、左側で遅く、スペース・リターンで開始と停止。<b>Apple Watch</b>では音を出さずに手首の振動で拍を伝え、Digital Crownでテンポを変えられます。</p>",
+      "app_note": " · 音声操作とメトロノームの基本機能は無料。テンポを自動で上げる練習モード、アクセントエディタ、クロマチックチューナーはPro",
+      "faq": [
+        {"q": "演奏の音で音声コマンドが聞き取れなくなりませんか？", "a": "音の大きな楽器や合奏中は聞き取りにくいことがあります。休符で短く話すか、音に左右されないBluetoothペダルを併用すると確実です。"},
+        {"q": "Siriでメトロノームを動かせますか？", "a": "iPhoneにはメトロノームの標準Appがないので、Siriだけではできません。メトロノームAppがSiriショートカットに対応しているか確認するか、音声コントロールでAppのボタンを押す方法を使います。"},
+        {"q": "ページめくりペダルならどれでも使えますか？", "a": "多くのペダルはキーボードのように矢印キーやPage Up・Page Downを送ります。ただしメトロノームAppがそのキーに反応する必要があるので、Appの説明を先に確認してください。"},
+        {"q": "音を出さずに拍だけ感じることはできますか？", "a": "振動で拍を伝えるメトロノームを使えばできます。Apple Watchなら手首で拍を受け取れるので、録音中や静かにしたいときに便利です。"}
+      ]
+    }
+  }
+}
