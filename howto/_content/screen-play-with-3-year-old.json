@@ -1,0 +1,59 @@
+{
+  "app": "jomul",
+  "updated": "2026-12-18",
+  "related": ["make-flipbook-with-kids", "settle-sibling-fights-fairly"],
+  "langs": {
+    "ko": {
+      "title": "세 살 아이 스마트폰 · 태블릿, 부모와 함께 노는 법",
+      "description": "세 살 아이에게 화면을 보여 줄 때 혼자 두지 않고 부모가 함께 노는 법. 시작 전 약속, 앱 하나에 고정하기, 화면 속 놀이를 말과 진짜 놀이로 잇기, 끝내기 의식까지 정리했습니다.",
+      "h1": "세 살 아이와 함께 하는 화면 놀이: 부모가 옆에서 하는 법",
+      "answer": "<p><b>세 살 아이에게 화면은 혼자 보게 두기보다 부모가 옆에서 함께 할 때 놀이가 됩니다.</b> 미국소아과학회(AAP)는 2~5세는 화면을 하루 1시간 이내의 좋은 내용으로 줄이고, 부모가 함께 보며 이야기하라고 권합니다(2016, Media and Young Minds). 세계보건기구(WHO)도 3~4세의 앉아서 보는 화면 시간을 하루 1시간 이내로, 적을수록 좋다고 안내합니다(2019).</p><p>방법은 어렵지 않습니다. <b>시작 전에 언제 끝낼지 약속하고</b>, 광고 없는 앱 하나에 고정해 두고, 화면 속 장면을 말로 함께 이야기하고, 끝나면 <b>진짜 놀이로 이어 갑니다</b>.</p>",
+      "steps": [
+        {"name": "시작 전에 끝을 약속하기", "text": "'동물 밥 다 주면 끝' 처럼 시간보다 <b>할 일로 끝을 정하면</b> 세 살 아이가 알아듣기 쉽습니다. iPhone 시계 앱 타이머를 함께 맞추고 '이 소리가 나면 끝' 이라고 미리 들려주는 것도 좋습니다."},
+        {"name": "광고 없는 앱 하나에 고정하기", "text": "아이가 실수로 다른 앱이나 광고로 넘어가지 않게 <b>사용법 유도된 접근</b>을 켭니다. 설정 ▸ 손쉬운 사용 ▸ 사용법 유도된 접근을 켠 뒤, 앱을 열고 측면 버튼(홈 버튼이 있는 기기는 홈 버튼)을 세 번 누르면 그 앱 밖으로 나가지 못합니다. 옵션에서 시간 제한도 걸 수 있습니다."},
+        {"name": "무릎에 앉히고 함께 보기", "text": "아이 혼자 들게 하지 말고 부모가 옆이나 무릎에 앉아 같은 화면을 봅니다. 아이가 고르게 하되, 처음 한 번은 부모가 해 보여 주면 따라 하기 쉽습니다."},
+        {"name": "화면 속 장면을 말로 이어 주기", "text": "'토끼가 당근을 먹네, 무슨 색이야?', '북을 세게 치니까 소리가 커졌다' 처럼 아이가 하는 일과 화면에서 일어나는 일을 짧은 말로 이어 줍니다. 아이가 말하면 한 단어 더 붙여 되돌려 줍니다."},
+        {"name": "화면 밖 진짜 놀이로 옮기기", "text": "화면에서 실로폰을 쳤다면 냄비와 숟가락으로, 동물에게 밥을 줬다면 인형에게 밥을 주는 놀이로 이어 갑니다. 화면 놀이가 진짜 놀이의 시작이 되면 끝낼 때도 덜 아쉬워합니다."},
+        {"name": "끝내기 의식 정해 두기", "text": "약속한 때가 되면 '안녕' 하고 함께 화면을 끄고, 기기를 정해진 자리에 두는 것까지를 늘 같은 순서로 합니다. 매번 같은 끝내기가 반복되면 울며 떼쓰는 일이 줄어듭니다."}
+      ],
+      "sections": [
+        {"h2": "세 살 화면 놀이, 이런 앱을 고르세요", "html": "<table><tr><th>살펴볼 것</th><th>왜</th></tr><tr><td>광고가 없는가</td><td>아이가 광고를 눌러 앱 밖으로 나가거나 결제 화면으로 가지 않게</td></tr><tr><td>글을 몰라도 되는가</td><td>세 살은 그림과 소리로만 알아볼 수 있어야 혼자 막히지 않음</td></tr><tr><td>점수 · 시간 제한 · 실패가 없는가</td><td>재촉하는 요소가 적을수록 차분하게 놀고 끝내기도 쉬움</td></tr><tr><td>만지면 바로 반응하는가</td><td>누르고 끄는 손놀림이 바로 결과로 보여야 놀이가 됨</td></tr><tr><td>결제 화면이 어른 확인 뒤에 있는가</td><td>아이가 실수로 사지 않게</td></tr></table>"},
+        {"h2": "iPhone · iPad 에서 미리 해 둘 것", "html": "<ul><li><b>스크린 타임</b>: 설정 ▸ 스크린 타임에서 앱 시간 제한과 다운타임을 걸 수 있습니다. 아이 전용 기기라면 가족 공유로 아이 계정을 만들어 관리하면 편합니다.</li><li><b>구입 막기</b>: 스크린 타임 ▸ 콘텐츠 및 개인정보 보호 제한 ▸ iTunes 및 App Store 구입에서 앱 내 구입을 '허용 안 함' 으로 둘 수 있습니다.</li><li><b>알림 끄기</b>: 노는 동안 알림이 뜨지 않게 방해금지 모드를 켭니다.</li><li><b>소리 크기</b>: 볼륨을 미리 줄여 두고, 이어폰보다 스피커로 함께 듣는 편이 이야기하기 좋습니다.</li></ul><p>화면 시간 권고는 기관마다 표현이 조금씩 다르고 바뀔 수 있으니, 자세한 내용은 각 기관의 공식 안내를 확인하세요.</p>"}
+      ],
+      "app": "<p>조물조물은 아이가 누르고, 끌고, 문지르고, 입김을 불며 노는 <b>장난감 마을</b>입니다. <b>광고와 바깥으로 나가는 링크가 없고</b>, 글을 몰라도 되며, 점수 · 시간 제한 · 틀렸다는 말이 없습니다. 목장에서 토끼에게 당근을 주고, 음악회에서 실로폰과 북을 치고, 마이크에 대고 '후' 불어 비눗방울을 날립니다. 소리는 저장하지 않고 세기만 재며, 마이크를 허락하지 않아도 손가락으로 똑같이 놉니다. 인터넷 없이 동작해 차 안에서도 되고, 결제 화면은 부모 확인 뒤에만 열립니다. <b>부모님 화면</b>에서는 아이가 오래 논 장난감과, 장난감마다 몇 살부터 알맞은지 볼 수 있어 함께 놀 장난감을 고르기 좋습니다.</p>",
+      "app_note": " · 우리 마을 전부와 이웃 마을마다 장난감 하나는 늘 무료, 나머지는 평생권이나 구독으로 열립니다",
+      "faq": [
+        {"q": "세 살 아이 화면 시간은 하루 얼마가 적당한가요?", "a": "미국소아과학회(AAP)는 2~5세에게 하루 1시간 이내의 좋은 내용을 부모와 함께 보라고 권하고, 세계보건기구(WHO)는 3~4세의 앉아서 보는 화면 시간을 하루 1시간 이내로 안내합니다. 아이마다 다르니 걱정되는 점이 있으면 소아과에 물어보세요."},
+        {"q": "영상 보기와 앱 놀이는 다른가요?", "a": "가만히 보는 영상과 달리, 아이가 직접 만지면 반응하는 놀이는 손을 움직이고 고르는 일이 있습니다. 그래도 화면 시간인 것은 같으니 부모가 함께하며 시간을 약속해 두는 것이 좋습니다."},
+        {"q": "끝내자고 하면 울어요. 어떻게 하나요?", "a": "시작 전에 '이것까지 하면 끝' 을 함께 정하고, 끝나기 조금 전에 미리 알려 주세요. 끄는 버튼을 아이가 직접 누르게 하고, 바로 이어서 할 진짜 놀이를 준비해 두면 넘어가기 쉽습니다."},
+        {"q": "아이가 혼자 앱을 나가거나 결제할까 봐 걱정돼요.", "a": "사용법 유도된 접근으로 앱 하나에 고정하고, 스크린 타임에서 앱 내 구입을 막아 두면 됩니다. 광고가 없고 결제 화면이 어른 확인 뒤에 있는 앱을 고르는 것도 방법입니다."}
+      ]
+    },
+    "en": {
+      "title": "Screen Time with a 3-Year-Old: How to Play Together on a Phone or iPad",
+      "description": "How to make screen time with a three-year-old something you do together. Agree on the ending first, lock the device to one ad-free app, talk about what's on screen, then carry the play into real life.",
+      "h1": "Screen time with a 3-year-old: how to play together",
+      "answer": "<p><b>For a three-year-old, a screen works best as something you do together, not something you hand over.</b> The American Academy of Pediatrics (AAP) recommends that children 2 to 5 have no more than 1 hour a day of high-quality programming, with parents watching alongside and talking about it (Media and Young Minds, 2016). The World Health Organization (WHO) also advises that sedentary screen time for 3- and 4-year-olds be no more than 1 hour a day, and less is better (2019).</p><p>The approach is simple: <b>agree on when it ends before you start</b>, lock the device to one ad-free app, talk about what's happening on screen, and <b>carry the play into the real world</b> afterwards.</p>",
+      "steps": [
+        {"name": "Agree on the ending first", "text": "Three-year-olds understand <b>“when we've fed all the animals, we're done”</b> better than minutes. You can also set a timer together in the iPhone Clock app and play the sound once first: “When you hear this, we're finished.”"},
+        {"name": "Lock it to one ad-free app", "text": "Turn on <b>Guided Access</b> so your child can't wander into other apps or ads. Go to Settings ▸ Accessibility ▸ Guided Access and turn it on, open the app, then triple-click the side button (or the Home button on devices that have one). The device stays in that app, and you can set a time limit under Options."},
+        {"name": "Sit together and share the screen", "text": "Don't hand it over to hold alone. Sit beside your child or have them on your lap so you both see the same screen. Let them choose, but show them once first so they can copy you."},
+        {"name": "Put what's happening into words", "text": "Narrate in short phrases: “The bunny's eating a carrot. What color is it?” or “You hit the drum harder and it got louder!” When your child says a word, say it back with one more word added."},
+        {"name": "Take it off the screen", "text": "Played the xylophone? Grab a pot and a wooden spoon. Fed the animals? Feed a teddy bear. When screen play becomes the start of real play, ending it feels less like a loss."},
+        {"name": "Use the same goodbye every time", "text": "When the agreed moment comes, say “bye-bye” and turn the screen off together, then put the device in its usual spot, in the same order every time. A predictable ending means fewer meltdowns."}
+      ],
+      "sections": [
+        {"h2": "What to look for in an app for a 3-year-old", "html": "<table><tr><th>Check</th><th>Why it matters</th></tr><tr><td>No ads</td><td>Your child won't tap out of the app or into a purchase</td></tr><tr><td>No reading needed</td><td>A three-year-old has to get around by pictures and sounds alone</td></tr><tr><td>No scores, timers or failing</td><td>Less pressure means calmer play and an easier stop</td></tr><tr><td>Responds right away to touch</td><td>Tapping and dragging should show a result instantly</td></tr><tr><td>Purchases behind a grown-up check</td><td>No accidental buys</td></tr></table>"},
+        {"h2": "Set up the iPhone or iPad first", "html": "<ul><li><b>Screen Time</b>: in Settings ▸ Screen Time you can set App Limits and Downtime. If the device is your child's own, a child account through Family Sharing makes it easier to manage.</li><li><b>Block purchases</b>: Screen Time ▸ Content &amp; Privacy Restrictions ▸ iTunes &amp; App Store Purchases lets you set In-app Purchases to Don't Allow.</li><li><b>Silence notifications</b>: turn on Do Not Disturb so nothing pops up mid-play.</li><li><b>Volume</b>: turn it down ahead of time. Listening through the speaker together is better for talking than headphones.</li></ul><p>Screen time guidance is worded a little differently by each organization and can change, so check their official guidance for the details.</p>"}
+      ],
+      "app": "<p>Jomul Jomul is a <b>toy village</b> where little hands tap, drag, rub and blow to play. There are <b>no ads and no links that leave the app</b> on any screen your child plays in, nothing to read, and no score, timer or wrong answer. Feed a carrot to the rabbit at the farm, play the xylophone and drum at the Concert, or puff into the microphone to blow bubbles. Only the loudness of the breath is measured, nothing is recorded, and everything works with a finger if you say no to the microphone. It works offline, so it's ready for the car, and the purchase screen only opens after a grown-up check. The <b>parents' screen</b> shows which toys your child played with most and what age each toy suits, which helps you pick one to play together.</p>",
+      "app_note": " · All of the home village and one toy in every neighbor village are always free. The rest open with a lifetime pass or a subscription",
+      "faq": [
+        {"q": "How much screen time is OK for a 3-year-old?", "a": "The AAP recommends no more than 1 hour a day of high-quality content for ages 2 to 5, watched with a parent. The WHO advises no more than 1 hour a day of sedentary screen time for 3- and 4-year-olds. Every child is different, so ask your pediatrician if you have concerns."},
+        {"q": "Is playing an app different from watching videos?", "a": "Unlike watching, an app that responds to touch has your child moving their hands and making choices. It's still screen time, though, so playing together and agreeing on a limit is the way to go."},
+        {"q": "My child melts down when screen time ends. What helps?", "a": "Agree on “this is the last thing” before you start, and give a heads-up shortly before the end. Let your child press the off button themselves, and have the next real-world activity ready to go."},
+        {"q": "How do I stop my child leaving the app or buying something?", "a": "Use Guided Access to lock the device to one app, and turn off In-app Purchases in Screen Time. Choosing an app with no ads and purchases behind a grown-up check helps too."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "app": "kidsschedule",
+  "updated": "2026-12-18",
+  "related": ["settle-sibling-fights-fairly", "make-flipbook-with-kids"],
+  "langs": {
+    "ko": {
+      "title": "어린이집 · 유치원 일정표, 아이폰 캘린더에 넣는 법",
+      "description": "어린이집 · 유치원에서 받은 월간 일정표 사진을 아이폰 캘린더에 옮기는 법. 아이 전용 캘린더 만들기, 사진 속 날짜로 이벤트 만들기, 전날 준비물 알림과 가족 공유까지 정리했습니다.",
+      "h1": "어린이집 · 유치원 일정표를 아이폰 캘린더에 넣는 법",
+      "answer": "<p><b>앱 없이도 됩니다.</b> 캘린더 앱에 <b>아이 이름으로 된 캘린더</b>를 하나 만들고, 일정표 사진을 보며 행사를 하나씩 넣은 뒤, 준비물은 메모에 적고 알림을 <b>1일 전</b>으로 두면 됩니다. 캘린더를 배우자와 공유하면 두 사람 폰에 같은 일정이 뜹니다.</p><p>사진 앱의 <b>텍스트 인식</b>을 쓰면 사진 속 날짜를 눌러 바로 이벤트를 만들 수도 있습니다. 한 달 행사가 많으면 시간이 걸리니, 매달 받는 날 10분을 정해 두는 것이 요령입니다.</p>",
+      "steps": [
+        {"name": "아이 전용 캘린더 만들기", "text": "캘린더 앱 아래쪽 <b>캘린더</b> ▸ <b>캘린더 추가</b>에서 '하윤 어린이집' 처럼 아이 이름으로 만들고 색을 정합니다. 아이 일정만 따로 켜고 끌 수 있어 내 일정과 섞이지 않습니다. 공유하려면 iCloud 캘린더로 만드세요."},
+        {"name": "일정표를 사진으로 찍어 두기", "text": "종이 일정표는 받은 날 바로 찍어 둡니다. 빛이 반사되지 않게 정면에서 찍고, 사진 앱에서 '즐겨찾기' 를 눌러 두면 다시 찾기 쉽습니다. 앱 · 알림장으로 받은 이미지는 사진 앱에 저장합니다."},
+        {"name": "사진 속 날짜로 이벤트 만들기", "text": "사진 앱에서 일정표를 열고 오른쪽 아래 <b>텍스트 인식</b> 버튼을 누릅니다. 날짜에 밑줄이 생기면 그 날짜를 눌러 <b>이벤트 생성</b>을 고르면 됩니다. 표 모양이나 손글씨는 날짜를 못 읽을 수 있으니 그때는 캘린더 앱의 + 로 직접 넣습니다."},
+        {"name": "종일 일정과 준비물 메모", "text": "소풍 · 생일잔치 · 체험학습처럼 시간이 정해지지 않은 행사는 <b>하루 종일</b>을 켭니다. 도시락 · 체육복 · 참가비 같은 준비물은 이벤트의 <b>메모</b>에 적어 두면 알림을 볼 때 함께 확인할 수 있습니다."},
+        {"name": "전날 알림 걸기", "text": "이벤트의 <b>알림</b>을 '1일 전(오전 9시)' 으로 두면 전날 준비할 시간이 생깁니다. 매번 고르기 번거로우면 설정 ▸ 앱 ▸ 캘린더 ▸ <b>기본 알림 시간</b>에서 종일 이벤트의 기본 알림을 정해 둡니다(iOS 17 이전은 설정 ▸ 캘린더)."},
+        {"name": "배우자 · 조부모와 공유하기", "text": "캘린더 앱 ▸ 캘린더 목록에서 아이 캘린더 옆 ⓘ 를 누르고 <b>사람 추가</b>로 가족을 초대합니다. 수정 권한을 주면 누가 고쳐도 모두에게 반영됩니다. 가족 공유를 쓰고 있다면 자동으로 생기는 '가족' 캘린더에 넣어도 됩니다."}
+      ],
+      "sections": [
+        {"h2": "일정표에 자주 나오는 행사와 알림 요령", "html": "<table><tr><th>행사</th><th>넣는 법</th><th>알림</th></tr><tr><td>소풍 · 현장학습</td><td>종일, 메모에 도시락 · 돗자리 · 출발 시간</td><td>1일 전</td></tr><tr><td>생일잔치 · 행사 의상</td><td>종일, 메모에 준비물</td><td>2일 전 (사러 갈 시간)</td></tr><tr><td>참관수업 · 상담</td><td>시간 지정, 장소</td><td>1일 전 + 1시간 전</td></tr><tr><td>휴원 · 단축 수업</td><td>종일, 제목에 '휴원'</td><td>1주 전 (돌봄 준비)</td></tr><tr><td>매주 체육 · 특별 활동</td><td>반복 이벤트(매주)</td><td>1일 전</td></tr></table>"},
+        {"h2": "놓치지 않는 작은 습관", "html": "<ul><li><b>받은 날 바로 넣기</b>: 일정표는 대개 월말에 나옵니다. 받은 날 10분만 쓰면 한 달이 편합니다.</li><li><b>바뀐 공지는 원래 이벤트를 고치기</b>: 새 이벤트를 또 만들면 같은 행사가 두 번 생깁니다.</li><li><b>반별 일정 확인</b>: 반마다 날짜가 다른 행사는 우리 아이 반 줄만 넣습니다.</li><li><b>위젯으로 보기</b>: 홈 화면에 캘린더 위젯의 '다음 일정' 을 두면 아침마다 따로 열지 않아도 됩니다.</li></ul>"}
+      ],
+      "app": "<p>아이일정은 위 과정을 <b>사진 한 장</b>으로 줄입니다. 월간 일정표를 찍거나 앨범에서 고르면 날짜 · 시간 · 제목을 읽어 한 달 치 일정을 만들고, 옆으로 눕혀 찍은 사진도 방향을 찾아 읽습니다. <b>반별로 나뉜 표</b>라면 우리 아이 반 일정만 고르고, 저장 전에 제목 · 날짜 · 종일 여부 · 준비물 메모를 고칠 수 있습니다. 일정은 <b>아이 이름으로 된 전용 달력</b>에 한꺼번에 들어가고, 이미 넣은 일정은 다시 넣지 않습니다. 어린이집에서 온 <b>안내 문자를 붙여 넣어도</b> 날짜와 준비물을 찾아 일정으로 만들고, 알림에는 준비물 메모가 함께 뜹니다. 글자 인식은 모두 기기 안에서 처리되어 사진을 서버로 보내지 않습니다.</p>",
+      "app_note": " · 사진으로 일정 넣기(횟수 제한 없음) · 아이 1명 · 전날 저녁 · 당일 아침 알림은 무료, 아이 여러 명 · 1시간 전 · 정각 알림은 Plus, 가족 초대 함께 보기 · 홈 화면 위젯은 Pro",
+      "faq": [
+        {"q": "사진 앱에서 날짜를 눌러도 이벤트 생성이 안 나와요.", "a": "텍스트 인식이 날짜로 알아본 글자에만 나옵니다. '12/24(수)' 처럼 표 안에 떨어진 숫자나 손글씨는 날짜로 못 읽는 경우가 많습니다. 그럴 때는 캘린더 앱에서 직접 넣으세요. 설정 ▸ 일반 ▸ 언어 및 지역에서 텍스트 인식이 켜져 있는지도 확인합니다."},
+        {"q": "구글 캘린더를 쓰는 배우자와도 공유할 수 있나요?", "a": "iCloud 캘린더를 공개 캘린더로 만들어 링크를 보내면 구독은 할 수 있지만 읽기만 됩니다. 둘 다 고쳐야 한다면 한쪽 캘린더 서비스로 맞추는 편이 편합니다."},
+        {"q": "아이가 둘이면 캘린더를 따로 만들어야 하나요?", "a": "따로 만드는 것을 권합니다. 아이마다 색이 달라 한눈에 구분되고, 한 아이 일정만 켜고 끄거나 그 아이 담당 가족에게만 공유할 수 있습니다."},
+        {"q": "준비물 알림을 전날 저녁에 받을 수는 없나요?", "a": "종일 이벤트의 기본 선택지는 오전 9시 기준이라, 저녁에 받으려면 알림에서 '사용자화' 로 시각을 직접 고르거나 미리 알림 앱에 전날 저녁 미리 알림을 따로 만듭니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Add a Daycare or Preschool Calendar to Your iPhone",
+      "description": "Turn your child's monthly daycare or preschool calendar into iPhone Calendar events: a calendar for your child, events from dates in a photo, day-before alerts and family sharing.",
+      "h1": "How to get a daycare or preschool calendar into your iPhone",
+      "answer": "<p><b>You can do it without an app.</b> Create a <b>calendar named after your child</b> in the Calendar app, add each event from the monthly sheet, put what to bring in the notes, and set the alert to <b>1 day before</b>. Share that calendar with your partner and the same events show up on both phones.</p><p>With <b>Live Text</b> in the Photos app, you can also tap a date in a photo of the sheet and create an event straight from it. A busy month takes a while, so set aside ten minutes on the day the calendar comes home.</p>",
+      "steps": [
+        {"name": "Make a calendar for your child", "text": "In the Calendar app, tap <b>Calendars</b> at the bottom ▸ <b>Add Calendar</b>, name it something like “Emma – Preschool” and pick a color. You can show or hide just your child's events, so they don't clutter yours. Make it an iCloud calendar if you want to share it."},
+        {"name": "Take a photo of the sheet", "text": "Photograph the paper calendar the day you get it. Shoot straight on so there's no glare, and tap the heart in Photos to favorite it so it's easy to find. If it arrives as an image in an app or email, save it to Photos."},
+        {"name": "Create events from dates in the photo", "text": "Open the photo and tap the <b>Live Text</b> button in the bottom corner. When dates are underlined, tap one and choose <b>Create Event</b>. Dates inside a grid or handwriting often aren't recognized, so add those with the + button in Calendar."},
+        {"name": "Use all-day events and notes", "text": "For things without a set time, like field trips, class parties or picture day, turn on <b>All-day</b>. Put what to bring, such as a packed lunch, gym clothes or money, in the event's <b>Notes</b> so you see it when the alert comes."},
+        {"name": "Set a day-before alert", "text": "Set the event's <b>Alert</b> to “1 day before (9 AM)” so you have time to get ready. To stop choosing it every time, set it once in Settings ▸ Apps ▸ Calendar ▸ <b>Default Alert Times</b> for all-day events (on iOS 17 and earlier, Settings ▸ Calendar)."},
+        {"name": "Share with your partner or grandparents", "text": "In Calendar, open the calendar list, tap ⓘ next to your child's calendar and tap <b>Add Person</b>. Give them permission to edit and changes from anyone show up for everyone. If you use Family Sharing, the shared Family calendar it creates works too."}
+      ],
+      "sections": [
+        {"h2": "Common events and how to set them up", "html": "<table><tr><th>Event</th><th>How to add it</th><th>Alert</th></tr><tr><td>Field trip</td><td>All-day, notes: lunch, departure time</td><td>1 day before</td></tr><tr><td>Class party, dress-up day</td><td>All-day, notes: what to bring</td><td>2 days before (time to shop)</td></tr><tr><td>Parent-teacher conference</td><td>Set time, location</td><td>1 day before + 1 hour before</td></tr><tr><td>Closures, early pickup</td><td>All-day, title starting with “Closed”</td><td>1 week before (arrange care)</td></tr><tr><td>Weekly gym or library day</td><td>Repeating event, weekly</td><td>1 day before</td></tr></table>"},
+        {"h2": "Small habits that stop things slipping", "html": "<ul><li><b>Add it the day it arrives</b>: monthly calendars usually come home near the end of the month. Ten minutes then saves the whole month.</li><li><b>Edit the original event when plans change</b>: making a new one leaves you with the same event twice.</li><li><b>Check for class-specific dates</b>: when classes have different days, add only your child's row.</li><li><b>Put it on your Home Screen</b>: a Calendar widget showing Up Next means you don't have to open the app every morning.</li></ul>"}
+      ],
+      "app": "<p>Kids Schedule cuts all of this down to <b>one photo</b>. Take a picture of the monthly calendar or pick one from your library, and it reads the dates, times and titles and builds the whole month, even turning sideways photos the right way. If the sheet is <b>split by class</b>, it picks up only your child's class, and before saving you can edit each title, date, all-day setting and note about what to bring. Events go into a <b>dedicated calendar for each child</b>, and ones you've already added are never added twice. You can also <b>paste a message</b> from the daycare and it finds the dates and things to bring, and your notes about what to pack show up in the reminder. Text recognition happens entirely on your device, so photos are never sent to a server.</p>",
+      "app_note": " · Adding from photos (unlimited), one child and evening-before or morning-of reminders are free. More children and 1-hour or on-time reminders come with Plus, family invites and the Home Screen widget with Pro",
+      "faq": [
+        {"q": "Tapping a date in Photos doesn't show Create Event.", "a": "It only appears for text Live Text recognizes as a date. Numbers alone in a grid, like “24,” or handwriting usually aren't picked up. Add those in Calendar directly. Also check that Live Text is turned on in Settings ▸ General ▸ Language &amp; Region."},
+        {"q": "Can I share it with a partner who uses Google Calendar?", "a": "You can make the iCloud calendar public and send the link, which lets them subscribe, but only to view. If you both need to edit, it's easier to use the same calendar service."},
+        {"q": "Should I make a separate calendar for each child?", "a": "Yes. Each child gets their own color, you can show or hide one child at a time, and you can share each calendar with whoever handles that child."},
+        {"q": "Can I get the reminder the evening before instead of 9 AM?", "a": "The preset all-day alerts are based on 9 AM. For an evening reminder, choose Custom in the Alert menu and set the time yourself, or add a separate reminder in the Reminders app for the evening before."}
+      ]
+    },
+    "ja": {
+      "title": "保育園・幼稚園の行事予定表をiPhoneのカレンダーに入れる方法",
+      "description": "保育園・幼稚園でもらう月の行事予定表を、iPhone のカレンダーに入れる方法。子ども専用のカレンダー作り、写真の日付からイベント作成、前日の持ち物通知、家族との共有までまとめました。",
+      "h1": "保育園・幼稚園の行事予定をiPhoneカレンダーに入れる方法",
+      "answer": "<p><b>アプリなしでもできます。</b>カレンダー App に<b>子どもの名前のカレンダー</b>を1つ作り、予定表を見ながら行事を1つずつ入れ、持ち物はメモに書いて、通知を<b>1日前</b>にしておけば大丈夫です。そのカレンダーをパートナーと共有すれば、2人のスマホに同じ予定が出ます。</p><p>写真 App の<b>テキスト認識表示</b>を使えば、写真の中の日付をタップしてそのままイベントを作ることもできます。行事が多い月は時間がかかるので、予定表をもらった日に10分取っておくのがコツです。</p>",
+      "steps": [
+        {"name": "子ども専用のカレンダーを作る", "text": "カレンダー App の下の<b>カレンダー</b> ▸ <b>カレンダーを追加</b>で、「はると 保育園」のように子どもの名前で作って色を決めます。子どもの予定だけ表示・非表示を切り替えられ、自分の予定と混ざりません。共有するなら iCloud のカレンダーにしましょう。"},
+        {"name": "予定表を写真に撮っておく", "text": "紙の予定表はもらった日にすぐ撮ります。光が反射しないよう正面から撮り、写真 App でハートを押してお気に入りにしておくと探しやすくなります。連絡アプリで届いた画像は写真 App に保存します。"},
+        {"name": "写真の日付からイベントを作る", "text": "写真 App で予定表を開き、右下の<b>テキスト認識表示</b>ボタンを押します。日付に下線が出たらタップして<b>イベントを作成</b>を選びます。表の中の数字や手書きは日付として読めないことが多いので、そのときはカレンダー App の+から直接入れます。"},
+        {"name": "終日の予定と持ち物メモ", "text": "遠足・お誕生会・参観日など時間が決まっていない行事は<b>終日</b>をオンにします。お弁当・体操服・集金などの持ち物はイベントの<b>メモ</b>に書いておくと、通知を見たときに一緒に確認できます。"},
+        {"name": "前日に通知を設定する", "text": "イベントの<b>通知</b>を「1日前(9:00)」にすると、前日に準備する時間ができます。毎回選ぶのが面倒なら、設定 ▸ アプリ ▸ カレンダー ▸ <b>デフォルトの通知時刻</b>で終日イベントの通知を決めておきます(iOS 17以前は設定 ▸ カレンダー)。"},
+        {"name": "パートナーや祖父母と共有する", "text": "カレンダー App のカレンダー一覧で、子どものカレンダーの横の ⓘ を押して家族を追加し、共有します。編集を許可すれば、誰が直しても全員に反映されます。ファミリー共有を使っているなら、自動でできる「家族」カレンダーに入れてもかまいません。"}
+      ],
+      "sections": [
+        {"h2": "よくある行事と通知のコツ", "html": "<table><tr><th>行事</th><th>入れ方</th><th>通知</th></tr><tr><td>遠足・園外保育</td><td>終日、メモにお弁当・レジャーシート・集合時間</td><td>1日前</td></tr><tr><td>お誕生会・発表会の衣装</td><td>終日、メモに持ち物</td><td>2日前(買いに行く時間)</td></tr><tr><td>保育参観・個人面談</td><td>時刻指定、場所</td><td>1日前 + 1時間前</td></tr><tr><td>休園日・短縮保育</td><td>終日、タイトルに「休園」</td><td>1週間前(預け先の手配)</td></tr><tr><td>毎週の体操・課外活動</td><td>繰り返し(毎週)</td><td>1日前</td></tr></table>"},
+        {"h2": "見落とさないための小さな習慣", "html": "<ul><li><b>もらった日にすぐ入れる</b>:予定表はたいてい月末に配られます。その日に10分使えば1か月がらくになります。</li><li><b>変更のお知らせは元のイベントを直す</b>:新しく作ると同じ行事が2つになります。</li><li><b>クラス別の日程を確認</b>:クラスごとに日が違う行事は、自分の子のクラスの行だけ入れます。</li><li><b>ウィジェットで見る</b>:ホーム画面にカレンダーのウィジェットを置けば、毎朝アプリを開かなくても次の予定がわかります。</li></ul>"}
+      ],
+      "app": "<p>こどもスケジュールは、この作業を<b>写真1枚</b>にします。月の予定表を撮るかアルバムから選ぶと、日付・時刻・タイトルを読み取って1か月分の予定を作り、横向きに撮った写真も向きを直して読みます。<b>クラス別の表</b>なら自分の子のクラスの予定だけを選び、保存前にタイトル・日付・終日かどうか・持ち物メモを直せます。予定は<b>子どもの名前の専用カレンダー</b>にまとめて入り、一度入れた予定は二重に入りません。園からの<b>お知らせの文章を貼り付けても</b>日付と持ち物を見つけて予定にし、通知には持ち物メモも表示されます。文字の読み取りはすべて端末の中で行われ、写真をサーバーに送りません。</p>",
+      "app_note": " · 写真から予定を入れる(回数無制限)・子ども1人・前日夜と当日朝の通知は無料、子ども複数・1時間前と定刻の通知は Plus、家族の招待とホーム画面ウィジェットは Pro",
+      "faq": [
+        {"q": "写真の日付をタップしても「イベントを作成」が出ません。", "a": "テキスト認識表示が日付と判断した文字にだけ出ます。表の中の数字だけ、手書きなどは日付として読まれないことが多いので、カレンダー App で直接入れてください。設定 ▸ 一般 ▸ 言語と地域でテキスト認識表示がオンになっているかも確認しましょう。"},
+        {"q": "Google カレンダーを使っている家族とも共有できますか?", "a": "iCloud のカレンダーを公開してリンクを送れば購読はできますが、見るだけになります。2人とも編集するなら、同じカレンダーサービスにそろえるほうが便利です。"},
+        {"q": "子どもが2人なら、カレンダーは分けたほうがいいですか?", "a": "分けるのがおすすめです。子どもごとに色が変わってひと目で区別でき、1人分だけ表示したり、その子の送り迎え担当の家族だけに共有したりできます。"},
+        {"q": "持ち物の通知を前日の夜に受け取れませんか?", "a": "終日イベントの通知の選択肢は9:00が基準なので、夜に受け取りたいときは通知の「カスタム」で時刻を選ぶか、リマインダー App に前日夜のリマインダーを別に作ります。"}
+      ]
+    }
+  }
+}

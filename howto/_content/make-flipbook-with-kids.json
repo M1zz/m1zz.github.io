@@ -1,0 +1,85 @@
+{
+  "app": "palangbook",
+  "updated": "2026-12-18",
+  "related": ["screen-play-with-3-year-old", "settle-sibling-fights-fairly"],
+  "langs": {
+    "ko": {
+      "title": "플립북 만들기: 아이와 포스트잇으로 만드는 팔랑팔랑 애니메이션",
+      "description": "아이와 함께 플립북(팔랑팔랑 넘기면 움직이는 그림책)을 만드는 법. 포스트잇 · 작은 수첩 고르기, 마지막 장부터 비춰 그리기, 아이 나이별로 쉬운 주제까지 정리했습니다.",
+      "h1": "아이와 플립북 만들기: 팔랑팔랑 움직이는 그림 만드는 법",
+      "answer": "<p><b>플립북은 조금씩 다른 그림을 여러 장 그려 빠르게 넘기면 움직여 보이는 그림책입니다.</b> 포스트잇 한 묶음이나 얇은 종이 수첩, 연필만 있으면 아이와 바로 만들 수 있습니다.</p><p>요령은 세 가지입니다. <b>맨 뒷장부터 그리고</b>, 앞장을 덮어 <b>아래 그림을 비춰 보며 조금만 바꿔 그리고</b>, 그림은 넘기는 쪽 <b>가장자리 가까이</b> 그립니다. 처음에는 통통 튀는 공처럼 단순한 움직임으로 시작하면 아이도 금방 성공합니다.</p>",
+      "steps": [
+        {"name": "얇은 종이 묶음 준비하기", "text": "포스트잇이나 얇은 메모 수첩처럼 <b>한쪽이 붙어 있고 아래 장이 비쳐 보이는 종이</b>가 좋습니다. 두꺼운 종이는 넘기기 어렵고 아래 그림이 보이지 않습니다. 연필과 지우개, 색칠할 사인펜을 함께 둡니다."},
+        {"name": "움직임 하나 정하기", "text": "'공이 튄다', '꽃이 핀다' 처럼 <b>한 가지 움직임</b>만 정합니다. 처음과 끝 모습을 아이와 먼저 이야기하면 중간 그림을 그리기 쉽습니다."},
+        {"name": "맨 뒷장부터 그리기", "text": "넘길 때 마지막에 보이는 장, 즉 <b>묶음의 맨 아래 장</b>에 첫 그림을 그립니다. 그래야 그 위에 한 장을 덮었을 때 아래 그림이 비쳐서 따라 그릴 수 있습니다. 그림은 붙어 있는 쪽이 아니라 넘기는 쪽 가장자리 가까이에 그립니다."},
+        {"name": "한 장씩 덮고 조금만 바꾸기", "text": "위에 한 장을 덮고 비친 그림을 따라 그리되, 공이라면 손가락 반 마디만큼만 옮깁니다. 바꾸는 폭이 작을수록 움직임이 부드럽습니다. 아이가 어리면 부모가 연필로 연하게 그려 주고 아이가 따라 그리게 해도 됩니다."},
+        {"name": "열 장마다 넘겨 보기", "text": "몇 장 그릴 때마다 엄지로 묶음을 팔랑팔랑 넘겨 봅니다. 움직이는 게 보이면 아이가 신이 나서 끝까지 그립니다. 튀는 곳이 있으면 그 사이에 한 장을 더 끼워 그리면 됩니다."},
+        {"name": "색칠하고 영상으로 남기기", "text": "다 그리면 색칠하고 표지에 제목과 이름을 씁니다. iPhone 카메라 앱의 비디오로 넘기는 모습을 찍어 두면 종이가 낡아도 남고, 가족에게 보내기도 좋습니다."}
+      ],
+      "sections": [
+        {"h2": "아이 나이별 쉬운 플립북 주제", "html": "<table><tr><th>나이 (대략)</th><th>주제</th><th>장 수</th></tr><tr><td>4~5세</td><td>통통 튀는 공, 커지는 동그라미, 웃는 얼굴로 바뀌는 표정</td><td>10~15장</td></tr><tr><td>6~7세</td><td>피어나는 꽃, 날아오르는 로켓, 헤엄치는 물고기</td><td>15~20장</td></tr><tr><td>8세 이상</td><td>깡충 뛰는 토끼, 달리는 자동차, 짧은 이야기</td><td>20장 이상</td></tr></table><p>나이는 참고일 뿐입니다. 아이가 지루해하기 전에 끝낼 수 있는 길이로 정하세요.</p>"},
+        {"h2": "잘 안 될 때", "html": "<ul><li><b>움직임이 뚝뚝 끊긴다</b>: 한 장에 바꾸는 폭을 줄이거나 사이에 장을 더 넣습니다.</li><li><b>그림이 넘길 때 안 보인다</b>: 그림이 붙은 쪽에 있으면 가려집니다. 넘기는 쪽 가장자리로 옮겨 그리세요.</li><li><b>아래 그림이 안 비친다</b>: 더 얇은 종이를 쓰거나 창문에 대고 그립니다.</li><li><b>아이가 중간에 그만둔다</b>: 부모와 번갈아 한 장씩 그리거나, 장 수를 줄여 오늘 안에 끝냅니다.</li></ul>"}
+      ],
+      "app": "<p>팔랑북은 종이 대신 iPad · iPhone 화면에서 같은 일을 합니다. 통통 튀는 공, 깡충 뛰는 토끼, 피어나는 꽃 같은 <b>따라 그리기 세트</b>마다 연한 밑그림이 들어 있고, <b>앞 장 그림이 흐리게 비쳐</b> 다음 장을 이어 그리기 쉽습니다. 재생을 누르면 밑그림은 사라지고 아이 그림만 움직입니다. 밑그림 없는 <b>빈 종이 플립북</b>도 만들 수 있고, 버튼이 모두 그림이라 글을 몰라도 쓸 수 있습니다. 도장으로 꾸미고, 애니메이션이 반복되는 동안 <b>아이 목소리를 녹음</b>해 함께 담은 뒤 사진 앱에 동영상으로 저장해 가족과 나눌 수 있습니다. 손가락이나 Apple Pencil 로 그립니다.</p>",
+      "app_note": " · 따라 그리기 3세트 · 작품 3개 보관 · 녹음 15초는 무료, 평생 이용권 한 번으로 전부 열립니다(구독 아님)",
+      "faq": [
+        {"q": "플립북은 몇 장이 있어야 움직이는 것처럼 보이나요?", "a": "10장만 돼도 움직임이 보입니다. 장 수가 많고 장마다 바뀌는 폭이 작을수록 부드럽게 움직입니다. 아이와 처음 만들 때는 10~15장으로 시작해 성공하는 경험을 먼저 하세요."},
+        {"q": "포스트잇 말고 어떤 종이가 좋나요?", "a": "한쪽이 묶여 있고 아래 장이 비치는 얇은 종이면 됩니다. 작은 떡메모지, 얇은 스프링 없는 수첩이 좋고, 낱장 종이를 쓸 때는 한쪽을 집게나 스테이플러로 고정합니다."},
+        {"q": "몇 살부터 아이와 만들 수 있나요?", "a": "동그라미를 그릴 수 있으면 공이 튀는 플립북은 함께 만들 수 있습니다. 어린아이라면 부모가 연하게 그려 주고 아이가 따라 그리거나 색칠하는 식으로 나눠서 하세요."},
+        {"q": "만든 플립북을 영상으로 남기려면요?", "a": "iPhone 카메라 앱을 비디오로 두고, 플립북을 넘기는 모습을 가까이서 찍으면 됩니다. 밝은 곳에서 폰을 고정해 찍으면 더 잘 보입니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Make a Flipbook with Kids (Sticky Notes, Step by Step)",
+      "description": "Make a flipbook with your child using a pad of sticky notes. Choosing the paper, drawing from the last page so each picture shows through, and easy flipbook ideas by age.",
+      "h1": "How to make a flipbook with kids",
+      "answer": "<p><b>A flipbook is a stack of drawings, each a little different, that seem to move when you flip through them fast.</b> All you need is a pad of sticky notes or a thin notepad and a pencil, and you can start with your child right now.</p><p>There are three tricks: <b>start on the last page</b>, lay the next page over it so <b>the drawing underneath shows through and change it only a little</b>, and draw <b>near the edge you flip</b>. Start with something simple like a bouncing ball and your child will see it work quickly.</p>",
+      "steps": [
+        {"name": "Get a pad of thin paper", "text": "Sticky notes or a thin memo pad are ideal: <b>bound on one edge and thin enough to see through</b>. Thick paper is hard to flip and hides the drawing underneath. Have a pencil, an eraser and some markers ready."},
+        {"name": "Pick one movement", "text": "Choose <b>one thing that moves</b>, like a ball bouncing or a flower opening. Talking through the first and last picture together makes the in-between drawings easier."},
+        {"name": "Start on the last page", "text": "Draw the first picture on <b>the bottom page of the pad</b>, the one you see last when you flip. That way, when you lay the next page over it, the drawing shows through and you can trace it. Draw near the edge you flip, not the bound edge."},
+        {"name": "Cover and change a little", "text": "Lay one page on top and trace what shows through, but move the ball only about half a fingertip. The smaller the change, the smoother the motion. For a younger child, sketch it lightly yourself and let them trace over it."},
+        {"name": "Flip every ten pages", "text": "Every few pages, flip the pad with your thumb. Seeing it move keeps kids excited to finish. If something jumps, slip in an extra drawing in between."},
+        {"name": "Color it and film it", "text": "When it's done, color it in and write a title and name on the cover. Record a video of it flipping with the iPhone Camera app so it lasts after the paper wears out and is easy to send to family."}
+      ],
+      "sections": [
+        {"h2": "Easy flipbook ideas by age", "html": "<table><tr><th>Age (roughly)</th><th>Ideas</th><th>Pages</th></tr><tr><td>4 to 5</td><td>Bouncing ball, growing circle, a face that starts to smile</td><td>10 to 15</td></tr><tr><td>6 to 7</td><td>Flower opening, rocket taking off, swimming fish</td><td>15 to 20</td></tr><tr><td>8 and up</td><td>Hopping bunny, car driving by, a tiny story</td><td>20 or more</td></tr></table><p>Ages are only a guide. Pick a length your child can finish before they get bored.</p>"},
+        {"h2": "Troubleshooting", "html": "<ul><li><b>The motion is jerky</b>: change less on each page, or add pages in between.</li><li><b>You can't see the drawing when flipping</b>: drawings near the bound edge get hidden. Move them toward the edge you flip.</li><li><b>The page underneath doesn't show through</b>: use thinner paper or hold it against a window.</li><li><b>Your child loses interest halfway</b>: take turns drawing a page each, or use fewer pages so it's finished today.</li></ul>"}
+      ],
+      "app": "<p>Palang Book does the same thing on an iPad or iPhone screen. Each <b>tracing set</b>, such as a bouncing ball, a hopping bunny or a blooming flower, comes with soft outlines, and <b>the page before shows through faintly</b> so the next drawing is easy to line up. Tap play and the outlines fade away so only your child's drawing moves. You can also make <b>blank flipbooks</b> with no outlines, and every button is a picture, so kids who can't read yet can use it. Decorate with stamps, <b>record your child's voice</b> while the animation loops, and save it to the Photos app as a video to share with family. Draw with a finger or Apple Pencil.</p>",
+      "app_note": " · 3 tracing sets, 3 saved artworks and 15 seconds of recording are free. A one-time Lifetime Pass unlocks everything (not a subscription)",
+      "faq": [
+        {"q": "How many pages does a flipbook need?", "a": "Even 10 pages shows movement. More pages and smaller changes between them make it smoother. For a first one with a child, start with 10 to 15 so they get to see it work."},
+        {"q": "What paper works besides sticky notes?", "a": "Anything thin and bound on one edge. A small memo pad works well. If you use loose sheets, clip or staple one edge."},
+        {"q": "What age can kids make a flipbook?", "a": "If your child can draw a circle, you can make a bouncing ball flipbook together. With younger kids, sketch lightly and let them trace or color."},
+        {"q": "How do I turn a paper flipbook into a video?", "a": "Set the iPhone Camera app to Video and film the flipbook up close as you flip it. Bright light and a steady phone make it much easier to see."}
+      ]
+    },
+    "ja": {
+      "title": "パラパラ漫画の作り方：子どもと付箋で作る簡単な方法",
+      "description": "子どもと一緒にパラパラ漫画を作る方法。付箋やメモ帳の選び方、最後のページから透かして描くコツ、年齢別のかんたんなお題までまとめました。",
+      "h1": "子どもと作るパラパラ漫画の作り方",
+      "answer": "<p><b>パラパラ漫画は、少しずつ違う絵を何枚も描いて速くめくると、絵が動いて見える本です。</b>付箋ひと束か薄いメモ帳と鉛筆があれば、子どもとすぐに作れます。</p><p>コツは3つ。<b>いちばん後ろのページから描き</b>、上に1枚重ねて<b>下の絵を透かしながら少しだけ変えて描き</b>、絵はめくる側の<b>端の近く</b>に描きます。最初ははずむボールのような単純な動きから始めると、子どももすぐに成功できます。</p>",
+      "steps": [
+        {"name": "薄い紙の束を用意する", "text": "付箋や薄いメモ帳のように、<b>片側がとじてあって下のページが透けて見える紙</b>が向いています。厚い紙はめくりにくく、下の絵も見えません。鉛筆、消しゴム、色を塗るペンも用意します。"},
+        {"name": "動きを1つ決める", "text": "「ボールがはずむ」「花が咲く」のように<b>動きは1つだけ</b>にします。最初と最後の絵を子どもと先に話しておくと、あいだの絵が描きやすくなります。"},
+        {"name": "いちばん後ろのページから描く", "text": "めくったときに最後に見えるページ、つまり<b>束のいちばん下のページ</b>に最初の絵を描きます。こうすると上に1枚重ねたとき、下の絵が透けてなぞれます。絵はとじてある側ではなく、めくる側の端の近くに描きます。"},
+        {"name": "1枚重ねて少しだけ変える", "text": "上に1枚重ね、透けた絵をなぞりながら、ボールなら指先の半分くらいだけずらします。変える幅が小さいほど動きがなめらかになります。小さい子なら、親が鉛筆でうすく描いて子どもになぞってもらってもかまいません。"},
+        {"name": "何枚か描いたらめくってみる", "text": "何枚か描くごとに、親指で束をパラパラめくってみます。動くのが見えると、子どもは最後まで夢中で描きます。動きが飛ぶところは、あいだに1枚足して描けばOKです。"},
+        {"name": "色を塗って動画に残す", "text": "描き終えたら色を塗り、表紙にタイトルと名前を書きます。iPhone のカメラ App のビデオでめくるところを撮っておけば、紙が傷んでも残り、家族にも送れます。"}
+      ],
+      "sections": [
+        {"h2": "年齢別・かんたんなお題", "html": "<table><tr><th>年齢(目安)</th><th>お題</th><th>枚数</th></tr><tr><td>4〜5歳</td><td>はずむボール、大きくなる丸、笑顔に変わる顔</td><td>10〜15枚</td></tr><tr><td>6〜7歳</td><td>咲いていく花、飛び立つロケット、泳ぐ魚</td><td>15〜20枚</td></tr><tr><td>8歳以上</td><td>ぴょんと跳ねるウサギ、走る車、短いお話</td><td>20枚以上</td></tr></table><p>年齢はあくまで目安です。子どもが飽きる前に描き終えられる枚数にしましょう。</p>"},
+        {"h2": "うまくいかないとき", "html": "<ul><li><b>動きがカクカクする</b>:1枚ごとに変える幅を小さくするか、あいだのページを増やします。</li><li><b>めくると絵が見えない</b>:とじてある側の絵は隠れます。めくる側の端に寄せて描きましょう。</li><li><b>下の絵が透けない</b>:もっと薄い紙を使うか、窓に当てて描きます。</li><li><b>子どもが途中でやめてしまう</b>:親と1枚ずつ交代で描くか、枚数を減らしてその日のうちに仕上げます。</li></ul>"}
+      ],
+      "app": "<p>Palang Book は、同じことを紙の代わりに iPad・iPhone の画面でできるアプリです。はずむボール、ぴょんと跳ねるウサギ、咲いていく花などの<b>なぞり描きセット</b>にはうすい下絵が入っていて、<b>前のページの絵がうっすら透けて</b>見えるので続きを描くのもかんたんです。再生を押すと下絵は消えて、子どもの絵だけが動き出します。下絵なしの<b>白紙のパラパラ漫画</b>も作れ、ボタンはすべて絵なので字が読めない子でも使えます。スタンプで飾り、アニメをくり返し再生しながら<b>子どもの声を録音</b>していっしょに残し、写真 App に動画として保存して家族と共有できます。指でも Apple Pencil でも描けます。</p>",
+      "app_note": " · なぞり描き3セット・作品の保存3つ・録音15秒までは無料、買い切りプランで全部使えます(サブスクリプションではありません)",
+      "faq": [
+        {"q": "パラパラ漫画は何枚あれば動いて見えますか?", "a": "10枚でも動きは見えます。枚数が多く、1枚ごとの変化が小さいほどなめらかに動きます。子どもと初めて作るときは10〜15枚から始めて、まず成功する体験をしましょう。"},
+        {"q": "付箋以外にどんな紙がいいですか?", "a": "片側がとじてあり、下のページが透ける薄い紙なら大丈夫です。小さなメモ帳が使いやすく、1枚ずつの紙なら片側をクリップかホチキスで留めます。"},
+        {"q": "何歳から子どもと作れますか?", "a": "丸が描ければ、はずむボールのパラパラ漫画は一緒に作れます。小さい子なら、親がうすく描いて子どもがなぞる・色を塗るように分担しましょう。"},
+        {"q": "作ったパラパラ漫画を動画に残すには?", "a": "iPhone のカメラ App をビデオにして、パラパラめくるところを近くで撮ります。明るい場所でスマホを固定して撮ると見やすくなります。"}
+      ]
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "app": "suksuk",
+  "updated": "2026-12-18",
+  "related": ["stop-impulse-buying"],
+  "langs": {
+    "ko": {
+      "title": "아이 용돈 교육 시작하는 법: 언제, 얼마나, 어떻게 줄까",
+      "description": "아이 용돈 교육은 정해진 날 정해진 금액을 주고, 아이가 직접 쓰고 모으게 하는 데서 시작합니다. 시작 시기, 금액 정하는 법, 쓰기 · 모으기 · 나누기 나누기, 용돈 기입장 쓰는 법을 부모 관점에서 정리했습니다.",
+      "h1": "아이 용돈 교육 시작하는 법",
+      "answer": "<p><b>정해진 날, 정해진 금액을 주고, 그 안에서 아이가 직접 고르게 하는 것</b>이 용돈 교육의 시작입니다. 부모가 대신 사 주던 것 가운데 몇 가지를 '이제 네 용돈으로 사는 것' 으로 넘기면 아이는 고르고, 모자라고, 모으는 경험을 하게 됩니다.</p><p>시작은 아이가 숫자를 세고 '이건 얼마야' 를 이해할 때가 좋습니다. 처음에는 짧은 주기(일주일)로 작게 시작하고, 쓰기 · 모으기를 나눠 주면 저축이 눈에 보입니다. 아래 순서는 종이와 저금통, iPhone 기본 앱으로 할 수 있습니다.</p>",
+      "steps": [
+        {"name": "용돈으로 살 것을 함께 정하기", "text": "간식 · 문구 · 장난감처럼 아이가 자주 사 달라는 것 가운데 몇 가지를 정해, 앞으로는 용돈으로 산다고 아이와 함께 약속합니다. 이 목록이 있어야 용돈이 '공짜 돈' 이 아니라 책임지는 돈이 됩니다."},
+        {"name": "금액과 주는 날 정하기", "text": "위 목록에 한 주 동안 드는 돈을 어림해 금액을 정합니다. 처음에는 일주일에 한 번, 같은 요일에 줍니다. 아이가 잘 해내면 2주 · 한 달로 늘려 더 길게 계획하는 연습을 시킵니다."},
+        {"name": "미리 알림으로 용돈 날 고정하기", "text": "iPhone 미리 알림 앱에서 '용돈 주는 날' 을 만들고 반복을 매주로 정합니다. 부모가 잊지 않고 제때 주는 것이 약속을 지키는 모습을 보여 주는 첫 교육입니다."},
+        {"name": "쓰기 · 모으기 통을 나누기", "text": "저금통이나 봉투를 두 개(또는 나누기까지 세 개) 두고, 받은 날 바로 나눠 넣게 합니다. 모으기 통에는 사고 싶은 것의 사진과 가격을 붙여 두면 목표가 생깁니다."},
+        {"name": "용돈 기입장 쓰기", "text": "공책이나 메모 앱에 날짜 · 받은 돈 · 쓴 돈 · 남은 돈을 적습니다. 어린 아이는 부모가 옆에서 함께 쓰고, 한 주가 끝나면 '무엇이 가장 좋았어?', '다음엔 어떻게 할래?' 를 짧게 이야기합니다."},
+        {"name": "모자라도 미리 더 주지 않기", "text": "용돈이 떨어져도 다음 용돈 날까지 기다리게 합니다. 이때 겪는 아쉬움이 다음 주에 나눠 쓰는 법을 가르쳐 줍니다. 대신 정말 필요한 것(학용품 등)은 부모가 사 주는 것과 구분해 둡니다."}
+      ],
+      "sections": [
+        {"h2": "정해진 용돈 vs 집안일 보상", "html": "<table><tr><th></th><th>정해진 용돈 (정액)</th><th>집안일 보상</th></tr><tr><td>방식</td><td>정해진 날 같은 금액</td><td>심부름 · 집안일을 하면 줌</td></tr><tr><td>좋은 점</td><td>계획 세우기 · 저축 연습에 좋음</td><td>일한 만큼 번다는 걸 배움</td></tr><tr><td>주의할 점</td><td>그냥 받는 돈으로 여기지 않게 살 것 목록을 정해야 함</td><td>모든 집안일에 돈을 바라게 될 수 있음</td></tr></table><p>많은 집이 둘을 섞습니다. 기본 용돈은 정액으로 주고, 가족 모두 하는 일(제 방 정리 등)은 보상 없이, 그 밖의 추가 일만 보상하는 식입니다.</p>"},
+        {"h2": "나이에 맞게 늘려 가기", "html": "<ul><li><b>처음</b>: 동전 · 지폐를 구분하고 '이걸로 무엇을 살 수 있는지' 를 아는 단계. 주기는 짧게, 금액은 작게.</li><li><b>익숙해지면</b>: 모으기 목표를 하나 정하고 몇 주를 모아 사 보기. 기다리면 더 큰 것을 살 수 있다는 걸 겪게 합니다.</li><li><b>더 크면</b>: 주기를 한 달로 늘리고, 스스로 예산을 짜게 합니다. 저축에 '이자' 를 붙여 주면 오래 둘수록 늘어나는 걸 직접 봅니다.</li></ul><p>세뱃돈 · 용돈 외 큰돈은 전부 아이에게 맡기기보다 일부를 아이 이름의 통장에 넣고 함께 통장을 보는 것도 좋은 공부가 됩니다.</p>"}
+      ],
+      "app": "<p>쑥쑥용돈은 우리 집만의 화폐로 용돈 교육을 연습하는 앱입니다. 부모가 <b>중앙은행</b>이 되어 콩 · 별처럼 이름 붙인 화폐로 용돈을 주고, 지급 · 차감은 <b>PIN 으로 잠긴 부모 모드</b>에서만 합니다. 간식 · 게임 시간처럼 집에서 쓰는 것에 가격표를 붙인 <b>우리집 가게</b>에서 아이가 직접 골라 결제하고, <b>저축통장</b>에는 부모가 정한 이율로 매주 복리 이자가 붙습니다. 하루에 한 번 시세가 바뀌는 연습용 펀드 세 가지로 위험과 수익을 비교해 보고, 모든 돈의 이동은 장부에 남습니다. 필요와 욕구 · 기회비용 · 복리 · 인플레이션 · 예산까지 <b>10단계 부모 가이드</b>로 아이와 이야기할 수 있고, 아이 폰을 그 아이 전용 화면으로 바꾸는 자녀 폰 모드도 있습니다.</p>",
+      "app_note": " · 아이 2명 · 가게 물품 10개까지 무료, 아이 · 물품 무제한과 투자 상품 직접 만들기는 Plus, 바코드 결제 · 물가 상승 체험 · iCloud 동기화는 Pro",
+      "faq": [
+        {"q": "아이 용돈은 몇 살부터 주나요?", "a": "정해진 나이보다 아이가 숫자를 세고 물건마다 값이 있다는 걸 이해하는지가 기준입니다. 그때부터 작은 금액을 일주일 단위로 주면서 시작하면 됩니다."},
+        {"q": "용돈은 얼마가 적당한가요?", "a": "집마다 다릅니다. 다른 집 금액보다, 용돈으로 사기로 한 것들에 한 주 동안 드는 돈을 기준으로 정하는 편이 아이에게도 설명하기 쉽습니다."},
+        {"q": "아이가 용돈을 하루 만에 다 쓰면요?", "a": "다음 용돈 날까지 더 주지 않고 기다리게 하는 것이 가장 큰 공부입니다. 혼내기보다 한 주가 끝날 때 어떻게 나눠 쓰면 좋았을지 함께 이야기해 보세요."},
+        {"q": "용돈 기입장은 꼭 써야 하나요?", "a": "꼭 매일이 아니어도 됩니다. 한 주에 한 번 받은 돈 · 쓴 돈 · 남은 돈만 적어도 돈이 어디로 갔는지 돌아보는 습관이 생깁니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Start Giving Kids an Allowance (and Teach Them About Money)",
+      "description": "Teaching kids about money starts with a set allowance on a set day that they manage themselves. When to start, how to pick an amount, spend and save jars, and tracking it together, for parents.",
+      "h1": "How to start an allowance that teaches kids about money",
+      "answer": "<p><b>Give a set amount on a set day, and let your child make the choices within it.</b> Hand over a few things you used to buy for them, like treats or small toys, as \"things your allowance pays for now.\" That's how kids get to choose, run short and save up.</p><p>A good time to start is when your child can count and understands that things cost money. Start small with a weekly allowance, and split it into spend and save so saving is something they can see. The steps below need only paper, a couple of jars and the apps already on your iPhone.</p>",
+      "steps": [
+        {"name": "Agree on what the allowance pays for", "text": "Pick a few things your child often asks for, such as snacks, stickers or small toys, and agree together that from now on they come out of the allowance. Without that list, the allowance feels like free money instead of money they're responsible for."},
+        {"name": "Set the amount and the day", "text": "Estimate what those things cost in a week, and use that as the amount. Start with once a week on the same day. As your child gets the hang of it, stretch it to every two weeks or monthly so they practice planning further ahead."},
+        {"name": "Put allowance day in Reminders", "text": "In the Reminders app, create \"Allowance day\" and set it to repeat weekly. Paying on time, every time, is the first lesson: it shows a promise being kept."},
+        {"name": "Use separate jars for spend and save", "text": "Set out two jars or envelopes (three if you add give) and have your child split the money as soon as they get it. Tape a picture and the price of something they want to the save jar so they have a goal."},
+        {"name": "Keep a simple money log", "text": "In a notebook or the Notes app, write the date, money in, money out and what's left. Sit with younger kids while they do it, and at the end of the week ask, \"What was the best thing you bought?\" and \"What would you do differently?\""},
+        {"name": "Don't top it up early", "text": "If the money runs out, let them wait until the next allowance day. That small disappointment teaches pacing better than any talk. Keep real needs, like school supplies, separate as things you still buy."}
+      ],
+      "sections": [
+        {"h2": "Fixed allowance vs. paying for chores", "html": "<table><tr><th></th><th>Fixed allowance</th><th>Paid chores</th></tr><tr><td>How it works</td><td>Same amount on the same day</td><td>Money for jobs done</td></tr><tr><td>Good for</td><td>Planning and saving</td><td>Learning that work earns money</td></tr><tr><td>Watch out for</td><td>Needs a clear list of what it covers, or it feels like free money</td><td>Kids may expect pay for every chore</td></tr></table><p>Many families mix the two: a base allowance, everyday family chores (like tidying their room) unpaid, and extra jobs paid.</p>"},
+        {"h2": "Growing it as they grow", "html": "<ul><li><b>Starting out</b>: telling coins and bills apart and learning what money can buy. Short periods, small amounts.</li><li><b>Once it's routine</b>: set one savings goal and save for a few weeks to buy it. Kids learn that waiting can get them something bigger.</li><li><b>Older kids</b>: switch to monthly and let them make their own budget. Paying \"interest\" on what they save shows how money grows the longer it sits.</li></ul><p>For bigger gifts of money, putting part of it in a savings account in your child's name and checking it together is a good lesson too.</p>"}
+      ],
+      "app": "<p>SukSuk Pocket Money lets your family practice all of this with a currency of your own. Parents act as the <b>central bank</b> and pay allowance in a currency you name yourself, like Beans or Stars; giving and taking money only happens in <b>Parent Mode, locked with a PIN</b>. Kids pick and pay in the <b>Family Shop</b>, where you put price tags on things like snacks and game time, and their <b>savings account</b> earns weekly compound interest at a rate you set. Three practice funds whose prices change once a day let them compare risk and return, and every movement of money is logged. A <b>10-step parent guide</b> covers needs and wants, opportunity cost, compound interest, inflation and budgeting, and Child Phone Mode turns your child's phone into a screen just for them.</p>",
+      "app_note": " · Free for 2 kids and 10 shop items. Plus removes those limits and lets you create your own investments; Pro adds barcode payments, the inflation lesson and iCloud sync",
+      "faq": [
+        {"q": "What age should kids start getting an allowance?", "a": "Readiness matters more than a specific age: start when your child can count and understands that things cost money. Begin with a small weekly amount."},
+        {"q": "How much allowance should I give?", "a": "It varies by family. Rather than matching other families, base it on what the things your child is now responsible for cost in a week. That also makes it easy to explain."},
+        {"q": "What if my child spends it all in one day?", "a": "Let them wait until the next allowance day without topping it up. That's the lesson. Instead of scolding, talk at the end of the week about how they could spread it out next time."},
+        {"q": "Should allowance be tied to chores?", "a": "Many families do a mix: a base allowance that isn't tied to chores, unpaid everyday family jobs, and pay for extra work. It keeps the allowance for learning to manage money and chores for being part of the family."}
+      ]
+    },
+    "ja": {
+      "title": "子どものお小遣い教育の始め方: いつから・いくら・どう渡す",
+      "description": "お小遣い教育は、決まった日に決まった額を渡し、子ども自身に使わせ、ためさせることから始まります。始める時期、金額の決め方、使う・ためるの分け方、お小遣い帳のつけ方を親の目線でまとめました。",
+      "h1": "子どものお小遣い教育の始め方",
+      "answer": "<p><b>決まった日に決まった額を渡し、その中で子ども自身に選ばせる</b>のがお小遣い教育の始まりです。親が代わりに買っていたもののうちいくつかを「これからはお小遣いで買うもの」にすると、子どもは選ぶ・足りなくなる・ためる、を体験します。</p><p>始めどきは、数を数えられて「これはいくら」が分かるようになったころです。最初は1週間ごとに少額から始め、使う・ためるを分けると貯金が目に見えます。以下は紙と貯金箱、iPhoneの標準Appだけでできます。</p>",
+      "steps": [
+        {"name": "お小遣いで買うものを一緒に決める", "text": "おやつ・文房具・小さなおもちゃなど、子どもがよく欲しがるもののうちいくつかを、これからはお小遣いで買うと一緒に約束します。このリストがあると、お小遣いが「もらえるだけのお金」ではなく責任をもつお金になります。"},
+        {"name": "金額と渡す日を決める", "text": "リストのものに1週間でかかるお金を見積もり、それを金額にします。最初は週に1回、同じ曜日に渡します。慣れてきたら2週間・1か月に延ばし、先を見て計画する練習をさせます。"},
+        {"name": "リマインダーで渡す日を固定する", "text": "iPhoneのリマインダーAppで「お小遣いの日」を作り、繰り返しを毎週にします。親が忘れずに決まった日に渡すことが、約束を守る姿を見せる最初の教育です。"},
+        {"name": "使う・ためるの入れ物を分ける", "text": "貯金箱や封筒を2つ(寄付も入れるなら3つ)用意し、もらった日にすぐ分けて入れさせます。ためる箱に欲しいものの写真と値段を貼っておくと目標ができます。"},
+        {"name": "お小遣い帳をつける", "text": "ノートやメモAppに日付・もらったお金・使ったお金・残りを書きます。小さい子は親がそばで一緒に書き、1週間の終わりに「何がいちばんよかった?」「次はどうする?」と短く話します。"},
+        {"name": "足りなくても前借りさせない", "text": "お小遣いがなくなっても次の日まで待たせます。そのときの残念な気持ちが、次の週に分けて使うことを教えてくれます。ただし学用品など本当に必要なものは、親が買うものとして分けておきます。"}
+      ],
+      "sections": [
+        {"h2": "定額制と報酬制のちがい", "html": "<table><tr><th></th><th>定額制</th><th>報酬制(お手伝い)</th></tr><tr><td>しくみ</td><td>決まった日に同じ額</td><td>お手伝いをしたら渡す</td></tr><tr><td>よい点</td><td>計画や貯金の練習になる</td><td>働いた分だけ得られると学べる</td></tr><tr><td>気をつけたい点</td><td>何に使うお金かを決めないと、ただもらえるお金になる</td><td>どんな家事にもお金を求めるようになりやすい</td></tr></table><p>両方を組み合わせる家庭も多くあります。基本は定額で渡し、自分の部屋の片付けのような家族みんなでやることは無報酬、それ以外の追加のお手伝いだけ報酬にする、という形です。</p>"},
+        {"h2": "成長に合わせて広げていく", "html": "<ul><li><b>はじめ</b>: 硬貨とお札を見分け、何が買えるかを知る段階。期間は短く、金額は小さく。</li><li><b>慣れてきたら</b>: ためる目標をひとつ決め、何週間かためて買ってみる。待てばもっと大きなものが買えることを体験させます。</li><li><b>もっと大きくなったら</b>: 月1回に延ばし、自分で予算を立てさせます。貯金に「利子」をつけてあげると、長く置くほど増えることを自分の目で見られます。</li></ul><p>お年玉のような大きなお金は、全部を子どもに任せるより一部を子ども名義の口座に入れ、一緒に通帳を見るのもよい勉強になります。</p>"}
+      ],
+      "app": "<p>スクスクお小遣いは、わが家だけのお金でお小遣い教育を練習できるアプリです。親が<b>中央銀行</b>になって、まめ・ほしのように名前をつけたお金でお小遣いを渡し、渡す・引くは<b>PINでロックされた保護者モード</b>でだけ行います。おやつ・ゲーム時間など家で使うものに値札をつけた<b>わが家のおみせ</b>で子どもが自分で選んで支払い、<b>貯金口座</b>には親が決めた利率で毎週複利の利子がつきます。1日に1回値段が変わる練習用ファンド3種類でリスクとリターンを比べられ、お金の動きはすべて帳簿に残ります。必要とほしい・機会費用・複利・インフレ・予算づくりまでの<b>10ステップの保護者ガイド</b>で子どもと話し合え、子どものスマホをその子専用の画面にする子どものスマホモードもあります。</p>",
+      "app_note": " · 子ども2人・おみせの品物10個まで無料。子どもと品物の無制限、投資商品の自作はPlus、バーコード支払い・物価上昇の体験・iCloud同期はPro",
+      "faq": [
+        {"q": "お小遣いは何歳から渡せばいいですか?", "a": "決まった年齢より、数を数えられて、ものにはそれぞれ値段があると分かっているかが目安です。そのころから少額を1週間単位で渡して始めましょう。"},
+        {"q": "お小遣いの金額はいくらが適当ですか?", "a": "家庭によって違います。よその家の金額より、お小遣いで買うと決めたものに1週間でかかるお金を基準にすると、子どもにも説明しやすくなります。"},
+        {"q": "1日で全部使ってしまったら?", "a": "次のお小遣いの日まで足さずに待たせることがいちばんの勉強です。叱るより、週の終わりにどう分けて使えばよかったかを一緒に話してみましょう。"},
+        {"q": "お小遣い帳は必ずつけるべきですか?", "a": "毎日でなくてもかまいません。週に1回、もらったお金・使ったお金・残りを書くだけでも、お金がどこへ行ったかをふり返る習慣がつきます。"}
+      ]
+    }
+  }
+}

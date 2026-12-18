@@ -1,0 +1,85 @@
+{
+  "app": "moonlitarcade",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "라이어 게임 방법: 폰 한 대로 하는 규칙과 진행 순서",
+      "description": "카드 없이 폰 한 대로 라이어 게임을 하는 법. 진행자가 제시어를 몰래 보여 주는 순서, 설명 · 투표 · 라이어의 마지막 추측까지 규칙과 제시어 고르는 요령을 정리했습니다.",
+      "h1": "라이어 게임 방법: 폰 한 대로 하는 규칙과 순서",
+      "answer": "<p><b>라이어 게임은 모두 같은 제시어를 받는데 한 명(라이어)만 모르는 게임입니다.</b> 돌아가며 제시어를 한 마디씩 설명하고, 투표로 라이어를 찾습니다. 라이어가 잡혀도 제시어를 맞히면 라이어가 이깁니다.</p><p>폰 한 대로 하려면 <b>게임에 참여하지 않는 진행자 한 명</b>이 폰 메모 앱에 제시어를 적어 한 사람씩 몰래 보여 주면 됩니다. 라이어에게만 '라이어' 라고 적힌 화면을 보여 줍니다. 3명부터 할 수 있고, 5~8명일 때 가장 재미있습니다.</p>",
+      "steps": [
+        {"name": "진행자와 주제 정하기", "text": "한 명이 진행자를 맡습니다. 진행자는 음식 · 동물 · 장소 · 직업처럼 <b>주제(카테고리)</b>를 정해 모두에게 말하고, 그 주제 안에서 제시어 하나(예: 동물 ▸ 펭귄)를 혼자 정합니다."},
+        {"name": "라이어를 몰래 정하기", "text": "진행자는 참가자들을 둘러보고 라이어 한 명을 마음속으로 고릅니다. 공정하게 하고 싶으면 참가자들이 각자 숫자를 하나씩 말하게 하고, 진행자가 미리 메모해 둔 숫자를 고른 사람을 라이어로 합니다."},
+        {"name": "한 사람씩 화면 보여 주기", "text": "메모 앱에 제시어를 크게 적고, 한 사람씩 불러 화면을 보여 줍니다. 라이어 차례가 오면 미리 써 둔 '라이어' 메모를 보여 줍니다. 다른 사람이 화면을 엿보지 못하게 등을 돌리거나 방 밖에서 보여 주세요."},
+        {"name": "돌아가며 한 마디씩 설명", "text": "정한 순서대로 한 사람씩 제시어를 <b>한 문장</b>으로 설명합니다. 너무 정확하게 말하면 라이어가 제시어를 눈치채고, 너무 모호하게 말하면 라이어로 의심받습니다. 라이어는 남의 설명을 듣고 아는 척합니다. 한 바퀴 또는 두 바퀴 돕니다."},
+        {"name": "투표로 라이어 지목", "text": "셋을 세고 동시에 라이어라고 생각하는 사람을 손가락으로 가리킵니다. 표를 가장 많이 받은 사람이 라이어가 아니면 <b>라이어의 승리</b>입니다. 동점이면 그 사람들끼리 한 마디씩 더 하고 다시 투표합니다."},
+        {"name": "라이어의 마지막 추측", "text": "지목된 사람이 진짜 라이어라면 제시어를 맞힐 기회를 한 번 줍니다. 맞히면 라이어의 역전승, 틀리면 나머지 사람들의 승리입니다. 다음 판은 진행자를 바꿔 가며 합니다."}
+      ],
+      "sections": [
+        {"h2": "인원별로 이렇게 하면 좋아요", "html": "<table><tr><th>인원</th><th>라이어 수</th><th>설명 바퀴</th></tr><tr><td>3~4명</td><td>1명</td><td>두 바퀴</td></tr><tr><td>5~8명</td><td>1명</td><td>한 바퀴, 헷갈리면 한 바퀴 더</td></tr><tr><td>9명 이상</td><td>1~2명</td><td>한 바퀴 (한 마디를 짧게)</td></tr></table><p>라이어를 2명으로 하면 라이어끼리도 서로 모르게 합니다. 처음 하는 모임이라면 1명으로 시작하는 편이 규칙이 쉽습니다.</p>"},
+        {"h2": "제시어 고르는 요령", "html": "<ul><li><b>모두가 아는 말</b>: 떡볶이 · 편의점 · 소방관처럼 누구나 한 마디는 할 수 있는 단어가 좋습니다.</li><li><b>주제는 넓게</b>: 주제가 좁으면 라이어가 쉽게 맞힙니다. '과일' 보다 '음식' 이 낫습니다.</li><li><b>고유명사는 피하기</b>: 특정 연예인 · 가게 이름은 모르는 사람이 억울하게 의심받습니다.</li><li><b>미리 목록 만들기</b>: 진행자가 메모 앱에 주제별 단어를 10개쯤 적어 두면 판마다 고민하지 않아도 됩니다.</li></ul>"}
+      ],
+      "app": "<p>모두 아이폰이 있다면 진행자 없이도 됩니다. 달빛 오락실의 <b>라이어 게임</b>은 가까운 아이폰끼리 인터넷 없이 연결해 3명부터 15명까지 함께하고, 앱이 주제와 제시어를 뽑아 <b>각자의 화면에만</b> 보여 줍니다. 그래서 진행자까지 모두 게임에 참여할 수 있습니다. 설명 차례와 시간은 화면이 알려 주고, 투표는 누가 마쳤는지만 보이다가 한꺼번에 공개됩니다. 라이어가 잡히면 같은 주제의 보기 중에서 제시어를 고르는 마지막 기회가 주어집니다. 처음이라면 봇과 함께 해 보는 <b>게임방법 모드</b>로 규칙을 익힐 수 있습니다.</p>",
+      "app_note": " · 라이어 게임 방 만들기 · 참가는 무료, 달빛 결사 · 달 없는 밤 방 만들기는 Pro",
+      "faq": [
+        {"q": "라이어 게임은 몇 명부터 할 수 있나요?", "a": "3명부터 됩니다. 다만 3명이면 라이어가 쉽게 드러나서, 설명을 두 바퀴 돌리거나 주제를 넓게 잡는 편이 좋습니다. 5~8명일 때 추리하는 재미가 가장 큽니다."},
+        {"q": "진행자 없이 폰 한 대로 할 수는 없나요?", "a": "제시어를 정하는 사람은 답을 알게 되므로 그 사람은 라이어를 맞히는 쪽에 공정하게 낄 수 없습니다. 폰 한 대라면 판마다 진행자를 돌아가며 맡는 방법이 가장 깔끔합니다. 모두 휴대폰이 있다면 제시어를 뽑아 각자 화면에 보여 주는 앱을 쓰면 진행자 없이 할 수 있습니다."},
+        {"q": "라이어가 제시어를 맞히면 무조건 이기나요?", "a": "흔히 쓰는 규칙에서는 그렇습니다. 지목당한 라이어가 제시어를 맞히면 라이어가 이기고, 틀리면 나머지가 이깁니다. 모임에 따라 이 기회를 빼기도 하니 시작 전에 정해 두세요."},
+        {"q": "라이어 게임과 마피아 게임은 무엇이 다른가요?", "a": "마피아 게임은 밤과 낮을 오가며 역할마다 다른 행동을 하고 여러 판에 걸쳐 사람이 빠집니다. 라이어 게임은 제시어 하나로 한 판이 몇 분 안에 끝나서, 처음 만난 사이의 아이스브레이킹에 쓰기 좋습니다."}
+      ]
+    },
+    "en": {
+      "title": "How to Play the Liar Game (Imposter Word Game) with One Phone",
+      "description": "Play the Liar Game, also called the imposter word game, with just one phone. How the host shows the secret word, the clue round, the vote and the liar's last guess, plus tips for picking words.",
+      "h1": "How to play the Liar Game with one phone",
+      "answer": "<p><b>In the Liar Game, everyone gets the same secret word except one player: the Liar.</b> Players take turns giving a one-line clue about the word, then vote on who the Liar is. Even if the Liar is caught, they win by guessing the word.</p><p>To play with a single phone, have <b>one person sit out as the host</b>. The host types the word into the Notes app and shows it to each player privately, showing the Liar a note that just says “LIAR.” You need at least 3 players, and it's most fun with 5 to 8.</p>",
+      "steps": [
+        {"name": "Pick a host and a category", "text": "One person hosts. The host announces a <b>category</b> to everyone, such as food, animals, places or jobs, and secretly picks one word from it, like animals ▸ penguin."},
+        {"name": "Choose the Liar in secret", "text": "The host quietly picks one player to be the Liar. To make it fair, the host can write down a number, have each player call out a number, and whoever says the written number is the Liar."},
+        {"name": "Show the screen one at a time", "text": "Type the word in large text in a note and call players over one by one to see it. When it's the Liar's turn, show a second note that says “LIAR.” Turn away from the group or step out of the room so nobody can peek."},
+        {"name": "Give one clue each", "text": "Going around in order, each player describes the word in <b>one sentence</b>. Too specific and the Liar figures out the word. Too vague and people suspect you. The Liar listens and bluffs along. Go around once or twice."},
+        {"name": "Vote on the Liar", "text": "Count to three and everyone points at the person they suspect. If the player with the most votes isn't the Liar, <b>the Liar wins</b>. On a tie, the tied players each give one more clue and everyone votes again."},
+        {"name": "The Liar's last guess", "text": "If the accused player really is the Liar, they get one chance to guess the word. A correct guess steals the win. A wrong guess means everyone else wins. Rotate the host each round."}
+      ],
+      "sections": [
+        {"h2": "Setup by group size", "html": "<table><tr><th>Players</th><th>Liars</th><th>Clue rounds</th></tr><tr><td>3 to 4</td><td>1</td><td>Two</td></tr><tr><td>5 to 8</td><td>1</td><td>One, add a second if it's close</td></tr><tr><td>9 or more</td><td>1 or 2</td><td>One, with short clues</td></tr></table><p>With two Liars, they shouldn't know about each other either. For a new group, start with one Liar so the rules stay simple.</p>"},
+        {"h2": "How to pick good words", "html": "<ul><li><b>Words everyone knows</b>: pizza, airport or firefighter work well because anyone can say something about them.</li><li><b>Broad categories</b>: a narrow category makes the word easy to guess. “Food” beats “fruit.”</li><li><b>Skip proper names</b>: a specific celebrity or store unfairly trips up whoever hasn't heard of it.</li><li><b>Make a list ahead of time</b>: the host can keep ten or so words per category in Notes so each round starts fast.</li></ul>"}
+      ],
+      "app": "<p>If everyone has an iPhone, you don't need a host at all. <b>Liar Game</b> in Moonlit Arcade connects nearby iPhones with no internet for 3 to 15 players, draws the category and word for you and shows it <b>only on each player's own screen</b>, so the whole group can play. The screen tells everyone whose turn it is to give a clue and how long they have, and the vote shows only who has voted until all votes are revealed at once. A caught Liar gets a final chance to pick the word from a list of choices in the same category. New to the game? The <b>how-to-play mode</b> walks you through it with bots.</p>",
+      "app_note": " · Hosting and joining Liar Game is free. Hosting Moonlit Order and Moonless Night needs Pro",
+      "faq": [
+        {"q": "How many players do you need?", "a": "Three is the minimum. With three, the Liar stands out quickly, so do two clue rounds or pick a broad category. It's most fun with 5 to 8 players."},
+        {"q": "Can we play with one phone and no host?", "a": "Whoever picks the word knows the answer, so they can't fairly hunt for the Liar. With one phone, the cleanest fix is to take turns hosting each round. If everyone has a phone, an app that deals the word to each screen lets the whole group play."},
+        {"q": "Is this the same as Spyfall or the imposter game?", "a": "It's the same family of games. In Spyfall the spy doesn't know a location. In the Liar Game the Liar doesn't know a word from a named category, and can win by guessing it after being caught."},
+        {"q": "Does the Liar always win if they guess the word?", "a": "In the usual rules, yes: a caught Liar who names the word wins, and a wrong guess hands the win to everyone else. Some groups skip the guess, so agree before you start."}
+      ]
+    },
+    "ja": {
+      "title": "ライアーゲームのやり方：スマホ1台で遊ぶルールと進め方",
+      "description": "カードなしでスマホ1台あればできるライアーゲームの遊び方。司会がお題をこっそり見せる手順、説明・投票・ライアーの最後の推理までのルールと、お題の選び方をまとめました。",
+      "h1": "ライアーゲームのやり方：スマホ1台で遊ぶルールと手順",
+      "answer": "<p><b>ライアーゲームは、全員が同じお題を受け取るのに1人(ライアー)だけが知らないゲームです。</b>順番にお題を一言ずつ説明し、投票でライアーを探します。ライアーは見つかっても、お題を当てれば逆転勝ちです。</p><p>スマホ1台で遊ぶなら、<b>ゲームに参加しない司会を1人</b>決め、メモ App にお題を書いて1人ずつこっそり見せます。ライアーには「ライアー」と書いた画面を見せます。3人から遊べて、5〜8人がいちばん盛り上がります。</p>",
+      "steps": [
+        {"name": "司会とテーマを決める", "text": "1人が司会になります。司会は食べ物・動物・場所・職業などの<b>テーマ</b>を全員に伝え、その中からお題を1つ(例:動物 ▸ ペンギン)ひとりで決めます。"},
+        {"name": "ライアーをこっそり決める", "text": "司会がライアーを1人、心の中で選びます。公平にしたいときは、司会が数字を1つメモしておき、参加者に順番に数字を言ってもらい、その数字を言った人をライアーにします。"},
+        {"name": "1人ずつ画面を見せる", "text": "メモ App にお題を大きく書き、1人ずつ呼んで画面を見せます。ライアーの番には、別に用意した「ライアー」のメモを見せます。ほかの人に見えないよう、背を向けるか部屋の外で見せましょう。"},
+        {"name": "順番に一言ずつ説明", "text": "決めた順番で、1人ずつお題を<b>一文</b>で説明します。具体的すぎるとライアーにお題がばれ、あいまいすぎると自分が疑われます。ライアーはみんなの説明を聞いて知っているふりをします。1周か2周します。"},
+        {"name": "投票でライアーを指名", "text": "3つ数えて、全員いっせいにライアーだと思う人を指さします。いちばん多く指された人がライアーでなければ<b>ライアーの勝ち</b>です。同数なら、その人たちがもう一言ずつ説明して再投票します。"},
+        {"name": "ライアーの最後の推理", "text": "指名された人が本当にライアーなら、お題を当てるチャンスを1回あげます。当たればライアーの逆転勝ち、外れればほかの全員の勝ちです。次の回は司会を交代します。"}
+      ],
+      "sections": [
+        {"h2": "人数ごとのおすすめ", "html": "<table><tr><th>人数</th><th>ライアーの数</th><th>説明の周回</th></tr><tr><td>3〜4人</td><td>1人</td><td>2周</td></tr><tr><td>5〜8人</td><td>1人</td><td>1周、迷ったらもう1周</td></tr><tr><td>9人以上</td><td>1〜2人</td><td>1周(説明は短く)</td></tr></table><p>ライアーを2人にするときは、ライアー同士もお互いを知らないようにします。初めてのメンバーなら1人から始めるとルールがわかりやすいです。</p>"},
+        {"h2": "お題選びのコツ", "html": "<ul><li><b>誰でも知っている言葉</b>:カレー・コンビニ・消防士のように、誰でも一言言えるものがいいです。</li><li><b>テーマは広めに</b>:テーマが狭いとライアーに当てられやすくなります。「果物」より「食べ物」。</li><li><b>固有名詞は避ける</b>:特定の芸能人や店の名前は、知らない人が理不尽に疑われます。</li><li><b>リストを作っておく</b>:司会がメモ App にテーマごとのお題を10個ほど書いておけば、毎回迷いません。</li></ul>"}
+      ],
+      "app": "<p>全員が iPhone を持っていれば、司会はいりません。月明かりアーケードの<b>ライアーゲーム</b>は、近くの iPhone 同士をインターネットなしでつないで3〜15人で遊べ、アプリがテーマとお題を選んで<b>それぞれの画面にだけ</b>表示します。だから司会役も含めて全員がプレイできます。説明の順番と時間は画面が知らせ、投票は誰が投票を終えたかだけが見えて、最後にいっせいに公開されます。ライアーが見つかったら、同じテーマの選択肢からお題を選ぶ最後のチャンスがあります。初めてなら、ボットと一緒に試せる<b>遊び方モード</b>でルールを覚えられます。</p>",
+      "app_note": " · ライアーゲームの部屋作り・参加は無料、月光結社・月なき夜の部屋作りは Pro",
+      "faq": [
+        {"q": "ライアーゲームは何人から遊べますか?", "a": "3人からです。ただ3人だとライアーが目立ちやすいので、説明を2周にするかテーマを広めにしましょう。5〜8人がいちばん推理が楽しめます。"},
+        {"q": "ワードウルフとは何が違いますか?", "a": "ワードウルフは少数派に「似ているけれど違うお題」が配られ、本人も自分が少数派だと知りません。ライアーゲームはライアーにお題が配られず、本人はライアーだと知っています。見つかってもお題を当てれば勝てるのが特徴です。"},
+        {"q": "司会なしでスマホ1台で遊べませんか?", "a": "お題を決める人は答えを知ってしまうので、公平にライアー探しには加われません。スマホ1台なら、回ごとに司会を交代するのがいちばんすっきりします。全員がスマホを持っていれば、お題を各自の画面に配るアプリで全員参加できます。"},
+        {"q": "ライアーがお題を当てたら必ず勝ちですか?", "a": "よくあるルールではそうです。指名されたライアーがお題を当てればライアーの勝ち、外せばほかの全員の勝ちです。このチャンスをなしにするグループもあるので、始める前に決めておきましょう。"}
+      ]
+    }
+  }
+}

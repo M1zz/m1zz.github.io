@@ -1,0 +1,88 @@
+{
+  "app": "toesagak",
+  "updated": "2026-12-18",
+  "related": ["stop-impulse-buying", "small-business-owner-salary"],
+  "langs": {
+    "ko": {
+      "title": "조기 은퇴에 필요한 돈 계산하는 법: 4% 룰과 25배, 그리고 한계",
+      "description": "조기 은퇴(파이어족) 목표 금액은 1년 생활비 ÷ 인출률로 어림합니다. 4% 룰과 25배 계산법, 이 어림법의 출처와 한계, 한국에서 퇴사 후 따로 챙길 돈을 정리했습니다.",
+      "h1": "조기 은퇴에 필요한 돈 계산하는 법",
+      "answer": "<p><b>은퇴 목표 금액 ≈ 은퇴 후 1년 생활비 ÷ 인출률</b>로 어림합니다. 널리 쓰이는 <b>4% 룰</b>을 쓰면 1년 생활비의 <b>25배</b>입니다. 한 달 300만 원(1년 3,600만 원)을 쓰고 싶다면 3,600만 원 × 25 = <b>약 9억 원</b>입니다.</p><p>다만 4% 룰은 미국 주식 · 채권의 과거 수익률로 <b>30년 은퇴</b>를 가정해 나온 어림법입니다. 40~50년을 버텨야 하는 조기 은퇴라면 3~3.5% 처럼 더 낮게 잡는 사람이 많습니다. 이 글은 계산 방법 안내이며 투자 권유가 아닙니다.</p>",
+      "steps": [
+        {"name": "은퇴 후 한 달 생활비 정하기", "text": "지금 쓰는 돈이 아니라 은퇴한 뒤 쓸 돈을 적습니다. 통근비 · 회사 식대처럼 없어질 돈은 빼고, 건강보험료(지역가입자 전환) · 여가비처럼 늘어날 돈은 더합니다. 카드 · 통장 내역 석 달 치를 평균 내면 출발점이 됩니다."},
+        {"name": "1년 생활비로 바꾸기", "text": "한 달 생활비 × 12 에 명절 · 경조사 · 자동차 보험처럼 1년에 몇 번 나가는 돈을 더합니다. 이 숫자가 목표 금액의 기준입니다."},
+        {"name": "인출률을 골라 목표 금액 내기", "text": "1년 생활비 ÷ 인출률이 목표 금액입니다. 4% 면 25배, 3.5% 면 약 28.6배, 3% 면 약 33.3배입니다. 은퇴 기간이 길수록, 수익을 덜 기대할수록 낮은 인출률을 고릅니다."},
+        {"name": "지금 순자산 계산하기", "text": "예금 · 주식 · 펀드 · 연금 · 보증금 · 부동산을 더하고 대출을 뺍니다. 실제로 사는 집처럼 팔아서 생활비로 쓰지 않을 자산은 따로 표시해 두면 목표와 비교하기 정확해집니다."},
+        {"name": "남은 기간 어림하기", "text": "목표 금액 − 순자산이 남은 거리입니다. 매달 모으는 돈과 예상 수익률(보수적으로)을 넣어 복리로 굴리면 몇 년 남았는지 나옵니다. 스프레드시트에서 매달 '잔액 × (1 + 연 수익률 ÷ 12) + 저축액' 을 이어 붙이면 됩니다."},
+        {"name": "해마다 다시 계산하기", "text": "생활비 · 물가 · 자산은 계속 바뀝니다. 1년에 한 번 같은 날 다시 계산하면 목표가 다가오는지 멀어지는지 보입니다."}
+      ],
+      "sections": [
+        {"h2": "한 달 생활비별 목표 금액", "html": "<table><tr><th>한 달 생활비</th><th>1년 생활비</th><th>4% (25배)</th><th>3.5%</th><th>3%</th></tr><tr><td>200만 원</td><td>2,400만 원</td><td>6억 원</td><td>약 6억 9천만 원</td><td>8억 원</td></tr><tr><td>300만 원</td><td>3,600만 원</td><td>9억 원</td><td>약 10억 3천만 원</td><td>12억 원</td></tr><tr><td>400만 원</td><td>4,800만 원</td><td>12억 원</td><td>약 13억 7천만 원</td><td>16억 원</td></tr></table><p>세금 · 수수료는 넣지 않은 단순 계산입니다.</p>"},
+        {"h2": "4% 룰은 어디서 왔고, 어디까지 믿을 수 있나", "html": "<ul><li><b>출처</b>: 미국 재무설계사 윌리엄 벤젠(William Bengen)의 1994년 연구와, 이를 이어받은 1998년 트리니티 스터디(Trinity Study)가 널리 알려진 근거입니다. 은퇴 첫해에 자산의 4% 를 꺼내 쓰고 다음 해부터 물가만큼 올려 꺼내도, 과거 미국 시장에서는 30년 동안 돈이 바닥나지 않은 경우가 대부분이었다는 내용입니다.</li><li><b>한계 1, 기간</b>: 30년을 가정했습니다. 30대 · 40대에 은퇴하면 그보다 훨씬 길게 버텨야 합니다.</li><li><b>한계 2, 시장</b>: 미국 주식 · 채권의 과거 수익률입니다. 다른 나라 시장이나 앞으로의 수익률이 같다는 보장은 없습니다.</li><li><b>한계 3, 은퇴 직후 하락장</b>: 은퇴하자마자 자산이 크게 떨어지면 같은 4% 라도 버티는 기간이 짧아집니다. 나쁜 해에는 덜 꺼내 쓰는 유연함이 도움이 됩니다.</li></ul><p>그래서 4% 룰은 '이만큼이면 안전하다' 가 아니라 <b>목표의 크기를 가늠하는 어림법</b>으로 쓰는 것이 맞습니다.</p>"},
+        {"h2": "한국에서 퇴사 후 따로 챙길 것", "html": "<ul><li><b>건강보험료</b>: 퇴사하면 지역가입자로 바뀌어 보험료가 재산 · 소득 기준으로 다시 매겨집니다. 생활비에 꼭 넣으세요.</li><li><b>국민연금</b>: 노령연금은 출생 연도에 따라 받기 시작하는 나이가 다르며, 1969년생 이후는 65세부터입니다. 그 전까지는 모은 자산으로 지내야 합니다.</li><li><b>연금저축 · IRP</b>: 55세 전에 꺼내면 세제 혜택이 줄어듭니다. 언제 어떤 돈을 쓸지 순서를 정해 두세요.</li></ul><p>세금 · 연금 제도는 바뀔 수 있으니 국민연금공단 · 국민건강보험공단 · 국세청 안내를 확인하세요.</p>"}
+      ],
+      "app": "<p>퇴사각은 위 계산을 자산 기록과 함께 이어서 해 주는 앱입니다. 원하는 <b>월 지출 · 안전 인출률 · 예상 수익률</b>을 넣으면 FIRE 목표 금액이 자동으로 계산되고, 부동산 · 주식 · 펀드와 ETF · 연금 · 현금과 예금 · 보증금 · 암호화폐 · 대출을 종류별로 모은 순자산으로 <b>달성률과 예상 달성 시점</b>을 보여 줍니다. 주식과 코인은 시세를 불러와 평가액을 갱신할 수 있고, 자산이 바뀌면 그 주의 기록이 남아 <b>목표까지 하루 · 한 주 · 한 달에 얼마를 모아야 하는지</b> 알려 줍니다. 대출 상환 · 예적금 · 투자 같은 계산기도 들어 있고, 가상 인물의 데모 자산으로 먼저 둘러볼 수 있습니다. 기록은 기기에 저장되며 계정이 필요 없습니다.</p>",
+      "app_note": " · 계산은 입력값을 바탕으로 한 참고용이며 투자 권유가 아닙니다",
+      "faq": [
+        {"q": "파이어족이 되려면 얼마가 필요한가요?", "a": "1년 생활비의 25배가 흔히 쓰는 어림값입니다(4% 룰). 한 달 300만 원을 쓴다면 약 9억 원입니다. 은퇴 기간이 길면 더 낮은 인출률로 잡아 25배보다 크게 준비하는 편이 안전합니다."},
+        {"q": "4% 룰은 한국에서도 맞나요?", "a": "4% 룰은 미국 시장의 과거 자료로 나온 어림법이라 한국 투자자나 앞으로의 시장에 그대로 맞는다는 보장은 없습니다. 목표 크기를 가늠하는 데 쓰고, 실제 계획은 보수적으로 세우세요."},
+        {"q": "집도 순자산에 넣나요?", "a": "순자산에는 넣지만, 계속 살 집이라 팔아서 생활비로 쓰지 않을 거라면 목표 금액과 비교할 때는 빼는 편이 정확합니다. 집에서 나오는 돈이 없기 때문입니다."},
+        {"q": "물가가 오르면 목표 금액도 올라가나요?", "a": "네. 같은 생활을 하는 데 드는 돈이 오르니 목표도 함께 오릅니다. 해마다 생활비를 다시 적고 목표 금액을 다시 계산하세요."}
+      ]
+    },
+    "en": {
+      "title": "How Much Do You Need to Retire Early? The 4% Rule, 25x and Its Limits",
+      "description": "A rough early retirement (FIRE) number is your yearly spending divided by a withdrawal rate. How the 4% rule and 25x work, where they come from, their limits, and what to plan for before 65.",
+      "h1": "How to calculate how much you need to retire early",
+      "answer": "<p><b>Your FIRE number ≈ yearly spending in retirement ÷ withdrawal rate.</b> With the widely used <b>4% rule</b>, that's <b>25 times</b> your yearly spending. Want to spend $4,000 a month ($48,000 a year)? $48,000 × 25 = <b>$1.2 million</b>.</p><p>But the 4% rule comes from historical US stock and bond returns over a <b>30-year retirement</b>. If you retire early and need the money to last 40 or 50 years, many people plan with a lower rate, such as 3 to 3.5%. This is a guide to the math, not investment advice.</p>",
+      "steps": [
+        {"name": "Estimate your monthly spending in retirement", "text": "Use what you'll spend after you stop working, not what you spend now. Drop costs that go away, like commuting, and add ones that appear, like health insurance you'll pay yourself and more travel. Averaging three months of bank and card statements is a good starting point."},
+        {"name": "Turn it into a yearly number", "text": "Multiply by 12, then add costs that come once or twice a year, like insurance premiums, holidays and car repairs. This is the number your target is built on."},
+        {"name": "Pick a withdrawal rate and divide", "text": "Yearly spending ÷ withdrawal rate = your target. 4% is 25x, 3.5% is about 28.6x, 3% is about 33.3x. The longer your retirement and the lower the returns you expect, the lower the rate you should pick."},
+        {"name": "Add up your net worth", "text": "Add savings, brokerage accounts, retirement accounts and property, then subtract debts. Mark anything you won't sell to live on, like the home you plan to stay in, so you can compare against your target fairly."},
+        {"name": "Estimate how many years are left", "text": "Target minus net worth is the gap. Grow your balance month by month at a conservative return and add what you save each month. In a spreadsheet, each month is: balance × (1 + annual return ÷ 12) + monthly savings. Count the months until you reach the target."},
+        {"name": "Redo it every year", "text": "Spending, prices and your assets keep changing. Recalculate once a year on the same date to see whether the target is getting closer or further away."}
+      ],
+      "sections": [
+        {"h2": "Target by monthly spending", "html": "<table><tr><th>Monthly spending</th><th>Yearly</th><th>4% (25x)</th><th>3.5%</th><th>3%</th></tr><tr><td>$3,000</td><td>$36,000</td><td>$900,000</td><td>about $1.03M</td><td>$1.2M</td></tr><tr><td>$4,000</td><td>$48,000</td><td>$1.2M</td><td>about $1.37M</td><td>$1.6M</td></tr><tr><td>$6,000</td><td>$72,000</td><td>$1.8M</td><td>about $2.06M</td><td>$2.4M</td></tr></table><p>Simple math before taxes and fees.</p>"},
+        {"h2": "Where the 4% rule comes from, and how far to trust it", "html": "<ul><li><b>Source</b>: financial planner William Bengen's 1994 research and the 1998 Trinity Study that followed it. Withdrawing 4% of your portfolio in the first year and raising that amount with inflation each year lasted 30 years in most historical periods of the US market.</li><li><b>Limit 1, time</b>: it assumes 30 years. Retiring in your 30s or 40s means your money has to last much longer.</li><li><b>Limit 2, markets</b>: it's based on past US stock and bond returns. Other markets and future returns may not match.</li><li><b>Limit 3, a crash right after you retire</b>: a big drop early on shortens how long the same 4% lasts. Being willing to spend less in bad years helps.</li></ul><p>So treat the 4% rule as <b>a way to size your goal</b>, not a guarantee.</p>"},
+        {"h2": "Before 65: things to plan for in the US", "html": "<ul><li><b>Health insurance</b>: without an employer plan, you'll need coverage until Medicare at 65. Put the premiums in your spending.</li><li><b>Retirement accounts</b>: taking money from a 401(k) or IRA before age 59½ usually means a 10% additional tax, with some exceptions. Plan which accounts you'll draw from first.</li><li><b>Social Security</b>: you can start as early as 62, but your monthly benefit is reduced if you start before full retirement age.</li></ul><p>Rules change, so check IRS and Social Security Administration guidance, or talk to a financial professional.</p>"}
+      ],
+      "app": "<p>Toesagak keeps this calculation running alongside your net worth. Enter your <b>monthly spending, safe withdrawal rate and expected return</b>, and it works out your FIRE number. Track property, stocks, funds and ETFs, retirement accounts, cash, deposits, crypto and loans by type, and it shows <b>how far along you are and when you're likely to get there</b>. Stock and crypto prices can update automatically, each week's change is saved, and it tells you <b>how much to set aside per day, week or month</b> to stay on track. It also includes calculators for loans, savings and investing, and you can try every screen with a sample profile first. Your data stays on your device with no account needed.</p>",
+      "app_note": " · Results are estimates based on what you enter, not investment advice",
+      "faq": [
+        {"q": "How much do I need to retire early?", "a": "A common rule of thumb is 25 times your yearly spending (the 4% rule). If you spend $48,000 a year, that's $1.2 million. If your retirement could last 40 years or more, planning for a lower withdrawal rate, and a bigger number, is safer."},
+        {"q": "Is the 4% rule still safe?", "a": "It's a rough guide based on past US market data over 30 years. It isn't a guarantee for longer retirements or future markets, which is why many early retirees use 3 to 3.5% or adjust spending in down years."},
+        {"q": "Should I count my home in my FIRE number?", "a": "Count it in your net worth, but if you'll keep living there and won't sell it, leave it out when comparing against your target. It doesn't pay for groceries."},
+        {"q": "Does inflation change my number?", "a": "Yes. As living costs rise, so does the amount you need. Update your spending once a year and recalculate."}
+      ]
+    },
+    "ja": {
+      "title": "早期リタイアに必要なお金の計算方法: 4%ルールと25倍、その限界",
+      "description": "早期リタイア(FIRE)の目標額は「年間生活費 ÷ 取り崩し率」でざっくり出せます。4%ルールと25倍の計算、その出どころと限界、日本で退職後に別に考えておくお金をまとめました。",
+      "h1": "早期リタイアに必要なお金の計算方法",
+      "answer": "<p><b>目標額 ≈ リタイア後の年間生活費 ÷ 取り崩し率</b>で見積もります。よく使われる<b>4%ルール</b>なら年間生活費の<b>25倍</b>です。月25万円(年300万円)で暮らしたいなら、300万円 × 25 = <b>7,500万円</b>です。</p><p>ただし4%ルールは米国の株式・債券の過去のリターンをもとに、<b>30年間のリタイア</b>を前提にした目安です。40〜50年もたせる必要がある早期リタイアでは、3〜3.5%のように低めに見積もる人が多くいます。この記事は計算方法の案内であり、投資の勧誘ではありません。</p>",
+      "steps": [
+        {"name": "リタイア後の月の生活費を決める", "text": "今の支出ではなく、退職後に使うお金を書きます。通勤費のようになくなる費用は引き、国民健康保険料や趣味の費用のように増える費用は足します。家計簿やカード明細の3か月分の平均が出発点になります。"},
+        {"name": "年間の生活費にする", "text": "月の生活費 × 12に、冠婚葬祭・車の保険・帰省など年に数回出ていくお金を足します。この数字が目標額の土台です。"},
+        {"name": "取り崩し率を選んで目標額を出す", "text": "年間生活費 ÷ 取り崩し率が目標額です。4%なら25倍、3.5%なら約28.6倍、3%なら約33.3倍。リタイア期間が長いほど、期待するリターンが低いほど、低い率を選びます。"},
+        {"name": "今の純資産を計算する", "text": "預金・株式・投資信託・iDeCoなどの年金資産・不動産を足し、ローンを引きます。住み続ける自宅のように売って生活費にしない資産は別に印を付けておくと、目標と正しく比べられます。"},
+        {"name": "残りの年数を見積もる", "text": "目標額 − 純資産が残りの距離です。毎月の積立額と控えめな想定利回りで複利計算すると、あと何年かが出ます。スプレッドシートで毎月「残高 × (1 + 年利 ÷ 12) + 積立額」をつなげれば計算できます。"},
+        {"name": "毎年計算し直す", "text": "生活費も物価も資産も変わり続けます。年に一度、同じ日に計算し直すと、目標に近づいているか遠ざかっているかが分かります。"}
+      ],
+      "sections": [
+        {"h2": "月の生活費別の目標額", "html": "<table><tr><th>月の生活費</th><th>年間</th><th>4%(25倍)</th><th>3.5%</th><th>3%</th></tr><tr><td>20万円</td><td>240万円</td><td>6,000万円</td><td>約6,860万円</td><td>8,000万円</td></tr><tr><td>25万円</td><td>300万円</td><td>7,500万円</td><td>約8,570万円</td><td>1億円</td></tr><tr><td>30万円</td><td>360万円</td><td>9,000万円</td><td>約1億300万円</td><td>1億2,000万円</td></tr></table><p>税金・手数料を入れない単純計算です。</p>"},
+        {"h2": "4%ルールの出どころと、どこまで信じてよいか", "html": "<ul><li><b>出どころ</b>: 米国のファイナンシャルプランナー、ウィリアム・ベンゲン(William Bengen)の1994年の研究と、それを受けた1998年のトリニティ・スタディ(Trinity Study)がよく知られた根拠です。1年目に資産の4%を取り崩し、翌年からは物価に合わせて増やしても、過去の米国市場ではほとんどの時期で30年間お金が尽きなかったという内容です。</li><li><b>限界1、期間</b>: 30年が前提です。30代・40代でリタイアするなら、もっと長くもたせる必要があります。</li><li><b>限界2、市場</b>: 米国の株式・債券の過去のリターンです。ほかの国の市場や今後のリターンが同じとは限りません。</li><li><b>限界3、リタイア直後の下落</b>: 辞めてすぐ資産が大きく下がると、同じ4%でももつ期間が短くなります。悪い年は取り崩しを減らす柔軟さが役立ちます。</li></ul><p>4%ルールは「これだけあれば安全」ではなく、<b>目標の大きさをつかむための目安</b>として使いましょう。</p>"},
+        {"h2": "日本で退職後に別に考えておくこと", "html": "<ul><li><b>健康保険</b>: 会社を辞めると国民健康保険か任意継続に切り替わり、保険料は自分で払います。生活費に必ず入れてください。</li><li><b>公的年金</b>: 老齢年金は原則65歳から受け取ります(繰上げ受給は減額されます)。それまでは自分の資産で暮らすことになります。</li><li><b>iDeCo</b>: 原則60歳まで引き出せません。どの資産をいつ使うか、順番を決めておきましょう。</li></ul><p>制度は変わることがあるので、日本年金機構・お住まいの自治体・国税庁の案内を確認してください。</p>"}
+      ],
+      "app": "<p>Toesagakは、この計算を資産の記録とつなげて続けられるアプリです。希望する<b>月の支出・安全な取り崩し率・想定利回り</b>を入れるとFIREの目標額を自動で計算し、不動産・株式・投資信託とETF・年金・現金と預金・保証金・暗号資産・ローンを種類別にまとめた純資産から<b>達成率と達成見込みの時期</b>を表示します。株式と暗号資産は相場を読み込んで評価額を更新でき、資産が変わるとその週の記録が残り、<b>目標まで1日・1週間・1か月にいくら貯めればよいか</b>を教えてくれます。ローン返済・預金・投資などの計算機も入っていて、架空の人物のデモ資産で先に画面を見て回れます。記録は端末に保存され、アカウントは不要です。</p>",
+      "app_note": " · 計算は入力値にもとづく参考値であり、投資の勧誘ではありません",
+      "faq": [
+        {"q": "FIREにはいくら必要ですか?", "a": "年間生活費の25倍がよく使われる目安です(4%ルール)。年300万円で暮らすなら7,500万円です。リタイア期間が長くなりそうなら、低い取り崩し率で25倍より多めに準備するほうが安心です。"},
+        {"q": "4%ルールは日本でも使えますか?", "a": "米国市場の過去のデータから出た目安なので、日本の投資家や今後の市場にそのまま当てはまる保証はありません。目標の大きさをつかむのに使い、実際の計画は控えめに立てましょう。"},
+        {"q": "自宅は純資産に入れますか?", "a": "純資産には入れますが、住み続けて売らないなら目標額と比べるときは外すほうが正確です。自宅からは生活費が出てこないからです。"},
+        {"q": "物価が上がると目標額も上がりますか?", "a": "はい。同じ暮らしにかかるお金が増えるので、目標も上がります。年に一度、生活費を書き直して目標額を計算し直しましょう。"}
+      ]
+    }
+  }
+}

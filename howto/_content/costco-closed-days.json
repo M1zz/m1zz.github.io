@@ -1,0 +1,84 @@
+{
+  "app": "dontgomart",
+  "updated": "2026-12-18",
+  "related": [],
+  "langs": {
+    "ko": {
+      "title": "코스트코 휴무일 확인하는 법: 의무휴업일은 지점마다 다릅니다",
+      "description": "코스트코 휴무일은 지점이 있는 지역의 대형마트 의무휴업 규정을 따라 지점마다 다릅니다. 내 지점 휴무일 확인하는 곳, 달력에 반복 일정으로 넣는 법, 명절 휴무 확인까지 정리했습니다.",
+      "h1": "코스트코 휴무일 확인하는 법",
+      "answer": "<p><b>코스트코 휴무일은 전국이 같지 않고 지점마다 다릅니다.</b> 한국의 대형마트는 매장이 있는 시 · 군 · 구가 정한 <b>의무휴업일</b>(한 달에 이틀)에 쉬기 때문입니다. 많은 지역이 <b>둘째 · 넷째 일요일</b>이지만, 대구처럼 평일로 바꾼 지역도 있습니다.</p><p>가장 정확한 곳은 <b>그 지점의 공식 안내</b>(코스트코 코리아 홈페이지의 매장 안내 · 지점 공지)입니다. 한 번 확인한 뒤 iPhone 캘린더에 반복 일정으로 넣어 두면 매달 다시 찾지 않아도 됩니다.</p>",
+      "steps": [
+        {"name": "가는 지점 이름 정하기", "text": "같은 도시라도 지점이 있는 구 · 시가 다르면 휴무일이 다를 수 있습니다. 자주 가는 지점을 먼저 정합니다."},
+        {"name": "지점 공식 안내에서 휴무일 확인하기", "text": "코스트코 코리아 홈페이지의 매장 안내에서 그 지점을 열어 휴무일과 영업시간을 봅니다. 휴무일이 바뀌면 지점 공지로 먼저 알리니 공지도 함께 확인하세요."},
+        {"name": "지역 규정도 한 번 보기", "text": "의무휴업일은 시 · 군 · 구청이 정합니다. 지점이 있는 구청 · 시청 홈페이지에서 '대형마트 의무휴업' 을 검색하면 그 지역 고시를 볼 수 있습니다. 규정이 바뀌는 때가 있어 지점 안내와 함께 보는 편이 안전합니다."},
+        {"name": "캘린더에 반복 일정으로 넣기", "text": "iPhone 캘린더 앱에서 '코스트코 휴무' 일정을 휴무일에 만들고, 반복 ▸ 사용자화에서 매월을 고른 뒤 '둘째 일요일' 처럼 지정합니다. 휴무가 한 달에 두 번이면 일정을 두 개(둘째 · 넷째) 만듭니다."},
+        {"name": "하루 전 알림 걸기", "text": "같은 일정의 알림을 '1일 전' 으로 정하면 전날 미리 알 수 있습니다. 주말에 장을 보는 집이라면 '2일 전' 으로 두면 금요일에 계획을 바꿀 수 있습니다."},
+        {"name": "명절 · 공휴일 전에 다시 확인하기", "text": "설날 · 추석 당일처럼 명절에는 의무휴업일이 아니어도 쉬는 매장이 많고, 영업시간이 바뀌기도 합니다. 명절 전에는 지점 공지를 꼭 다시 보세요."}
+      ],
+      "sections": [
+        {"h2": "대형마트 의무휴업, 이렇게 정해집니다", "html": "<ul><li><b>근거</b>: 유통산업발전법에 따라 시장 · 군수 · 구청장이 대형마트와 준대규모점포(기업형 슈퍼마켓)의 의무휴업일을 <b>매월 이틀</b> 지정합니다. 영업시간도 함께 제한할 수 있습니다.</li><li><b>요일</b>: 원래 공휴일 가운데 지정하지만, 이해당사자와 합의하면 평일로 정할 수 있습니다. 그래서 일요일에 쉬는 곳과 평일에 쉬는 곳이 섞여 있습니다.</li><li><b>코스트코도 같은 규정</b>: 코스트코도 대형마트로서 지점이 있는 지역의 의무휴업일에 쉽니다. 그래서 같은 코스트코라도 지점마다 휴무일이 다릅니다.</li></ul>"},
+        {"h2": "지역에 따라 이렇게 다릅니다", "html": "<table><tr><th>유형</th><th>예</th></tr><tr><td>둘째 · 넷째 일요일</td><td>많은 지역의 기본 방식</td></tr><tr><td>둘째 · 넷째 월요일</td><td>대구 (2023년부터 평일로 바꿈)</td></tr><tr><td>둘째 · 넷째 수요일</td><td>청주, 서울 일부 구 등 평일로 바꾼 지역</td></tr><tr><td>요일이 섞인 방식</td><td>울산 · 제주처럼 한 번은 평일, 한 번은 주말에 쉬는 지역</td></tr></table><p>지역 규정은 바뀔 수 있습니다. 위 표는 이해를 돕는 예이며, 실제 휴무일은 지점 공식 안내로 확인하세요.</p>"}
+      ],
+      "app": "<p>돈꼬마트는 대형마트와 코스트코가 쉬는 날을 미리 알려 주는 앱입니다. 앱을 열면 고른 매장이 <b>오늘 영업하는지</b>가 먼저 보이고, 다음 휴무일까지 남은 날짜와 다가오는 휴무일 목록이 이어집니다. 일요일 · 수요일 휴무 지역과 울산 · 제주처럼 요일이 다른 지역을 고를 수 있고, <b>코스트코는 일반 매장과 대구점 · 일산점 · 울산점을 따로</b> 고를 수 있습니다. 설날 · 추석 당일 휴무도 함께 표시합니다. 목록에 없는 매장은 '둘째 · 넷째 일요일' 처럼 직접 등록하고, 휴무 1 · 2 · 3 · 7일 전 중에 골라 원하는 시각에 <b>알림</b>을 받습니다. 홈 화면 위젯에서 가까운 휴무일도 바로 봅니다.</p>",
+      "app_note": " · 휴무 확인과 알림은 무료, 나만의 마트 더 넣기와 스토리 · 동영상 공유는 Plus, 추가 위젯과 잠금 화면 위젯은 Pro. 코스트코는 Costco Wholesale 의 상표이며, 돈꼬마트는 코스트코와 관계없는 앱입니다",
+      "faq": [
+        {"q": "코스트코는 매주 일요일에 쉬나요?", "a": "아닙니다. 한 달에 이틀, 지점이 있는 지역이 정한 의무휴업일에 쉽니다. 많은 지역이 둘째 · 넷째 일요일이지만 평일에 쉬는 지점도 있습니다."},
+        {"q": "코스트코 휴무일은 전국이 같은가요?", "a": "같지 않습니다. 지점마다 그 지역 규정을 따르기 때문에 같은 날 어떤 지점은 쉬고 어떤 지점은 엽니다. 가는 지점의 공식 안내를 확인하세요."},
+        {"q": "대구 코스트코는 언제 쉬나요?", "a": "대구는 2023년부터 대형마트 의무휴업일을 평일(둘째 · 넷째 월요일)로 바꿨습니다. 바뀔 수 있으니 가기 전에 지점 안내로 확인하세요."},
+        {"q": "설날 · 추석에도 코스트코가 문을 여나요?", "a": "명절 당일에는 쉬는 경우가 많고, 앞뒤로 영업시간이 바뀌기도 합니다. 해마다 지점 공지로 알리니 명절 전에 확인하세요."}
+      ]
+    },
+    "en": {
+      "title": "Costco Korea Closing Days: How to Check When Your Warehouse Is Closed",
+      "description": "Costco and big supermarkets in Korea close two days a month on dates set by each city or district, so they differ by warehouse. How to check yours and add it to your iPhone calendar.",
+      "h1": "How to check Costco closing days in Korea",
+      "answer": "<p><b>Costco in Korea doesn't close on the same days everywhere.</b> Korean law has large supermarkets close on <b>mandatory closing days</b>, two days a month, set by the city or district where each store is. Many areas use the <b>2nd and 4th Sunday</b>, but some, like Daegu, have moved to weekdays.</p><p>The most reliable source is <b>the warehouse's own notice</b> on Costco Korea's website. Check it once, then add it to your iPhone Calendar as a repeating event so you don't have to look it up every month.</p>",
+      "steps": [
+        {"name": "Pick the warehouse you go to", "text": "Even within one city, warehouses in different districts can close on different days. Start with the one you use most."},
+        {"name": "Check the warehouse's official notice", "text": "On Costco Korea's website, open that warehouse's page and look for its closing days and hours. Changes are announced in warehouse notices first, so check those too."},
+        {"name": "Look up the local rule if you want to double-check", "text": "Closing days are set by the local government. The city or district office website for the warehouse's area posts the current rule. Rules do change, so compare it with the warehouse notice."},
+        {"name": "Add it to Calendar as a repeating event", "text": "In the iPhone Calendar app, create a \"Costco closed\" event on a closing day, then go to Repeat ▸ Custom, choose Monthly and set it to, for example, the second Sunday. If there are two closing days a month, make two events (2nd and 4th)."},
+        {"name": "Get a heads-up the day before", "text": "Set the event's Alert to 1 day before. If you shop on weekends, 2 days before gives you time to change plans on Friday."},
+        {"name": "Check again before Korean holidays", "text": "Many stores close on the day of Seollal (Lunar New Year) and Chuseok even when it isn't a mandatory closing day, and hours often change around them. Check the warehouse notice before each holiday."}
+      ],
+      "sections": [
+        {"h2": "How mandatory closing days work", "html": "<ul><li><b>The rule</b>: under Korea's Distribution Industry Development Act, mayors and district heads set <b>two closing days a month</b> for large supermarkets and chain supermarkets, and can limit opening hours too.</li><li><b>Which days</b>: they're normally public holidays (including Sundays), but a local government can move them to weekdays after consulting the parties involved. That's why some areas close on Sundays and others on weekdays.</li><li><b>Costco follows the same rule</b>: as a large supermarket, each Costco warehouse closes on its area's mandatory closing days, so different warehouses close on different days.</li></ul>"},
+        {"h2": "How it varies by area", "html": "<table><tr><th>Pattern</th><th>Examples</th></tr><tr><td>2nd and 4th Sunday</td><td>The default in many areas</td></tr><tr><td>2nd and 4th Monday</td><td>Daegu (moved to weekdays in 2023)</td></tr><tr><td>2nd and 4th Wednesday</td><td>Cheongju and some Seoul districts that moved to weekdays</td></tr><tr><td>Mixed days</td><td>Areas like Ulsan and Jeju that close once on a weekday and once on a weekend</td></tr></table><p>Local rules can change. The table is only to show how it varies; always confirm with the warehouse's official notice.</p>"}
+      ],
+      "app": "<p>DontGoMart tells you ahead of time when supermarkets and Costco in Korea are closed. Open it and the first thing you see is <b>whether your store is open today</b>, then a countdown to the next closed day and a list of upcoming ones. You can pick Sunday or Wednesday closing areas and regions with their own schedules like Ulsan and Jeju, and <b>Costco's regular warehouses and the Daegu, Ilsan and Ulsan locations each have their own setting</b>. Lunar New Year and Chuseok closures are shown too. Add a store that isn't listed by choosing, say, the 2nd and 4th Sunday, and get a <b>reminder</b> 1, 2, 3 or 7 days ahead at the time you pick. A Home Screen widget shows the next closed day at a glance.</p>",
+      "app_note": " · Checking closing days and reminders are free; more custom stores and Story or video sharing are Plus; extra widgets and Lock Screen widgets are Pro. Costco is a trademark of Costco Wholesale, and DontGoMart is not affiliated with Costco",
+      "faq": [
+        {"q": "Is Costco in Korea closed every Sunday?", "a": "No. It closes two days a month, on the mandatory closing days set by the area each warehouse is in. Many areas use the 2nd and 4th Sunday, but some warehouses close on weekdays."},
+        {"q": "Do all Costco warehouses in Korea close on the same day?", "a": "No. Each one follows its local rule, so on any given day some may be closed while others are open. Check the notice for the warehouse you're going to."},
+        {"q": "Can I use my Costco membership from another country in Korea?", "a": "Costco memberships are generally accepted at Costco warehouses in other countries, including Korea. Bring your membership card, and check Costco Korea's website for payment methods before you go."},
+        {"q": "Is Costco open during Chuseok and Lunar New Year?", "a": "Warehouses often close on the day of the holiday itself, and hours can change on the days around it. Costco announces this each year, so check the warehouse notice before you go."}
+      ]
+    },
+    "ja": {
+      "title": "韓国のコストコ・大型スーパーの休業日を確認する方法(旅行前に)",
+      "description": "韓国の大型スーパーやコストコは、店舗のある市や区が決める義務休業日に月2日休みます。店舗ごとに違う休業日の調べ方と、旅行の日程に重ならないようiPhoneのカレンダーに入れる方法をまとめました。",
+      "h1": "韓国のコストコ・大型スーパーの休業日を確認する方法",
+      "answer": "<p><b>韓国の大型スーパーとコストコは、月に2日の「義務休業日」に休みます。</b>休業日は店舗のある市・郡・区が決めるので、<b>店舗によって違います</b>。多くの地域は<b>第2・第4日曜日</b>ですが、大邱のように平日に変えた地域もあります。</p><p>韓国旅行で日曜日に買い物を予定しているなら要注意です。いちばん確実なのは<b>その店舗の公式のお知らせ</b>(各社の韓国サイトの店舗案内)です。確認したらiPhoneのカレンダーに入れておきましょう。</p>",
+      "steps": [
+        {"name": "行く店舗を決める", "text": "同じソウル市内でも、区が違えば休業日が違うことがあります。泊まる場所の近くなど、行く予定の店舗をまず決めます。"},
+        {"name": "店舗の公式案内で休業日を確認する", "text": "コストコなら韓国のコストコ公式サイトの店舗案内で、その店舗の休業日と営業時間を見ます。韓国の大型スーパーも各社サイトに店舗ごとの休業日が載っています。韓国語のページは、Safariの翻訳機能(アドレスバーのボタンから翻訳)で読めます。"},
+        {"name": "旅行の日付と重ならないか見る", "text": "休業日は「第2日曜日」のように何週目の何曜日かで決まっています。旅行の日付がその日に当たらないか、カレンダーで確かめます。"},
+        {"name": "カレンダーに入れる", "text": "iPhoneのカレンダーAppで休業日に「店休日」のイベントを作ります。長期滞在なら、繰り返し ▸ カスタムで毎月を選び、第2日曜日のように指定すると毎月入ります。"},
+        {"name": "旧正月・秋夕の前後は特に確認する", "text": "旧正月(ソルラル)や秋夕(チュソク)の当日は、義務休業日でなくても休む店舗が多く、前後で営業時間が変わることもあります。この時期に旅行するなら、店舗のお知らせを必ず確認してください。"}
+      ],
+      "sections": [
+        {"h2": "義務休業日のしくみ", "html": "<ul><li><b>根拠</b>: 韓国の流通産業発展法により、市長・郡守・区長が大型スーパーと準大規模店舗(企業型スーパー)の休業日を<b>月2日</b>指定します。営業時間も制限できます。</li><li><b>曜日</b>: もともとは公休日(日曜日を含む)から選びますが、関係者と合意すれば平日にもできます。そのため日曜に休む地域と平日に休む地域が混ざっています。</li><li><b>コストコも同じ</b>: コストコも大型スーパーとして、店舗のある地域の義務休業日に休みます。同じコストコでも店舗ごとに休業日が違います。</li></ul>"},
+        {"h2": "地域による違いの例", "html": "<table><tr><th>パターン</th><th>例</th></tr><tr><td>第2・第4日曜日</td><td>多くの地域の基本</td></tr><tr><td>第2・第4月曜日</td><td>大邱(2023年から平日に変更)</td></tr><tr><td>第2・第4水曜日</td><td>清州、ソウルの一部の区など平日に変えた地域</td></tr><tr><td>曜日が混ざる方式</td><td>蔚山・済州のように、1回は平日・1回は週末に休む地域</td></tr></table><p>地域のルールは変わることがあります。上の表は違いを示す例なので、実際の休業日は店舗の公式案内で確認してください。</p>"}
+      ],
+      "app": "<p>DontGoMartは、韓国の大型スーパーとコストコの休業日を前もって知らせるアプリです。アプリを開くと、選んだお店が<b>今日営業しているか</b>が最初に表示され、次の休業日までの日数と今後の休業日の一覧が続きます。日曜休業・水曜休業の地域や、蔚山・済州のように曜日が違う地域を選べ、<b>コストコは一般店舗と大邱店・一山店・蔚山店を個別に</b>設定できます。旧正月と秋夕の当日の休業日も表示します。一覧にないお店は「第2・第4日曜日」のように自分で登録でき、休業日の1・2・3・7日前から選んで好きな時刻に<b>通知</b>を受け取れます。ホーム画面のウィジェットで直近の休業日もすぐ見られます。</p>",
+      "app_note": " · 休業日の確認と通知は無料。マイストアの追加登録とストーリーズ・動画でのシェアはPlus、追加ウィジェットとロック画面ウィジェットはPro。コストコはCostco Wholesaleの商標で、DontGoMartはコストコとは関係のないアプリです",
+      "faq": [
+        {"q": "韓国のコストコは毎週日曜日が休みですか?", "a": "いいえ。月に2日、店舗のある地域が決めた義務休業日に休みます。多くの地域は第2・第4日曜日ですが、平日に休む店舗もあります。"},
+        {"q": "日本のコストコ会員証は韓国で使えますか?", "a": "コストコの会員証は、韓国を含むほかの国の倉庫店でも基本的に使えます。会員証を持って行き、支払い方法は事前に韓国のコストコ公式サイトで確認してください。"},
+        {"q": "韓国のスーパーはなぜ日曜日に休むのですか?", "a": "地元の商店や市場を守るため、法律で大型スーパーに月2日の休業日が決められているからです。多くの地域が日曜日を休業日にしています。"},
+        {"q": "旧正月や秋夕に韓国のスーパーは開いていますか?", "a": "当日は休む店舗が多く、前後で営業時間が変わることもあります。毎年各店舗がお知らせを出すので、旅行前に確認してください。"}
+      ]
+    }
+  }
+}
