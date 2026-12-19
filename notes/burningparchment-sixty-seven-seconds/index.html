@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<title>The fire was redrawing everything</title>
+<meta name="description" content="I kept making the fire in my app richer, then tried to make it cheaper. The real cost was somewhere else: the fire&#x27;s clock made the whole screen recalculate 30 times a second.">
+<link rel="canonical" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The fire was redrawing everything">
+<meta property="og:description" content="I kept making the fire in my app richer, then tried to make it cheaper. The real cost was somewhere else: the fire&#x27;s clock made the whole screen recalculate 30 times a second.">
+<meta property="og:url" content="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The fire was redrawing everything", "description": "I kept making the fire in my app richer, then tried to make it cheaper. The real cost was somewhere else: the fire's clock made the whole screen recalculate 30 times a second.", "datePublished": "2027-03-04", "dateModified": "2027-03-04", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/" hreflang="es">Español</a></nav>
+<article>
+<h1>The fire was redrawing everything</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-04">March 4, 2027</time></p>
+<p><a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-en">Burning Parchment</a> shows your day as a sheet of parchment that burns from the moment you wake up to the moment you go to bed. A line of fire crosses the page, the burnt part falls into a small pile of ash, and a countdown underneath tells you how long you have left.</p>
+<p>The fire is the whole idea, so for most of this year I treated it as the place to spend effort. This is the story of what that cost, how I first went after the wrong part of the cost, and the one line of the commit history I still can't fully explain: on November 27 I wrote that the app had been frozen for 67 seconds an hour.</p>
+<h2>A richer fire, every month</h2>
+<p>The record of the fire getting heavier is easy to read, because every step had its own commit.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/timeline.png" alt="When the fire got heavier and when it got lighter" loading="lazy"><figcaption>Dates and descriptions from the commits.</figcaption></figure>
+<p>On February 10, the burning heart on the bedtime screen got 35 ember particles drawn on a canvas, eight flames instead of three, and a glow in three layers. In October the fire got colour themes. On October 15 it got four kinds: a candle, which is the default, a wildfire, a smoulder and sparks. Two of those run as small programs on the graphics chip, with noise for the flicker and a glow around the edge. On October 25 the candle became realistic. The commit lists a flame that rises, an edge that glows like coal, a scorched band along it, light thrown on the paper, and a faint smoke.</p>
+<p>None of these commits came with a measurement.</p>
+<h2>The first sign: settings stuttered</h2>
+<p>On November 2 the settings screen stuttered when I scrolled it. That is the first sign of the cost in the commits, and the fix went after the most visible waste.</p>
+<p>Settings opens as a sheet over the main screen. The parchment underneath kept burning at full speed the whole time you were in there. The same was true behind the deadline screen, the fragments, the ash urns and the screen where you blow the fire out, and even when the app wasn't in front. In the new flame picker, a carousel of cards with a real fire burning on each, the cards that had scrolled off to the side were burning too.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/behind.png" alt="Settings over a burning parchment" loading="lazy"><figcaption>Two real screenshots, placed together for this picture. The numbers are the ones in the commit.</figcaption></figure>
+<p>The fix was to stop drawing what nobody could see. The covered parchment stops. Screens with nothing moving, like the one after you put the fire out, stop redrawing. In the carousel only the centre card burns, and cards off screen stop. The commit records that with settings open, in the simulator, the app went from about 65% CPU to between 12 and 18%.</p>
+<p>The same afternoon I cleaned up two more things in the same spirit. The app had been saving values every second for the widget that the widget never read, and asking the widget to reload every minute. Both went. Nineteen places that each made their own date formatter started sharing one.</p>
+<h2>Then I made the fire cheaper</h2>
+<p>Seven minutes later I added a setting called light flames.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/steps.png" alt="Half the drawings, the same speed" loading="lazy"><figcaption>The flame's clock moves 0.05 per frame in the code. The light fire draws every other frame and takes two steps.</figcaption></figure>
+<p>A light flame is drawn 15 times a second instead of 30. So that it doesn't burn slower, each drawing moves the fire's clock two steps instead of one. The fire still covers the same distance in a second, with half the pictures. The setting is free, and its description in the app says it draws the flame less often to save battery and reduce heat.</p>
+<p>I also wrote a small monitor for it. While the parchment is visible and burning, it reads how much processor time the app has used, every ten seconds. If the average over a minute is above 60% of one core, or the phone reports that it's getting seriously hot, the app asks you once whether you'd like to switch to light flames. It never asks again. The commit says the main screen went from about 28% to 22% in the simulator with the light flame on.</p>
+<p>Looking back, this is where I was pointed the wrong way. Everything I did that day assumed the cost was the fire. The covered parchment was a real waste, but the light flame was a way to have less fire. The threshold in the monitor still carries a comment saying it hasn't been tuned on a real device.</p>
+<h2>A detour through the build</h2>
+<p>On November 8 I worked on speed of a different kind. Four functions were taking more than 200 milliseconds each just to type-check when the app was compiled, the slowest at 753. One file had grown to 3,143 lines. I split the functions and the files. That made building the app faster and left the running app as it was, though the same commit also stopped two things that happened during drawing: decoding the same saved value several times on one screen, and making a date formatter each time today's date was needed.</p>
+<p>It was useful work. It just wasn't the problem.</p>
+<h2>November 27</h2>
+<p>The fix that mattered touched two files. Its commit message ends with the words "frozen 67 seconds an hour", and the body lists three causes.</p>
+<p>The first was the fire's clock. The main screen kept the flame's phase and its particles as part of its own state. The clock ticked 30 times a second, and each tick told the screen that its state had changed. So 30 times a second, the whole screen worked itself out again: the countdown text, the progress bar, the readings from the bedtime schedule, everything around the parchment, along with the fire.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/redraw.gif" alt="What recalculated on every frame, before and after" loading="lazy"><figcaption>Drawn over the real main screen. The orange frame is what was recalculated 30 times a second.</figcaption></figure>
+<p>The fix gave the clock its own small object and put a frame around only the drawings that read it: the flame, the embers, the ash and the burnt edge. Everything else on the screen stopped hearing about the clock. The fire itself didn't change at all. It is the same flame, at the same 30 frames, doing the same work. What changed was how much of the app believed it had to start over each time the flame moved.</p>
+<p>The second cause was the bedtime schedule. Once a second it wrote the progress, the seconds remaining and a handful of other values, whether they had changed or not. The way these values were published, writing a value tells everything watching it to update, even when the new value is the same as the old one. So once a second, the whole app redrew. Now it writes a value only when it is different.</p>
+<p>The third was the Live Activity, the countdown that can sit on the lock screen. If you had turned it off, or the system had refused it, the app tried to start it again every second. Now it tries once per bedtime.</p>
+<h2>Where 67 seconds comes from</h2>
+<p>I want to be careful here. The number is in the commit message and nowhere else in the repository. The commit doesn't say how it was measured, on which phone, or over how many hours. I've kept it out of the claims I make about the fix and in the table only as what the commit said.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/numbers.png" alt="Every number the commits recorded" loading="lazy"><figcaption>Three measurements, two in the simulator. The freeze was not measured again after the fix.</figcaption></figure>
+<p>What I can say from the code is that each of the three causes ran all day, and that none of them was the fire being too detailed. On November 2 the main screen with the normal fire measured about 28% in the simulator. Some of that was the fire. How much was the screen recalculating around it, I can't say, because nothing was measured again after the 27th.</p>
+<h2>What I'd tell myself in February</h2>
+<p>The light flame is still in the app, and the monitor still asks once. They aren't wrong. Some phones are older than others, and a fire that is drawn half as often is a reasonable thing to offer. But I built them because I believed the fire was expensive, and I believed it because the fire was the thing I had been adding to all year.</p>
+<p>The fire was never the expensive part. The expensive part was that everything on the screen had to hear about it.</p>
+<p>If tonight you'd like to watch your day burn down, <a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-en">Burning Parchment is on the App Store</a>. The candle is the default, and you can make it lighter in settings if your phone gets warm.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

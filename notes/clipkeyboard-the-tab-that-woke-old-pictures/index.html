@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-tab-that-woke-old-pictures/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-tab-that-woke-old-pictures/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-tab-that-woke-old-pictures/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/">
+<title>A new keyboard tab woke up pictures nobody could see</title>
+<meta name="description" content="I added a Recent tab to my keyboard and it stopped opening for some people. The cause was pictures saved months earlier, invisible in the list, sitting in a file the keyboard now read every time.">
+<link rel="canonical" href="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A new keyboard tab woke up pictures nobody could see">
+<meta property="og:description" content="I added a Recent tab to my keyboard and it stopped opening for some people. The cause was pictures saved months earlier, invisible in the list, sitting in a file the keyboard now read every time.">
+<meta property="og:url" content="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A new keyboard tab woke up pictures nobody could see", "description": "I added a Recent tab to my keyboard and it stopped opening for some people. The cause was pictures saved months earlier, invisible in the list, sitting in a file the keyboard now read every time.", "datePublished": "2027-03-07", "dateModified": "2027-03-07", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-the-tab-that-woke-old-pictures/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-the-tab-that-woke-old-pictures/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-tab-that-woke-old-pictures/" hreflang="es">Español</a></nav>
+<article>
+<h1>A new keyboard tab woke up pictures nobody could see</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-07">March 7, 2027</time></p>
+<p>Three days after I added a new tab to my keyboard, I was looking at a message that said, in full, "The keyboard won't open." No app, no phone model, no version. Just that.</p>
+<p>I make <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard</a>. You save the things you type again and again, like an address, a greeting or a bank detail, and they turn into keys on a keyboard you can use in any app. On an iPhone, a keyboard like mine isn't part of the app. It's a separate small program that iOS starts whenever you tap into a text field, and it gets far less memory than an app does. The record I keep puts it at tens of megabytes. If a keyboard goes over, iOS ends it. There's no error and no warning. The keyboard simply doesn't appear, or it starts to rise and disappears.</p>
+<p>That limit sits under everything in this story. I'd already run into it once in September, and I'd written it down before that.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/img/days.png" alt="Six weeks, from the commit log" loading="lazy"></figure>
+<h2>The photo that worked in the app</h2>
+<p>On August 27, in the notes for version 5.0.4, I left myself a line under "left for the next version". The keyboard loaded every photo key's full picture each time the key appeared, with no smaller copy and no cache. "With many photo snippets, that's risky," I wrote. Then I moved on.</p>
+<p>In September someone wrote to me that a snippet with a photo attached copied fine from the app, but nothing happened when they pressed it on the keyboard. Same snippet, same photo.</p>
+<p>A photo from an iPhone camera is around 3000 by 4000 pixels. Saved, it's a few megabytes. To draw it or hand it to the clipboard as a picture, the phone opens it up into raw pixels, four bytes each.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/img/photo.png" alt="One photo, opened up in memory" loading="lazy"><figcaption>Before September 8, pressing a photo key opened the full photo, then made a fresh copy of it for the clipboard.</figcaption></figure>
+<p>That's 48 megabytes for one picture, before anything else the keyboard holds. The app has room for that. The keyboard didn't, so it was quietly ended at the exact moment the key was pressed. From the outside, that looks like a key that does nothing.</p>
+<p>The fix on September 8 was to stop opening the photo at all inside the keyboard. The picture on the key is now made at 400 pixels while it's being read, so the full-size version never exists in memory, and those small pictures share a cache capped at 6 megabytes. For the clipboard, the keyboard hands over the file's bytes as they are. The clipboard needs the file, not the pixels.</p>
+<p>Fixing that found one more thing. In the app, a snippet with both text and a photo put the photo on the clipboard and then the text. Each time you put something on the clipboard, it replaces what was there, so the photo was gone by the time you pasted. Now both go in as one item with two forms, and the app you paste into takes the one it can use.</p>
+<p>The note I'd left on August 27 was right. Someone found it before I did.</p>
+<h2>A keyboard that couldn't get up</h2>
+<p>In late September, someone told me that in version 5.1.5 the keyboard crashed every time they switched to it. They couldn't use it once until they deleted the app and installed it again.</p>
+<p>The app itself already had a guard for this, a way to notice that the last start didn't finish and start more carefully next time. The keyboard had nothing. On September 27 it got one. When the keyboard starts, it leaves a mark. If it stays up for a few seconds, or you put it away, the mark is cleared. If two starts in a row leave their marks behind, the third start skips the snippets and the usual layout and shows a plain screen with two buttons.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/img/safe.gif" alt="What the guard does, drawn" loading="lazy"><figcaption>A drawing, not a recording. Two starts that don't finish, then the minimal keyboard.</figcaption></figure>
+<p>It's not a fix. It's a way of making sure a broken keyboard is at least a keyboard you can switch away from, with a button that opens the app so the app can do whatever's needed. And the app counts how often it happened, so I find out about crashes I'd never see on my own phone.</p>
+<p>Two days later I found one crash in the keyboard's start. While it was getting ready to appear, the keyboard asked iOS whether it needed to show the globe key for switching keyboards. The answer depends on information from the app you're typing in, and just before appearing, that information sometimes hasn't arrived yet. When it hasn't, iOS throws an error that Swift can't catch, and the keyboard dies. The question now waits until the keyboard is fully on screen, and the first drawing uses the answer from last time.</p>
+<p>I don't know if that was the crash from the late September message. The guard was built so I wouldn't have to know for the next one.</p>
+<h2>The tab</h2>
+<p>On October 4, version 5.1.8 put a new tab at the very front of the keyboard, called Recent. Someone had asked to keep things they'd copied for a week or a month, and pick them straight from the keyboard's first page. So the keyboard showed the app's copy history, the same list the app had kept for a long time, and I raised how long it keeps things from 7 days to 30.</p>
+<p>To show that tab, the keyboard read the whole copy history file every time it appeared. Three days later, the message arrived.</p>
+<h2>What was in the file</h2>
+<p>I couldn't reproduce the message, because I didn't know anything about the person's phone. So I went through what the keyboard was reading.</p>
+<p>The copy history was older than the keyboard tab. Until August 31, when you opened the screen for a new snippet with a picture on your clipboard, the app offered to bring it in. If you said yes, it also saved that picture into the copy history, shrunk to 1024 pixels and turned into text, so it could sit inside one line of the file. And it marked that line to be kept, not to expire.</p>
+<p>On August 31 I took out that whole offer, for other reasons. The app stopped looking at the clipboard on that screen. It didn't touch the pictures it had already saved.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-tab-that-woke-old-pictures/img/row.png" alt="What one line of the copy history weighed" loading="lazy"><figcaption>The address line is a made-up example. The pictures are the average from the test file: 50 pictures in 20 megabytes.</figcaption></figure>
+<p>Old lines only get cleared when a new one is added, and the kept ones are never cleared. So anyone who'd brought in pictures that way still had them, possibly months later. And no screen anywhere showed them. The list only showed the label, "Image (1024x768)". There was no button to paste the picture. They were weight with no use.</p>
+<p>For months, it didn't matter, because the keyboard never opened that file. Then I gave it a tab that read the file every time it appeared.</p>
+<h2>Not asking for it</h2>
+<p>I made a history file with 50 old pictures, 20 megabytes, and measured the keyboard's memory while it read it in the simulator. Reading it the way the tab did, it grew by 40 megabytes. On a keyboard with tens of megabytes to spend, that's the whole budget.</p>
+<p>The fix on October 7, at 9:30 in the morning, was mostly about not asking. When the history is read, the part that turns it back into objects simply doesn't ask for the picture field anymore, so those strings are never built in memory. The file is mapped, which lets the phone bring in only the parts that get used, and lines that were pictures are dropped. The same file now adds nothing. Once, when the app starts, away from the main thread, a history file that still holds old pictures is rewritten without them. In the test, it comes out at less than a hundredth of the size, and the second time there's nothing to do. And the code that put pictures in the history is gone, so no one can turn it back on by accident.</p>
+<p>Within about an hour, three more commits went in along the same line. The keyboard now reads the copy history only when you're actually on the Recent tab. Each time you inserted a snippet, the app used to reread all your snippets, rebuild comparisons and send a full backup a few seconds later. Now inserting a snippet saves the new count and skips the rest, and the backup is skipped when nothing but counts changed. And a photo you attach to a snippet is no longer saved as the original. A 12-megapixel photo stored as PNG used to take 15 to 25 megabytes and up to a second to save, on the main thread. It's now stored at 2048 pixels on its longest side. Photos already saved are left as they are.</p>
+<h2>What I keep from it</h2>
+<p>The October problem wasn't the new tab, and it wasn't the pictures. It was a file that had quietly become a place to keep large things, at a time when nothing small read it. The tab was the first small reader.</p>
+<p>What I wrote down for next time is a rule about where things go, not how to read them. If a picture ever needs to be in the history again, it goes in its own file, and the line holds just the name, the way snippet photos already work. Nothing large goes in a file the keyboard reads when it starts.</p>
+<p>And I still don't know for certain that this was what happened on that person's phone. The message had no version and no device. I fixed what I could find in the code. The keyboard's guard now counts starts that don't finish and says at which step they stopped, which is how I'll know if something else is still there.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard is on the App Store</a>. If your keyboard ever opens as the plain one with two buttons, it's telling you something went wrong. The next time you open the app, I'll hear about it too.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

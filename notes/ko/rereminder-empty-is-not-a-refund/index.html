@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/">
+<title>빈 대답은 환불이 아니다</title>
+<meta name="description" content="제 타이머의 유료 요금제에 코드를 쓴 사람에게 결제하라는 화면이 떴습니다. 원인 셋 가운데 하나는, App Store가 아무 말도 하지 않을 때마다 구매 기록을 지우던 규칙이었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="빈 대답은 환불이 아니다">
+<meta property="og:description" content="제 타이머의 유료 요금제에 코드를 쓴 사람에게 결제하라는 화면이 떴습니다. 원인 셋 가운데 하나는, App Store가 아무 말도 하지 않을 때마다 구매 기록을 지우던 규칙이었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rereminder/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "빈 대답은 환불이 아니다", "description": "제 타이머의 유료 요금제에 코드를 쓴 사람에게 결제하라는 화면이 떴습니다. 원인 셋 가운데 하나는, App Store가 아무 말도 하지 않을 때마다 구매 기록을 지우던 규칙이었습니다.", "datePublished": "2027-03-12", "dateModified": "2027-03-12", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rereminder/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rereminder", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6752551268"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/rereminder-empty-is-not-a-refund/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/" hreflang="es">Español</a></nav>
+<article>
+<h1>빈 대답은 환불이 아니다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-12">2027년 3월 12일</time></p>
+<p>앱이 App Store에 "이 사람이 무엇을 샀느냐"고 물었을 때 "없음"이라는 대답이 돌아오는 길은 적어도 둘입니다. 하나는 샀다가 환불받은 경우입니다. 다른 하나는 샀는데 스토어가 지금은 그렇다고 말해 줄 수 없는 경우입니다. 계정에서 로그아웃했거나, 폰을 막 초기화했거나, 스토어가 아직 다 깨어나지 않았을 때입니다.</p>
+<p>두 대답은 똑같이 생겼습니다. 9월 5일까지 제 앱은 둘 다 환불로 다뤘습니다.</p>
+<p>앱 이름은 <a href="https://m1zz.github.io/Rereminder/ko/?ct=blog-ko">두번알림</a>입니다. 끝날 때만이 아니라 끝나기 전에도 울리는 타이머이고, Pro라는 유료 요금제가 있습니다. 이 글은 유료 요금제가 할 수 있는 가장 나쁜 일에 대한 이야기입니다. 이미 돈을 낸 사람에게 돈을 내라고 하는 일입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/ko/latch.gif" alt="같은 사건 넷을 옛 규칙과 새 규칙에 넣은 결과" loading="lazy"><figcaption>2번이 버그의 전부입니다. 스토어가 아무 말도 하지 않고, 옛 규칙은 그것을 받아 적고, 결제한 사람이 가격을 봅니다.</figcaption></figure>
+<h2>받은 글</h2>
+<p>프로모션 코드를 썼는데도 앱이 결제하라고 한다는 글이었습니다.</p>
+<p>따라가 보니 원인이 셋이었습니다. 공통점은 하나입니다. 셋 다 Pro가 앱 밖에서 도착할 때만 드러납니다.</p>
+<p>그런 일은 생각보다 흔합니다. 앱의 구매 단추를 누르면 구매가 끝나는 순간 앱이 바로 그 자리에 있고, 모든 것이 갱신됩니다. 하지만 다른 길로 들어오는 경우가 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/ko/outside.png" alt="Pro가 앱 밖에서 도착하는 네 가지 길" loading="lazy"></figure>
+<p>어느 경우든 구매는 다른 곳에서 일어나고, 앱은 가서 알아봐야 합니다. 제 앱은 그 알아보는 일을 세 가지 방식으로 못하고 있었습니다.</p>
+<h2>안전하려고 적어 둔 기록</h2>
+<p>첫째 원인이 오래 남는 피해를 냈는데, 그것은 제가 안전장치로 쓴 코드였습니다.</p>
+<p>스토어에 묻는 데는 시간이 걸리고 연결도 필요합니다. 그래서 앱은 "이 사람은 결제했다"는 작은 기록을 따로 갖고 있습니다. 저는 그것을 키체인에 뒀습니다. 앱을 지워도 남는 곳입니다. 다시 깔았을 때 스토어를 기다리지 않고 Pro가 바로 돌아오게 하려고요.</p>
+<p>그 기록을 최신으로 유지하는 규칙은 한 줄이었습니다. 스토어가 지금 말하는 것을 그대로 적는다. 스토어가 Pro라고 하면 기록은 결제함, 스토어가 아무 말도 안 하면 기록은 결제 안 함.</p>
+<p>뒤쪽 절반이 버그입니다. 스토어가 대답하지 못하는 순간을 메우려고 기록을 만들어 놓고, 바로 그 순간에 스토어가 기록을 지우게 했습니다. 빈 대답 한 번이면 재설치에도 남으라고 넣어 둔 쪽지가 사라졌습니다.</p>
+<h2>올릴 때는 확실하고 내릴 때는 그렇지 않다</h2>
+<p>고침은 증거에 대한 관찰에서 시작합니다.</p>
+<p>스토어가 "이 사람은 Pro다"라고 하면 그 말은 믿을 수 있습니다. 실수로 그렇게 말하는 일은 없습니다. 스토어가 아무 말도 하지 않으면 환불일 수도 있고, 이 글 첫머리에 적은 죄 없는 이유들 가운데 하나일 수도 있습니다. 같은 침묵이 그 전부를 덮습니다.</p>
+<p>그래서 기록은 대칭일 수 없습니다. 올리는 것은 스토어의 말 한마디로 합니다. 내리려면 침묵보다 나은 근거가 있어야 합니다. 이렇게 한쪽으로만 쉽게 움직이는 스위치를 래치라고 부릅니다.</p>
+<p>더 나은 근거는 있습니다. 다른 곳에 있을 뿐입니다. 제가 읽던 것은 지금 가지고 있는 것의 목록이었고, 환불된 구매는 거기에 아예 나오지 않습니다. 그 목록으로는 두 경우를 가를 수 없던 까닭입니다. 스토어에는 전체 구매 내역도 있고, 환불된 구매는 거기에 회수된 날짜와 함께 남아 있습니다.</p>
+<p>그래서 이제는 기록이 결제함인데 스토어의 현재 목록이 비어 돌아오면, 앱은 무엇을 하기 전에 내역부터 읽습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/ko/revoked.png" alt="구매 내역의 다섯 경우와 그때 기록이 어떻게 되는지" loading="lazy"><figcaption>이 규칙에 대한 앱의 테스트에 있는 다섯 경우입니다.</figcaption></figure>
+<p>가장 중요한 것은 첫 줄입니다. 빈 내역은 근거가 없다는 뜻이고, 함수는 거기에 "아니오"를 돌려줍니다. 그 자리에 주석을 남겼습니다. 여기서 "예"를 돌려주면 이 코드가 고치려던 바로 그 버그가 돌아온다고요. 로그아웃 한 번으로 결제한 사람의 구매가 지워집니다.</p>
+<p>넷째 줄은 환불을 받았다가 나중에 다시 산 사람을 위한 것입니다. 내역에 유효한 구매가 하나라도 있으면 결제한 사람입니다.</p>
+<h2>아무도 부르지 않던 함수 둘</h2>
+<p>나머지 두 원인은 때에 관한 것이었습니다.</p>
+<p>코드를 교환하는 길은 언제나 같습니다. 앱을 떠나고, App Store가 열리고, 교환하고, 돌아옵니다. 앱이 알아채려면 앞으로 돌아올 때 스토어에 다시 물어야 합니다. 그 일을 하는 함수는 써 두었는데, 그것을 부르는 곳을 프로젝트에서 찾아보니 한 군데도 없었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/ko/callers.png" alt="부르는 곳이 없던 함수 둘과 지금 부르는 곳" loading="lazy"></figure>
+<p>상품과 가격을 불러오는 둘째 함수도 부르는 곳이 없었습니다. 이쪽은 결제 화면의 가격이 빈 글자로 나올 수 있게 만들었습니다.</p>
+<p>셋째 원인은 화면에 있었습니다. "이 사람이 Pro인가"는 화면이 그려질 때 한 번 읽고 마는 단순한 조회였습니다. 구매나 복원이나 코드 교환 뒤에 답이 바뀌어도 화면은 그 소식을 듣지 못했습니다. 이제 내 것이 된 기능에 자물쇠가 그대로 남아, 앱을 껐다 켜야 풀렸습니다. 그 조회를 읽는 화면이 다섯 곳이었고, 지금은 다섯 곳 모두 바뀌는 것을 지켜봅니다.</p>
+<p>셋 가운데 어느 하나만으로도, 막 코드를 교환한 사람 앞에 결제 단추를 내놓기에 충분했습니다. 제보만으로는 그중 어느 것이었는지 알 수 없습니다.</p>
+<h2>같은 구멍, 바로 옆 약속에</h2>
+<p>열사흘 뒤에 다른 글이 왔습니다. 평생 Pro를 쓰고 있었는데 사라졌다는 것이었습니다.</p>
+<p>그분은 Pro를 산 사람이 아니었습니다. 2월에 유료 기능을 처음 넣으면서, 그때 이미 앱을 쓰던 모든 사람에게 Pro를 평생 무료로 드렸습니다. 모든 것이 무료일 때 온 분들이니까요. 그 약속에도 기록이 필요했고, 저는 그 기록을 앱의 평범한 설정에 저장했습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/ko/kept.png" alt="두 가지 자격을 적어 둔 곳, 9월 18일 전과 후" loading="lazy"></figure>
+<p>평범한 설정은 앱을 지우면 같이 지워집니다. 그 초기 사용자 가운데 누군가 앱을 지웠다 다시 깔면 약속도 함께 사라졌습니다. 2월에 앱이 기존 사용자를 알아보는 데 쓴 단서들도 같은 곳에 있어서 함께 지워졌습니다. 되살릴 근거가 아무것도 남지 않았습니다.</p>
+<p>9월 5일에 구매 기록을 잃어버리기 어렵게 만드느라 하루를 쓰고도, 바로 옆의 기록은 보지 않았던 겁니다. 둘은 무게가 같은 약속입니다. 하나는 키체인에 있었고 하나는 설정에 있었습니다.</p>
+<p>이제 평생 무료 기록은 두 곳에 다 적고, 하나만 남아 있어도 됩니다. 일찍 결제했거나 Pro를 약속받은 사람에게 주는 또 다른 키체인 표식도 근거로 칩니다. 앱은 켤 때와 구매 복원을 누를 때 이것들을 모두 확인합니다. 설정에는 "Pro를 쓰고 있었는데 사라졌나요?"라는 줄도 있어서, 누르면 같은 확인을 합니다.</p>
+<h2>자동으로 하지 않기로 한 것</h2>
+<p>더 쉬운 고침이 있었는데 택하지 않았습니다.</p>
+<p>Pro를 잃은 것처럼 보이는 사람에게 2월의 알아보기 검사를 다시 돌릴 수도 있었습니다. 하지만 그 검사는 처음 돌던 그 하루에만 뜻이 있습니다. 유료 버전이 막 도착했고, 폰에 이 앱을 써 온 흔적이 있거나 없거나 둘 중 하나이던 날입니다. 몇 달 뒤에는 완전히 새로 온 사람도 며칠이면 같은 흔적을 만듭니다. 다시 돌리면 지난주에 깐 사람에게 평생 Pro가 나갑니다.</p>
+<p>그래서 복구는 키체인에 남은 기록만 봅니다. 그러면 코드로는 도울 수 없는 사람이 생깁니다. 폰을 초기화했거나, 키체인 사본이 생기기 전에 다시 깔았다면 기기에는 찾을 것이 없습니다. 그런 분들에게는 설정의 그 줄이 그렇다고 알리고, 같은 화면의 의견 보내기로 저에게 글을 보내 달라고 합니다. 그다음은 제가 손으로 해결합니다.</p>
+<p>자동으로 어림하는 것보다 느립니다. 저는 그것이 치를 만한 값이라고 봅니다. 약속한 사람에게 잘못 "아니오"라고 하는 것은 나쁜 일이지만, 글을 받으면 바로잡을 수 있습니다. 모두에게 잘못 "예"라고 한 것은 되돌릴 수 없습니다.</p>
+<h2>지금</h2>
+<p>9월 뒤로 요금제가 바뀌었습니다. 한 번 사는 것 옆에 연 구독이 생겼고, 구독은 래치가 될 수 없습니다. 끝나야 하는 것이니까요. 구독에는 만료일이 적힌 표식을 둡니다. 이 글의 규칙은 거기에도 똑같이 적용됩니다. 스토어의 빈 대답은 표식을 지우지 않습니다. 날짜가 지나면 저절로 닫히고, 내역에서 환불이 보일 때만 미리 지웁니다.</p>
+<p>이 규칙들은 지금 테스트 열두 개가 지킵니다. 그 파일의 첫째 테스트 이름은 제가 틀렸던 것에서 따왔습니다. 빈 목록은 환불이 아니라는 것을 확인합니다.</p>
+<p><a href="https://m1zz.github.io/Rereminder/ko/?ct=blog-ko">두번알림</a>은 무료로 받을 수 있습니다. Pro를 결제한 적이 있는데 가격이 보인다면 설정에서 "Pro를 쓰고 있었는데 사라졌나요?"를 눌러 보세요. 그래도 돌아오지 않으면 같은 화면에서 저에게 글을 보내 주세요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

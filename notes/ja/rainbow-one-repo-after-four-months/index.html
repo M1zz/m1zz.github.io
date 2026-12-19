@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<title>アプリは二つ、データベースは一つ、共有ファイルはすべて手でコピー</title>
+<meta name="description" content="4か月のあいだ、Mac アプリと iPhone アプリは別々のリポジトリにありながら同じ iCloud データを読んでいました。それを読むコードは、ファイルをコピーして揃えていました。その後、二つを一つにまとめました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="アプリは二つ、データベースは一つ、共有ファイルはすべて手でコピー">
+<meta property="og:description" content="4か月のあいだ、Mac アプリと iPhone アプリは別々のリポジトリにありながら同じ iCloud データを読んでいました。それを読むコードは、ファイルをコピーして揃えていました。その後、二つを一つにまとめました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ScheduleDensity/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "アプリは二つ、データベースは一つ、共有ファイルはすべて手でコピー", "description": "4か月のあいだ、Mac アプリと iPhone アプリは別々のリポジトリにありながら同じ iCloud データを読んでいました。それを読むコードは、ファイルをコピーして揃えていました。その後、二つを一つにまとめました。", "datePublished": "2027-03-31", "dateModified": "2027-03-31", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ScheduleDensity/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rainbow of Desire", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755280882"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/" hreflang="es">Español</a></nav>
+<article>
+<h1>アプリは二つ、データベースは一つ、共有ファイルはすべて手でコピー</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-31">2027年3月31日</time></p>
+<p>二つのリポジトリは同じ始まり方をしています。最初のコミットの名前はどちらも「プロジェクト分割後の初回コミット」で、7月23日の0時49分に、1秒違いで作られました。それ以来、片方には iPhone アプリが、もう片方には Mac アプリが入っていました。</p>
+<p>私は<a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-ja">Rainbow of Desire</a>を作っています。1週間がどれだけ埋まっているかを描き、その横に ToDo リストを置いた iPhone アプリです。Mac 版は、同じ iCloud データベースの同じレコードを読み書きします。Mac で書いた ToDo は、そのまま電話の ToDo です。そのためには、ToDo とは何かについて、両方のアプリの考えが一字一句まで一致していなければなりません。</p>
+<p>4か月のあいだ、その一致を支えていたのはコピーでした。一方のリポジトリで共有ファイルが変わると、もう一方へ手で写していました。11月18日に、Mac のリポジトリを履歴ごと iPhone のほうへ取り込み、写しを一つのフォルダにまとめました。これは、それまでのコピーに何がかかっていたか、そして統合で何が見つかったかの話です。</p>
+<h2>17分の差</h2>
+<p>最初に書かれた警告は、8月25日の iPhone のコミットにあります。末尾に残りの作業が並んでいて、その一つに、共有ファイルのうち四つが Mac のリポジトリとずれてしまった、とあります。</p>
+<p>3日後には、一晩のうちに両方向へずれました。8月28日の21時10分、Mac アプリが iPhone アプリに追いつきました。ToDo の各ステップには「今すぐできる」や「決断が必要」といった「始める条件」があり、iPhone ではその名前と判定のしかたを変えていました。Mac のコミットは名前とロジックを写し、理由も書いています。「両方のアプリは同じ CloudKit のデータを使うのに、同じものを違う名前で呼び、同じ質問に違う答えを出していた。」</p>
+<p>その17分後の21時27分、iPhone のコミットは、始める条件を詳細画面から丸ごと取り除きました。その画面を開くのは ToDo を分けて日付を決めるためで、条件のラベルが邪魔になっていたのです。</p>
+<p>翌朝、Mac はまたあとを追い、自分の条件メニューを外しました。コミットには、そこで見つけたものが記録されています。ステップの行に、中身が何もなく、ラベルにも何も書かれていないメニューが残っていました。メニューがあった場所の抜け殻です。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/twins.gif" alt="二つのリポジトリの、ある一晩" loading="lazy"><figcaption>8月28日と29日。時刻はそれぞれのリポジトリのコミットから取りました。どちらも、相手がもう離れてしまったバージョンに追いつこうとしていました。</figcaption></figure>
+<p>どちらのアプリも壊れてはいませんでした。それぞれが、もう存在しない相手のバージョンに対して正しかったのです。</p>
+<h2>コピーに代償が出た日</h2>
+<p>8月30日、Mac は iPhone のいちばん新しいステップ判定を写し、決まりを書き留めました。ロジックと保存の形は共有しているので、同じ内容で二重に置く。片方だけを変えると、二つのアプリが同じステップについて違うことを言う。</p>
+<p>2日後の9月1日、その決まりの代償が見えました。二つのアプリがなぜ ToDo を一つもやり取りできないのかを調べていて、その途中で、iPhone 側のモデルの写しが Mac より27フィールド遅れていることに気づいたのです。同じ保管場所、同じレコードなのに、形が違いました。iPhone は絶えず ToDo を保存していて、そのたびに、自分の知らないフィールドを黙って落とすおそれがありました。</p>
+<p>そのコミットは、警告と計画で終わっています。「二つのリポジトリがモデルを手でコピーしている限り、またずれる。共有パッケージに移すこと。」</p>
+<p>私はそうしませんでした。それから2か月半ものあいだ。新しいフィールドは二度ずつ加えられ続けました。たとえば9月19日、iPhone はまだ表示する画面もないフィールドを加えています。Mac がそれを書き始めていて、「同じフィールドが同じ名前と型で両側になければならない」からでした。</p>
+<h2>ストアでも二つのアプリ</h2>
+<p>分かれていたのはコードだけではありません。App Store でも、バンドル ID の異なる二つの別アプリだったので、買えるものも二組ありました。</p>
+<p>10月17日、六つのプランを書き出しました。アプリごとに三つずつ、名前も価格も同じです。一方のアプリでの購入がもう一方でも有効になるように、各アプリは共有の iCloud データベースに小さな印を書き込んでいました。同じ日の朝、六つすべてでファミリー共有を有効にしました。この変更は両方のリポジトリに、同じメッセージの二つのコミットとして、同じ秒に入っています。</p>
+<p>11月11日、Mac アプリは iPhone アプリのストアレコードへ移りました。今は iPhone のプロダクト ID を使うので、一度の購入で両方が使えます。古い Mac アプリが残した印も読み続けているので、そちらで買った人のロックも外れたままです。</p>
+<h2>履歴ごと引っ越す</h2>
+<p>11月18日の13時53分、Mac のリポジトリが iPhone のほうの <code>macOS/</code> フォルダの下に、履歴ごと入りました。コミット212件、ファイル560個です。コミットメッセージには、コードにはまだ手をつけていないと書いてあります。</p>
+<p>15時42分、両方のアプリが一つの Xcode プロジェクトのターゲットになりました。16時18分から21時29分までの八つのコミットが、二重に存在していたファイルを一まとまりずつ取り上げ、一方を残して、両方のターゲットがコンパイルする <code>Shared/</code> フォルダへ移しました。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/shared.png" alt="11月18日の八つのコミット" loading="lazy"><figcaption>二つの写しを一つにまとめた各コミットで、消えた行と加わった行です。コミットから数えました。</figcaption></figure>
+<p>合わせて4,759行が消え、1,121行が加わりました。その晩の終わりには、<code>Shared/</code> に23個のファイルがありました。</p>
+<h2>「同じファイル」の意味</h2>
+<p>これらのファイルのほとんどは同じものだと、私は信じていました。八つのうち最初の、両方のアプリが持っていたファイルを扱ったコミットに、取り上げた8個が実際にどうだったかが並んでいます。三つは同じでした。二つはコメントだけが違いました。一つには Mac にしかないアイコンがありました。二つはログの出し方が違いました。</p>
+<p>大きなファイルには本物の違いがあり、コミットにそれが列挙されています。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/differences.png" alt="写しを一つにまとめながら見つかった違い" loading="lazy"><figcaption>どの行も11月18日のコミットからです。残したほうが、統合後のファイルが今従っているほうです。</figcaption></figure>
+<p>いちばんわかりやすかったのは、ステップが5分の仕事かどうかを推測する単語の照合です。Mac 版は英単語を単語まるごとで照合していました。iPhone 版は単語の内側でも照合していたので、「handsome」の中から「some」が見つかることがありました。睡眠のルーティンを見分けるとき、Mac 版は中国語と日本語の睡眠の言葉を知っていて、iPhone 版は知りませんでした。「どれからでも」のまとまりのステップを読む順番も Mac と iPhone で違い、同じレコードの同じ ToDo なのに、見る端末によって次のステップが違っていました。</p>
+<p>どれ一つとして、クラッシュもエラーメッセージも伴いませんでした。ゆっくり育つ種類の違いです。二人の人間が、といってもどちらも私ですが、二つの写しにそれぞれもっともな変更を加えていたのです。</p>
+<h2>統合のせいではなかったクラッシュ</h2>
+<p>同じ夜、iPhone アプリが開いた途端に落ちました。</p>
+<p>21時41分に、自分のアプリで共通に使っているコードのパッケージを更新し、リリースノートを書いていました。そのパッケージの新しいバージョンには、アプリの言語の表を、1言語につき1項目で作る確認が入っていました。言語の一覧はアプリのバンドルから取ります。iPhone アプリの設定ファイルには、韓国語と英語の二つが手書きのまま残っていて、24の言語フォルダも同じ言語をもう一度名乗っていました。一覧に韓国語が2回現れ、表は重複したキーを拒み、アプリは止まりました。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/crash.png" alt="二つ目の韓国語はどこから来たのか" loading="lazy"><figcaption>同じ一覧に出どころが二つ。一つは手で書かれ、外されないままでした。</figcaption></figure>
+<p>22時30分の修正は、設定ファイルから5行を消すものでした。アプリがどの言語を持つかは、今は言語フォルダが決めます。23時5分には、パッケージのほうも、言語が重複していても落ちないようになりました。</p>
+<p>このクラッシュは、その日の八つのコミットとはまったく関係がありませんでした。原因は手で書いた一覧で、新しいコードがフォルダと並べて読むまでは、何の害もなかったものです。</p>
+<h2>一つのフォルダ</h2>
+<p>9月1日の警告は共有パッケージを求めていました。たどり着いたのはもっと単純なものです。パッケージもなければ、上げるべきバージョンもありません。二つのターゲットがコンパイルするフォルダが一つあるだけで、そこのファイルを変えれば、同じコミットで両方のアプリが変わります。</p>
+<p>それ以来、Mac と iPhone は一つのリポジトリから、一組のリリースノートで出ています。「iOS に合わせる」という類いのコミットには、もう合わせる相手がいません。</p>
+<p><a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-ja">Rainbow of Desire は App Store にあります</a>。iPhone と Mac で使えます。片方で書いた ToDo は、もう片方でも同じレコードで、それを読むのも同じコードです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

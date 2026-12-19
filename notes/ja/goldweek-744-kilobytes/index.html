@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-744-kilobytes/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-744-kilobytes/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-744-kilobytes/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-744-kilobytes/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-744-kilobytes/">
+<title>設定画面ひとつが、スタックを744KB欲しがった</title>
+<meta name="description" content="休暇管理アプリのタブのひとつが、タップするたびに落ちていました。最初の修正は自信満々で、間違っていました。二つめは、メモリがどこへ消えたのかを測ってから出てきました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/goldweek-744-kilobytes/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="設定画面ひとつが、スタックを744KB欲しがった">
+<meta property="og:description" content="休暇管理アプリのタブのひとつが、タップするたびに落ちていました。最初の修正は自信満々で、間違っていました。二つめは、メモリがどこへ消えたのかを測ってから出てきました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/goldweek-744-kilobytes/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "設定画面ひとつが、スタックを744KB欲しがった", "description": "休暇管理アプリのタブのひとつが、タップするたびに落ちていました。最初の修正は自信満々で、間違っていました。二つめは、メモリがどこへ消えたのかを測ってから出てきました。", "datePublished": "2027-02-02", "dateModified": "2027-02-02", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/goldweek-744-kilobytes/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/goldweek-744-kilobytes/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/goldweek-744-kilobytes/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/goldweek-744-kilobytes/" hreflang="es">Español</a></nav>
+<article>
+<h1>設定画面ひとつが、スタックを744KB欲しがった</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-02">2027年2月2日</time></p>
+<p>iPhone は、アプリの中心になる部分に1メガバイトの作業場所を渡してくれます。スタックと呼ばれるもので、コードが仕事をしているあいだ、手に持っているものを置いておく場所です。11月4日に私がビルドしたバージョンでは、設定画面が、まだ一行も描かないうちに、その1メガバイトのうち744キロバイトを一度に要求していました。</p>
+<p>設定タブをタップすると、アプリが閉じます。毎回そうでした。</p>
+<p>私は <a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek</a> を作っています。休暇の残りを数え、1日をどこで使えば祝日がいちばん長くつながるかを探す iPhone アプリです。住んでいる国、年に何日もらえるか、何曜日に働いているかを伝える場所が設定です。そのタブが開かなければ、アプリでできることはあまりありません。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-744-kilobytes/img/pile.gif" alt="29の手順が1メガバイトのスタックに設定フォームのコピーを積み上げていく様子と、フォームを包んだあとの同じ手順" loading="lazy"><figcaption>測定でわかったことを図にしたものです。数字は本物で、きれいに並んだブロックは私が描いたものです。</figcaption></figure>
+<h2>机の上では普通に開いた</h2>
+<p>バージョン2.4.2は、11月4日の朝8時にビルドしました。設定に加わったのは二つです。給料日ごとに少しずつたまる休暇と、月のどの日からでも始められる休暇年度です。</p>
+<p>シミュレータでは、設定は開きました。シミュレータは Mac の上で動く iPhone の写しです。中身は Mac のプログラムなので、メインスレッドを iPhone の1メガバイトに縛ってはいませんでした。4分の3メガバイトを必要とする画面でも、そこでは文句ひとつ言わずに開きます。</p>
+<p>実際の iPhone から返ってきたクラッシュレポートは、どれも同じことを言っていました。機種は8種類、すべてがそのビルドひとつから来ていて、落ちていたのは iOS 27.1 でした。止まった場所もみな同じ、設定画面を組み立てるコードの中です。</p>
+<h2>自信のあった最初の答え</h2>
+<p>レポートには、アプリが落ちた命令が正確に書かれていました。Swift 自身の仕組みの一部で、ある型が初めて必要になったときに、その型の説明書を組み立てるところです。</p>
+<p>それは、私がすでに半分信じていた話にぴったり合いました。設定画面はひとつのフォームで、そのフォームは1,165行ありました。SwiftUI では、画面の型は中に入っているもの全部からできています。百行のフォームの型は、百の節を持つ文のようなものです。私のフォームは秋のあいだずっと長くなり続けていました。それを組み立てる途中でランタイムが喉を詰まらせた、と考えるのが当然に思えました。</p>
+<p>そこでその晩の7時39分、その病気に効く薬をコミットしました。フォームをセクションの九つのまとまりに切り分け、別々に組み立てるようにして、巨大な型がひとつもできないようにしたのです。千行以上を動かし、中身は一行も変えていません。新しいコードの上には、大きなフォームひとつだと型が大きくなりすぎる、と説明するコメントを書きました。リリースノートの一行も書きました。</p>
+<p>iOS 27.1 では、やはり落ちました。同じ場所で。</p>
+<p>私はアプリが倒れた場所を読んで、それを倒れた理由だと受け取っていたのです。この二つは別のものです。場所が足りなくなるときは、最後の残りでたまたまやっていたことの途中で足りなくなります。</p>
+<h2>シミュレータを iPhone と同じ狭さにする</h2>
+<p>まだやっていなかったのは、クラッシュを自分の目で見ることでした。私の机と iPhone の違いは、スタックでした。シミュレータのメインスレッドを実機と同じ1メガバイトにして設定を開くと、アプリは初めて私の机の上で落ちました。</p>
+<p>これはどんな仮説よりも価値があります。好きなときに起こせるクラッシュは、測れるクラッシュだからです。</p>
+<p>デバッガを使うと、プログラムを一時停止させて、途中になっている手順を全部並べることができます。その手順ひとつひとつをフレームと呼び、フレームには大きさがあります。スタックをどれだけ使っているかです。一覧を下へたどりながら大きさを見ていきました。そのひとつが744KBでした。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-744-kilobytes/img/stack.png" alt="修正前はひとつのフレームが1MBのスタックのうち744KBを使い、修正後は512KBの中で設定が開いている" loading="lazy"><figcaption>二本めの棒は使用量の測定ではなくテストです。スタックを半分に減らしても開きました。</figcaption></figure>
+<p>それは設定画面をまとめ上げるコードのフレームでした。その瞬間にアプリが途中まで進めていたほかのすべてのことに残されたのは280KBで、それでは足りませんでした。</p>
+<h2>20キロバイトを、何十回も</h2>
+<p>フォームそのものが744KBだったわけではありません。その画面を言い表すためにコードが受け渡す値としては、約20KBでした。その種の値としては大きいものの、上限にはほど遠い大きさです。</p>
+<p>問題は、そのあとに続くものでした。SwiftUI では、画面の下に行を足して動作を付けます。このスイッチが入ったらこのシートを出す、という行。このアラートを出す、という行。この欄が変わったらプロフィールを保存する、という行。どの行も、そこまでの画面を受け取り、動作をひとつ上に載せた新しい画面を返します。</p>
+<p>設定には、それが29ありました。シートが11、アラートが6、変化を見張るものが8。そして手順のたびに、20KBの説明がスタックにもう一度置かれていました。次の行が拾い上げるための、新しいコピーとして。</p>
+<p>この記事のために、過去のリリースをさかのぼって数えてみました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-744-kilobytes/img/chain.png" alt="四つのリリースで設定フォームに付いていた手順の数。23、24、25、29" loading="lazy"><figcaption>ブロックひとつが、フォームに付いたシート、アラート、変更の処理のどれかひとつです。</figcaption></figure>
+<p>2.4.2 で劇的なことは何も起きていません。フォームが百行ほど伸び、積み重ねが4段高くなっただけです。どのリリースもそうやって進んできました。それ以前のバージョンがどれくらい危うかったのかはわかりません。測ったのは最後のものだけだからです。ただ、見つけるべき悪い変更がひとつあったわけではありませんでした。私は一歩ずつ縁に向かって歩いていて、その一歩はどれも、誰かが使える機能だったのです。</p>
+<p>フォームを九つに切っても何も変わらなかった理由も、これで説明がつきます。変えたのは説明の組み立て方で、できあがった説明は相変わらず20KBでした。29の手順は相変わらずそれをコピーしていました。</p>
+<h2>ひと包み</h2>
+<p>修正は、フォームのまわりに付けた一語のコードです。</p>
+<p>Swift には、どんな画面でも入れられる飾り気のない箱があります。外から見ると、箱はいつも同じ小さな大きさです。入っているのは画面そのものではなく、画面の置き場所を書いたメモだけだからです。29の行の手前でフォームを箱に入れると、どの行もそのメモをコピーします。フォームは相変わらず20KBです。ただ、一か所にじっとしているだけです。</p>
+<p>それを入れると、iOS 27.1、スタック1メガバイトで設定が開きました。どれくらい余裕があるのか見ようと、スタックを512KBまで減らすと、それでも開きました。</p>
+<p>同じコミットで、最初の修正を取り消しました。害はなかったのですが、間違いだとわかった理由のために千行を動かしたものでしたし、次にそのファイルを読む人にあのコメントを信じてほしくありませんでした。次に読む人とは、私です。夜の9時35分、間違った答えから2時間もたっていませんでした。</p>
+<h2>修正だけを出す</h2>
+<p>その16分後に新しいビルドを作りました。それから私は、普段なら無害だと言うようなことをしました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-744-kilobytes/img/timeline.png" alt="11月4日から6日までのコミット履歴から7件" loading="lazy"><figcaption>時刻はコミットのものです。</figcaption></figure>
+<p>その夜の11時、途中だった機能に戻りました。会社の記録にある日付と日数から休暇の残高を始められるようにするものです。それを作りかけのまま、リリースのもとになるのと同じ流れにコミットしました。それも設定画面に触れる変更でした。</p>
+<p>2時間後、それをまた取り出しました。残したメモに、望んでいたことが書いてあります。このリリースに載せるのは設定の修正だけで、ほかには何も入れない。機能は専用のブランチに移して、待たせることにしました。その9分後、午前1時9分に、2.4.3 の二つめのビルドができました。</p>
+<p>ひとつの画面への小さな追加が積もってできたクラッシュを、出したばかりだったのです。それを直すはずのリリースで同じ画面にまた何かを足すには、向かない夜でした。</p>
+<h2>ひと月続いた同じクラッシュ</h2>
+<p>12月6日、アプリが集めたクラッシュレポートをすべて見直しました。設定のクラッシュは、まだ届いていました。2.4.3 とあるものも、2.4.4 とあるものもあります。どちらも修正の入ったバージョンです。</p>
+<p>あの箱が効かない iPhone があったのでしょうか。</p>
+<p>アプリのビルドには、それぞれ識別子が付いています。コンパイルされたそのプログラムだけのもので、ほかのどれとも重ならない長い符号です。レポートにもそれが入っています。調べてみると、いちばん上のバージョン番号が何であれ、それらのレポートはひとつ残らず 2.4.2 の識別子を持っていました。同じビルドの同じクラッシュが、iPhone がアップデートされたあとになって、遅れて届いていたのです。翌日もう一度調べても、結果は同じでした。</p>
+<p>小さなことですが、ラベルではなく符号を見てよかったと思います。ラベルを信じていたら、ちゃんと動いている画面で二つめのバグを探し回っていたはずです。</p>
+<h2>いまの設定</h2>
+<p>あの大きなフォームはもうありません。設定の最初のページは内側のページへ続く短い一覧で、それを描くコードは、以前1,165行だったところが118行です。内側のページもそれぞれ同じ種類の箱に入り、その横には 2.4.2 を指し示すメモが付いています。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-744-kilobytes/img/app.png" alt="現在の Goldweek の設定の最初のページ。内側のページへ続く短い一覧" loading="lazy"><figcaption>現在のアプリの画面です。</figcaption></figure>
+<p>内側のページに分けてみると、あのシートとアラートの山からもうひとつ不具合が出てきました。休暇の記録を消す前の確認のように、内側のページから出す確認が、まったく表示されなかったのです。最初のページに付いていて、そのとき最初のページは画面に出ていなかったからです。12月15日に、それらをいつもある場所へ移しました。</p>
+<p>11月に欲しかったテストは、言葉にすれば簡単です。すべての画面を、Mac のではなく iPhone のスタックで一度ずつ開くこと。当時はそれがなく、代わりに持っていたのは、きれいにまとまった説明でした。</p>
+<p><a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek は無料でダウンロードできます</a>。休暇の記録にお金はかかりません。箱の上のコメントは3行です。フォームの大きさ、積み重ねの大きさ、スタックの大きさが、この順に書いてあります。30番めの行を足す人に、自分が何の上に立っているのかわかるように。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/">
+<title>눌러도 아무 일 없던 제어 센터 단추, 고치는 데 네 번</title>
+<meta name="description" content="아이폰 제어 센터에 빠른 메모 단추를 넣었는데 누르면 아무 일도 없었고 오류도 없었습니다. 앞의 세 번의 고침은 저마다 진짜 문제를 고쳤지만, 원인은 그 어디에도 없었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="눌러도 아무 일 없던 제어 센터 단추, 고치는 데 네 번">
+<meta property="og:description" content="아이폰 제어 센터에 빠른 메모 단추를 넣었는데 누르면 아무 일도 없었고 오류도 없었습니다. 앞의 세 번의 고침은 저마다 진짜 문제를 고쳤지만, 원인은 그 어디에도 없었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "눌러도 아무 일 없던 제어 센터 단추, 고치는 데 네 번", "description": "아이폰 제어 센터에 빠른 메모 단추를 넣었는데 누르면 아무 일도 없었고 오류도 없었습니다. 앞의 세 번의 고침은 저마다 진짜 문제를 고쳤지만, 원인은 그 어디에도 없었습니다.", "datePublished": "2027-02-08", "dateModified": "2027-02-08", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-button-that-did-nothing/" hreflang="es">Español</a></nav>
+<article>
+<h1>눌러도 아무 일 없던 제어 센터 단추, 고치는 데 네 번</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-08">2027년 2월 8일</time></p>
+<p>아이폰 모서리를 쓸어내리면 제어 센터가 나옵니다. 손전등, 타이머, 음량. iOS 18부터는 앱도 여기에 자기 단추를 둘 수 있습니다. 6월 18일에 저도 하나 넣었습니다. "빠른 메모"라고 적혀 있고 작은 메모장 그림이 있었습니다. 추가할 수 있었고, 누를 수도 있었습니다.</p>
+<p>누르면 아무 일도 없었습니다. 오류도, 안내도, 앱이 열리는 일도 없었습니다. 누른 일이 그냥 사라졌습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드</a>를 만듭니다. 자주 치는 글을 담아 두는 키보드입니다. 그 단추가 제대로 되기까지 19일과 커밋 네 개가 걸렸고, 앞의 셋은 저마다 다른 문제를 잘 고친 커밋이었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/ko/tap.gif" alt="고치기 전과 후에 단추를 누르는 모습을 그린 그림" loading="lazy"><figcaption>화면 녹화가 아니라 그림입니다. 왼쪽은 누른 것이 어디에도 닿지 않고, 오른쪽은 앱이 메모 시트를 엽니다.</figcaption></figure>
+<h2>단추가 하려던 일</h2>
+<p>이 단추는 그날 오후 넣은 기능 "빠른 메모"와 함께 왔습니다. 남겨 두고 싶은 것이 눈에 띄면, 예약 번호나 누군가 막 불러 준 주소 같은 것을 재빨리 적어 둡니다. 그것은 앱 안의 보관함에 들어갑니다. 나중에 키보드에 자기 칸이 있는 단축어로 올릴지, 버릴지 정합니다.</p>
+<p>이런 기능은 앱을 열고 화면을 찾아가는 것보다 빨라야 쓸모가 있습니다. 그래서 같은 커밋에 앱 첫 화면을 건너뛰는 입구 셋을 함께 넣었습니다. 공유 메뉴, Siri와 단축어(동작 버튼도 여기로 됩니다), 그리고 제어 센터 단추입니다.</p>
+<p>단추가 할 일은 하나였습니다. 클립키보드를 열고 빈 메모 앞에 데려다 놓는 것.</p>
+<h2>첫째 고침: 앱은 열리는데 화면이 안 옮겨 간다</h2>
+<p>다음 날 새벽 2시 38분에 첫 고침을 커밋했습니다. 커밋은 단추의 상태를 "탭 시 앱 열림 후 보관함 이동, 무반응"이라고 적었습니다. 앱은 열리고, 그다음 할 일인 화면 옮기기가 실패한다고 본 것입니다.</p>
+<p>그래서 단추가 화면을 옮기지 않게 했습니다. 대신 단추와 앱이 함께 쓰는 저장소에 작은 표식을 남기고, 앱이 앞으로 나올 때 그 표식이 있으면 메모 시트를 띄우게 했습니다. 단추 이름도 "ClipKeyboard Inbox"에서 "빠른 메모"로, 아이콘도 서랍에서 더하기가 붙은 메모장으로 바꿨습니다.</p>
+<p>표식 생각은 옳았고 지금도 앱에 남아 있습니다. 단추를 살리지는 못했습니다.</p>
+<h2>둘째 고침, 18분 뒤: 앱이 아예 안 열린다</h2>
+<p>2시 56분에 커밋이 하나 더 있고, 진단은 뒤집혀 있었습니다. 이번 증상은 "컨트롤을 탭해도 앱이 안 열림"이었습니다. "실행되면 앱을 열어라"라는 옛 표시가 제어 센터에서는 듣지 않는다고 봤습니다.</p>
+<p>그래서 그 표시를 링크로 바꿨습니다. 앱에는 원래 웹 주소 같은 자기 주소가 있었고, 홈 화면 위젯이 그 주소로 앱을 여는 것은 이미 확인된 길이었습니다. 이제 단추는 iOS에 clipkeyboard://quicknote 링크를 건네고, 앱은 "quicknote"라는 말을 보면 메모 시트를 엽니다.</p>
+<p>커밋 끝에는 시뮬레이터에서 확인했고 시스템이 링크를 앱으로 제대로 넘겼다고 적혀 있습니다. 사실이었고, 상관없는 사실이었습니다. 18일 뒤 진짜 원인을 찾고 쓴 기록에는 시뮬레이터의 제어 센터는 믿을 수 없고 컨트롤은 반드시 실제 폰에서 확인해야 한다고 적혀 있습니다. 실제 폰에서 이 판은 새롭고 이상한 일을 했습니다. 앱이 잠깐 떴다가 바로 닫혔습니다.</p>
+<h2>셋째 고침, 7월 5일: 알림이 너무 일찍 나간다</h2>
+<p>2주 뒤 세 번째 설명을 들고 돌아왔습니다. 앱이 아예 꺼져 있으면 링크가 앱을 깨우고, 앱은 스스로에게 "메모 시트를 띄워"라는 알림을 보냅니다. 그런데 그 알림을 들어야 할 목록 화면이 아직 준비되지 않아서, 알림이 아무에게도 닿지 않는다는 것이었습니다.</p>
+<p>진짜 있던 경합이었고, 둘을 함께 하는 것으로 고쳤습니다. 단추는 첫째 고침의 표식을 켜고, 앱은 알림도 보냅니다. 앱이 어떤 길로 켜지든 화면이 준비됐을 때 무언가가 기다리고 있게 됩니다. 같은 커밋은 보관함을 여는 Siri와 단축어 동작에서도 같은 경합을 찾아 함께 고쳤습니다.</p>
+<p>그래도 단추가 아무 일도 안 하는 이유는 아니었습니다.</p>
+<h2>진짜 이유 둘, 7월 7일</h2>
+<p>7월 7일 새벽 2시 1분 커밋은 "근본 원인 두 가지"로 시작합니다. 둘 다 앱의 화면 길을 고쳐서는 닿을 수 없는 곳에 있었습니다. 앱의 화면 길이 한 번도 돌지 못했으니까요.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/ko/tries.png" alt="실제 아이폰에서 해 본 방법들과 각각의 결과" loading="lazy"><figcaption>그날 밤 쓴 문제 해결 표에서 옮겼습니다. 굵은 줄이 되는 방법입니다.</figcaption></figure>
+<p>실마리를 푼 것은 아무것도 열지 않는 시험용 단추였습니다. 켜고 끄기만 하는 단추를 만들어 제어 센터에 넣었습니다. 이런 단추는 뒤에서 조용히 돌고, 이것은 됐습니다. 단추의 동작 자체는 실행될 수 있다는 뜻이었습니다. 실패하는 것은 앱을 앞으로 불러내려는 판뿐이었습니다.</p>
+<p>첫째 이유는 iOS의 변화였습니다. 옛 "실행되면 앱을 열어라" 표시는 iOS 26 개발 도구에서 낡은 것으로 표시됐고, 대신 새 설정을 쓰라는 말이 붙어 있었습니다. 새 도구로 만들면서 옛 표시만 쓴 단추는, 사실상 자기가 앱을 열어야 한다는 것을 모르는 뒤쪽 단추였습니다.</p>
+<p>둘째 이유는 제가 결코 짐작하지 못했을 것이었습니다. 앱을 앞으로 불러내는 동작은 위젯과 제어 센터 단추를 그리는 작은 별도 프로그램에서 돌지 않습니다. 앱 안에서 돕니다. 제 동작은 위젯 쪽 프로그램에만 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/ko/process.png" alt="누름이 iOS를 거쳐 앱으로 가지만 앱에 동작이 없던 구조" loading="lazy"><figcaption>줄여 그렸습니다. 7월 7일 전에는 앱에 동작이 없어서 iOS가 실행할 곳이 없었습니다.</figcaption></figure>
+<p>안내 데스크가 둘 있는 건물을 떠올리면 됩니다. 단추는 한쪽 데스크에 등록돼 있었습니다. iOS는 "앱 열기"를 맡는 다른 데스크로 요청을 가져갔고, 그 데스크는 그 단추를 들어 본 적이 없었습니다. 따지지도 않았습니다. 그냥 아무것도 안 했습니다. 그날 밤 쓴 기록도 그대로 말합니다. 동작이 위젯 쪽에만 있으면 시스템이 실행할 곳을 못 찾아 탭이 조용히 무시된다고요.</p>
+<p>그래서 이제 같은 동작이 같은 이름으로 두 곳에 다 있고, 두 파일 맨 위에는 한쪽을 고치면 다른 쪽도 고치라는 주석이 있습니다.</p>
+<p>원인은 아니지만 함정이 하나 더 있었습니다. iOS는 제어 센터 단추를 이름표 문자열로 기억합니다. 제가 밑의 동작을 바꾸는 동안, 이미 추가해 둔 단추는 옛 동작을 가리킨 채 조용히 죽어 있었습니다. 고치려면 단추에 새 이름표를 줘야 하고, 그래서 코드의 이름은 v4로 끝납니다. 커밋 기록에서는 원래 이름에서 곧장 v4로 건너뜁니다. 그 사이 둘은 커밋까지 가지 못한 시도였습니다. 옛 단추를 둔 사람은 지우고 다시 추가해야 했습니다.</p>
+<p>같은 밤 이 기능에는 제어 센터와 상관없는 문도 둘 생겼습니다. 잠금 화면용 빠른 메모 위젯과 홈 화면용 위젯입니다. 위젯을 누르면 평범한 링크로 앱이 열리고, 그날 밤 표에서 이 길은 언제나 되는 길로 적혀 있습니다.</p>
+<h2>세 고침이 함께 가진 것</h2>
+<p>커밋 넷을 나란히 놓고 보면 앞의 셋 중 허술한 것은 없습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/ko/fixes.png" alt="19일 동안의 고침 넷, 각각의 짐작과 결과" loading="lazy"><figcaption>결과는 7월 7일 시험 표에서 같은 방식의 줄과 맞췄습니다.</figcaption></figure>
+<p>저마다 앱이 바깥에서 열릴 때의 진짜 약점을 찾았습니다. 믿을 수 없던 화면 옮기기, 표시보다 안전한 링크, 아무도 듣기 전에 도착할 수 있던 알림. 세 고침은 지금도 모두 코드에 있고, 앱이 실제로 열리게 된 지금 메모 시트가 믿음직하게 뜨는 것은 그 덕분입니다.</p>
+<p>셋이 함께 가진 것은 바라본 자리였습니다. 모두 앱까지는 도착한다고 가정하고, 그다음에 무슨 일이 생기는지를 물었습니다. 누름은 거기까지 가지도 못했습니다. 저는 첫걸음에서 끊기는 길의 뒷부분을 고치고 있었고, 어디에도 오류가 없으니 제가 어느 쪽에 있는지 알려 주는 것도 없었습니다.</p>
+<h2>남은 규칙</h2>
+<p>다음으로 만든 제어 센터 단추는 8월의 것으로, 저장해 둔 값을 앱을 열지 않고 클립보드에 넣습니다. 그 파일은 이것을 "앱을 앞으로 불러내는" 동작으로 만들지 말라는 경고로 시작합니다. 앱을 여는 순간 이 단추가 있을 이유가 사라지기 때문입니다. 그리고 앱 쪽에 사본을 두지 말라고 적습니다. 빠른 메모와 달리 이 동작은 앱 안에서 돌 일이 없으니까요.</p>
+<p>그 단추의 이름표는 v1로 끝납니다. 그 위 주석은 동작이 바뀔 때마다 이 숫자를 올리라고 하고, 죽은 등록 때문에 "눌러도 아무 일이 안 일어나는" 사고가 이 앱에서 이미 한 번 있었다며 빠른 메모 단추를 그 이유로 가리킵니다. 10월에 넣은, 방금 복사한 글을 키보드의 최근 줄에 담는 단추도 v1이고, 같은 주석을 달고 있습니다.</p>
+<p>빠른 메모는 지금도 <a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드</a>의 제어 센터와 잠금 화면에 있습니다. 7월 전에 단추를 추가했는데 아직도 아무 일이 없다면, 지우고 다시 추가해 주세요. 그것만은 제가 대신 해 드릴 수 없습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

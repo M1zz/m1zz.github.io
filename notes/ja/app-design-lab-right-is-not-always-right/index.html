@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/">
+<title>行の終わりの側は、今どちらの側か</title>
+<meta name="description" content="画面の配置を教えるアプリは、左と右についての文でいっぱいです。アラビア語に訳すには、どれをひっくり返し、どれを絶対に動かしてはいけないかを決める必要がありました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="行の終わりの側は、今どちらの側か">
+<meta property="og:description" content="画面の配置を教えるアプリは、左と右についての文でいっぱいです。アラビア語に訳すには、どれをひっくり返し、どれを絶対に動かしてはいけないかを決める必要がありました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/HigGym/app/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "行の終わりの側は、今どちらの側か", "description": "画面の配置を教えるアプリは、左と右についての文でいっぱいです。アラビア語に訳すには、どれをひっくり返し、どれを絶対に動かしてはいけないかを決める必要がありました。", "datePublished": "2027-04-01", "dateModified": "2027-04-01", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/HigGym/app/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "App Design Lab", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6808132576"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/app-design-lab-right-is-not-always-right/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/" hreflang="es">Español</a></nav>
+<article>
+<h1>行の終わりの側は、今どちらの側か</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-01">2027年4月1日</time></p>
+<p>私のアプリの最初のレッスンには、はっきりこう書いたカードがあります。「この画面でいちばんよくする作業は、下のいちばん右に置く」。アラビア語では、この文は「いちばん左」になります。別のレッスンは、右の端の真ん中が右手の親指の休む場所だと説明しています。アラビア語でも、こちらは右のままです。</p>
+<p>どちらも正しく、正しい理由が違います。どれがどちらなのかを見分けることが、アラビア語への翻訳で書いておきたい部分です。</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-ja">App Design Lab</a>は、画面について読むのではなく、画面を使うことで画面の設計を学ぶiPhoneアプリです。どのレッスンも、どこかがおかしい小さなアプリを手渡し、試してもらい、それから何がなぜおかしかったのかを見せます。教えていることのほとんどは、ものをどこに置くかです。上か下か、親指の近くか届かないところか、行の始まりの側か終わりの側か。</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/mirror.png" alt="レッスン1の直した画面、英語とアラビア語" loading="lazy"><figcaption>同じレッスンの実際のスクリーンショットです。アラビア語では、編集ボタンと新規メモのボタンが反対側に移っています。</figcaption></figure>
+<h2>反対側から読む言語で、側についてのレッスンを</h2>
+<p>11月22日13時31分、アプリにアラビア語が入りました。このひとつのコミットで3,712の文字列が埋まりました。数を表す言葉は、アラビア語にある6つの複数形を書き分けました。そして画面全体が、右から左へ読むように向きを変えました。</p>
+<p>画面の向きを変えるのは、簡単なほうです。ふつうの作り方をしたアプリなら、ほとんどはiOSがやってくれます。アラビア語は右から読むと知っているので、戻るボタンを右に、タイトルを右に、行の終わりに並ぶボタンを左に置きます。</p>
+<p>難しかったのは、このアプリにあるのが画面だけではないことです。レッスンがあり、レッスンは「右上（行の終わり側）に、操作をまとめたカプセルをひとつ」のような文でできています。アラビア語のiPhoneでは、行の終わり側は左です。隣の画面がボタンを左上に見せているのに「右上」と書くレッスンは、間違ったことを、考えうるいちばん混乱するやり方で教えています。</p>
+<p>そこで、画面のどこに何があるかという文は、画面と一緒に動かしました。「右上（行の終わり側）」は左上になりました。「下のいちばん右」は、下のいちばん左になりました。「What I wrote」（私が書いたこと）のカードにある見本のメモは今、画面の左上まで親指を伸ばさなければならないと文句を言っています。</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/reason.png" alt="レッスン1の説明のカード、英語とアラビア語" loading="lazy"><figcaption>このアプリが下した判断を述べるカードは、英語ではいちばん右、アラビア語ではいちばん左と言っています。</figcaption></figure>
+<p>レッスンの中に描かれるスマートフォンも、左右を反転させました。あの小さな画面は、「このボタンは右端から何ポイントのところ」といった記述から組み立てられています。アラビア語では、アプリは「右」を「行の終わり側」と読み替えて反対側へ寄せるので、絵は隣の文と一致します。</p>
+<h2>親指は動かない</h2>
+<p>そして、手についての文があります。</p>
+<p>「右の端の真ん中は、右手の親指がいちばん楽に届く場所です」。右端の中ほどにツールバーのある動画編集アプリのレッスンにある文で、レッスンの要点は、そこに親指を置いたとき何が隠れるかです。</p>
+<p>アラビア語を読む人も、右手でスマートフォンを持てば、親指はほかの誰とも同じように右にあります。画面を鏡に映しても、手は鏡に映りません。そこでコミットは、1行で決まりを作りました。画面上の位置についての文は実際に見える側へ移し、親指や手についての文はそのままにする。</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/flip.gif" alt="左から右と、右から左に描いたスマートフォン" loading="lazy"><figcaption>アプリではなく、決まりを描いた図です。ボタンは側を入れ替え、コードの面は入れ替えず、親指も動きません。</figcaption></figure>
+<p>この決まりには、片づかないまま残ることがあり、アニメーションにはそれが出ています。アラビア語では、レッスン1の新規メモのボタンは左下に行き着きますが、右手の親指は右のままです。レッスンの文は、そこは親指に近いと言っています。右利きのアラビア語の読み手がそう感じるかどうか、私にはわかりませんし、確かめたという記録もメモにはありません。アプリ自身の解説のひとつは、まさにこのことを7月から注意していました。右から左の言語では行の始まりの側が右になる。道具が本当に物理的な左になければならないのなら、自分の意図をもう一度確かめること、と。</p>
+<h2>絶対に反転してはいけないもの</h2>
+<p>向きが変わった時点で間違いになるものもあります。</p>
+<p>ひとつはコードです。レッスンでは、短いSwiftのコードを暗い面に見せます。コードはどの言語でも左から右へ読みます。だから画面のほかの部分が何をしていても、その面は左から右に固定してあります。</p>
+<p>それだけでは足りませんでした。コードの行がアラビア語のコメントで始まると、スマートフォンは最初の本物の文字を見て、アラビア語だと判断し、行全体が右から左へ進むと決めます。コメントの始まりの2本のスラッシュが、いちばん右へ行ってしまいます。そこで今は、面の中の1行1行が、「この行は左から右」と伝える見えない印で始まります。表示のためにだけ足しているもので、コピーされるコードは書いたとおりのものです。</p>
+<p>もうひとつはフォントでした。コードの面には、どの文字も同じ幅を取る等幅フォントを使います。アプリが使っている等幅フォントにはアラビア文字が入っていないので、それで組んだアラビア語はばらばらになります。アラビア語では、そうした場所に今はふつうのシステムのフォントを使います。</p>
+<p>いちばん厄介だったのは、ふつうの文の中にあるコードの断片です。レッスンには「下のバー（.bottomBar）に移す」のような文が出てきます。アラビア語の文では、点とかっこがどちら側に属するのかを、スマートフォンが決めなければなりません。任せておくと、間違えます。</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/bidi.png" alt="コードの名前を含むアラビア語の文と、アラビア語のコメントの付いたコードの行、修正なしと修正あり" loading="lazy"><figcaption>Mac自身の文字組みで描きました。文はレッスンの文を短くしたもので、コメントの行は例のために作りました。</figcaption></figure>
+<p>直し方は、コードの名前を囲ってしまうことです。前と後ろに見えない印をひとつずつ置き、中身はそれ自身の都合で並べ、まわりの文と混ぜないよう、スマートフォンに伝えます。今ではアラビア語のレッスンの文のうち、100をかなり超える数にその印が付いています。</p>
+<p>画面の矢印は、逆の道をたどりました。戻る、次へ、「これを開く」の矢印は、以前は決まった側を向いていました。それを読む方向に従う種類の矢印に変えたので、アラビア語の「次へ」は左を指します。</p>
+<h2>数字と暦</h2>
+<p>アラビア語を話す地域でも、数字の書き方はどこでも同じというわけではありません。サウジアラビアに設定したスマートフォンでは、レッスンの文が123と書いているところで、システムがアラビア・インド数字の ١٢٣ を使うことがあります。両方がひとつの画面に並ぶことになります。その地域の日付は、ヒジュラ暦で出ることもあります。</p>
+<p>アラビア語では今、アプリはどこでも0から9の数字とグレゴリオ暦を使います。ほかの言語は、スマートフォンの設定のままです。</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/rules.png" alt="アラビア語で変わるものと変わらないもの" loading="lazy"><figcaption>11月22日のコミットで決めたことを、ひとつにまとめました。</figcaption></figure>
+<h2>Macには伝わっていなかった</h2>
+<p>App Design LabはMacでも動きます。アラビア語が入って30分後の14時02分、Mac向けの修正が続きました。Macは、レッスンと図鑑を左から描いていたのです。</p>
+<p>Macでは、メインのウインドウに与えた右から左への設定が、その上に開くシートや全画面の表示に届いていませんでした。どれもまっさらな状態から、左から右で始まっていました。修正は賢いものではありません。アプリが表示するすべての画面に、アラビア語の配置を直接当てるようにしただけです。ほかの言語には触れていません。</p>
+<p>そのバージョンのリリースノートは、どの言語でも3行です。アラビア語で学べるようになったこと、アラビア語では画面が右から始まること、Macでは例がiPhoneの形を保つこと。</p>
+<h2>それでも、側についてのレッスン</h2>
+<p>決まりは、ある午後のコミットから生まれ、コミットメッセージにはそのすべてが入っています。入っていないのは、アラビア語を読む人が、レッスンは筋が通っていると言ってくれた言葉です。いちばん聞きたいのは、そこです。</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-ja">App Design Lab</a>は今25の言語に対応し、どの言語でも最初の3つのレッスンは無料です。アラビア語を読むなら、レッスン1から始めて、左下が親指の行きたい場所かどうか教えてください。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

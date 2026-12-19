@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-faster-than-my-hand/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-faster-than-my-hand/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-faster-than-my-hand/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/">
+<title>손보다 빨리 자라던 모서리</title>
+<meta name="description" content="작은 타이머 창이 끄는 커서보다 빨리 자랐다. 계산을 세 번 고친 뒤에야 재 봤고, 계산은 멀쩡했다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/stickypresenter-faster-than-my-hand/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="손보다 빨리 자라던 모서리">
+<meta property="og:description" content="작은 타이머 창이 끄는 커서보다 빨리 자랐다. 계산을 세 번 고친 뒤에야 재 봤고, 계산은 멀쩡했다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/stickypresenter-faster-than-my-hand/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "손보다 빨리 자라던 모서리", "description": "작은 타이머 창이 끄는 커서보다 빨리 자랐다. 계산을 세 번 고친 뒤에야 재 봤고, 계산은 멀쩡했다.", "datePublished": "2027-03-16", "dateModified": "2027-03-16", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/stickypresenter-faster-than-my-hand/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/stickypresenter-faster-than-my-hand/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-faster-than-my-hand/" hreflang="es">Español</a></nav>
+<article>
+<h1>손보다 빨리 자라던 모서리</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-16">2027년 3월 16일</time></p>
+<p>Mac에서 창의 오른쪽 아래 모서리를 잡고 끌어 보세요. 모서리는 커서 밑에 붙어 있고 창은 커집니다. 아무도 이걸 생각하며 끌지 않습니다. 어긋나기 전까지는요.</p>
+<p>8월의 아흐레 동안 저는 커서에서 자꾸 달아나는 타이머 모서리를 쫓아다녔습니다. 릴리즈 노트에 고쳤다고 세 번 적었습니다. 매번 계산에서 진짜 실수를 찾았고, 매번 그게 주된 문제는 아니었습니다.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">StickyPresenter</a>는 발표하는 사람을 위한 Mac 앱입니다. Keynote가 화면을 가득 채워도 그 위에 메모와 남은 시간을 띄워 둡니다. 남은 시간은 한 변이 200pt인 작은 정사각형 창에 뜨고, 뒷자리에서도 보이게 키울 수 있도록 모서리에 손잡이가 있습니다. 이 글은 그 손잡이 이야기입니다.</p>
+<h2>정사각형으로 남고 싶은 창</h2>
+<p>보통 창은 어떤 모양이든 될 수 있어서 모서리가 그냥 커서를 따라가면 됩니다. 제 타이머는 정사각형이어야 합니다. 어려움은 전부 여기서 옵니다. 아래로 곧장 끌면 커서는 아래로만 갔는데, 키가 커진 정사각형은 옆으로도 넓어져야 합니다. 모서리가 두 자리에 동시에 있을 수는 없습니다.</p>
+<p>그래서 앱이 규칙을 하나 골라야 합니다. 마우스가 옆으로 이만큼, 아래로 이만큼 움직였을 때 정사각형은 얼마나 커져야 하나.</p>
+<p>8월 10일 전까지 쓰던 첫 규칙은 두 방향 중 더 많이 움직인 쪽을 따랐습니다. 8월 10일에 두 가지가 틀렸다는 걸 알았습니다. 거의 옆으로만 끌어도 타이머가 같은 만큼 아래로 쑥 자랐습니다. 줄일 때는 둔했습니다. 왼쪽으로 크게 움직여도 위로 조금 움직인 쪽이 이겼으니까요.</p>
+<p>그래서 가운데를 잡는 규칙으로 바꿨습니다. 커서에서 가장 가까운 정사각형을 찾는 방식인데, 정사각형이면 결국 두 방향의 평균이 됩니다.</p>
+<p>같은 날 두 번째 원인도 찾았습니다. 창에 제 손잡이와 함께 시스템의 크기 조절 영역까지 달려 있었고, 둘이 같은 모서리에 겹쳐 있었습니다. 제 것은 위 가장자리를 붙잡았고 시스템 것은 반대쪽 모서리를 붙잡았습니다. 어느 쪽이 걸릴지는 손끝이 정확히 어디 닿았느냐에 달려 있었습니다. 손잡이와 창 가장자리 사이에는 5pt 틈도 있었는데, 거기를 누르면 크기 대신 창 전체가 움직였습니다.</p>
+<p>셋 다 고쳐 1.0.3을 내면서, 이제 모서리가 커서를 정확히 따라온다고 적었습니다.</p>
+<h2>두 번째 약속</h2>
+<p>이틀 뒤 다른 창에서 같은 일이 생겼습니다. 타이머는 제목 표시줄이 있는 보통 창으로도 열 수 있는데, 그 창의 모서리를 끌면 마우스가 움직인 것보다 더 자랐습니다.</p>
+<p>이번에는 원인이 셋이었고, 첫째는 깔끔한 버그였습니다. 손잡이가 지켜야 할 모양을 제목 표시줄까지 포함한 창 전체에서 셈하고 있었습니다. 제목 표시줄 높이가 32pt라, 손잡이가 지키던 창은 정사각형이 아니라 200×232였습니다. 모서리를 대각선으로 100pt 끌면 안쪽 타이머가 가로 92, 세로 107 자랐습니다. 그러면 안쪽을 정사각형으로 맞추는 시스템 설정이 그걸 다시 늘렸고, 넘친 만큼이 옆으로 번졌습니다. 시스템의 크기 조절 영역도 이 창에 슬쩍 다시 들어와 있었습니다.</p>
+<p>셋 다 고쳐 1.0.4를 내면서, 이제 모서리가 커서를 그대로 따라온다고 적었습니다.</p>
+<h2>재 보기</h2>
+<p>8월 18일, 저는 또 같은 문제를 보고 있었습니다. 타이머가 마우스보다 빨리 자란다.</p>
+<p>더 탓할 데가 없어서 임시로 기록을 남기게 하고 한 번 끌어 재 봤습니다. 마우스가 아래로 75.3pt 움직였습니다. 창은 200에서 276이 됐습니다. 움직인 양의 1.01배입니다. 제자리에 있어야 할 왼쪽 위 모서리는 그동안 한 점도 움직이지 않았습니다. 손을 떼도 아무것도 변하지 않았습니다.</p>
+<p>계산은 맞았습니다. 숫자로 보는 한, 모서리는 해야 할 일을 정확히 하고 있었습니다.</p>
+<p>그래서 문제는 느낌이라고 결론 내렸습니다. 그날 적은 메모에 따르면, 타이머가 작아서 75pt만 끌어도 한 번에 38%가 커지고, Retina 화면에서는 픽셀이 152개 늘어납니다. 1대1은 정확하지만 너무 빠르다.</p>
+<p>규칙을 또 바꿨습니다. 크기는 아래로 움직인 양만 따르고 창은 늘 정사각형으로 둡니다. 그리고 속도를 늦추는 숫자를 붙였습니다. 처음엔 절반, 다음엔 4분의 1. 4분의 1이면 아래로 100pt 끌 때 타이머가 25pt 커집니다.</p>
+<p>그 이틀 동안 써 본 값을 전부 늘어놓으면 이렇습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/img/ko/gains.png" alt="8월 18일과 19일에 써 본 증가율 전부" loading="lazy"><figcaption>커밋한 것은 둘뿐입니다. 나머지는 손으로 써 보고 버렸습니다.</figcaption></figure>
+<p>4분의 1, 그다음 0.4, 0.45, 0.6. 0.6에서도 창이 손을 못 따라오는 느낌이었습니다. 8월 19일 오후, 처음 자리인 1.0으로 되돌렸습니다.</p>
+<p>그 커밋의 메모는 이번에도 Retina 화면으로 이유를 댔는데, 실제보다 어려운 말처럼 들립니다. 쉽게 말하면 눈이 가진 자는 커서 하나뿐입니다. 1이 아닌 숫자에서는 모서리와 커서가 벌어지고, 오래 끌수록 더 벌어집니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/img/ko/follow.gif" alt="같은 대각선 끌기를 세 가지 증가율로" loading="lazy"><figcaption>같은 대각선 끌기를 0.25, 0.6, 1로. 1에서만 모서리가 커서 밑에 남습니다.</figcaption></figure>
+<p>느린 버전은 어느 릴리즈에도 들어가지 않았습니다. 다음에 낸 1.0.5는 1.0입니다.</p>
+<h2>규칙을 나란히 놓고</h2>
+<p>이 글을 쓰면서 옛 코드에서 규칙을 하나씩 옮겨, 200pt 타이머를 같은 네 번으로 끌어 봤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/img/ko/rules.png" alt="규칙 넷을 끌기 넷에" loading="lazy"><figcaption>규칙마다 그날의 코드에서 옮겼습니다. 어느 규칙이든 타이머의 왼쪽 위 모서리는 제자리입니다.</figcaption></figure>
+<p>두 가지가 눈에 띕니다. 대각선으로 끌면 4분의 1만 빼고 모든 규칙이 모서리를 커서 위에 정확히 놓습니다. 그리고 이 네 번에서는 마지막 규칙이 첫 규칙과 매번 똑같은 만큼 어긋납니다. 방향만 다릅니다. 첫 규칙은 옆으로 끌어도 자라고, 마지막 규칙은 옆으로 움직인 것을 아예 보지 않습니다.</p>
+<p>우연이 아닙니다. 정사각형의 모서리는 대각선 하나 위로만 움직일 수 있습니다. 커서가 그 선 위에 없으면 어떤 규칙도 모서리를 커서 밑에 둘 수 없습니다. 규칙이 할 수 있는 최선은 어느 쪽으로 빗나갈지 짐작이 가게 하는 것입니다. 지금 규칙은 옆으로 움직인 것을 일부러 무시한다고 코드에 대놓고 적어 둡니다. 높이는 아래로 끈 만큼, 너비는 높이만큼. 끌기 전에 어떻게 될지 짐작이 됩니다.</p>
+<p>코드가 스스로 밝혀 둔 별난 점도 하나 있습니다. 아래로 곧장 100pt 끌면 모서리는 141pt 갑니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/img/ko/diagonal.png" alt="곧장 아래로 끌면 모서리는 대각선으로 간다" loading="lazy"><figcaption>커서는 곧장 내려갑니다. 모서리는 아래로, 그리고 바깥으로 가야 합니다.</figcaption></figure>
+<p>이게 없어지게 다른 모서리를 고정해 보기도 했는데 되돌렸습니다. 오른쪽 모서리를 끌었는데 왼쪽으로 퍼지는 창이 조금 앞서 나가는 모서리보다 더 이상합니다.</p>
+<h2>실제로 고친 것</h2>
+<p>8월 12일부터 계산이 맞았다면, 타이머는 왜 달아나는 것처럼 느껴졌을까요.</p>
+<p>8월 18일 커밋에는 "수정한 결함"이라는 두 번째 목록이 있고, 짧습니다.</p>
+<p>Mac 창에서 투명한 부분은 기본적으로 창을 잡고 옮기는 자리입니다. 제 손잡이는 투명했습니다. 배경을 잡고 끌 수 있는 창이라, 시스템이 손잡이를 누른 것을 크기 조절 대신, 또는 크기 조절과 동시에 "창 옮기기"로 가져갈 수 있었습니다. 이제 한 줄로 시스템에 알려 둡니다. 이 손잡이는 옮기는 데 쓰는 곳이 아니라고.</p>
+<p>손잡이도 커졌습니다. 그림은 13pt 표시인데, 누름을 받는 영역이 33pt 네모였습니다. 그걸 48pt로 키웠습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-faster-than-my-hand/img/ko/grip.png" alt="크기를 바꾸는 영역, 전과 후" loading="lazy"><figcaption>네모 밖은 전부 창을 옮기는 자리라, 조금만 빗나가도 타이머 전체가 움직입니다.</figcaption></figure>
+<p>그 네모 밖은 전부 창을 옮깁니다. 둥근 모서리를 노렸다가 2pt쯤 밖을 누르면 크기가 조금 틀리게 바뀌는 게 아닙니다. 타이머 전체를 끌고 있는 것이고, 절대 움직이면 안 되는 왼쪽 위 모서리가 손을 따라옵니다. 보는 사람에게는 마우스보다 빨리 자라는 창과 무척 비슷해 보입니다.</p>
+<p>여기서는 조심해서 말해야 합니다. 제 기록이 그렇게 말하니까요. 커밋은 이것을 확인된 원인이 아니라 원인으로 추정된다고 적었고, 그 주의 할 일 목록에는 아직 손으로 확인하지 못했다고 적혀 있습니다. 확실히 말할 수 있는 것은 기록으로 잰 크기 조절은 정확했고, 계산이 놓지 않은 곳에 모서리가 가 있을 수 있는 길은 이것 하나가 남았다는 것입니다.</p>
+<p>1.0.5 릴리즈 노트는 창이 커지는 양을 손의 움직임에 맞췄다고 적었습니다. 그리고 그립을 잡기 쉬워져서, 살짝 빗나가 창이 통째로 끌려가는 일이 줄었다고도 적었습니다. 남길 문장은 두 번째입니다.</p>
+<h2>한 달 뒤</h2>
+<p>모서리는 한 번 더 말썽을 부렸습니다. 9월 18일, macOS 27에서 타이머가 아예 옮겨지지 않았습니다. 창을 옮기는 일을 창의 어느 부분이 끌 수 있는 곳인지 시스템이 판단하는 데 맡겨 두었는데, 새 시스템이 다르게 판단했습니다.</p>
+<p>그래서 이제 앱이 창을 직접 옮깁니다. 그전에 끌기를 시스템에 넘기는 다른 방법 둘을 시험했습니다. 하나는 마우스를 너무 일찍 떼면 손을 뗀 뒤에도 창이 커서를 따라다녔습니다. 다른 하나는 끌기로 판단하기 전까지 기다리는 거리만큼 창이 뒤처졌습니다. 세 번째로 타이머 전체를 보이지 않는 막으로 덮어 모든 누름을 받게 했더니, 손잡이로 가야 할 누름까지 삼켜 크기 조절이 죽었습니다.</p>
+<p>남은 방법은 타이머 위에서 직접 끌기를 받고, 커서의 화면 위 자리로 창 위치를 셈합니다. 손잡이가 하는 방식과 같습니다. 이제 둘이 같은 자를 씁니다. 처음부터 그랬어야 했습니다.</p>
+<h2>지금</h2>
+<p>모서리를 오른쪽 아래로 끌면 커서 밑에 붙어 옵니다. 곧장 아래로 끌면 조금 앞서 나갑니다. 모서리를 빗나가면 타이머 전체가 움직입니다. 창의 나머지는 옮기라고 있는 곳이니까요.</p>
+<p>손잡이를 아예 안 써도 됩니다. 1.0.5부터 타이머에는 S, M, L 세 가지 크기가 있고, 각각 200, 300, 420pt입니다.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">StickyPresenter는 앱스토어에 있고</a>, 타이머 두 개까지는 무료입니다. 혹시 모서리가 손에서 달아나면, 어느 쪽으로 끌고 있었는지 알려 주세요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<title>The paywall I built, folded away, and rebuilt</title>
+<meta name="description" content="In October I built a paid tier for an app people had already paid for. Six days later I switched it off with one line. When it came back in November, most of the work went into protecting the people who&#x27;d bought it.">
+<link rel="canonical" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The paywall I built, folded away, and rebuilt">
+<meta property="og:description" content="In October I built a paid tier for an app people had already paid for. Six days later I switched it off with one line. When it came back in November, most of the work went into protecting the people who&#x27;d bought it.">
+<meta property="og:url" content="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FireTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The paywall I built, folded away, and rebuilt", "description": "In October I built a paid tier for an app people had already paid for. Six days later I switched it off with one line. When it came back in November, most of the work went into protecting the people who'd bought it.", "datePublished": "2027-03-28", "dateModified": "2027-03-28", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/firetracker-the-folded-paywall/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FireTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Toesagak", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779654854"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/" hreflang="es">Español</a></nav>
+<article>
+<h1>The paywall I built, folded away, and rebuilt</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-28">March 28, 2027</time></p>
+<p>Imagine you paid for an app in October. A week later an update arrives, you open a calculator you've used before, and it shows you a lock and a price.</p>
+<p>That almost happened with my app. The code for it was written, merged and sitting in the main branch for about twenty-two hours. Then I turned it off with a single line, and the reason in the commit is short: this is a paid app right now, so open every Pro feature.</p>
+<p>I make <a href="https://m1zz.github.io/FireTracker/en/?ct=blog-en">Toesagak</a>, an app for working out when you can afford to stop working. The name is Korean, roughly "looks like it's time to quit". You list what you own and what you owe, and it gives you a date. This is the story of its paywall, which I built, folded away the same week, and built again a month later. The second time, most of the code wasn't about selling anything. It was about recognising who had already paid.</p>
+<h2>Three features in one afternoon</h2>
+<p>On October 13, on a separate branch, I split the app into free and paid. The commit sets out a principle at the top of a new file: everything you need to answer the app's one question, when can I quit, stays free. Recording your assets, the dashboard, the Journey tab, the life-cycle calculator, backups and the app lock are never locked. There's no limit on how many assets you can add, because if you can't enter all of them the answer is wrong.</p>
+<p>The paid part was called Toesagak Pro, a one-time purchase. It covered four calculators, unlimited saved calculations, a trade ledger and adding holdings from a screenshot. Within the next fifty minutes two more commits added four more things to it: a preview of the day you quit, a report every three months, a home screen widget and iCloud sync.</p>
+<p>There was a rule for people who already had the app. Anyone whose first download was build 5 or earlier would keep everything, because they'd used those features before any lock existed. The app checks this by reading the App Store receipt, which records the build you first downloaded.</p>
+<h2>Meanwhile, on the main branch</h2>
+<p>While that branch waited, the main branch kept shipping. On October 16 it got a new first screen, a monthly reminder, and a widget of its own, for version 1.2.0. That widget wasn't behind anything. It came with the app.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/branches.png" alt="Two branches, each building its own widget, merged on October 19" loading="lazy"><figcaption>Commit times from the history. The orange branch is the one with the paywall.</figcaption></figure>
+<p>On October 19 at 1:06 a.m. I merged the two. The merge commit starts with "the two branches fixed the same places separately" and then lists what it kept from each. There were now two widgets, one free and one sold as part of Pro. The free one had already gone out with 1.2.0. So the merge kept the main branch's widget, dropped the other, and for that reason took "home screen widget" off the list of Pro features.</p>
+<p>It also moved the line for who keeps everything. According to the merge commit, builds 6 and 7 had gone out with the widget, screenshot import and the calculators included. So anyone who first downloaded build 7 or earlier would keep them. The cut-off went from 5 to 7.</p>
+<p>That's where the mistake becomes visible, if you run the rule on actual people.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/who.png" alt="Five people run through three versions of the rule" loading="lazy"><figcaption>Each column is the check in the code on that date, run on the same five made-up people.</figcaption></figure>
+<p>Look at the second row. Someone who bought the app at build 8 paid the App Store price, like everyone before them. Under the merged rule they're past the cut-off, so the calculators they paid for would show a lock. The same goes for anyone who bought later. Moving the number from 5 to 7 protected two more builds of buyers and did nothing for the next one.</p>
+<p>The October rule had a second hole, in the third row. It needed to read the receipt, and if it couldn't, it said no. Updating on a plane meant you'd be locked out until you got a signal.</p>
+<h2>One line</h2>
+<p>At 11:15 that night I added a single setting, paywall enabled, and set it to false. The commit message is the line I quoted at the start. With it off, nothing is locked, the paywall never appears, and the Pro section disappears from Settings.</p>
+<p>The comment I left next to the switch says what to do when it comes back on: the first build with a paywall must be newer than the cut-off, so the people who bought before it keep what they bought. Nine minutes later the 1.2.0 build sent to the store was cut with the switch off. The history shows no build between the merge and the fold, so as far as I can tell the locked version never left my machine.</p>
+<p>Folding it away had a cost, and the next feature showed it. On October 29 I built gifting, so you could buy Pro for someone else. The settings rows for it only appear when the paywall is on. The commit explains why: with the paywall off, everyone already has Pro, so a gift has nothing to unlock. It sat there hidden, finished, with nothing to do.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/tiers.gif" alt="Which features were open, locked, Plus or Pro at three points" loading="lazy"><figcaption>Feature lists from the code at each point. The free core, recording what you own and seeing your date, isn't shown because it never changed.</figcaption></figure>
+<h2>When it came back</h2>
+<p>On November 7 the paywall came back in a different shape. The app became a free download, with a free plan, Plus and Pro, each sold as a subscription or for life. The commit doesn't say why the model changed. What it does say, in its title, is the condition I'd attached to it: people who paid for the app get Pro for life.</p>
+<p>That condition turned out to be most of the work. "Paid for the app" is easy to say and awkward to check. The new rule goes in an order.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/flow.png" alt="The order in which the app decides that you already paid" loading="lazy"><figcaption>From the current code. Every yes ends in Pro for life.</figcaption></figure>
+<p>First, is there a mark in the keychain? The keychain is the place on the phone where apps keep passwords, and unlike normal app data it survives deleting and reinstalling the app. If the mark is there, you're Pro and nothing else is checked.</p>
+<p>Second, can the app read the receipt? If it can, and the first build you downloaded was 12 or lower, you paid. Build 12 was the last one sold as a paid download. A comment above that number warns that the free version must be a later build, and must go out on the same day the price drops to zero.</p>
+<p>Third, if the receipt can't be read, which mostly means you're offline, the app asks a different question. When this version first opened on your phone, were there already assets or records in it? Someone who just downloaded a free app has an empty one. Someone who's been using it for months doesn't. The answer is written down at that first launch and never changes, so adding assets later doesn't count.</p>
+<p>Whenever any of these says yes, the mark goes into the keychain, so the question is answered once.</p>
+<p>Run the same five people through it and every buyer comes out with everything open, including the one updating on a plane and the one who deleted the app and put it back.</p>
+<h2>The widget went back into Pro</h2>
+<p>There's one thing in the November tiers that looks like the mistake from October. The widget, which the merge took off the Pro list because it had been given away, is back in Pro.</p>
+<p>The difference is who it affects. Everyone who had that widget for free got it in a version they paid for, and every one of them is now Pro for life under the rule above. The people who meet the lock are new, free downloads who never had the widget. Nobody loses something they had.</p>
+<p>The same commit added one more guard, aimed at the other side of the shop. If the app has never once managed to load the Plus and Pro products from the App Store on a device, it doesn't lock anything there. That covers a build that reaches people before the products exist, so nobody gets blocked by a purchase they couldn't make. Once a device has seen the products, the locks work as normal, even offline.</p>
+<p>The gift that had been hiding since October 29 came out at last. There was finally something for it to open.</p>
+<h2>What it costs now</h2>
+<p>Recording what you own, every asset and every debt, and seeing the date you could quit is free in <a href="https://m1zz.github.io/FireTracker/en/?ct=blog-en">Toesagak</a>, the same as it was on October 13. The calculators and the trade ledger are in Plus. The preview of the day you quit, the quarterly report, iCloud sync, importing holdings and the widget are in Pro. If you paid for the app before it went free, you don't need to do anything. Open it, and the app works out for itself that you already did.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

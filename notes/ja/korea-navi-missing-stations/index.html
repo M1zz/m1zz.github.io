@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-missing-stations/">
+<title>1号線に5か月のあいだ市庁駅がなかった</title>
+<meta name="description" content="ソウルの地下鉄の路線は、ある午後に手で打ち込んで、もう終わったものだと思っていました。その一覧は新しい間違い方を次々に見せ、そのたびに違う直し方が必要でした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/korea-navi-missing-stations/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="1号線に5か月のあいだ市庁駅がなかった">
+<meta property="og:description" content="ソウルの地下鉄の路線は、ある午後に手で打ち込んで、もう終わったものだと思っていました。その一覧は新しい間違い方を次々に見せ、そのたびに違う直し方が必要でした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/korea-navi-missing-stations/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "1号線に5か月のあいだ市庁駅がなかった", "description": "ソウルの地下鉄の路線は、ある午後に手で打ち込んで、もう終わったものだと思っていました。その一覧は新しい間違い方を次々に見せ、そのたびに違う直し方が必要でした。", "datePublished": "2027-04-23", "dateModified": "2027-04-23", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/korea-navi-missing-stations/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-missing-stations/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-missing-stations/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-missing-stations/" hreflang="es">Español</a></nav>
+<article>
+<h1>1号線に5か月のあいだ市庁駅がなかった</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-23">2027年4月23日</time></p>
+<p>10月26日まで、私の地下鉄アプリに1号線のトンデムンからソウル駅まで何駅かと尋ねると、2駅と答えていました。本当は5駅です。ソウルのまんなかにある3つの駅、チョンノ5ガ、チョンノ3ガ、市庁が、アプリの路線から丸ごと抜けていたのです。</p>
+<p>私が作っている<a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>は、韓国の地下鉄で迷わないように案内し、降りる時を教えるアプリです。どの駅の名前も、韓国語、英語、日本語、中国語で出ます。見つける経路はすべて、路線ごとに駅を順番に打ち込んだ、ただの一覧から始まります。ソウルの路線は最初の日に打ち込み、もう終わった部分だと思っていました。二度と見る必要のない、いちばん下の土台です。</p>
+<p>これは、駅の一覧にはどれだけの間違い方があるか、そしてそのひとつひとつがアプリに何を求めたか、という話です。</p>
+<h2>駅とは、その名前のこと</h2>
+<p>これから書くことのほとんどは、ひとつの設計の選択から来ています。私のアプリでは、駅とはその韓国語の名前のことです。1号線は名前の一覧で、2号線もそうです。同じ名前が両方に出てくるところで、2つの路線は交わります。乗り換えを打ち込む人はいません。つづりから自然に出てくるのです。</p>
+<p>単純です。そのぶん、一覧は見た目よりずっと重いものを背負っています。名前がひとつ抜ければ、地図の点がひとつ消えるだけでは済みません。乗り換えがひとつなくなり、駅の数が違い、降りる時も違ってきます。</p>
+<h2>意味ではなく、音で</h2>
+<p>最初の問題は、2日目の英語の駅名でした。</p>
+<p>韓国の駅名は、英語に訳すのではなく、音をアルファベットで書きます。san が山という意味でも、Soyosan は Soyosan のままです。City Hall のように、公式の英語名が訳になっている駅も少しあり、それはそのままです。5月26日に一覧を見直すと、8つの駅が、韓国のどの表示にもない英語に訳されていました。「Soyo Mountain」。「Osan College」。本当はトングク大学にちなんだ駅が「Dongdaemun-gu Entrance」。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/names.png" alt="5月26日の前と後の、9つの駅の英語名" loading="lazy"><figcaption>ホームに立つ人が壁で読むのは右の列です。左の列は、私のアプリの中にしかありませんでした。</figcaption></figure>
+<p>8つの名前を直すのは簡単です。残るのは、9つめを作らないことです。そこで、確かめる仕組みを2つ足しました。ひとつは開発中のアプリの中で動き、英語名に Mountain、Hospital、Office のような言葉があれば、公式の訳の一覧に載っている駅でないかぎり文句を言います。もうひとつは、アプリなしで同じファイルを読む小さなスクリプトです。最初に動かしたとき、383駅が合格し、31駅が公式の一覧に入っていました。</p>
+<p>そのコミットの11分後、アプリの中のほうの確認が、私が見落としたものをひとつ捕まえました。Seokchon Ancient Tombs が Seokchongobun になりました。</p>
+<h2>同じ名前が2回</h2>
+<p>次の問題は中国語の名前から来ました。数時間後、日付が変わったばかりのころです。</p>
+<p>中国語の名前は辞書に入っていました。韓国語の名前から中国語の名前を引く表です。イテウォン、クァンファムン、ヨイドの3駅が、そこに2回打ち込まれていました。Swiftはビルドするときに気づきますが、警告を出すだけで、アプリはそのままできあがります。そして、アプリがその表に初めて中身を入れるとき、止まってしまいます。こういう表の中の重複したキーは、見逃してもらえる間違いではないのです。</p>
+<p>ですから6月に4号線のタンゴゲより北の3駅を足したとき、そのうちひとつは、あえて座標のファイルに入れませんでした。ピョルレピョルガラムは、もうその表にあったからです。もう一度打ち込めば、誰かが初めて位置を調べたときにアプリが落ちていたはずです。その延伸が開業したのは2022年でした。つまり、作り始めてからの4週間、このアプリの4号線は、本物の線が昔止まっていたところで止まっていました。</p>
+<h2>名前ひとつに、路線が4つ</h2>
+<p>7月には、国のほかの地域を足しました。プサン、テグ、クァンジュ、テジョン、インチョン、GTX-A、そしてソウル周辺の新しい路線。全部で928駅です。</p>
+<p>名前だけでは足りなくなったのは、このときです。プサンには市庁駅があります。テジョンにもあります。駅がその名前であり、名前が合うところで路線が交わるなら、プサン1号線はソウル2号線と交わってしまいます。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/cities.png" alt="市庁という駅のある4つの路線。名前でつながった場合と、分けておいた場合" loading="lazy"><figcaption>画面ではなく、説明のための絵です。路線と右側の名前はアプリのものです。</figcaption></figure>
+<p>それを2つの変更で止めました。どの路線も地域に属し、経路は地域をまたげません。そして、ほかの場所に同じ名前の駅がある30駅ほどに、括弧の目印を付けました。City Hall (Busan)、City Hall (Daejeon)、Yangpyeong (Seoul)、トンヘ線の Bujeon などです。こうした駅の到着情報をリアルタイムのサービスに尋ねるときは、アプリが括弧を取り外します。サービスが知っているのは、括弧のない名前だけだからです。そのバージョンを出す前の乗り換えの確認では、地域どうしのつながりはゼロでした。</p>
+<p>同じバージョンで、ただ抜けていた駅もひとつ直しました。キョンウィ・チュンアン線の一覧に、ホンイク大学がなかったのです。その路線のシンチョンも、2号線にある別のシンチョン駅と絡まっていました。</p>
+<h2>まんなかの3駅</h2>
+<p>そして10月26日、はじめに書いた路線の話になります。</p>
+<p>1号線は、トンデムンからチョンガクへ、チョンガクからソウル駅へ、まっすぐ飛んでいました。プロジェクト全体で2つめのコミット、5月25日、最初のコミットの18分後からです。5か月のあいだ、アプリは何の合図も出しませんでした。知りようがなかったのです。目につく故障は何もありません。経路は出てきます。ただ、短いだけでした。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/line1.png" alt="10月26日の前と後の、アプリの一覧にあるトンデムンからソウル駅までの1号線" loading="lazy"><figcaption>赤い3駅は、ずっとソウルのまんなかにありました。アプリの線はその横をまっすぐ通り過ぎていました。</figcaption></figure>
+<p>その抜けのせいで、2つのことがおかしくなっていました。駅の数が3つ少なく出ること。そして市庁は、1号線と2号線が交わる駅です。1号線に市庁がなければ、アプリにはその乗り換えがまったく見えません。</p>
+<p>直したのは、データ1行です。それに加えて、3駅のうち、アプリがほかのどこでも知らなかったチョンノ5ガの座標と、英語と日本語の名前を入れました。長い目で役に立つのは、いまほかのテストと一緒に動くようになったテストのほうです。トンデムンから1号線をたどり、次の5つの名前がチョンノ5ガ、チョンノ3ガ、チョンガク、市庁、ソウル駅であること、そして市庁が1号線にあることを確かめます。一覧がまたこれらを失えば、テストが教えてくれます。</p>
+<h2>輪の継ぎ目</h2>
+<p>2号線の問題は逆でした。駅はすべてそろっていました。困ったのは、一覧がどこから始まるかです。</p>
+<p>2号線は環状線です。一覧はどこかから始まらなければならず、私の一覧は市庁から始まって、ぐるりと回ってチュンジョンノまで行きます。市庁のひとつ手前の駅です。一覧の中では両端にあります。列車の中では、1駅しか離れていません。</p>
+<p>アプリは、2号線が環状線だと知っていました。どちら回りの列車かを伝えるのに使っていたからです。けれど、一覧から移動の区間を切り出すところでは使っていませんでした。そこは2つの位置を見て、あいだの駅を取り出すだけです。まっすぐな線なら、それで正しいのです。市庁からチュンジョンノまでを頼むと、一覧全部、遠回りの42駅が返ってきました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/loop.gif" alt="2号線のホンイク大学から市庁までを、一覧から前の方法と新しい方法で切り出したもの" loading="lazy"><figcaption>どちらもアプリのその1か所だけを、11月20日の前と後のもので、アプリの本物の2号線の一覧にかけたものです。</figcaption></figure>
+<p>11月20日から、環状線ではアプリが両回りの長さを測り、短いほうを取ります。ホンイク大学から市庁までは、38駅から5駅になりました。新しいテストは、市庁からチュンジョンノまでを頼み、ちょうどその2つの名前だけが返ってくることを確かめます。</p>
+<h2>ほかの誰かが見つけた駅</h2>
+<p>12月4日、アプリを使っている人が知らせてくれた3つを直しました。そのひとつが、抜けていた駅です。8号線はポクチョンからサンソンへまっすぐ飛んでいて、ナムィレがありませんでした。その日のうちに、英語、日本語、中国語の名前を付けて入れました。</p>
+<p>5か月、9つの名前の表、訳の確認、落ちる原因になった重複、地域の決まり、30ほどの括弧、2つのテスト、そして外からの1通の知らせ。どれも、経路を探すコードが賢いかどうかとは関係ありません。すべて、一覧から来たものでした。</p>
+<h2>いまの一覧</h2>
+<p>いちばん変わったのは、データに対する私の見方です。最初の日、それは終わった部分でした。いまは、一度起きた間違いのそれぞれに、次に捕まえるものがあります。英語名には訳の確認、都市どうしで共有する名前には地域の決まり、間違っていた2つの区間にはテストがひとつずつ。抜けている駅だけは、ひとりでに捕まえてくれるものがありません。3つはソウルのまんなかにあり、ひとつはほかの人が見つけました。</p>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea NaviはApp Storeにあります</a>。経路を探すのは無料です。よく使う駅がアプリにない、あるいは2つの駅のあいだの数が少なく見えるときは、知らせてもらえると助かります。8号線にナムィレがあるのは、前に知らせてくれた人のおかげです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

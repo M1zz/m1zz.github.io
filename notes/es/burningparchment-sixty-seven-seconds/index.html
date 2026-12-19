@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<title>El fuego hacía que se redibujara todo</title>
+<meta name="description" content="Seguí enriqueciendo el fuego de mi app y luego intenté abaratarlo. El costo real estaba en otro sitio: el reloj del fuego hacía que toda la pantalla se recalculara 30 veces por segundo.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El fuego hacía que se redibujara todo">
+<meta property="og:description" content="Seguí enriqueciendo el fuego de mi app y luego intenté abaratarlo. El costo real estaba en otro sitio: el reloj del fuego hacía que toda la pantalla se recalculara 30 veces por segundo.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "El fuego hacía que se redibujara todo", "description": "Seguí enriqueciendo el fuego de mi app y luego intenté abaratarlo. El costo real estaba en otro sitio: el reloj del fuego hacía que toda la pantalla se recalculara 30 veces por segundo.", "datePublished": "2027-03-04", "dateModified": "2027-03-04", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>El fuego hacía que se redibujara todo</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-04">4 de marzo de 2027</time></p>
+<p><a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-es">Burning Parchment</a> muestra tu día como una hoja de pergamino que arde desde que te despiertas hasta que te acuestas. Una línea de fuego cruza la página, la parte quemada cae en un montoncito de ceniza y, debajo, una cuenta atrás te dice cuánto tiempo te queda.</p>
+<p>El fuego es toda la idea, así que durante casi todo este año lo traté como el lugar donde poner el esfuerzo. Esta es la historia de lo que costó eso, de cómo fui primero a por la parte equivocada del costo, y de la única línea del historial de commits que aún no puedo explicar del todo: el 27 de noviembre escribí que la app se había quedado congelada 67 segundos por hora.</p>
+<h2>Un fuego más rico cada mes</h2>
+<p>El registro de cómo el fuego se fue haciendo pesado es fácil de leer, porque cada paso tuvo su propio commit.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/timeline.png" alt="Cuándo el fuego se volvió más pesado y cuándo más ligero" loading="lazy"><figcaption>Fechas y descripciones tomadas de los commits.</figcaption></figure>
+<p>El 10 de febrero, el corazón en llamas de la pantalla de dormir recibió 35 partículas de brasa dibujadas en un lienzo, ocho llamas en lugar de tres y un resplandor en tres capas. En octubre el fuego tuvo temas de color. El 15 de octubre tuvo cuatro tipos: una vela, que es la predeterminada, un incendio forestal, un rescoldo y chispas. Dos de ellos se ejecutan como pequeños programas en el chip gráfico, con ruido para el parpadeo y un resplandor en el borde. El 25 de octubre la vela se volvió realista. El commit enumera una llama que sube, un borde que brilla como el carbón, una franja chamuscada a lo largo, luz sobre el papel y un humo tenue.</p>
+<p>Ninguno de esos commits venía con una medición.</p>
+<h2>La primera señal: los ajustes iban a tirones</h2>
+<p>El 2 de noviembre la pantalla de ajustes iba a tirones al desplazarla. Es la primera señal del costo que aparece en los commits, y el arreglo fue a por el desperdicio más visible.</p>
+<p>Los ajustes se abren como una hoja encima de la pantalla principal. El pergamino de debajo seguía ardiendo a toda velocidad mientras estabas ahí. Lo mismo pasaba detrás de la pantalla de fechas límite, de los fragmentos, de las urnas de ceniza y de la pantalla donde soplas para apagar el fuego, e incluso cuando la app no estaba en primer plano. En el nuevo selector de llamas, un carrusel de tarjetas con un fuego de verdad ardiendo en cada una, también ardían las tarjetas que habían quedado fuera, a un lado.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/behind.png" alt="Los ajustes sobre un pergamino que arde" loading="lazy"><figcaption>Dos capturas reales, puestas juntas para esta imagen. Los números son los del commit.</figcaption></figure>
+<p>El arreglo fue dejar de dibujar lo que nadie podía ver. El pergamino tapado se detiene. Las pantallas en las que no se mueve nada, como la que sale después de apagar el fuego, dejan de redibujarse. En el carrusel solo arde la tarjeta del centro, y las que están fuera de la pantalla se paran. El commit registra que, con los ajustes abiertos, en el simulador, la app pasó de un 65 % de CPU aproximadamente a entre un 12 y un 18 %.</p>
+<p>Esa misma tarde limpié dos cosas más con el mismo espíritu. La app guardaba cada segundo unos valores para el widget que el widget nunca leía, y le pedía al widget que se recargara cada minuto. Las dos cosas se fueron. Diecinueve sitios que creaban cada uno su propio formateador de fechas empezaron a compartir uno.</p>
+<h2>Entonces hice el fuego más barato</h2>
+<p>Siete minutos después añadí un ajuste llamado llamas ligeras.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/steps.png" alt="La mitad de los dibujos, la misma velocidad" loading="lazy"><figcaption>El reloj de la llama avanza 0,05 por fotograma en el código. El fuego ligero dibuja uno de cada dos fotogramas y da dos pasos.</figcaption></figure>
+<p>Una llama ligera se dibuja 15 veces por segundo en lugar de 30. Para que no arda más despacio, cada dibujo hace avanzar el reloj del fuego dos pasos en vez de uno. El fuego sigue recorriendo la misma distancia en un segundo, con la mitad de las imágenes. El ajuste es gratis, y su descripción en la app dice que dibuja la llama con menos frecuencia para ahorrar batería y reducir el calor.</p>
+<p>También le escribí un pequeño vigilante. Mientras el pergamino está visible y ardiendo, lee cada diez segundos cuánto tiempo de procesador ha usado la app. Si la media de un minuto supera el 60 % de un núcleo, o si el teléfono avisa de que se está calentando en serio, la app te pregunta una vez si quieres pasar a las llamas ligeras. No vuelve a preguntar nunca. El commit dice que, con la llama ligera activada, la pantalla principal pasó en el simulador de un 28 % aproximadamente a un 22 %.</p>
+<p>Mirando atrás, aquí es donde yo apuntaba en la dirección equivocada. Todo lo que hice ese día daba por supuesto que el costo era el fuego. El pergamino tapado era un desperdicio real, pero la llama ligera era una manera de tener menos fuego. El umbral del vigilante todavía lleva un comentario que dice que no se ha ajustado en un dispositivo real.</p>
+<h2>Un desvío por la compilación</h2>
+<p>El 8 de noviembre trabajé en otra clase de velocidad. Cuatro funciones tardaban más de 200 milisegundos cada una solo en la comprobación de tipos al compilar la app, la más lenta, 753. Un archivo había crecido hasta 3143 líneas. Dividí las funciones y los archivos. Eso hizo que la app se compilara más rápido y dejó igual la app en marcha, aunque el mismo commit también paró dos cosas que ocurrían al dibujar: descodificar el mismo valor guardado varias veces en una pantalla y crear un formateador de fechas cada vez que hacía falta la fecha de hoy.</p>
+<p>Fue trabajo útil. Simplemente no era el problema.</p>
+<h2>27 de noviembre</h2>
+<p>El arreglo que importaba tocó dos archivos. El mensaje del commit termina con las palabras “congelada 67 segundos por hora”, y el cuerpo enumera tres causas.</p>
+<p>La primera era el reloj del fuego. La pantalla principal guardaba la fase de la llama y sus partículas como parte de su propio estado. El reloj marcaba 30 veces por segundo, y cada marca le decía a la pantalla que su estado había cambiado. Así que, 30 veces por segundo, toda la pantalla volvía a calcularse: el texto de la cuenta atrás, la barra de progreso, los datos del horario de sueño, todo lo que rodea al pergamino, junto con el fuego.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/redraw.gif" alt="Lo que se recalculaba en cada fotograma, antes y después" loading="lazy"><figcaption>Dibujado sobre la pantalla principal real. El marco naranja es lo que se recalculaba 30 veces por segundo.</figcaption></figure>
+<p>El arreglo le dio al reloj su propio objeto pequeño y puso un marco solo alrededor de los dibujos que lo leen: la llama, las brasas, la ceniza y el borde quemado. Todo lo demás en la pantalla dejó de enterarse del reloj. El fuego en sí no cambió en nada. Es la misma llama, con los mismos 30 fotogramas, haciendo el mismo trabajo. Lo que cambió fue qué parte de la app creía que tenía que empezar de cero cada vez que se movía la llama.</p>
+<p>La segunda causa era el horario de sueño. Una vez por segundo escribía el progreso, los segundos restantes y un puñado de valores más, hubieran cambiado o no. Por la manera en que se publicaban esos valores, escribir uno avisa a todo lo que lo observa para que se actualice, aunque el valor nuevo sea igual que el antiguo. Así que, una vez por segundo, se redibujaba la app entera. Ahora escribe un valor solo cuando es distinto.</p>
+<p>La tercera era la Live Activity, la cuenta atrás que puede quedarse en la pantalla de bloqueo. Si la habías desactivado, o el sistema la había rechazado, la app intentaba iniciarla otra vez cada segundo. Ahora lo intenta una vez por noche.</p>
+<h2>De dónde salen los 67 segundos</h2>
+<p>Aquí quiero ir con cuidado. El número está en el mensaje del commit y en ningún otro sitio del repositorio. El commit no dice cómo se midió, en qué teléfono ni durante cuántas horas. Lo he dejado fuera de lo que afirmo sobre el arreglo, y en la tabla solo aparece como lo que decía el commit.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/numbers.png" alt="Todos los números que registraron los commits" loading="lazy"><figcaption>Tres mediciones, dos en el simulador. La congelación no se volvió a medir después del arreglo.</figcaption></figure>
+<p>Lo que sí puedo decir a partir del código es que cada una de las tres causas estaba en marcha todo el día, y que ninguna era que el fuego tuviera demasiado detalle. El 2 de noviembre, la pantalla principal con el fuego normal midió alrededor de un 28 % en el simulador. Una parte era el fuego. Cuánto era la pantalla recalculándose a su alrededor no puedo decirlo, porque no se volvió a medir nada después del 27.</p>
+<h2>Lo que me diría en febrero</h2>
+<p>La llama ligera sigue en la app, y el vigilante sigue preguntando una vez. No están mal. Hay teléfonos más viejos que otros, y un fuego que se dibuja la mitad de veces es algo razonable que ofrecer. Pero los hice porque creía que el fuego era caro, y lo creía porque el fuego era aquello a lo que llevaba todo el año añadiendo cosas.</p>
+<p>El fuego nunca fue lo caro. Lo caro era que todo lo que había en la pantalla tenía que enterarse de él.</p>
+<p>Si esta noche quieres ver arder tu día, <a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-es">Burning Parchment está en el App Store</a>. La vela es la predeterminada, y puedes aligerarla en los ajustes si tu teléfono se calienta.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

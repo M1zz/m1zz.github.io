@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/wifisnap-reading-the-sign-twice/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/wifisnap-reading-the-sign-twice/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/wifisnap-reading-the-sign-twice/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/">
+<title>Leer dos veces un cartel de wifi</title>
+<meta name="description" content="Traté la lectura de un cartel de wifi como un problema de letras y ajusté mi app para esperar inglés. Los carteles reales me enseñaron el coreano en el nombre, el código QR de al lado y un pulgar que no podía arrastrar.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/wifisnap-reading-the-sign-twice/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Leer dos veces un cartel de wifi">
+<meta property="og:description" content="Traté la lectura de un cartel de wifi como un problema de letras y ajusté mi app para esperar inglés. Los carteles reales me enseñaron el coreano en el nombre, el código QR de al lado y un pulgar que no podía arrastrar.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/wifisnap-reading-the-sign-twice/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/WifiSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Leer dos veces un cartel de wifi", "description": "Traté la lectura de un cartel de wifi como un problema de letras y ajusté mi app para esperar inglés. Los carteles reales me enseñaron el coreano en el nombre, el código QR de al lado y un pulgar que no podía arrastrar.", "datePublished": "2027-03-20", "dateModified": "2027-03-20", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/wifisnap-reading-the-sign-twice/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/WifiSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "MyFi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793472383"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/wifisnap-reading-the-sign-twice/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/wifisnap-reading-the-sign-twice/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Leer dos veces un cartel de wifi</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-20">20 de marzo de 2027</time></p>
+<p>El cartel de una cafetería coreana da el nombre del wifi como <code>KT_GIGA_3</code> seguido de un carácter coreano, la palabra que significa planta. Es la red de la tercera planta. Apúntale con un teléfono que tenga el inglés como idioma esperado, y el teléfono lee <code>KT_GIGA_3%</code>.</p>
+<p>Parece un desliz pequeño. No lo es, porque el nombre de una red tiene que ser exacto. Tres por ciento es una red que no tiene nadie, y el teléfono la buscará para siempre.</p>
+<p>Yo hago <a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-es">MyFi</a>. Le tomas una foto al cartel del wifi que hay en la pared, la app rellena por ti el nombre y la contraseña, y se conecta. En julio decidí que lo difícil era leer bien las letras, y pasé el resto del mes mejorando la app en eso. En agosto la probé con carteles reales y descubrí que el problema estaba casi siempre en otra parte.</p>
+<h2>Un problema de letras</h2>
+<p>El razonamiento era este. Los nombres y las contraseñas de wifi se escriben casi siempre con letras latinas y números. Los rótulos que los rodean, como "contraseña", suelen estar en coreano. Así que la app debía leer el cartel esperando primero inglés, y al elegir qué trozo de texto es la contraseña, preferir con fuerza el que esté en letras latinas.</p>
+<p>El 30 de julio hice las dos cosas. Al lector de texto le dije que probara el inglés antes que el coreano. Cada candidato a nombre o contraseña recibía 10 puntos extra si no tenía coreano, chino ni japonés. Eso era más que todo el rango del resto de la puntuación de contraseñas, así que un valor con aspecto de inglés ganaría siempre.</p>
+<p>El mismo día arreglé un filtro que estaba tirando nombres buenos. Su misión era quitar los adornos, palabras como "WiFi" y "guest" que los carteles imprimen alrededor del valor real. Eliminaba cualquier texto que contuviera una de esas palabras. Así que <code>MOMO_GUEST</code> y <code>KT_WiFi</code> se trataban como adorno y se borraban enteros. Ahora el filtro quita la palabra de adorno y mira lo que queda.</p>
+<p>También añadí una forma de corregir a mano. Cada trozo de texto que leía la app se convertía en una pequeña ficha debajo de las casillas de nombre y contraseña, y podías arrastrar una ficha a una casilla.</p>
+<p>Todo eso iba de letras. Nada de ello se había probado con el cartel de una cafetería real.</p>
+<h2>Carteles reales</h2>
+<p>El 17 de agosto tenía fotos de carteles reales que me habían enviado, y las pasé por la app. Había tres cosas mal, y las reglas de letras no eran una de ellas.</p>
+<p>La primera era el orden de idiomas que yo había elegido. El lector del iPhone trata cada línea de texto con un solo modelo de idioma a la vez, y el orden que le das decide cuál utiliza. Pon primero el inglés y ese nombre de la tercera planta se lee como inglés, y el carácter coreano del final sale como un símbolo. Poner primero el coreano lo arregla, pero de vez en cuando empeora una línea que es solo inglés.</p>
+<p>No se podía descartar ninguno de los dos órdenes sin perder algunos carteles. Así que la app lee cada foto dos veces, una en cada orden, empareja las líneas que están en el mismo lugar y, de cada pareja, se queda con la que tenga mayor proporción de letras y números de verdad. Las líneas mal leídas tienden a convertirse en un montón de símbolos, así que esa proporción es una buena señal de qué lectura está mal. Con las fotos que tenía, el inglés primero acertó 8 de 13 líneas y la lectura combinada, 10.</p>
+<p>Esas fotos siguen siendo privadas, así que para mostrarlo aquí hice cinco carteles míos y los pasé por las mismas llamadas de lectura en mi Mac.</p>
+<figure><img src="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/img/signs.png" alt="Cinco carteles hechos para este artículo" loading="lazy"><figcaption>Compuestos, y un poco inclinados y desenfocados para que parezcan una foto. No son carteles de cafeterías reales.</figcaption></figure>
+<figure><img src="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/img/lines.png" alt="Cada línea de esos carteles, leída con el coreano primero, con el inglés primero y con los dos" loading="lazy"><figcaption>Resultados reales de las mismas llamadas de lectura que hace la app, ejecutadas en un Mac. El verde coincide exactamente con lo impreso.</figcaption></figure>
+<p>Con el inglés primero, todas las palabras coreanas de mis carteles se deshicieron, incluidos los rótulos que le dicen a la app cuál es la contraseña. Acertó por completo 3 de 11 líneas. El coreano primero y la versión combinada acertaron 9 cada uno.</p>
+<p>Pero mira la segunda fila. En ese cartel, incluso el coreano primero leyó el último carácter como otra letra coreana. Combinar dos lecturas hace que la app elija mejor entre ellas. No puede crear una respuesta correcta que ninguna de las dos vio. Por eso importa el resto de esta historia.</p>
+<h2>La respuesta impresa al lado</h2>
+<p>Lo segundo era casi gracioso. Algunos de esos carteles tenían un código QR impreso al lado del texto. Un código QR de wifi contiene el nombre y la contraseña exactos, escritos con precisión, sin nada que adivinar.</p>
+<p>Mi app pasaba de largo e intentaba leer las letras.</p>
+<p>Ahora busca un código QR de wifi en la foto antes de leer ningún texto. Si hay uno, esa es la respuesta, y el lector de texto no llega a ejecutarse.</p>
+<h2>Cinco formas de escribir un rótulo</h2>
+<p>Lo tercero era la parte de la app que decide qué palabras son el nombre y cuáles la contraseña. La gente escribe los carteles como quiere, y los carteles usaban formas que yo no había previsto. Un rótulo coreano podía estar partido en dos palabras. El rótulo podía estar en mitad de una línea, sin nada alrededor, como en <code>CAFE_MOMO PW 1234</code>. Una partícula coreana podía ir pegada al final, de modo que el cartel dice el equivalente de "la contraseña es". El rótulo podía ir después del valor, entre paréntesis. O el nombre podía estar dentro de una frase, como "elige CAFE_MOMO en Ajustes".</p>
+<figure><img src="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/img/parser.png" alt="Cinco líneas de carteles, leídas por el analizador antes del 17 de agosto y ahora" loading="lazy"><figcaption>Las dos versiones del analizador, compiladas tal como eran y ejecutadas con las mismas líneas.</figcaption></figure>
+<p>El arreglo trataba sobre todo de dónde mirar. Ahora la app compara los rótulos con una copia de la línea sin espacios, así que un rótulo partido en dos también cuenta. Sigue usando la línea original para saber dónde termina una palabra y empieza la siguiente. En octubre el analizador recibió sus propias pruebas unitarias para las formas habituales de colocar un rótulo, así que esas ya no pueden romperse otra vez en silencio.</p>
+<h2>Un pulgar no es un ratón</h2>
+<p>Ese mismo día descubrí que la herramienta de corrección a mano no servía casi para nada.</p>
+<p>Las fichas solo se podían arrastrar. Estaban dentro de una tarjeta que se desplaza. Levantar una ficha pequeña dentro de una tarjeta que se desplaza, con el pulgar de la mano que sostiene el teléfono, es algo que se consigue a duras penas con el teléfono apoyado en una mesa. Casi siempre lo que se desplaza es la tarjeta, y la ficha vuelve a su sitio.</p>
+<figure><img src="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/img/tap.gif" alt="Arrastrar una ficha y tocarla" loading="lazy"><figcaption>Una ilustración de las dos formas de colocar una ficha, no una grabación de pantalla.</figcaption></figure>
+<p>Ahora un toque pone la ficha en la primera casilla vacía. Si las dos casillas están llenas, o si quieres elegir, mantienes pulsada la ficha y escoges adónde va. Quienes usan VoiceOver tienen esa misma elección como una acción, sin arrastrar nada.</p>
+<h2>Desde entonces</h2>
+<p>En noviembre la app recibió un modo en vivo que lee el cartel mientras apuntas la cámara, para que no tengas que tomar antes una foto. También puedes elegir palabras directamente de la foto pasando el dedo por encima, para las veces en que la app eligió las que no eran. Y cuando una contraseña puede contener letras que se parecen, como un cero y una O mayúscula, la app te ofrece las otras versiones para probar.</p>
+<p>Lo que saco de agosto es más estrecho de lo que suena. Tenía una teoría sobre qué hacía difíciles los carteles, y escribí mucho código bueno para esa teoría antes de mirar un cartel. Las fotos tenían tres problemas que mi teoría no incluía. Uno de ellos era un código QR, que no necesita lectura alguna.</p>
+<figure><img src="https://m1zz.github.io/notes/wifisnap-reading-the-sign-twice/img/app.png" alt="MyFi hoy: leer un cartel y un código QR para compartir" loading="lazy"><figcaption>La app de hoy, con redes de ejemplo.</figcaption></figure>
+<p><a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-es">MyFi se descarga gratis</a>. Si el cartel que tienes delante lleva un código QR, tómale una foto al cartel entero y la app usará el código.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

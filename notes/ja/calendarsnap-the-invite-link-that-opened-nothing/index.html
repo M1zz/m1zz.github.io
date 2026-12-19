@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/">
+<title>何も開かなかった招待リンク</title>
+<meta name="description" content="子どもの予定を2台目のスマートフォンと共有するしくみを、2回作りました。そのあとも招待は失敗しつづけ、ひとつ原因を直すたびに、そのうしろに次の原因が立っていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="何も開かなかった招待リンク">
+<meta property="og:description" content="子どもの予定を2台目のスマートフォンと共有するしくみを、2回作りました。そのあとも招待は失敗しつづけ、ひとつ原因を直すたびに、そのうしろに次の原因が立っていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "何も開かなかった招待リンク", "description": "子どもの予定を2台目のスマートフォンと共有するしくみを、2回作りました。そのあとも招待は失敗しつづけ、ひとつ原因を直すたびに、そのうしろに次の原因が立っていました。", "datePublished": "2027-02-15", "dateModified": "2027-02-15", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="es">Español</a></nav>
+<article>
+<h1>何も開かなかった招待リンク</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-15">2027年2月15日</time></p>
+<p>チャットにリンクを貼って送ります。相手がタップします。ウェブページが開き、アクセスについて何か書いてあって、そこで終わりです。リンクが呼ぶはずだったアプリは、いつまでたっても起動しません。何も起きなかったよ、と返事が来ます。あなたの側では、リンクにおかしなところは見当たりません。</p>
+<p>私は<a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-ja">Kids Schedule</a>を作っています。保育園から持ち帰った月のカレンダーやお便りを撮ると、アプリが日付を読み取り、お知らせつきの予定に変えます。写真を撮るのは、たいてい一人です。遠足のことを知っておく必要がある人は、二人か三人います。そこで7月、ほかの人を招待して、同じ予定を見たり直したりしてもらうしくみを作りはじめました。</p>
+<p>これは、「共有が動く」から「相手のスマートフォンでも共有が動く」までの数か月の話です。</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/flow.gif" alt="招待がチャットから相手のスマートフォンへ進む途中、4か所で止まる様子" loading="lazy"><figcaption>止まった場所はどれも、私が見つけて直した原因です。4つは同時にそこにありました。</figcaption></figure>
+<h2>同じ機能を、2回</h2>
+<p>最初のバージョンは7月14日のものです。AppleのiCloud共有を使います。子どもと予定はすべて、所有者のiCloudにあるひとつの共有スペースに入り、同期のしくみが、そのスペースにいるすべてのスマートフォンを最新に保ちます。招待された人は見るだけでなく、予定を足したり変えたりもできます。</p>
+<p>すぐには出しませんでした。アプリは別の流れの作業から出つづけていました。7月半ばにはメッセージを貼り付けて予定を足す機能、8月には横向きに撮ったカレンダーの読み取りです。</p>
+<p>8月20日の朝、その8月のリリースの上に、同じ機能をもう一度作りました。形は違いました。中心の記録がひとつあり、予定はすべてその下にぶら下がります。同期するのは、アプリを開いたとき、保存して少したったとき、「いますぐ同期」を押したときです。プッシュはないので、リアルタイムではありません。新しいファイル2つに、900行ほどでした。</p>
+<p>80分後、8月のリリースを7月のブランチにまとめました。その20分後には2つめのバージョンもまとめ、コミットには何を残したかが書いてあります。「文書だけ、前の実装は除外」。同じデータに同期のしくみが2つあれば、互いに争ったはずです。残ったのは7月のコードでした。</p>
+<p>8月のバージョンは、ひとつだけ置き土産をくれました。プライバシーポリシーです。前のポリシーには、データがスマートフォンの外へ出ることはない、と書いてありました。共有ができた瞬間に、それは本当ではなくなります。8月の文のほうが正直だったのでそちらを採り、同じマージの中で直しました。子どものプロフィール写真は共有されない、と書いてあったのですが、7月のコードでは共有されていたからです。</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/branches.png" alt="2本のコミットの線。機能のバージョンごとに1本" loading="lazy"><figcaption>それぞれの線のコミットすべて。2つめのバージョンは、8月20日に文書だけがまとめられ、10月25日にもう一度取り除かれました。</figcaption></figure>
+<p>除いたといっても、完全に消えたわけではありませんでした。10月、23の言語への翻訳を含む次の作業は、8月のコミットから始まりました。そのため2つめのバージョンは、そのブランチの中でさらに3週間乗っていました。10月25日のマージで、もう一度取り除くことになりました。</p>
+<h2>あのファミリー共有ではない</h2>
+<p>7月のバージョンでは、設定の名前は「Family Sharing」でした。Appleには、家族のAppleアカウントどうしで購入したものを分け合う、同じ名前の機能がもうあります。最初のコミットから1時間ほどで、名前を変えました。「Family Sharing」は「Schedule sharing」(予定の共有)に、「Invite family」は「Invite to view together」(一緒に見る人を招待)になりました。その下の注意書きには、Appleのファミリー共有とは関係がないこと、そして配偶者でも祖父母でもベビーシッターでも、誰でも招待できることを書きました。</p>
+<p>コードの中の名前は変えませんでした。変えたのは、人が読む言葉だけです。</p>
+<p>その日の午後、招待の窓が出てすぐに消えました。誰と共有するかを選ぶ、Appleの標準のシートです。設定の画面は、すでにアプリの上にせり上がったシートです。その上にAppleのシートを重ねたとき、システムが「もう何か表示している」と思いこむ重ね方をしていたので、新しいほうが取り消されていました。直し方は、Appleの窓を包むのをやめ、いちばん上の画面にそのまま渡すことでした。</p>
+<p>それは自分のスマートフォンで見えました。残りは、ほかの人のスマートフォンで起きていました。</p>
+<h2>ドアには鍵がかかっていた</h2>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/note.png" alt="共有の設定の下にある注意書きの、3つのバージョン" loading="lazy"><figcaption>コードの中の文から。KakaoTalkの助言は、いちばん最後に入りました。</figcaption></figure>
+<p>iCloudの共有スペースには、誰が入れるかの決まりがあります。所有者が名前を指定して招待した人だけか、リンクを持っている人なら誰でもか。私のコードは、どの共有も招待した人だけにしていました。7月に名前を変えたとき、Appleの窓に「リンクを持っている人なら誰でも」という選択肢を足してはいましたが、共有は閉じた状態で始まり、そこが大事だと教えてくれるものは何もありませんでした。</p>
+<p>招待した人だけ、という設定は、Appleのシートで電話番号やメールアドレスを使って相手を選べば動きます。リンクをコピーしてチャットに貼ると動きません。設定の下の注意書きが勧めていたのは、まさにそのやり方でした。リンクをタップした人は名簿に載っていません。iCloudのウェブページがそこで止めるので、アプリは開かず、招待を受け取るコードも動きません。アプリの中を見ても、手がかりは何もありません。アプリは、一度も呼ばれていないからです。</p>
+<p>2つめの原因は、受け取るコードそのものにありました。そのコードは、静かな出口2つから始まっていました。リンクがほかのアプリのものなら、戻る。このスマートフォンがすでに所有者なら、戻る。2つめのチェックは、自分のリンクを自分でタップした場合のためのものでした。ところが、どんなものか見てみようと「Invite to view together」を一度タップしただけで、そのスマートフォンは所有者になります。そのため、招待の画面をのぞいたことのある人があとでもう一方の親から本物のリンクをもらっても、タップして何も起きませんでした。メッセージも、エラーもありません。</p>
+<p>3つめは、タイミングです。参加した直後は、共有スペースがまだ見えないことがあります。コードは一度だけ見て、何もなければそこで止まっていました。参加には成功したのに、予定が0件、ということが起こりえたのです。</p>
+<p>3つすべての修正は9月1日です。新しい共有は、リンクを持っている人なら誰でも入れます。招待した人だけになっていた古い共有も、次に使うときに開きます。静かな出口はそれぞれ、なぜ止まったかを言うようになりました。これはあなた自身のリンクです、あなたはもう自分の予定を共有しています、もうこの共有に入っています、のように。それ以外の場合はシステムのエラーをそのまま出すので、iCloudアカウントにサインインしていないことと、権限の問題が見分けられます。参加のあとは、「まだ何もない」と受け入れる前に、1秒半おきにあと4回まで、もう一度見にいきます。</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/failures.png" alt="6つの失敗と、7月、9月、10月のバージョンがそれぞれどう扱ったか" loading="lazy"><figcaption>コミットの文と、それぞれのバージョンの受け取りコードから読み取りました。</figcaption></figure>
+<p>この修正は、私がリリースを出す線とは別のところにありました。その線に届いたのは10月13日で、次の話と同じ日です。</p>
+<h2>帳面には「済み」と書いてあった</h2>
+<p>10月13日、本物の2台目のスマートフォンで共有が失敗しました。招待は通りました。参加もできました。予定はひとつも来ませんでした。</p>
+<p>保存するたびにすべての予定をアップロードしなくて済むように、所有者のスマートフォンは小さな帳面をつけています。予定ごとに、最後に送ったものの指紋を書いておくのです。保存すると、それと比べて、変わったものだけを送ります。帳面とサーバーが一致しているかぎり、安上がりで理にかなったやり方です。</p>
+<p>一致していませんでした。iCloudはひとつのアプリに、2つの別々の世界を持っています。ひとつは開発中のビルドのため、もうひとつは、App Storeから手に入るバージョンのためです。私のスマートフォンはずっと開発中のビルドを動かしていて、予定はすべて開発の世界にアップロードされていました。そのあと本物のアプリを動かすと、そちらはもう一方の世界と話します。そこは空でした。帳面には全部送ったとあるので、送るものがありません。所有者のスマートフォンは満足していて、サーバーは空っぽで、招待されたスマートフォンは律儀に何もない状態をダウンロードしていました。</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/notebook.png" alt="スマートフォンでは5つの予定が送信済み、開発用のサーバーにはあり、App Store用のサーバーにはない" loading="lazy"><figcaption>スマートフォンの印は、一方のサーバーについては本当で、もう一方については嘘でした。</figcaption></figure>
+<p>そこで、共有を始めるときは、もう帳面を信用しません。指紋をすべて消して、全部送り直します。見たことのある予定の一覧は残すので、消した予定は、相手の側でもちゃんと消えます。</p>
+<p>同じ日、これの親戚も見つかりました。アップロードのエラーが飲み込まれていたのです。ネットワークが切れただけなら、それでかまいません。同期のしくみがひとりでにまた試すからです。サーバーが記録そのものを拒んでいるときは、そうはいきません。たとえば、記録の種類をApp Storeの世界に公開していなかった場合です。私自身の作業リストには、その手順が、手作業で、必須で、共有が失敗するいちばんの理由だと書いてありました。それを飛ばしても、アプリは何も言いませんでした。いまは、その種類のエラーがコードつきで画面に出ます。</p>
+<p>所有者の問題も、反対側から戻ってきました。共有をやめてもスマートフォンの役割は元に戻らず、共有を作るのに失敗しても所有者になってしまっていました。いまはどちらも元に戻ります。それから、まだ誰も入っていない自分の共有を持っているときに、ほかの人のリンクをタップすると、アプリは空の共有をたたんで、相手のほうに入ります。</p>
+<p>チャットの問題にも、もう1行加えました。設定の下の注意書きは、リンクを送るいちばん確実な方法はテキストメッセージだと言うようになりました。KakaoTalkで届いた場合は、長押ししてSafariで開くように、とも。</p>
+<h2>共有した予定が、みんなに届くようになりました</h2>
+<p>10月の最後の週、バージョン1.0.5のノートに入れた行です。それまでは届いていなかったと言うのに、これより飾りのない言い方は見つかりませんでした。</p>
+<p>いま6つの場合を見返すと、私が心配していた部分に当たるものは、ひとつもありません。二人が同じ予定を変えたらどうなるか、どちらの保存が勝つか、自分の予定を持った人が参加したとき、すべてが二重にならないようにするにはどうするか。それは最初の朝から、7月のコードに入っていました。失敗はどれも、端のところにありました。窓、ドア、中に入る最初の一歩、向こう側の空っぽの部屋。見つけたときは、どれも問題のすべてに見えました。</p>
+<p>いま、新しく予定の共有を始めることはProの一部です。招待された人は払いません。その変更の前から共有していた人は、そのまま使えます。</p>
+<p><a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-ja">Kids Schedule</a>で試すなら、招待はテキストメッセージで送ってください。KakaoTalkのリンクも、Safariで開けば、いまは動きます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

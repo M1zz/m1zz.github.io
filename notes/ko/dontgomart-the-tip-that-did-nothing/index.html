@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dontgomart-the-tip-that-did-nothing/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dontgomart-the-tip-that-did-nothing/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dontgomart-the-tip-that-did-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/">
+<title>심사관에게 들리지 않은 팁 상자</title>
+<meta name="description" content="무료 앱에 커피 팁을 달고, 앱이 헛걸음을 막아 준 날에만 부탁했습니다. 심사는 두 번 돌려보냈습니다. 화면이 자꾸 입을 다물었기 때문입니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/dontgomart-the-tip-that-did-nothing/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="심사관에게 들리지 않은 팁 상자">
+<meta property="og:description" content="무료 앱에 커피 팁을 달고, 앱이 헛걸음을 막아 준 날에만 부탁했습니다. 심사는 두 번 돌려보냈습니다. 화면이 자꾸 입을 다물었기 때문입니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/dontgomart-the-tip-that-did-nothing/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/DontGoMart/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "심사관에게 들리지 않은 팁 상자", "description": "무료 앱에 커피 팁을 달고, 앱이 헛걸음을 막아 준 날에만 부탁했습니다. 심사는 두 번 돌려보냈습니다. 화면이 자꾸 입을 다물었기 때문입니다.", "datePublished": "2027-02-18", "dateModified": "2027-02-18", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/dontgomart-the-tip-that-did-nothing/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/DontGoMart/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "DontGoMart", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450387984"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/dontgomart-the-tip-that-did-nothing/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/dontgomart-the-tip-that-did-nothing/" hreflang="es">Español</a></nav>
+<article>
+<h1>심사관에게 들리지 않은 팁 상자</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-18">2027년 2월 18일</time></p>
+<p>누군가의 앱을 출시 전에 살펴보는 사람이라고 해 봅시다. 설정에 작은 후원을 부탁하는 칸이 있습니다. 눌러 봅니다. 칸은 불러오는 중이라고 말하고, 계속 그렇게만 말합니다. 보는 사람 쪽에서는 버튼이 아무 일도 안 하는 것입니다.</p>
+<p>제 앱이 받은 첫 거절은 후원 버튼이 반응하지 않는다는 것이었습니다. 나중에 코드를 읽어 보니, 위의 장면은 그렇게 될 수 있는 길 가운데 하나였습니다. 두 번째 거절은 그걸 고친 뒤에 왔고, 정반대 경우였습니다. 결제는 됐는데, 그래도 아무 일도 일어나지 않았습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/DontGoMart/ko/?ct=blog-ko">돈꼬마트</a>를 만듭니다. 한국의 대형마트는 대부분 한 달에 정해진 날 쉬고, 이 앱은 내 마트가 오늘 여는지 알려 줍니다. 6월에 앱의 모든 것을 무료로 풀었습니다. 7월에는 돈으로 고마움을 전하는 길을 달았고, 결제 버튼은 말을 해야 한다는 것을 사흘에 걸쳐 배웠습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/img/ko/says.png" alt="버튼을 누른 뒤 화면이 한 말, 7월 12일부터 14일까지 세 판" loading="lazy"><figcaption>각 판의 코드에서 옮겼습니다. 분홍은 화면이 쓸모 있는 말을 하지 않았다는 뜻입니다.</figcaption></figure>
+<h2>감사에 값을 매기기</h2>
+<p>생각은 7월 12일 커밋의 첫 줄에 있습니다. 기능이 아니라 감사에 과금한다. 잠그는 것은 없습니다. 대신 앱이 정말로 제 몫을 한 날 하루에만 부탁합니다.</p>
+<p>그날은 알아보기 쉽습니다. 고른 마트가 오늘 쉬는데 앱을 열었다면, 앱은 방금 불 꺼진 주차장까지 가는 길을 막아 준 것입니다. 그래서 그런 날, 그런 날에만, 대답 아래에 작은 카드가 떠서 커피 한 잔을 사 달라고 했습니다. 결국 커피 · 케이크 · 한 끼 세 가지가 되었고 값은 $0.99, $3.99, $7.99 였습니다. 몇 번이든 다시 살 수 있었습니다. 찾아오는 사람을 위해 설정에도 같은 세 가지를 늘 두었습니다.</p>
+<p>카드는 쉬는 날마다 모두에게 뜨지 않았습니다. 앱을 다섯 번 열고, 휴무일을 다른 사람에게 보내 주는 것 같은 의미 있는 일을 세 번 해야 했습니다. 리뷰를 부탁하기 전에 앱이 이미 쓰던 문턱과 같습니다. '다음에'를 누르면 30일 동안 묻지 않았습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/img/ko/gate.png" alt="팁 카드가 뜨는 조건, 7월과 지금" loading="lazy"><figcaption>7월의 조건은 그때의 계획 메모에서, 지금의 조건은 코드에서 옮겼습니다.</figcaption></figure>
+<h2>심사 전의 두 침묵</h2>
+<p>두 거절을 미리 보지 못한 데에는 까닭이 있습니다. 그날 이미 침묵에 두 번 속았거든요.</p>
+<p>첫 번째는 제 시험 실행에서였습니다. 카드가 한 번도 뜨지 않았습니다. 조건과 날짜와 횟수를 살폈습니다. 조건은 멀쩡했습니다. 제가 늘 쓰던 시험 설정에 상품 목록이 붙어 있지 않아서, 앱은 팁 상품을 0개 찾고 조용히 카드를 숨겼습니다. 숨긴 것은 일부러였습니다. 살 것이 없는 팁 카드는 보여 주면 안 되니까요. 그 말은 곧 '고장'과 '설계대로 동작'이 똑같아 보인다는 뜻이기도 했습니다.</p>
+<p>두 번째는 상품 목록을 붙이고 나서였습니다. 디버그 빌드에서 설정의 응원하기 칸이 "불러오는 중이에요"에 멈춰 움직이지 않았습니다. 원인은 프로젝트 설정의 파일 경로였습니다. 폴더를 세 번 올라가야 하는데 두 번만 올라갔습니다. <code>../</code> 하나가 빠져 있었습니다.</p>
+<p>그러니까 7월 12일 저녁까지 저는 팁이 아무 말 없이 실패하는 길을 둘 찾았고, 두 원인을 고쳤습니다. 아무 말 없이 실패한다는 것 자체는 고치지 않았습니다.</p>
+<h2>첫 번째 거절</h2>
+<p>그 버전이 심사에 갔다가 돌아왔습니다. 심사관이 후원 버튼을 눌렀는데 반응이 없었다는 것입니다.</p>
+<p>그 말을 들고 코드를 읽자 뻔했습니다. 심사 환경에서 팁 상품을 못 불러오면, 설정 칸은 영원히 "불러오는 중"이라고 했습니다. "안 됐다"는 상태가 아예 없었습니다. 불러온 뒤 결제가 실패하면 앱은 디버그 기록에 한 줄을 남겼는데, 그건 저 말고 아무도 읽지 않습니다. 보호자 승인을 기다리는 경우에도 한마디가 없었습니다.</p>
+<p>심사관이 그중 어느 것을 겪었는지는 제 기록으로는 알 수 없습니다. 7월 13일의 고침은 모두를 덮었습니다. 불러오는 동안에는 도는 표시가 있습니다. 실패하면 그 표시가, 불러오지 못했으니 다시 시도하라는 버튼으로 바뀝니다. 결제가 실패하면 그렇다고 알림이 뜹니다. 보호자 승인이 필요하면 기다리는 중이라고 말합니다. 스토어가 이름이 비어 있거나 이름 자리에 내부 ID 가 그대로 들어간 상품을 돌려주면, 앱은 '커피 한 잔' 같은 자기 이름을 대신 보여 줍니다.</p>
+<h2>두 번째 거절</h2>
+<p>그 빌드도 돌아왔습니다. 이번엔 다른 이유였습니다. 팁은 몇 번이고 다시 살 수 있는 종류의 구매였습니다. 심사관이 보기에는 돈을 냈는데 앱 안에서 산 것을 쓰는 곳이 아무 데도 없었습니다.</p>
+<p>이건 맞는 말이었습니다. 7월 12일 판에서 팁이 성공하면 카드가 작은 감사 카드로 바뀌고, 설정에 배지가 생겼습니다. $0.99 를 내면 화면이 조금 바뀌었습니다. 무슨 일이 일어났다는 느낌이 들지 않았습니다. 거의 아무 일도 일어나지 않았으니까요.</p>
+<p>그래서 결제에 그 결제만의 순간을 주었습니다. 팁이 들어오면 화면 전체에 색종이 60조각이 떨어집니다. 넷 중 하나는 커피잔 · 케이크 · 하트입니다. 가운데에 감사 카드가 튀어 오르고, 지금까지 보낸 팁 수를 보여 줍니다. 폰이 짧게 성공 진동을 주고, VoiceOver 는 감사 인사를 읽어 줍니다. 아무 데나 누르면 닫히고, 그냥 두면 4.5초 뒤 스스로 닫힙니다. 움직임 줄이기를 켜 두었다면 색종이는 없고 카드만 나옵니다.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/img/ko/thanks.gif" alt="7월 14일의 감사 연출" loading="lazy"><figcaption>앱의 콘페티 코드를 옮겨 다시 그렸습니다. 조각 수 · 시간 · 떨어지는 빠르기가 같습니다.</figcaption></figure>
+<p>카드의 숫자는 설정 배지의 숫자입니다. 세 번 냈으면 배지에 이미 "×3"이 붙어 있었습니다. 그 숫자는 폰과 iCloud 에 함께 둡니다. 다시 살 수 있는 팁은 스토어에 오래 남는 기록이 없어서, 그러지 않으면 앱을 지웠다 깔 때 사라지기 때문입니다.</p>
+<h2>고맙다고 다시 오기</h2>
+<p>같은 밤, 심사가 요구하지 않은 것을 하나 더 달았습니다.</p>
+<p>팁을 낸 사람에게는, 쉬는 날에 1년에 세 번쯤 다시 색종이가 내리고 다른 카드가 뜹니다. 잊지 않고 있다고, 오늘도 헛걸음을 막아 드렸다고 말합니다. 한 번 더 커피를 보내는 버튼과 닫기 버튼이 있습니다. 120일보다 자주 뜨지 않고, 앱이 방금 쓸모 있었던 날에만 뜹니다. 코드의 메모가 그 한도를 설명합니다. 감사는 반복되면 소음이 된다.</p>
+<p>이 인사는 지금도 앱에 있습니다. 7월에 한 일 가운데 아직 이 앱만의 것으로 남은 단 하나입니다.</p>
+<h2>지금은 이렇습니다</h2>
+<p>10월에 팁은 제 여러 앱이 함께 쓰는 팁 화면으로 옮겨 갔습니다. 결제 직후의 감사는 이제 거기서 하므로, 7월의 콘페티 감사 카드는 물러났고 색종이는 다시 오는 인사에만 남았습니다. 옛 팁과 옛 커피 구매는 모두 새 횟수로 옮겨 담았습니다.</p>
+<p>부탁하는 규칙은 더 깐깐해졌습니다. 여전히 고른 마트가 쉬는 날에만, 다섯 번 열고 세 번 의미 있는 일을 한 뒤에만 묻습니다. 거기에 더해 물은 뒤 60일, 낸 뒤 180일을 기다리고, '다음에'가 세 번이면 더는 묻지 않습니다.</p>
+<p>그 순간 아래에서 바뀐 것이 하나 있어 솔직히 적습니다. 11월에 앱에 유료 요금제가 다시 생겼습니다. 쉬는 날, 무료 요금제라면 뜨는 카드는 Plus 를 권하는 카드이고, 팁 부탁은 이미 Pro 인 사람에게만 뜹니다. 팁 자체는 여전히 아무것도 열지 않습니다. 부탁하기로 고른 날은 그대로입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-the-tip-that-did-nothing/img/ko/app.png" alt="여는 날의 돈꼬마트, 그리고 한 달 보기" loading="lazy"><figcaption>여는 날에는 부탁할 것이 없으니 아무것도 뜨지 않습니다.</figcaption></figure>
+<p>7월의 고침들은 버릇 하나를 향하고 있었습니다. 한 단계가 실패할 때마다 제 코드는 말하지 않는 쪽을 골랐습니다. 카드를 숨기든, 끝없이 기다리든, 기록에 적든. 제 폰에서는 그게 깔끔해 보였습니다. 저에게 돈을 보내려는 사람에게는 고장으로 보였습니다.</p>
+<p><a href="https://m1zz.github.io/DontGoMart/ko/?ct=blog-ko">돈꼬마트는 무료로 받을 수 있습니다</a>. 대부분의 날에는 마트가 연다고 알려 주고, 아무것도 부탁하지 않습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

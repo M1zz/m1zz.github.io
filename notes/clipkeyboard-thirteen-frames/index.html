@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-thirteen-frames/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-thirteen-frames/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-thirteen-frames/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/">
+<title>I guessed three times. The screen recording knew.</title>
+<meta name="description" content="One afternoon I chased a flash in my app&#x27;s list by reading code and fixing what I thought it must be. A sixty-frame recording found the real cause in two steps.">
+<link rel="canonical" href="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I guessed three times. The screen recording knew.">
+<meta property="og:description" content="One afternoon I chased a flash in my app&#x27;s list by reading code and fixing what I thought it must be. A sixty-frame recording found the real cause in two steps.">
+<meta property="og:url" content="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "I guessed three times. The screen recording knew.", "description": "One afternoon I chased a flash in my app's list by reading code and fixing what I thought it must be. A sixty-frame recording found the real cause in two steps.", "datePublished": "2027-03-22", "dateModified": "2027-03-22", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-thirteen-frames/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-thirteen-frames/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-thirteen-frames/" hreflang="es">Español</a></nav>
+<article>
+<h1>I guessed three times. The screen recording knew.</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-22">March 22, 2027</time></p>
+<p>Thirteen frames of video is 0.217 seconds. In my code there was a line that said 0.22. It took me most of a day to put those two numbers next to each other.</p>
+<p>I make <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard</a>, a keyboard for the things you type over and over. The snippets you save live in a list in the app, sorted into categories, and back in August you moved between categories by swiping sideways, one page per category. The complaint kept coming back: when you swipe, the cards flash.</p>
+<p>This is the story of August 30, the day I fixed that. Between 8:42 in the morning and 8:50 at night I committed change after change to that one screen. Three of them were guesses, and one had nothing to do with the problem at all.</p>
+<h2>The window I built that morning</h2>
+<p>The day didn't start with the flash. It started with a freeze.</p>
+<p>That morning I measured the list on a phone with 505 snippets saved. Editing a snippet froze the screen for 722.86 milliseconds. The measurement showed something odd. No single part of the screen was being redrawn too often. There were just too many parts. At that moment there were 2,799 glass effects alive, the frosted see-through look iOS gives to buttons and panels, because every category page was built in full, whether you could see it or not.</p>
+<p>So I built a window. The app would build only the page you were on and the ones on either side. The freeze dropped to 235 milliseconds and the glass count to 7.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/img/hang.png" alt="The freeze and the glass count with all pages built and with only neighbours" loading="lazy"><figcaption>Both figures are from that morning's measurement on a real phone.</figcaption></figure>
+<p>At 15:44 I made the window smarter. Building a new neighbour page while your finger is still sliding makes the slide stutter, so the window now waited 400 milliseconds after you swiped before moving. I wrote in the commit that I couldn't measure how much it helped.</p>
+<p>Then the afternoon went to the flash.</p>
+<h2>Three guesses</h2>
+<p><strong>17:17, the glass.</strong> My first idea was the glass on the cards. Glass works out its colour by reading what's behind it, live. While pages are being built and torn down there's briefly nothing behind it to read, and glass that can't read its background shows up wrong for a frame or two. A comment in the code already described this happening to the cards in another situation, between 0.27 and 0.67 seconds of grey. I'd softened it then instead of removing it. This time I removed it. Cards became a single solid colour.</p>
+<p>The flash stayed.</p>
+<p><strong>18:12, everything else on the cards.</strong> The next commit begins with the reason. People kept seeing odd drawing in the list, and each card had a stack of layers on it: a 3D edge so it looked like a key you could press down, a shadow, a coloured border by type, and a layer of small animated scenes that wasn't even switched on. I took all of it off. 232 lines out, 2 in.</p>
+<p>The flash stayed.</p>
+<p><strong>18:25, the window.</strong> Since the cards were now plain and it still happened, I decided it was the pages. And there was a real problem with the pages, one I'd made at 15:44.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/img/window.gif" alt="The page window falling behind a quick second swipe" loading="lazy"><figcaption>The rule from the code: the window is the page in the middle and one each side, and the middle catches up 400 ms after a swipe.</figcaption></figure>
+<p>Swipe once and the page you land on is already built. Swipe again within 400 milliseconds and you land on a page the window hasn't reached yet. You see it empty while you drag, and the content pops in when you let go. Swipe steadily and it happens on every second swipe, which is why it looked like every time. I widened the window to two pages each side.</p>
+<p>The flash stayed.</p>
+<p>All three were real changes, and two of them fixed real problems. But each one started with me reading code and deciding what had to be causing it. Not one started with looking at the flash.</p>
+<h2>The recording</h2>
+<p>At 19:58 I finally did the obvious thing. I went through a screen recording, 60 frames a second, one frame at a time, reading the colour of a patch of empty background under the title.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/img/frames.png" alt="Colours measured from the recording, frame by frame" loading="lazy"><figcaption>The top row is the background under the title. The bottom row is a card.</figcaption></figure>
+<p>The first thing it showed was the whole screen changing colour. Each category tinted the background very faintly with its own colour, and switching categories faded that tint over 0.38 seconds. The page itself finished moving in about 0.25 seconds. So for about a third of a second you had the new category's title and cards on top of the old category's background, and then the background swept across. In frame 77 the title belonged to one category and the cards were blue, while the floor was still green from the one before.</p>
+<p>That would look like a flash. I removed the tint. Each category is already identified by the colour of its cards, so the background didn't need to say it again.</p>
+<p>Sixteen minutes later the same recording showed the second thing, and this one was the flash people meant.</p>
+<h2>Thirteen frames</h2>
+<p>After the page had stopped, the cards faded and came back. From frame 105 to frame 117 they got lighter, peaked, and returned. The background behind them didn't change at all in those frames, so it wasn't a colour change. The cards themselves were going partly see-through. Working backwards from the colours, they dropped to about 78% opacity and back.</p>
+<p>Thirteen frames at 60 per second is 0.217 seconds.</p>
+<p>The function that runs when you change category had this in it:</p>
+<blockquote><p>withAnimation(.easeInOut(duration: 0.22))</p></blockquote>
+<p>When you tap a category in the tab bar, you want that. The app moves the page for you and animates it. When you swipe, your finger has already moved the page. The swipe then tells the same function to change the category, and the function animated the change again, on a page that had already arrived. The system faded the old state into the new one, and since they were the same page, what you saw was the cards blinking.</p>
+<p>The fix was a flag: animate when the tab bar asks, don't when a swipe asks. Twenty-four lines added, three removed.</p>
+<p>The commit message has a list of everything I'd tried that day, with what each one turned out to be. It ends with a sentence I'd put on the wall if I had one. The earlier changes were narrowed down by reading code and deciding what it must be. This one was found by measuring a recording. I should have looked at the recording first.</p>
+<h2>One more, and then less</h2>
+<p>There was one more thing that evening. After you landed on a page there was a small lurch, like a heartbeat. I traced it to the window again. Because it moved 400 milliseconds late, it built the next neighbour after you'd stopped, when the screen was still and any hitch shows. At 20:23 I changed the window to move straight away and to build only the first screenful of off-screen pages.</p>
+<p>At 20:44 I reverted that. The next commit lists why: pages built partway came out misaligned by about a page and a half.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-thirteen-frames/img/day.png" alt="Every change on August 30, coloured by what it turned out to be" loading="lazy"><figcaption>Times are from the commits. Blue is the window, grey a different real problem, pink unrelated, green the flash.</figcaption></figure>
+<p>Then came a question I should have asked myself. Swiping between pages comes free with the system. Why was I building it?</p>
+<p>I wasn't, as it turned out. I'd never built the swipe. The system's paging view did the sliding. What I'd built that morning was the window next to it, the rule for which pages to build and when. Nearly everything that had gone wrong since lunch came from that rule: the blank page, the lurch, the misaligned pages. All three were me trying to decide when to build things.</p>
+<p>And the reason for the window was gone. It existed because 2,799 glass effects had frozen the screen for 722 milliseconds. By 20:50 there was no glass left on the cards at all. So I removed the window, its rule, the delayed task and its tests, 181 lines out and 17 in, and let the system do what it does.</p>
+<p>I left a note in the code for the next time it gets heavy. Don't bring the window back. Use a scrolling view that only builds what's on screen by design, so nobody has to decide when.</p>
+<h2>What stayed</h2>
+<p>The cards stayed plain. The decoration commit was the one that had nothing to do with the flash, and I wrote at the time that it could simply be reverted if the cards felt too bare. I haven't.</p>
+<p>The habit stayed too. Eleven days later I cleaned up a set of small jumps when the app opens and when you swipe, and the commit starts by saying I caught them one by one from simulator recordings. Three days after that, a report came in that the gap between the title and the first card rattled, with a screen recording attached. I measured the gap in every frame. It went 10, 6, 5, 6, 8, 15 pixels while the app was supposed to be sitting still. After the fix the same recording method showed 5, and it stayed 5.</p>
+<p>The sideways swiping itself is gone now. In November people told me they got lost paging through categories, and the list changed shape again. That's a different day.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard is on the App Store</a>. If you see something move that shouldn't, a screen recording is the most useful thing you can send me.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

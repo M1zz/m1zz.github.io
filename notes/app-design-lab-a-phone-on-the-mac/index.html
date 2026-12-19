@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/app-design-lab-a-phone-on-the-mac/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/app-design-lab-a-phone-on-the-mac/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/app-design-lab-a-phone-on-the-mac/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/">
+<title>An iPhone inside a Mac window</title>
+<meta name="description" content="My app teaches iPhone screen design by letting you use broken iPhone screens. On the Mac those screens stretched to fit the window, and every lesson about thumbs stopped making sense.">
+<link rel="canonical" href="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="An iPhone inside a Mac window">
+<meta property="og:description" content="My app teaches iPhone screen design by letting you use broken iPhone screens. On the Mac those screens stretched to fit the window, and every lesson about thumbs stopped making sense.">
+<meta property="og:url" content="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/HigGym/app/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "An iPhone inside a Mac window", "description": "My app teaches iPhone screen design by letting you use broken iPhone screens. On the Mac those screens stretched to fit the window, and every lesson about thumbs stopped making sense.", "datePublished": "2027-02-14", "dateModified": "2027-02-14", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/HigGym/app/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "App Design Lab", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6808132576"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/app-design-lab-a-phone-on-the-mac/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/app-design-lab-a-phone-on-the-mac/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/app-design-lab-a-phone-on-the-mac/" hreflang="es">Español</a></nav>
+<article>
+<h1>An iPhone inside a Mac window</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-14">February 14, 2027</time></p>
+<p>Lesson 2 in my app is about a delete button. It sits in the bottom bar of a notes app, right where your thumb rests, and that's the problem the lesson wants you to notice: the easiest thing to tap is the one you can't take back.</p>
+<p>On November 14 I took screenshots of the same lesson on a Mac. The notes app stretched across a window 2,880 pixels wide, and the delete button floated in the middle of an empty strip at the bottom. There was no thumb, and no bottom of a phone for it to rest at. The lesson was still there, word for word, and it no longer had anything to point at.</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-en">App Design Lab</a> teaches interface design by handing you small apps that break one rule on purpose. You use the screen first, notice what feels wrong, and only then read why. That only works if the screen feels like the thing it's pretending to be, and almost all of them pretend to be an iPhone.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/img/stretch.png" alt="Lesson 2 on the Mac, before and after the change" loading="lazy"><figcaption>Real screenshots of the Mac app. The top one is from November 14, the bottom one from November 22.</figcaption></figure>
+<h2>iPhone only, on purpose</h2>
+<p>This wasn't the first time the app's shape had got in the way of a device.</p>
+<p>On September 3, I was trying to upload a build and the upload check kept failing. The commit from that day explains what was going on. The app had declared that it supported iPad. An iPad app has to support all four orientations, because of split screen and the other ways an iPad shares its display. Every lab in the app recreates an iPhone held upright.</p>
+<p>So I didn't open up the orientations. I took iPad out. From September 3 the app was iPhone only, and the commit says why in one line: every exercise in this workbook recreates iPhone chrome in portrait.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/img/devices.png" alt="Which devices the app declared, from August to December" loading="lazy"><figcaption>From the build settings in each commit.</figcaption></figure>
+<h2>Back in, both at once</h2>
+<p>On November 14 both came back, five hours apart.</p>
+<p>The iPad came first, at 05:24. This time it took all four orientations, and on a wide iPad the app shows two panes side by side: the lesson or library on one side, your notes on the other. The lessons, labs and quizzes open over the whole screen.</p>
+<p>The Mac followed at 10:21, with a commit titled "learn in front of the Mac, with Figma and Xcode open". It's the same app, built for the Mac with the same bundle ID, so one purchase covers both. On a wide Mac window it uses the same two panes as the iPad.</p>
+<p>What I didn't think about in that commit was the size of a Mac window. An iPad screen is big, but it's a fixed size. A Mac window can be anything. You can drag it to fill a 27-inch display or squeeze it into a corner. And whatever size it was, the practice screens filled it.</p>
+<p>A lesson about reach, about what your thumb can get to while you hold the phone in one hand, means nothing on a screen as wide as a desk.</p>
+<h2>The upload, then the review</h2>
+<p>The Mac version hadn't actually reached the App Store yet. On November 20, just after midnight, I made build 14 to be its first upload. By 00:47 I was committing a fix, because the upload had been refused. The Mac App Store needs every app to say which category it belongs in, and mine didn't. I added "Education" and tried again.</p>
+<p>Then App Review came back with a request for more information. It wanted a screen recording on a real Mac, a description of what the app is for, and how to reach the paid content. At 19:50 that evening I wrote the answer down in the repo, along with the steps for recording the video.</p>
+<p>Twenty-eight minutes later came the change this piece is about.</p>
+<h2>One iPhone, standing in the window</h2>
+<p>The commit at 20:18 says it plainly: Mac windows can grow as much as you like, and the example, lab and try-it screens lost the shape of an iPhone. On the Mac, those screens now stand in their own iPhone-sized window, with a bezel drawn around it.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/img/resize.gif" alt="Resizing the Mac window, before and after" loading="lazy"><figcaption>A drawing. The phone's size on the right follows the app's own rule for each window size.</figcaption></figure>
+<p>The size is fixed at 393 by 852 points, the screen of a 6.1 to 6.3 inch iPhone. If the Mac window is too small, the whole phone shrinks evenly. It never gets wider or taller on its own, and it never grows past real size.</p>
+<p>"Real size" took a small correction of its own. A Mac running an iPad-style app draws everything at 77% of its size, so that the iPad layout fits a desktop screen. Left alone, the phone would come out smaller than a real iPhone. So the phone is allowed to grow by the opposite amount, back to the size of the device it's standing in for.</p>
+<p>A comment in the code is careful to say that drawing a phone-shaped border isn't enough. The commit message lists what has to match a real iPhone: how wide the screen says it is, where the safe edges are, the island at the top and the home bar at the bottom.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-a-phone-on-the-mac/img/frame.png" alt="The measurements of the phone the Mac draws" loading="lazy"><figcaption>From the app's code. The pale bands are the areas a real iPhone keeps clear for the island and the home bar.</figcaption></figure>
+<p>Those matter more than the bezel. An app decides its layout partly by asking "am I on a narrow screen or a wide one?". A Mac window 393 points wide still answers "wide", so tab bars and sheets lay themselves out the way they would on a desktop. On the Mac, the screen inside the phone is now told it's narrow, the way an iPhone is, and it lays itself out like one.</p>
+<p>The safe area works the same way. A real iPhone keeps its top 59 points clear for the Dynamic Island and its bottom 34 for the home bar, and apps avoid putting buttons there. If the phone on the Mac doesn't keep those clear too, a lesson about what fits at the bottom of the screen would be measuring the wrong thing.</p>
+<p>The frame goes on the example stages, all three lab stages, the sample apps, the quiz's zoomed screens, and the try-it and comparison steps in every lesson. On an iPhone or an iPad, nothing changes. The code puts it like this: on those, the device is the screen.</p>
+<h2>What it's for</h2>
+<p>The title of that November 14 commit says what the Mac version is for. Read plainly, it means having the lessons open next to the tools you design and build with, and checking a decision against a lesson without picking up your phone.</p>
+<p>That only works if the phone in the window behaves like the one in your pocket. Two days after the frame, the Arabic version made the Mac do one more thing. Sheets and full-screen views on the Mac weren't inheriting right-to-left from the main window, so they had to be told directly. That's in the bottom screenshot at the top of this piece: a lesson in Arabic, with the phone standing upright in the middle of a wide window, the way it's meant to.</p>
+<h2>The window is still yours</h2>
+<p>You can still make the Mac window any size you like. The library, notes and reading parts use the room. The parts you're meant to hold in your hand stay the size of a hand.</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-en">App Design Lab</a> runs on iPhone, iPad and Mac, and the first three lessons are free. On a Mac, drag the window as wide as it'll go and open lesson 2. The phone stays the same size.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

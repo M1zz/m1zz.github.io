@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/skydex-where-the-store-lives/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/skydex-where-the-store-lives/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/skydex-where-the-store-lives/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/skydex-where-the-store-lives/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/skydex-where-the-store-lives/">
+<title>写真は、思っていた場所に一度もなかった</title>
+<meta name="description" content="1か月で2回、アプリがいちばん大事なひとつのファイルをどこに置いているかを間違えました。一度はボードがからっぽになり、一度は安全網が違うフォルダを守っていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/skydex-where-the-store-lives/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="写真は、思っていた場所に一度もなかった">
+<meta property="og:description" content="1か月で2回、アプリがいちばん大事なひとつのファイルをどこに置いているかを間違えました。一度はボードがからっぽになり、一度は安全網が違うフォルダを守っていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/skydex-where-the-store-lives/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SkyDex/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "写真は、思っていた場所に一度もなかった", "description": "1か月で2回、アプリがいちばん大事なひとつのファイルをどこに置いているかを間違えました。一度はボードがからっぽになり、一度は安全網が違うフォルダを守っていました。", "datePublished": "2027-04-18", "dateModified": "2027-04-18", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/skydex-where-the-store-lives/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SkyDex/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SkyDex", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6802295390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/skydex-where-the-store-lives/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/skydex-where-the-store-lives/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/skydex-where-the-store-lives/" hreflang="es">Español</a></nav>
+<article>
+<h1>写真は、思っていた場所に一度もなかった</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-18">2027年4月18日</time></p>
+<p>8月12日、自分のアプリを開くとボードがからっぽでした。集めた空がすべてなくなっています。クラッシュはしておらず、何も削除されていません。変えたのは設定の一行だけです。名前のように見えたその一行が、実は住所でした。</p>
+<p>私は <a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDex</a> という、空の色を集めるアプリを作っています。撮った写真1枚がボードのビーズひとつになり、好みでひとこと書き添えられます。そのすべてが、スマホの中のひとつのファイルと、隣にある元の写真のフォルダに入っています。このアプリで作り直しがきかないのは、そのファイルだけです。残りは計算です。</p>
+<p>これは、そのファイルがどこにあるかを私が何度間違えたか、そしてそれぞれの間違いが何を変えたかの話です。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-where-the-store-lives/img/timeline.png" alt="6つの日付の表。ファイルがあると思っていた場所と、実際にあった場所" loading="lazy"><figcaption>6列のうち3列がピンクです。どれも、私が間違えていたことについて、コードのほうが正しかった日々です。</figcaption></figure>
+<h2>名前ではなく、住所</h2>
+<p>iPhoneアプリにはどれも、com.example.AppNameのようなIDがあります。私はそれをただのラベルのように扱っていました。最初のものは仮の com.yourname.SkyDex で、8月12日、Appleの天気サービスを使えるようにするために自分のものへ変えました。</p>
+<p>iOSはそのIDを見て、どのフォルダがどのアプリのものかを決めます。新しいIDは新しいアプリで、新しいアプリには新しい、からっぽのフォルダが渡されます。空はまだスマホの中の、古いアプリのフォルダにありました。新しいアプリには、それを見る手だてがなかったのです。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-where-the-store-lives/img/new-id.gif" alt="アプリのIDを変えると、新しいからっぽのフォルダを指し、古いほうに空が残る" loading="lazy"><figcaption>3つの空は動いていません。動いたのはアプリのほうです。</figcaption></figure>
+<p>ひとつ運がよかったのは、古い版のアプリがまだ入っていて、フォルダも残っていたことです。パソコンからAppleの開発者ツールを使ってフォルダを丸ごと取り出し、最近の変更を本体のファイルにまとめ、すべてを新しいアプリへ入れました。空は3つ戻ってきました。8月11日の2つと12日のひとつ、書き添えた言葉と、元の写真2枚も一緒です。</p>
+<p>同じ日、READMEのいちばん上、ほかの何より前に決まりを書きました。アプリのIDを変えないこと。その下には復旧の手順がコマンドごとに並び、「古いアプリを消す前にやること。消すとフォルダも消える」から始まります。同じ記録の最後には、書いておいてよかったと思う一文があります。コレクションがひとつのスマホのひとつのフォルダにあるかぎり、この種の事故はまた起こりうる。そこはまだ直っていない、と。</p>
+<p>5日後、アイコンの下に出る名前を変えました。コミットには、変わったのは表示名でIDは変わっていない、とわざわざ書いてあります。IDは名前ではありません。保存場所の住所です。一度動かして、一度すべてを失いました。</p>
+<h2>違うフォルダの安全網</h2>
+<p>ボードがからっぽになる前日、私はもう、別の意味でこのファイルを心配していました。</p>
+<p>AppleのSwiftDataで保存場所を開くよくある書き方では、ファイルを開けないとわざとアプリを落とします。開発中なら、たいていのアプリはそれで構いません。価値のすべてがひとつのファイルにあるアプリでは、起動できないアプリは中から直せないアプリです。そこで8月11日、自分で保存場所を開くようにし、失敗したらファイルを消さずに脇へよけるようにしました。</p>
+<p>8月20日には、スマホをなくしてもコレクションが残るようにiCloudを足しました。それで、ひとつだった試みが4つになりました。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-where-the-store-lives/img/steps.png" alt="アプリがファイルを開くまでの4つの段階" loading="lazy"><figcaption>ファイルに触るのは3番目だけです。その3番目が、一日半のあいだ何にも触っていませんでした。</figcaption></figure>
+<p>新しい段階は2番目です。iCloudが失敗したら、ファイルを疑う前に、同期なしで同じファイルを試します。権限がないことや署名のおかしいビルドは、同期しない理由にはなっても、人の写真をどかす理由には決してなりません。この段階がなければ、ビルドの設定をひとつ間違えただけで、からっぽのボードが開いていたでしょう。</p>
+<p>翌日の夜、初回起動のログを読んでいました。最初に、データベースのエラーが何百行も並んでいます。害のないものだとわかりました。iOSは共有フォルダは作りますが、その中のフォルダは作りません。だから最初の試みは失敗し、データベースが足りないフォルダを自分で作ってもう一度試していたのです。</p>
+<p>その雑音を止めるには、ファイルの正確な場所を書き留める必要がありました。そこで初めて、ファイルがアプリ自身のフォルダにないことを知りました。共有フォルダの中にあったのです。</p>
+<p>8月18日にウィジェットを足していました。ウィジェットは別の小さなプログラムで、アプリと何かを共有するには、App Groupという共有フォルダが要ります。アプリにApp Groupができると、SwiftDataは既定でそこへファイルを置きます。気づいていませんでした。壊れたファイルをよける段階は、まだアプリ自身のフォルダを見ていました。保存場所が開けない日があったら、何も動かさず、アプリはそのまま最後の段階まで落ちていたはずです。</p>
+<p>つまり一日半のあいだ、入念な4段階の計画のうちひとつが、からっぽの部屋を見張っていました。</p>
+<h2>ビルドには見えないクラッシュ</h2>
+<p>同じiCloudの変更には、もっと静かな罠がありました。誰かに注意しておきたいことを挙げるなら、これです。</p>
+<p>iCloudの同期は、音も表示もない通知でアプリを起こします。アプリは、それを受け取ると設定ファイルに書いておかなければなりません。その一行がないと、iCloudは警告を残してくれません。起動した瞬間にアプリを止めます。</p>
+<p>設定ファイルの項目をプロジェクトのビルド設定に書ける便利な方法があり、私はそれを使いました。この項目については、その方法が存在しません。Xcodeは知らない名前を見て、黙って捨てました。ビルドは成功し、アプリは起動時に落ちました。わかったのは、シミュレータで動かしてクラッシュレポートを開いたからにすぎません。いまはプロジェクトに本物の設定ファイルがあります。横のメモには、確かめる方法は、できあがったアプリの設定を開いて読むことだけだ、とあります。ビルドが成功しても、何の証明にもなりません。</p>
+<h2>最後の段階が言うこと</h2>
+<p>4番目の段階、メモリの中だけで開くことは、もともと最後の手段でした。アプリは動きますが、足したものは何も保存されません。11月2日まで、それを黙ってやっていました。一晩写真を撮ってメモを書いても、翌朝には消えている、ということがありえたのです。</p>
+<p>いまは一度だけ、アプリが話すすべての言語で伝えます。「記録を開けませんでした。保存済みの記録は削除されていません。いま追加したものは保存されないので、アプリを閉じてもう一度開いてください。」うれしい画面ではありません。知らないうちに一晩を失うよりは、ましです。</p>
+<h2>元へ戻す</h2>
+<p>12月、ファイルはもう一度動きました。今度はわざとです。</p>
+<p>フォルダの共有には、決まりがひとつついてきます。共有フォルダの中のファイルをロックしたまま、アプリが裏で眠りに入ると、iOSはそのアプリを終わらせます。クラッシュレポートには、0xdead10ccというコードで出てきます。そもそもウィジェットは保存場所を一度も開いていませんでした。アプリが共有フォルダに置いていく小さな要約を読むだけです。だから、保存場所がそこにある理由はありませんでした。</p>
+<p>12月7日、アプリ自身のフォルダへ戻りました。8月のことがあったので、ただ移動するだけにはしたくありませんでした。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-where-the-store-lives/img/move.png" alt="共有フォルダからアプリのフォルダへファイルを移す手順" loading="lazy"><figcaption>本体のファイルは最後に着きます。だからそれがあれば、ほかはすべて着いているということです。</figcaption></figure>
+<p>移すのは一度だけ、保存場所を開く前です。まず、最近の変更、元の写真、本体のファイルのすべてを、新しい場所の隣の仮置き場へ写します。それから初めて名前を変えて、正しい位置に入れます。本体のファイルは最後なので、それがあれば移動は終わっています。どれかの写しが失敗したら、途中まで作ったものを消し、その回は古い場所を開き、次にまた試します。古いファイルは消しません。控えとして元の場所に残ります。3つの自動テストがこれを確かめています。写される古いファイル、写すもののない新規インストール、二度写してはいけない2回目の起動です。</p>
+<p>iCloudの設定は変わりません。同期をオンにしていれば、オンのままです。</p>
+<h2>いまある場所</h2>
+<p>これを書いている時点で、ファイルはアプリ自身のフォルダにあります。IDは8月12日から変わっておらず、READMEはいまも同じ決まりから始まります。</p>
+<p>この一連のことから私が持ち帰る問いは、「この設定は何をするのか」ではなく「この設定は私のデータをどこへ送るのか」です。アプリのID、ウィジェットの共有フォルダ、存在しなかったビルド設定。どれも保存とは関係がなさそうに見えました。どれもファイルを動かしたか、動かしかねないものでした。</p>
+<p><a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDexはApp Storeにあり</a>、ボードは無料です。Proに含まれるiCloudをオンにしておけば、新しいスマホでもコレクションが戻ってきます。IDは8月12日のままで、触るつもりはありません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

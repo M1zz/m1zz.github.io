@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-seven-kinds-of-again/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-seven-kinds-of-again/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-seven-kinds-of-again/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/">
+<title>Christmas is just another birthday</title>
+<meta name="description" content="I built a page that counted the Christmases, birthdays and New Years you have left. Three days later I took Christmas out, because it kept giving the same number as your birthday.">
+<link rel="canonical" href="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Christmas is just another birthday">
+<meta property="og:description" content="I built a page that counted the Christmases, birthdays and New Years you have left. Three days later I took Christmas out, because it kept giving the same number as your birthday.">
+<meta property="og:url" content="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Christmas is just another birthday", "description": "I built a page that counted the Christmases, birthdays and New Years you have left. Three days later I took Christmas out, because it kept giving the same number as your birthday.", "datePublished": "2027-02-07", "dateModified": "2027-02-07", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/burningparchment-seven-kinds-of-again/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/burningparchment-seven-kinds-of-again/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/burningparchment-seven-kinds-of-again/" hreflang="es">Español</a></nav>
+<article>
+<h1>Christmas is just another birthday</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-07">February 7, 2027</time></p>
+<p>Say you were born in June 1990 and you live to 83. From today you have 47 Christmases left. You also have 47 New Year's Days, and 47 first days of spring. You have 46 birthdays, one fewer only because of where the last one falls.</p>
+<p>For three days in November my app showed you all four of those numbers, one under the other, as if they were four different things to think about.</p>
+<p><a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-en">Burning Parchment</a> shows your time as a sheet of parchment that burns. There are pages for the day, the week, the month and the year, each its own sheet. This is about one more page, the one that kept changing what it was for.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/img/rebuilds.png" alt="The page&#x27;s history, from October 14 to November 8" loading="lazy"><figcaption>Every commit that changed what the page was. Orange marks the ones about Christmas.</figcaption></figure>
+<h2>A page for the time that's left</h2>
+<p>It started on October 14 as something narrower. You told the app which hours of your week were really yours, say weekday evenings and Saturday, and a parchment burned only while those hours were passing. The rest of the time it sat still and waited, with no flame.</p>
+<p>On November 5, at 2:18 in the afternoon, I widened it. The page became "time left". Your free time was now one kind of thing it could count, and next to it were others, worked out from your birthday and how long you expect to live: Christmases, birthdays, New Year's Days, the first day of spring, weekends and full moons. Each one showed how many had already turned to ash, when the next one was, and the rest as a grid of small embers.</p>
+<p>Three hours later I replaced the parchment on that page with a grid of dots you could count yourself, and added a way to make your own counts. You could say, for example, that you see your parents nearly every day until you're twenty and on a handful of days a year after that, and the page drew it.</p>
+<p>Just before midnight the release notes for the next version went in. The first line in English was "Count the Christmases and birthdays left". On November 6 a build was made with those notes.</p>
+<h2>The same number, four times</h2>
+<p>Here's what that list looked like for the person in the first paragraph. I copied the app's counting code into a small script and ran it from today.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/img/same.png" alt="How many of each thing are left, as the November 5 page counted them" loading="lazy"><figcaption>The app's own counting, life expectancy 83 (the default), counted from December 19, 2026.</figcaption></figure>
+<p>Christmas, New Year's Day, spring and your birthday all come once a year. However you dress them up, the page was saying one thing four times: you have about forty-seven years left. Weekends and full moons were different numbers because they're different lengths of time. The other four were the same number under four names.</p>
+<p>On November 8 at 7:58 in the evening I took Christmas, New Year's Day and spring out. The commit says it in one line: they're "once a year", the same as a birthday, so they go.</p>
+<p>What replaced them was a different way of choosing. Instead of picking days that mean something, the page picks beats that have different lengths. A day. A week. A month. A season. A year. Four years. Once in a lifetime.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/img/beats.png" alt="The seven beats and how far apart each one is" loading="lazy"><figcaption>The gap between one and the next, on a log scale. The birthday is the only one left from the old list of four.</figcaption></figure>
+<p>So the list became mornings, weekends, full moons, changes of season, birthdays, February 29 and Halley's Comet. Each one is there because nothing else on the list repeats at its pace. The birthday stayed as the one-a-year beat, because it's the one of the four that belongs to you.</p>
+<p>Halley's Comet last came by in February 1986, before the person in the first paragraph was born. They have one left. The app's note says the next one is in the summer of 2061.</p>
+<h2>A parchment for every beat</h2>
+<p>Seven minutes later each beat got its own small parchment. It's the same idea as the app's main pages, at a different speed. A sheet starts fresh at the last time the thing happened and is completely burned by the next time. The morning sheet burns through in a day. The weekend sheet takes a week, the full moon's a month. The Halley sheet takes seventy-six years.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-seven-kinds-of-again/img/burn.gif" alt="Seven parchments burning at their own speeds" loading="lazy"><figcaption>A drawing, using the app's own calculation of where each beat is. Ten days pass in four seconds. Most of them barely move.</figcaption></figure>
+<p>A list of numbers tells you how many. Seven sheets burning at different speeds show the same time cut into different lengths. In one frame of the drawing, the morning is half gone, and so is the stretch between one comet and the next.</p>
+<p>The same commit moved the page. Until then it sat between the day, week, month and year pages. Now it's at the very end, after the year, and you can turn it off in settings.</p>
+<p>The free-time parchment from October didn't go anywhere. It's still the first thing in the row of choices along the top of the page, next to the list of everything you've counted, your own counts, the seven beats and a button to start a new count. It's the one sheet on the page that doesn't burn on a fixed clock. It burns when your hours are passing and waits when they aren't.</p>
+<p>At 10:03 the beats got their details. Each one now says exactly how far apart it is and how regular it is. Full moons come every 29.5 days on average, anywhere from 29.3 to 29.8. Halley's Comet comes roughly every 76 years, anywhere from 74 to 79. February 29 comes every four years, except that it skips once a century and comes back once every four hundred years. Under each little parchment there's a countdown to the next one, in two units, like "15 days 19 hours". On the day itself it says it's today.</p>
+<p>The full moon is the only beat that the app can't read off a calendar. It works it out from one known full moon, on January 21, 2000, and the average length of a lunar month, 29.530588853 days. Every sheet after that is that many days long. Halley's Comet is the opposite. There's no formula at all, just a short list of dates when it comes closest to the sun: 1910, 1986, 2061 and 2134.</p>
+<h2>Counting the other way</h2>
+<p>There's one more change from that day.</p>
+<p>The counts you make yourself had been getting more personal all day. At 11:06 in the morning they got templates for the people and things you'd want to count: parents, children, friends, travel, pets. Each template asks two or three questions and draws a curve of how much of that time you get each year. At 3:19 in the afternoon the people templates became one, where you write a name and choose who they are to you. For a person, the page stopped saying what fraction of your time together was gone and started saying how many more of their birthdays you'll be there for.</p>
+<p>At 6:40 in the evening I added the other direction. Every one of those counts only ever went down. Now, next to the number that shrinks, there's a line that grows: days together. You can mark today with a date and, if you want, one line of text. Each day counts once. The commit title puts it as "next to what shrinks, something that piles up".</p>
+<h2>The notes had already said Christmas</h2>
+<p>At 10:21 that night I rewrote the release notes for version 1.2.3 in all 24 languages. The commit says, without decoration, "Christmas is gone". The English list now begins with seeing how many full moons you have left, then keeping the days you share with the people you love.</p>
+<p>The build made eleven minutes later, number 15 of version 1.2.3, has no Christmas in it at all. It has mornings and a comet instead.</p>
+<p>If you want to see your own seven, <a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-en">Burning Parchment</a> puts the page after the year. Your comet is probably the one with a single ember left.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

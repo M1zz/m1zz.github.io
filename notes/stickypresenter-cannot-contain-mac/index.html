@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<title>Three builds lost to the word Mac</title>
+<meta name="description" content="My iPhone remote controls a timer on a Mac. In two days Apple&#x27;s servers quietly refused three versions of it in a row, over one Siri phrase.">
+<link rel="canonical" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Three builds lost to the word Mac">
+<meta property="og:description" content="My iPhone remote controls a timer on a Mac. In two days Apple&#x27;s servers quietly refused three versions of it in a row, over one Siri phrase.">
+<meta property="og:url" content="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Three builds lost to the word Mac", "description": "My iPhone remote controls a timer on a Mac. In two days Apple's servers quietly refused three versions of it in a row, over one Siri phrase.", "datePublished": "2027-02-12", "dateModified": "2027-02-12", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/" hreflang="es">Español</a></nav>
+<article>
+<h1>Three builds lost to the word Mac</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-12">February 12, 2027</time></p>
+<p>"Start a Mac timer with Remote Controller." It's a perfectly accurate thing to say to Siri. Remote Controller is my iPhone app, a remote for a timer that runs on a Mac, and that sentence starts the timer.</p>
+<p>By the night of October 28, that sentence had cost me three versions of the app. Each one uploaded without complaint, went into Apple's processing, and never came out the other side. Between the first and the third, the only things I changed were the version number and the heading of the release notes.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-en">StickyPresenter</a> is a Mac app for people who give talks. It floats notes and a countdown above your slides, and a separate iPhone app lets you start, pause and adjust the timer from across the room. This is about the part of making an app that no user ever sees: the numbers and short strings that the store reads before any person does, and how often those were where a release died.</p>
+<h2>Numbers only go up</h2>
+<p>The first lessons were about numbers, and I had to learn one of them three times.</p>
+<p>Every app has two numbers. The version is the one you see in the store, like 1.0.5. The build number is a counter for each upload. I assumed that a new version would start its own count. On August 19 I uploaded the Mac app's 1.0.5 as build 1, and the store refused it.</p>
+<blockquote><p>This bundle is invalid. The value for key CFBundleVersion [1] in the Info.plist file must contain a higher version than that of the previously uploaded version [6].</p></blockquote>
+<p>For a Mac app, the build number is one counter for the app's whole life. It never goes back, whatever happens to the version. 1.0.4 had been build 6, so 1.0.5 became 7. I wrote the rule into the project file and my to-do list so I wouldn't do it again.</p>
+<p>On August 25 I did it again, in a smarter way. I worked out the next number from my own copy of the code, which was behind. The previous version, 1.0.6, had already gone up as build 8, but my copy hadn't caught up with that, so I picked 8. The store answered with the same sentence and a different number in the brackets. The lesson that time was to fetch the latest code before counting.</p>
+<p>Then I uploaded 1.0.8 as build 1. Same answer, with a 9 in the brackets.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/builds.png" alt="The Mac app&#x27;s build numbers, with the three refused attempts" loading="lazy"><figcaption>Each orange mark is an upload the store turned away before anyone looked at it.</figcaption></figure>
+<p>Part of the reason I kept slipping is that the iPhone remote follows a different rule. On iOS, a new version is allowed to start counting from 1 again. The remote's 1.0.8 really was build 1, and that was fine. Two apps in one project, with opposite rules about the same number. The note at the top of the file that holds the remote's numbers now says, in so many words, not to copy the Mac app's rule and not to try to keep the two in step.</p>
+<h2>A device I didn't mean to support</h2>
+<p>The day after the first refusal, the remote was refused for a different kind of reason.</p>
+<blockquote><p>... you need to include all of the Portrait, PortraitUpsideDown, LandscapeLeft, LandscapeRight orientations to support iPad multitasking.</p></blockquote>
+<p>I hadn't set out to make an iPad app. The project said the remote ran on iPhone and iPad, and an iPad app has to work in every orientation. A remote you hold in one hand is upright by nature, and every line of text on its screens was written for a phone. So I made it iPhone only. iPads can still install it and run it the way they run any iPhone app.</p>
+<p>All of these were annoying, and none were mysterious. The store said what it didn't like, quoted the number, and stopped at the door. October was different.</p>
+<h2>October 28</h2>
+<p>Here's the remote's evening, as the record has it.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/day.png" alt="The remote&#x27;s uploads and release notes over two days" loading="lazy"><figcaption>Times from the commits. Builds 4, 5 and 6 never reached review.</figcaption></figure>
+<p>On the evening of October 27 I uploaded version 1.0.9 as build 4. It was a big one for the remote: 24 languages, and a much better explanation of what to do when it can't find your Mac.</p>
+<p>It never reached anyone. The next evening, at 19:16, I moved its release notes to a new heading, so that the same text would go out with whatever came next. Four minutes later build 5 went up, as 1.0.10. At 20:30 I changed the heading again to match that number. At 22:17 I changed it once more, because 1.0.10 hadn't reached anyone either. At 22:30, build 6, as 1.0.11.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/notes.gif" alt="The same release notes under four headings" loading="lazy"><figcaption>The real file. The text never changed, only the number above it.</figcaption></figure>
+<p>The notes are the clearest record of that day. Every version of the text is the same four lines, about languages and connecting, and they kept being promised to a number that didn't arrive.</p>
+<h2>One word</h2>
+<p>At 23:32 I took one phrase out of the app, in all 24 languages.</p>
+<p>The commit is a single sentence long. It says that "Start a Mac timer with …" was rejected in every language with the words "cannot contain mac", and that this was what had made builds 4, 5 and 6 fail in processing. The only phrase left for Siri is "Start a timer with Remote Controller".</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/lines.png" alt="The two lines that stopped an upload" loading="lazy"><figcaption>From the commits of October 28 and November 9. The word Mac is still in the second line.</figcaption></figure>
+<p>The phrase had gone in on October 17, when I added Siri shortcuts to the remote. Build 4 was the first upload with it inside. So the remote couldn't ship for as long as that sentence existed. It had been translated into every language the app speaks, and it was refused in every one of them.</p>
+<p>Build 7 went up twenty minutes after the fix. After that, the release notes stopped moving.</p>
+<h2>Again, eleven days later</h2>
+<p>On November 5 the remote gained an Apple Watch app. Your wrist taps you five minutes and one minute before the end, and you can start or pause the timer from the watch. One of its Siri actions came with a description: it "starts or pauses the timer on your Mac through the iPhone remote".</p>
+<p>On November 9, build 10 of the remote ran into the same error code. This time it was the word iPhone. The fix landed eight minutes after the commit for build 10. I had learned where to look.</p>
+<p>Here's the part I don't fully understand. The new description still says "your Mac". The commit notes that a description mentioning Mac had already gone through on the iPhone side, so I left that word alone, and the comment I put in the code afterwards says it passed. As far as I can tell from my own records, the words that get checked are the names of devices, and where they appear matters. A phrase you say out loud is held to a stricter rule than a sentence describing an action. I'm reporting what happened, not a rule I've seen written down.</p>
+<h2>Names that stay taken</h2>
+<p>Not every lost thing was a build.</p>
+<p>In early November I set up paid plans. The product IDs, the internal names a store uses for something you can buy, were first created under the wrong app, the remote instead of the Mac app, and then deleted. A deleted product ID can't be used again. So on November 7 the Mac app's plans got new IDs with .mac on the end. It's the only place in the project where adding the word Mac fixed something.</p>
+<h2>A list I keep</h2>
+<p>Looked at together, the store's messages are actually polite. Each one quotes the line it didn't like.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/said.png" alt="The store&#x27;s refusals, quoted, with what changed" loading="lazy"><figcaption>Quoted from the commit messages, cut where marked.</figcaption></figure>
+<p>What they share is that none of them were about what the app does. They were about a counter I misunderstood, a device I hadn't thought about, and a few words I had written for Siri without imagining that anyone would check them.</p>
+<p>The watch action now has a warning above its description, in the code, for whoever edits it next. It says that a device name like iPhone will block the upload, and that Mac got through.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-en">StickyPresenter is on the App Store</a>, with the Mac app and the iPhone remote on the same page. You can ask Siri to start a timer. Just don't mention the Mac.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

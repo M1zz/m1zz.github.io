@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/catchslide-a-camera-that-does-not-click/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/catchslide-a-camera-that-does-not-click/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/catchslide-a-camera-that-does-not-click/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/">
+<title>A camera that doesn&#x27;t click</title>
+<meta name="description" content="A shutter sound in a quiet lecture is rude, and in some countries the phone won&#x27;t let you turn it off. Making my slide camera silent everywhere worked in September. It took until December to see what it had cost.">
+<link rel="canonical" href="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A camera that doesn&#x27;t click">
+<meta property="og:description" content="A shutter sound in a quiet lecture is rude, and in some countries the phone won&#x27;t let you turn it off. Making my slide camera silent everywhere worked in September. It took until December to see what it had cost.">
+<meta property="og:url" content="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SlideSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A camera that doesn't click", "description": "A shutter sound in a quiet lecture is rude, and in some countries the phone won't let you turn it off. Making my slide camera silent everywhere worked in September. It took until December to see what it had cost.", "datePublished": "2027-02-16", "dateModified": "2027-02-16", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SlideSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CatchSlide", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790835318"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/catchslide-a-camera-that-does-not-click/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/catchslide-a-camera-that-does-not-click/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/catchslide-a-camera-that-does-not-click/" hreflang="es">Español</a></nav>
+<article>
+<h1>A camera that doesn&#x27;t click</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-16">February 16, 2027</time></p>
+<p>A slide camera gets used in the worst possible room for a camera noise. Someone is talking, everyone else is quiet, and you're taking a picture every couple of minutes. In a lot of the world that's fine, because the phone is on silent. In Korea and Japan, phones play the shutter sound even on silent, and an app can't simply switch it off.</p>
+<p>I make <a href="https://m1zz.github.io/SlideSnap/en/?ct=blog-en">CatchSlide</a>, a camera for lecture slides that finds the slide in the picture, flattens it and files it with the rest of the talk. This is how it stopped clicking, what that cost, and how long it took me to notice the cost.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/img/dates.png" alt="Four dates in the life of the quiet camera" loading="lazy"><figcaption>Each line is one change in the code, on the day it was made.</figcaption></figure>
+<h2>Silent by taking a different picture</h2>
+<p>On September 28 the app stopped taking photos.</p>
+<p>That's what the change amounted to. An iPhone camera can hand an app two kinds of picture. One is a photo, which is what the shutter button in the Camera app makes, with all the processing that goes into a photo, and, in some countries, the sound. The other is the live video that fills the screen while you aim. That stream has no sound because it's video, and every frame of it is a picture.</p>
+<p>So version 1.0.5 dropped the photo output entirely. When you pressed the shutter, the app waited for the next frame of the live video and kept that. To make the frames as good as they could be, it switched the camera to the largest 4:3 video format that could still run at 30 frames a second. The release note said slides could now be captured silently, without disturbing anyone. It worked the same in every country, because there was no shutter to be heard anywhere.</p>
+<p>The same day's to-do list has one more line, not ticked: check the quality of silent shots on a real phone, meaning resolution and sharpness. I'm telling you about that line now because it matters later.</p>
+<h2>What the big frames did to the screen</h2>
+<p>Choosing the largest video format had a side effect I didn't see for two months. Every frame the camera delivered was now a 12-megapixel picture, thirty times a second, and the app was turning each one upright before doing anything else with it.</p>
+<p>On November 26 the commit title is "reduce stutter on the capture screen". The note inside explains it. The frames were turned whole, all thirty a second, and the preview stuttered and the phone got hot. The slide detector didn't even need them big. It works on a copy no more than 512 pixels on its long side.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/img/work.png" alt="Pixels turned upright every second, before and after the fix" loading="lazy"><figcaption>Thirty 12-megapixel frames against thirty small copies for the detector. The arithmetic is mine, the sizes are the app's.</figcaption></figure>
+<p>The fix was to stop turning the frames. They now arrive the way the sensor sees them. Only the small copy for the detector is turned, which costs almost nothing, and the frame you actually keep is turned once, on the graphics chip, at the moment you take it. The same commit found that on phones with wide-colour screens, the default buffer for redrawing a photo was 16 bits per channel, which is heavy for a 12-megapixel picture, so those went down to 8 bits. Slides don't need more.</p>
+<p>None of that touched quality. The app was still silent everywhere, and still keeping a video frame.</p>
+<h2>Two photos from a meeting room</h2>
+<p>On December 14 the to-do list gets a new heading: auto-capture never worked and the quality was low. The note beside it says it's my own complaint from using the app, with two photos of slides on a TV in a meeting room as evidence.</p>
+<p>Much of that commit went into the first part, which was the app grabbing the wrong rectangle. I've written about that in another post. The second part was the quality, and the line from September that was never ticked.</p>
+<p>A frame from live video is not a worse photo of the same thing. It's a different kind of picture. Video is made to look good moving, thirty times a second, and the camera treats it that way. The code now says it plainly in a comment above the quality check: silent shots are rougher than photos, so when you photograph a distant screen the letters come out a few pixels tall and fall apart.</p>
+<p>There was also a door that hadn't existed when I built the September version. Since iOS 18, the photo output can be asked whether this phone, here, is allowed to take a photo without the sound. Where the answer is yes, an app can take a real photo silently. Where it's no, which the code's comment says is the case in Korea and Japan among others, the sound stays. The app doesn't keep a list of countries. It asks the phone, and the phone knows.</p>
+<h2>Two paths</h2>
+<p>So from December 14 the shutter does one of two things.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/img/paths.png" alt="What happens when you press the shutter, since December 14" loading="lazy"><figcaption>Where the phone can mute the shutter, there's nothing to trade, so the app never asks.</figcaption></figure>
+<p>If the phone can mute the shutter, the app takes a real photo, silently, every time. It asks for the photo's best quality setting, and caps the size at 24 megapixels. Some iPhones can take 48, but the comment says a 48-megapixel slide is tens of megabytes, and that's more than a slide needs. Nobody on this path ever sees a question, because there's nothing to give up.</p>
+<p>If the phone can't mute the shutter, or it's running iOS 17, where the question can't be asked, the app does what it did in September and keeps a silent video frame. But now it checks the result.</p>
+<h2>What 22 pixels means</h2>
+<p>After a slide is captured and flattened, the app reads the text on it. That's for search, and it was already happening. The reading also gives the height of each line of text it found, so the app takes the middle value of those heights, measured in the pixels of the slide it saved. If that middle line is under 22 pixels tall, the slide counts as hard to read. If it couldn't read any text at all, it falls back on width, and a flattened slide narrower than 1,200 pixels counts as too small.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/img/pixels.png" alt="One line of slide text drawn at four heights, each blown up to the same size" loading="lazy"><figcaption>Text drawn by a script, not photographed. It shows only what the pixel count alone does.</figcaption></figure>
+<p>The reason for 22 written beside the number is short. Below about 20 pixels a line of body text loses its strokes, and in Korean, the small consonants tucked under each syllable go first. That's a judgment in a comment, not a measurement, and the to-do list says so too. One of the unticked lines from December 14 asks whether 22 pixels and 1,200 pixels are right in real lectures. I don't know yet.</p>
+<h2>Asking at the right moment</h2>
+<p>When a silent shot comes out too small, a card slides up from the bottom of the camera screen.</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-a-camera-that-does-not-click/img/card.gif" alt="A drawing of the card that appears after a silent shot comes out too small" loading="lazy"><figcaption>A drawing, not a screen recording. The words are the app's.</figcaption></figure>
+<p>It says the text came out too small, that silent shots are lower quality, and that you can retake this one as a sharp photo, but the shutter will make a sound. Then three choices. Retake Sharply takes one real photo, with the sound, and puts it in place of the small one, in the same spot in the talk. Always Sharp does that and remembers it, so every shot after it is a real photo with the sound. Stay Silent closes the card, and it doesn't come back while the camera screen stays open. There's also a speaker button in the top bar, shown only on phones that can't mute, that switches between the two whenever you like.</p>
+<p>What I like about this is what it doesn't do. It doesn't ask before every shot, and it doesn't ask in countries where the question doesn't exist. It asks only after it has evidence that the silent picture won't do, and only about the picture you just took. And if the phone is standing on a desk capturing a whole lecture by itself, it never asks, and it never makes a sound. Nobody is holding the phone to answer.</p>
+<h2>Getting closer instead</h2>
+<p>Three days later, on December 17, came the other half of the answer. A slide that's tiny in the frame is going to be blurry whatever kind of picture you take, and a sharper picture is the wrong fix. Getting closer is the right one.</p>
+<p>So now, if the slide the app is tracking covers less than a sixth of the screen, the outline doesn't turn green and the app doesn't capture it on its own. It shows "Slide is too small · Zoom in or move closer" instead. If you press the shutter yourself, it takes the picture anyway.</p>
+<p>The same to-do list has a next step written under it: when the slide is small, crop the middle of the 48-megapixel sensor for a two-times zoom, which doesn't lose quality, or use the telephoto camera. That one isn't built.</p>
+<h2>The line that wasn't ticked</h2>
+<p>The September version did what it said. It was silent in every country, and the release note was true. What it didn't do was the one check it wrote down for itself, a real phone and a real distance. That line is still in the file today, still unticked. The quality question came back in December anyway, through two photos from a meeting room.</p>
+<p>The current to-do list still has two unticked lines of the same kind. One is a real phone in Korea, in front of a lecture-room TV, checking that the card swaps the picture in the right place and that the sound plays only then. The other is whether 22 pixels was the right number.</p>
+<p>If you're somewhere the shutter can be muted, <a href="https://m1zz.github.io/SlideSnap/en/?ct=blog-en">CatchSlide</a> now takes real photos without a sound, and you'll never see the card. If you're somewhere it can't, you'll see the card only when it has something to show you.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

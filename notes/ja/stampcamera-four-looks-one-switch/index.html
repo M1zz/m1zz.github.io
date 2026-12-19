@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stampcamera-four-looks-one-switch/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stampcamera-four-looks-one-switch/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stampcamera-four-looks-one-switch/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/">
+<title>4つの見た目が、ひとつのスイッチになった</title>
+<meta name="description" content="ステッカーカメラでは、撮る前に4つの見た目からひとつを選べました。6月の3日間、選んだ見た目と出てきた見た目が、何度も食い違いました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/stampcamera-four-looks-one-switch/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="4つの見た目が、ひとつのスイッチになった">
+<meta property="og:description" content="ステッカーカメラでは、撮る前に4つの見た目からひとつを選べました。6月の3日間、選んだ見た目と出てきた見た目が、何度も食い違いました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/stampcamera-four-looks-one-switch/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StampCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "4つの見た目が、ひとつのスイッチになった", "description": "ステッカーカメラでは、撮る前に4つの見た目からひとつを選べました。6月の3日間、選んだ見た目と出てきた見た目が、何度も食い違いました。", "datePublished": "2027-04-19", "dateModified": "2027-04-19", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/stampcamera-four-looks-one-switch/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StampCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Punching", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779659029"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/stampcamera-four-looks-one-switch/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/stampcamera-four-looks-one-switch/" hreflang="es">Español</a></nav>
+<article>
+<h1>4つの見た目が、ひとつのスイッチになった</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-19">2027年4月19日</time></p>
+<p>動くステッカーと書かれたボタンをタップします。カメラを猫に向けて押すと、ブックに届いたのはふちがギザギザの切手で、しかも動きません。</p>
+<p>6月、私のアプリではそういうことが、何通りかの形で起きていました。6月14日、それを止めるためのテストファイルを書きました。ファイルの最初の数行には、何を守っているのかが書いてあります。選んだ見た目が、出てくる見た目であること。ステッカーが切手になって出てきてはいけない。動くものが固まって出てきてはいけない。</p>
+<p>私が作っている <a href="https://m1zz.github.io/StampCamera/en/?ct=blog-ja">Punching</a> は、映ったものからステッカーを切り抜くカメラです。これは、かつて4種類のステッカーを用意していたこと、その4つがなぜ互いに入れ替わり続けたのか、そして最後にひとつのスイッチになるまでの話です。</p>
+<h2>4つの見た目</h2>
+<p>アプリは切手パンチとして始まりました。撮ったものはすべて、ふちに目打ちの入った小さな切手になって出てきました。6月12日、写っているものを背景から切り抜く機能と、止まった絵と一緒に短い動きを残す機能を足しました。組み合わせは4つになり、それを見た目と呼ぶことにしました。切手、動く切手、ステッカー、動くステッカーです。</p>
+<p>カメラの左上のボタンで、これから撮るのがどれかを選べました。既定は動く切手でした。</p>
+<p>ひとつだけ気をつけていたことがあります。どの見た目を選んでも、アプリは元の材料も残していました。切り抜く前の写真と、動きのコマひとそろいです。だから、あとで気が変わっても大丈夫です。止まった切手を一週間後に動くステッカーにしても、何も失われません。</p>
+<p>それが計画でした。そのあとの3日間は、計画どおりにいかない場所に費やされました。</p>
+<h2>取り違えの3日間</h2>
+<p>ある見た目が別の見た目になって出てきた例を、私のメモからすべて集め、直した日と一緒に並べました。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/img/looks.png" alt="2×2の表に並べた4つの見た目と、それぞれで起きた間違い" loading="lazy"><figcaption>4つの見た目で6つの取り違え。日付はどれも直した日です。</figcaption></figure>
+<p>静かに起きるものもありました。4つの見た目ができる前に、ものを切り抜くためのはさみモードがありました。オンにすると、何も言わずに動きが切れ、動きのアイコンは黄色く光ったままでした。4つの見た目が入ってからは、設定メニューに「動く切手」という別のスイッチがありました。それがオフだと、何を選んでいても、動く切手が止まって出てきました。</p>
+<p>ものを壊すものもひとつありました。コマを保存するようになる前に作られた切手は、動きを一か所、動画そのものにしか持っていませんでした。それを止まったほうへ切り替えると、アプリは止めるときにいつもすることをします。動画を消すのです。すると動きを作り直す材料がなくなり、元へ切り替えても何も起きませんでした。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/img/rescue.gif" alt="古い切手を止めてから戻す様子。修正の前と後" loading="lazy"><figcaption>直し方は、いちばん最初に一段階足すことでした。何かに消される前に、動画を保存用のコマへ写しておきます。</figcaption></figure>
+<p>その修正は、見た目を変えるコードの最初の一行です。上のコメントには「まず救出」とあります。ほかの何よりも先に、切手に動画があって保存したコマがなければ、動画をコマへ写します。そうすれば、動画を消しても害はありません。ただ、その日のメモはもう一文で終わっています。動画がすでに消されてしまった切手は助けられなかった。材料がもうないからです。</p>
+<p>それから、単純な取り違えがありました。動くステッカーが固まって出てきました。写っているものをコマごとに切り抜くと、大きさの違う切れ端になり、コマが抜けることもあったからです。ステッカーが切手になって出てきました。そして6月14日、一度撮っただけでブックに切手が2つ入るようになりました。動く動画は止まった絵の隣にファイルとして保存され、その名前も「.png」で終わっていました。切手を読み込むコードが、それを2つ目の、止まった切手だと読んでいたのです。</p>
+<h2>なぜ起き続けたのか</h2>
+<p>その3日間を振り返ると、バグには共通点があります。4つの見た目は、実は2つの質問でした。ふちがギザギザか、切り抜かれているか。動くか、動かないか。そしてアプリは、その質問をあまりに多くの場所でしていました。</p>
+<p>カメラのボタンがたずねていました。はさみモードが片方をたずねていました。設定のスイッチがもう片方をたずねていました。押した直後に絵を作るコードはある答え方をし、あとで見た目を変えるコードは別の答え方をしました。ライブラリから写真を取り込むのは、3つ目の答え方でした。</p>
+<p>どの場所も、2つの答えが食い違う機会でした。そこで6月14日、そのすべてをひとつの道に通しました。見た目に合わせて止まった絵を作る関数がひとつ、動くコマを作る関数がひとつあり、すべてがそこを通ります。テストは、その2つの関数の真上に乗っています。</p>
+<h2>柵</h2>
+<p>テストは、ひとつの柵でした。同じ日にもう2つ柵を立てましたが、どちらもあなたに働いてもらうものでした。</p>
+<p>ひとつ目は警告です。撮った直後に、頼まれたものを作れたかどうかをアプリが確かめます。ステッカーを頼んだのに切り抜くものが見つからないとき、あるいは動きを頼んだのに2秒たっても実際に再生できる動画がないとき、アプリはあなたを止めました。何がうまくいかなかったのかを言い、2つのボタンを出します。撮り直すか、そのまま残すか。</p>
+<p>2つ目は「ステッカー点検」というメニュー項目です。ブック全体を調べ、動くはずなのに動かないステッカーをすべて並べました。ひとつずつ、動きを取り戻すか、止まったものにするかを選べます。画面の文章は、何も削除しないと約束していました。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/img/guards.png" alt="見た目を正しく保つために足したものの年表" loading="lazy"><figcaption>オレンジは、あなたに直してほしいと頼んだもの。緑は、アプリが自分でやるものです。</figcaption></figure>
+<p>どちらも役目を果たし、どちらも私のバグをあなたの画面に出していました。切り抜きに失敗するたびに警告が出るということは、スマホを持っている人が、私のコードをどうするか決めなければならないということです。点検メニューがあるということは、それがあることも、自分のステッカーに点検が必要かもしれないことも、知っていなければならないということです。</p>
+<h2>分解する</h2>
+<p>最初の変更は9月1日で、見た目ではなくカメラについてのものでした。画面の上のブックの札が、隣のボタンにぶつかっていたのです。場所を空けるために、見た目のボタンをカメラから設定へ移しました。コミットは、その代償を認めています。撮る直前に見た目を変えるのが難しくなる、と。けれど、コマはいつも残してあったので、違う見た目で撮っても台なしになることはなく、一回のタップで直せました。</p>
+<p>10月21日、アプリが何のためのものかを書き出し、4つの見た目は変えるものの一覧に入りました。もともとそうだった2つの質問に、分け戻しました。ステッカーのページには2つの行ができ、ひとつは形、もうひとつは動きです。既定は、切り抜かれて動くステッカーになりました。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/img/two-rows.png" alt="10月21日のステッカーのページ。形の行と動きの行" loading="lazy"><figcaption>2つの質問を別々にたずねています。この例では、動きのほうが灰色になっています。</figcaption></figure>
+<p>同じ日に、柵も変わりました。ステッカー点検はメニューから出て、アプリを開くたびに自分で動くようになりました。動くはずのステッカーに材料があれば、作り直します。材料がなければ、同じ形の止まったステッカーにします。何かを削除することはないので、たずねることもありません。切り抜くものがないときも、警告で止めるのをやめました。代わりに切手を作り、画面の下に一行でそう伝えるようにしました。</p>
+<h2>ひとつのスイッチ</h2>
+<p>11月、形の質問は完全になくなりました。11月20日の夜、カメラからパンチの枠を外し、撮り直しの警告も一緒に消えました。数時間後、日付が変わってから、新しいステッカーはすべて切り抜きになり、既定の形を選ぶ設定は削除しました。</p>
+<p>残った質問はひとつです。11月21日、2つの行がひとつのスイッチになりました。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-four-looks-one-switch/img/switch.png" alt="動きのスイッチ。オンの状態と、使えない状態" loading="lazy"><figcaption>いまのスイッチを描いたものです。言葉はアプリにあるままです。</figcaption></figure>
+<p>そこには「Moving sticker」（動くステッカー）と書いてあります。コマはどちらにしても残っているので、今日でも来月でも、いつでも切り替えられます。動きなしで撮られたステッカーなら、スイッチは灰色になり、下の一行がその理由を伝えます。だから、できるふりをすることはありません。これより前に切手として作ったステッカーは、ギザギザのふちをそのまま保ち、スイッチが変えるのは動くかどうかだけです。</p>
+<p>同じ週からは、新しいステッカーは止まった状態で始まり、欲しければ動きをオンにします。そこは前に書いたので、ここまでにしておきます。</p>
+<h2>ひとつのスイッチの代償</h2>
+<p>なくなったものもあります。ギザギザの切手のふちは、このアプリの始まりでした。新しいステッカーでは、もう選べません。10月のメモには、ほかの形に交じってひとつの形として残るとありますが、一か月後にはそうではなくなっていました。</p>
+<p>代わりに手に入れたのは、答えが2つで、一か所でたずねる質問です。あの2×2の表のバグはどれも、あなたが選んだ場所と、アプリが何かを作った場所のすき間に住んでいました。スイッチがひとつなら、すき間はもうほとんど残っていません。</p>
+<p>6月14日のテストは、いまもあります。ステッカーが切手になって出てこないこと、動くものが固まって出てこないことを、いまも確かめています。ただ、あなたが選ぶものは、もうひとつだけです。</p>
+<p>スイッチを試したければ、ステッカーを作って送るのは <a href="https://m1zz.github.io/StampCamera/en/?ct=blog-ja">Punching</a> で無料です。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

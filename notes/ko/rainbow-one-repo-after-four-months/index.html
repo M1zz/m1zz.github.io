@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<title>앱 둘, 데이터베이스 하나, 함께 쓰는 파일은 모두 손으로 복사했다</title>
+<meta name="description" content="넉 달 동안 맥 앱과 아이폰 앱은 다른 레포에 살면서 같은 iCloud 데이터를 읽었다. 그 데이터를 읽는 코드는 파일을 옮겨 적어 맞췄다. 그리고 둘을 하나로 옮겼다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="앱 둘, 데이터베이스 하나, 함께 쓰는 파일은 모두 손으로 복사했다">
+<meta property="og:description" content="넉 달 동안 맥 앱과 아이폰 앱은 다른 레포에 살면서 같은 iCloud 데이터를 읽었다. 그 데이터를 읽는 코드는 파일을 옮겨 적어 맞췄다. 그리고 둘을 하나로 옮겼다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ScheduleDensity/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "앱 둘, 데이터베이스 하나, 함께 쓰는 파일은 모두 손으로 복사했다", "description": "넉 달 동안 맥 앱과 아이폰 앱은 다른 레포에 살면서 같은 iCloud 데이터를 읽었다. 그 데이터를 읽는 코드는 파일을 옮겨 적어 맞췄다. 그리고 둘을 하나로 옮겼다.", "datePublished": "2027-03-31", "dateModified": "2027-03-31", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ScheduleDensity/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rainbow of Desire", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755280882"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/" hreflang="es">Español</a></nav>
+<article>
+<h1>앱 둘, 데이터베이스 하나, 함께 쓰는 파일은 모두 손으로 복사했다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-31">2027년 3월 31일</time></p>
+<p>두 레포는 똑같이 시작합니다. 첫 커밋의 제목이 "프로젝트 분리 초기 커밋"이고, 둘 다 7월 23일 0시 49분, 1초 차이로 만들어졌습니다. 그때부터 하나는 아이폰 앱을, 다른 하나는 맥 앱을 담았습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/ScheduleDensity/ko/?ct=blog-ko">욕망의 무지개</a>를 만듭니다. 한 주가 얼마나 찼는지 무지개로 그리고 옆에 할 일 목록을 두는 아이폰 앱입니다. 맥 판은 같은 iCloud 데이터베이스의 같은 레코드를 읽고 씁니다. 맥에서 적은 할 일이 곧 폰의 할 일입니다. 그러려면 두 앱이 할 일이 무엇인지에 대해 글자 하나까지 같은 생각을 해야 합니다.</p>
+<p>넉 달 동안 둘은 복사로 생각을 맞췄습니다. 한 레포에서 함께 쓰는 파일이 바뀌면 다른 레포로 옮겨 적었습니다. 11월 18일, 맥 레포를 기록째 아이폰 레포로 들여와 사본들을 한 폴더로 접었습니다. 이 글은 그 전까지 복사가 치른 값과, 합치며 드러난 것에 대한 이야기입니다.</p>
+<h2>17분 차이</h2>
+<p>글로 남은 첫 경고는 8월 25일 아이폰 커밋에 있습니다. 끝줄에 남은 일을 적었는데, 그중 하나가 함께 쓰는 파일 네 개가 맥 레포와 갈라졌다는 것입니다.</p>
+<p>사흘 뒤에는 같은 저녁에 갈라짐이 양쪽으로 일어났습니다. 8월 28일 21시 10분, 맥 앱이 아이폰 앱을 따라잡았습니다. 할 일의 단계마다 '착수 조건'이 있었는데, 예를 들어 '바로 가능'이나 '결정이 필요' 같은 것입니다. 아이폰은 그 이름과 판정 방법을 바꿔 둔 상태였습니다. 맥 커밋은 이름과 판정을 옮겨 오면서 이유를 적었습니다. "두 앱은 같은 CloudKit 데이터를 쓰는데 같은 것을 다른 말로 부르고, 같은 물음에 다르게 답하고 있었다."</p>
+<p>17분 뒤인 21시 27분, 아이폰 커밋은 상세 화면에서 착수 조건을 통째로 걷어 냈습니다. 그 화면을 여는 이유는 할 일을 쪼개고 날짜를 정하는 것인데, 조건 칩이 그 앞을 가리고 있었습니다.</p>
+<p>다음 날 아침 맥이 다시 따라와 자기 조건 메뉴를 걷어 냈습니다. 그 커밋은 찾은 것을 적어 둡니다. 단계 줄에 안에도 아무것도 없고 이름표에도 아무것도 없는 메뉴가, 메뉴가 있던 자리에 빈 껍데기로 남아 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/ko/twins.gif" alt="두 레포, 하룻저녁" loading="lazy"><figcaption>8월 28~29일, 시각은 각 레포의 커밋 그대로입니다. 양쪽 모두 상대가 이미 떠난 판을 따라잡고 있었습니다.</figcaption></figure>
+<p>어느 앱도 고장 나지 않았습니다. 저마다 이미 사라진 상대의 판에 맞춰 옳았을 뿐입니다.</p>
+<h2>복사가 값을 치른 날</h2>
+<p>8월 30일 맥은 아이폰의 가장 새로운 단계 판정을 옮겨 오며 규칙을 적었습니다. 판정 로직과 저장 자리는 두 앱이 함께 쓰므로 같은 내용으로 복제한다. 한쪽만 고치면 같은 단계를 두고 두 앱이 다른 말을 하게 된다.</p>
+<p>이틀 뒤 9월 1일, 그 규칙의 값이 드러났습니다. 두 앱이 왜 할 일 하나도 주고받지 못하는지 찾다가, 가는 길에 아이폰 쪽 모델 사본이 맥보다 27칸 모자란 것을 찾았습니다. 같은 스토어, 같은 레코드인데 모양이 달랐습니다. 아이폰은 할 일을 쉴 새 없이 저장했고, 저장할 때마다 자기가 모르는 칸을 조용히 날릴 수 있었습니다.</p>
+<p>그 커밋은 경고와 계획으로 끝납니다. "두 레포가 모델을 손으로 복사해 쓰는 한 또 갈라진다. 공유 패키지로 뺄 것."</p>
+<p>빼지 않았습니다. 그 뒤로도 두 달 반 동안 그랬습니다. 새 칸은 계속 두 번씩 더해졌습니다. 예를 들어 9월 19일 아이폰은 아직 적을 화면도 없는 칸 하나를 더했습니다. 맥이 그 칸에 적기 시작했고, "같은 CloudKit 스키마를 쓰므로 칸은 양쪽에 같은 이름 · 타입으로 있어야 한다"는 이유였습니다.</p>
+<h2>스토어에서도 두 앱</h2>
+<p>갈라짐은 코드에만 있지 않았습니다. App Store에서도 둘은 번들 ID가 다른 별개의 앱이었고, 그래서 파는 것도 따로였습니다.</p>
+<p>10월 17일 요금제 여섯 개를 적었습니다. 앱마다 셋이고, 이름과 값은 양쪽이 같았습니다. 한 앱에서 산 것을 다른 앱이 알게 하려고, 각 앱이 함께 쓰는 iCloud 데이터베이스에 작은 표를 적었습니다. 같은 날 오전 여섯 개 모두에 가족 공유를 켰습니다. 그 변경은 양쪽 레포에 같은 메시지의 커밋 둘로, 같은 초에 들어갔습니다.</p>
+<p>11월 11일 맥 앱이 아이폰 앱의 스토어 레코드로 옮겨 왔습니다. 이제 아이폰의 상품 ID를 쓰므로 한 번 사면 둘 다에 됩니다. 옛 맥 앱이 남긴 표도 여전히 읽어서, 거기서 산 분은 그대로 열려 있습니다.</p>
+<h2>기록째 들여오기</h2>
+<p>11월 18일 13시 53분, 맥 레포가 기록째 아이폰 레포의 <code>macOS/</code> 폴더로 들어왔습니다. 커밋 212개, 파일 560개입니다. 커밋 메시지는 코드는 아직 건드리지 않았다고 말합니다.</p>
+<p>15시 42분, 두 앱이 Xcode 프로젝트 하나의 타깃 둘이 됐습니다. 16시 18분부터 21시 29분까지 커밋 여덟 개가 저마다 두 벌 있던 파일 묶음 하나를 골라 한 벌만 남기고, 두 타깃이 함께 컴파일하는 <code>Shared/</code> 폴더로 옮겼습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/ko/shared.png" alt="11월 18일의 커밋 여덟" loading="lazy"><figcaption>두 벌을 한 벌로 접은 커밋마다 지운 줄과 더한 줄. 커밋에서 셌습니다.</figcaption></figure>
+<p>모두 합쳐 4,759줄을 지우고 1,121줄을 더했습니다. 저녁이 끝날 때 <code>Shared/</code> 에는 파일이 23개 있었습니다.</p>
+<h2>'같은 파일'이 뜻한 것</h2>
+<p>저는 이 파일들 대부분이 같다고 믿었습니다. 여덟 커밋의 첫째, 두 앱이 함께 들고 있던 파일을 맡은 커밋은 그 여덟 파일이 실제로 어땠는지 적어 둡니다. 셋은 같았습니다. 둘은 주석만 달랐습니다. 하나에는 맥에만 있는 아이콘이 있었습니다. 둘은 로그 남기는 법이 달랐습니다.</p>
+<p>더 큰 파일에는 진짜 차이가 있었고, 커밋들이 그것을 적어 둡니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/ko/differences.png" alt="사본을 한 벌로 접으며 드러난 차이" loading="lazy"><figcaption>줄마다 11월 18일 커밋에서 왔습니다. 남긴 쪽이 합친 파일이 지금 따르는 쪽입니다.</figcaption></figure>
+<p>단계가 5분짜리 일인지 짐작하는 낱말 찾기가 가장 분명한 경우였습니다. 맥 판은 영어 낱말을 낱말 단위로 찾았습니다. 아이폰 판은 낱말 안에서도 찾아서 "handsome" 안에서 "some"을 찾을 수 있었습니다. 수면 루틴을 알아보는 낱말에 맥 판은 중국어와 일본어가 있었고 아이폰 판은 없었습니다. '아무거나' 묶음의 단계를 맥은 아이폰과 다른 차례로 읽었습니다. 그래서 같은 레코드의 같은 할 일이 어느 기기에서 보느냐에 따라 다음 단계가 달랐습니다.</p>
+<p>어느 것도 충돌이나 오류 메시지를 내지 않았습니다. 느린 종류의 차이였습니다. 두 사람이, 둘 다 저인데, 두 사본에 저마다 말이 되는 고침을 한 결과였습니다.</p>
+<h2>합친 탓이 아니던 충돌</h2>
+<p>같은 날 밤, 아이폰 앱이 켜자마자 죽었습니다.</p>
+<p>21시 41분에 저는 제 앱들이 함께 쓰는 공용 코드 꾸러미를 올리고 릴리즈 노트를 썼습니다. 새 판의 꾸러미에는 앱의 언어로 표를 만드는 점검이 있었습니다. 언어마다 한 칸입니다. 언어 목록은 앱 번들에서 가져왔습니다. 아이폰 앱의 설정 파일에는 한국어와 영어 두 언어가 아직 손으로 적혀 있었고, 앱의 언어 폴더 24개가 그 둘을 또 말했습니다. 목록에 한국어가 두 번 나왔고, 표는 같은 열쇠를 거부했고, 앱이 멈췄습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/ko/crash.png" alt="두 번째 한국어가 온 곳" loading="lazy"><figcaption>같은 목록의 출처가 둘이었습니다. 하나는 손으로 적고 지우지 않은 것이었습니다.</figcaption></figure>
+<p>22시 30분의 고침은 설정 파일에서 다섯 줄을 지웠습니다. 이제 앱이 어떤 언어를 갖는지는 언어 폴더가 말합니다. 23시 5분에는 꾸러미 자체도 언어가 겹쳐도 멈추지 않게 고쳤습니다.</p>
+<p>충돌은 그날 오후 커밋 여덟 개 어디에서도 오지 않았습니다. 손으로 적은 목록에서 왔고, 그 목록은 새 코드가 폴더와 나란히 읽기 전까지 아무 해도 끼치지 않았습니다.</p>
+<h2>폴더 하나</h2>
+<p>9월 1일의 경고는 공유 패키지를 원했습니다. 실제로 남은 것은 그보다 단순합니다. 패키지도 없고 올릴 버전도 없습니다. 두 타깃이 함께 컴파일하는 폴더가 있고, 거기 있는 파일을 고치면 같은 커밋에서 두 앱이 함께 바뀝니다.</p>
+<p>그 뒤로 맥과 아이폰은 레포 하나에서, 릴리즈 노트 한 벌로 나갑니다. "iOS와 맞춘다"던 종류의 커밋은 이제 맞출 것이 남아 있지 않습니다.</p>
+<p><a href="https://m1zz.github.io/ScheduleDensity/ko/?ct=blog-ko">욕망의 무지개는 App Store에 있습니다</a>. 아이폰과 맥에서 씁니다. 한쪽에서 적은 할 일은 다른 쪽에서도 같은 레코드이고, 같은 코드가 읽습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

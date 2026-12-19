@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<title>My food diary was saving every lunch it had ever seen, every time</title>
+<meta name="description" content="The app quit while you photographed a finished plate. The camera looked guilty. The real weight was a 370 MB file that got rewritten whole each time you saved a meal.">
+<link rel="canonical" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="My food diary was saving every lunch it had ever seen, every time">
+<meta property="og:description" content="The app quit while you photographed a finished plate. The camera looked guilty. The real weight was a 370 MB file that got rewritten whole each time you saved a meal.">
+<meta property="og:url" content="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "My food diary was saving every lunch it had ever seen, every time", "description": "The app quit while you photographed a finished plate. The camera looked guilty. The real weight was a 370 MB file that got rewritten whole each time you saved a meal.", "datePublished": "2027-02-09", "dateModified": "2027-02-09", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/sekki-photos-inside-the-json/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/" hreflang="es">Español</a></nav>
+<article>
+<h1>My food diary was saving every lunch it had ever seen, every time</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-09">February 9, 2027</time></p>
+<p>The commit I made just after midnight on September 11 starts with three numbers from one iPhone 16. A file of 370.8 MB. Another file of 313.8 MB. And 1.89 GB of memory, which is what my app had been using at its worst moment.</p>
+<p>The app is <a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-en">Sekki</a>, a food diary made of photos. You take a picture before you eat, and if you like, another one after, so the two side by side show how much you actually ate. The problem I was chasing was about that second picture. The app would quit while you were photographing an empty plate.</p>
+<p>That points at the camera, and the camera did have problems. But the three numbers above are about something else. They describe a diary that had been saving every photo it had ever taken, all over again, each time you added one more.</p>
+<h2>A diary in one drawer</h2>
+<p>iPhones give every app a small, convenient place to keep settings. You hand it a value and a name, and it saves it to a file for you. It's built for things like "dark mode: on".</p>
+<p>Sekki kept the whole diary there. Every meal record went into one list, the list was turned into text, and the text was stored under one name. A meal record included its photos. Not a link to the photos, the photos themselves, written out as text inside the record. Writing a picture as text makes it about a third bigger.</p>
+<p>That works on day one. On day one the list is three records long.</p>
+<p>Every time you saved a meal, the app turned the entire list into text again, photos included, and the phone rewrote the entire file. Save your lunch in month four and you rewrite month one's breakfasts.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/numbers.png" alt="Three numbers from one phone" loading="lazy"><figcaption>From the commit that fixed it. The old copy is explained below.</figcaption></figure>
+<p>The 370.8 MB was that file. The 313.8 MB was a copy of an older version of it. At some point I had moved the diary to a shared place, so the home screen widget could read it. The moving code copied the old data across and never deleted the original. Nothing read that copy, and it sat on the phone taking up nearly as much room as the real diary.</p>
+<p>The 1.89 GB was the price of saving. To write 370 MB of text, the app needs the records, the photos inside them and the text it's building, all in memory at the same time.</p>
+<h2>The photos I had already shrunk</h2>
+<p>The odd part is that I had already worked on photo size. On July 14 I made the app shrink photos before uploading them to friends: 1024 pixels on the long side, compressed harder. The note on that commit says it cut what was sent by ten to twenty times.</p>
+<p>That was the copy that went over the network. The copy the app kept for itself was still the full photo, and the camera was set to the largest size the phone could take. On a phone with a 48-megapixel camera, the code comment written during the fix says, one picture could come close to 10 MB.</p>
+<p>So I'd made the trip smaller and left the luggage at home the same size.</p>
+<h2>Picking the moment it dies</h2>
+<p>The crash makes sense once you put it next to the file. You photograph your finished plate. The app saves the meal. Saving means rewriting hundreds of megabytes, with memory climbing towards two gigabytes. At some point iOS decides the app is using too much and stops it.</p>
+<p>There was evidence of that on the phone too. Next to the diary file sat several half-written temporary files. The phone writes the new version somewhere else first and swaps it in at the end. Those leftovers were saves that had started and never finished, because the app was gone before the swap.</p>
+<p>The same commit also fixed real camera bugs: taking a picture from a camera output that wasn't connected, a second tap on the shutter while the first was still being handled, and settings changed from more than one place at once. The record doesn't say which of these caused which quit. The storage was the part that grew worse every day you used the app, and the part I'm writing about.</p>
+<h2>Taking the photos out</h2>
+<p>The fix was to stop treating photos as part of the record. Each photo is now its own file, with a name made from the day, the meal and whether it was before or after, like 2026-09-10_lunch_before.jpg. The record keeps only that name.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/per-save.png" alt="How much one save writes, before and now" loading="lazy"><figcaption>Sizes from the app's own record format. Before September the camera shot at full size, so real photos were usually much bigger than this sample.</figcaption></figure>
+<p>The old cost grows with every photo you've ever taken. The new cost is one photo and a list of names, and the list stays small. The first launch after the update moved every existing photo out into its own file without re-compressing it, and deleted the forgotten copy.</p>
+<p>New photos are saved at 2048 pixels on a side, and the camera now shoots at the smallest size that can produce that, not at 48 megapixels.</p>
+<h2>Three steps, in that order</h2>
+<p>Moving photos into files creates a new problem. Before, a save was one thing: it happened or it didn't. Now there are photo files and a list that points at them, and the app could be stopped between the two.</p>
+<p>So a save happens in a fixed order. First the new photo files are written. Then the list is swapped for the new one. Only after that does the app delete files that nothing points to any more.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/steps.gif" alt="The three steps of a save, and what&#x27;s left if the app dies at each one" loading="lazy"><figcaption>The order a save follows now, from the code that writes the diary.</figcaption></figure>
+<p>Stop the app during the first step and the old list is untouched and still points at the old photos. The new photo is a stray file nobody refers to, and it's cleaned up next time. Stop it during the second step and you get either the old list or the new one, complete, because the swap is a single replace. Every photo either list mentions is still on disk, because nothing has been deleted yet. Stop it during the third and you have the new diary plus some leftovers.</p>
+<p>There is no point at which the list names a photo that isn't there. If a photo file can't be written at all, the photo stays inside the record the old way and the failure goes to the log. A meal is never left pointing at nothing.</p>
+<h2>What the big fix didn't fix</h2>
+<p>I'd like to say that was the end. It was the start of three months of smaller work, most of it about the same weight showing up in other places.</p>
+<p>The first one was nearly as dangerous as the original bug. On November 3 I found that if the app failed to read the saved diary, it started with an empty one. The next save then wrote that empty diary over the real one. The commit points out exactly when that would happen: after an update that changes how the diary is stored. I had just done one of those in September. Now a diary that can't be read is kept beside the new file, under a different name, instead of being overwritten.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/after.png" alt="The fixes that followed, from September to November" loading="lazy"><figcaption>Most of these move heavy work off the part of the app that draws the screen.</figcaption></figure>
+<p>The rest were about freezing rather than losing. An app has one line of work that draws the screen and responds to your finger. Anything slow put on that line makes the whole app stop. Sekki had a lot of slow things there. On November 6 the app lock, saving to the photo library and the food analysis came off it, and thumbnails stopped being unpacked from full photos every time a grid cell was redrawn. On November 7 saving the diary moved to its own queue, and the app now finishes any waiting save before it goes to the background. On November 20 I found saves and sync steps that failed without saying anything, and made each one leave a record. A record of habits that couldn't be read had been able to start empty and then sync that emptiness to iCloud.</p>
+<p>On November 28 I moved the last big job, the photo work you trigger yourself. Printing the date stamp onto a fresh 2048-pixel photo, shrinking a 48-megapixel picture picked from your album, and compressing the final image had all been running on that same line, once for every meal you logged.</p>
+<p>On December 6 I went through the crash reports that had come in from an older version. They were all in code I had already changed by then: saving to the photo library, the app lock and the food analysis.</p>
+<h2>What a meal costs now</h2>
+<p>Saving a meal now writes one photo and a short list of names, away from the screen, in an order that can be stopped at any point. The photos are files you could count. The diary is a list you could read.</p>
+<p>The forgotten copy is gone. The temporary files that used to pile up next to the diary were the phone's way of telling me a save had been cut off, and the new order doesn't leave any that matter. If you open <a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-en">Sekki</a> after a year of lunches, saving today's costs about what saving the first one did.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

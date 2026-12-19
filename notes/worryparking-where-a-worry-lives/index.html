@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/worryparking-where-a-worry-lives/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/worryparking-where-a-worry-lives/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/worryparking-where-a-worry-lives/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/">
+<title>The day &quot;only on this iPhone&quot; stopped being true</title>
+<meta name="description" content="My worry app promised that what you write never leaves your phone. In November I moved it into your iCloud and changed one kind of document. Making the sentence true again took 157 files.">
+<link rel="canonical" href="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The day &quot;only on this iPhone&quot; stopped being true">
+<meta property="og:description" content="My worry app promised that what you write never leaves your phone. In November I moved it into your iCloud and changed one kind of document. Making the sentence true again took 157 files.">
+<meta property="og:url" content="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/WorryParking/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The day \"only on this iPhone\" stopped being true", "description": "My worry app promised that what you write never leaves your phone. In November I moved it into your iCloud and changed one kind of document. Making the sentence true again took 157 files.", "datePublished": "2027-03-21", "dateModified": "2027-03-21", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/worryparking-where-a-worry-lives/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/WorryParking/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Worry Parking", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6813391278"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/worryparking-where-a-worry-lives/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/worryparking-where-a-worry-lives/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/worryparking-where-a-worry-lives/" hreflang="es">Español</a></nav>
+<article>
+<h1>The day &quot;only on this iPhone&quot; stopped being true</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-21">March 21, 2027</time></p>
+<p>Set up a new iPhone, sign in, open Worry Parking, and the worries you parked on the old phone are waiting for you. Since the version that went out on November 23, that's what happens. Until December 18, the app's settings screen said: "Everything you write stays on this device."</p>
+<p>Both things were in the same app for almost four weeks. This is how that happened, and what it took to make the words catch up.</p>
+<p>I make <a href="https://m1zz.github.io/WorryParking/en/?ct=blog-en">Worry Parking</a>. When a worry keeps circling, you write it down and park it in a numbered space until a set time later in the day, your Worry Time. Then it comes back, you give it fifteen focused minutes, and you decide what to do with it. What you write there can be the thing you'd least like anyone else to read.</p>
+<h2>A promise the app was built around</h2>
+<p>The app has said the same thing in several ways since its first days. The settings screen, from the first commit, said everything stays on this device and notifications never include your worry. The note after the trial in the first-run screens, added a day later, said your answers stay on this iPhone. The App Store description, written in October, said no account, no servers, no ads, no analytics.</p>
+<p>The code was shaped around that promise, and some of it is written down. When I added Siri support on November 4, the commit says the app does not let the system index worries for Spotlight or suggestions, because the whole point of the app is to hide them until pickup time. You can still ask Siri to park something. It just doesn't become searchable.</p>
+<p>The Apple Watch app came ten days later, for the worry that turns up just before sleep. You say it once to your wrist and put it down. The commit is explicit that the watch holds no text. It passes your words to the iPhone, which parks the worry and answers with the space number and the time it comes back. The complication on the watch face shows no worry either. And the reminder at Worry Time names only the space: "P3 is ready for pickup."</p>
+<figure><img src="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/img/where.gif" alt="A written worry travelling to the places it reaches and the places it doesn&#x27;t" loading="lazy"><figcaption>The worry is an example. Each destination follows a commit or the current code.</figcaption></figure>
+<h2>Moving into your iCloud</h2>
+<p>Late on November 10 the records moved into iCloud. Each person's worries go into a private database inside their own iCloud account, which only they can read. The app now has its own container there, named in the code, so the records can't drift into anything else. If iCloud can't be opened on a phone, the app opens the same file on the device alone and loses nothing.</p>
+<p>Twenty minutes after the container went in, past midnight on November 11, I updated the privacy policy in all 24 languages. The old line said worries and records are stored only on the user's device, and the operator can't access them and they aren't sent anywhere. The new one said they're stored on the device and, if you're signed in, in your own iCloud, private to you.</p>
+<p>That was the whole update to the words. Twenty-four files, all of them privacy policies.</p>
+<figure><img src="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/img/files.png" alt="Files touched on November 11 and on December 18" loading="lazy"><figcaption>Counted from the two commits on each day.</figcaption></figure>
+<h2>The sentence lived elsewhere too</h2>
+<p>The privacy policy is the document a lawyer would point to. It isn't the one anybody reads. People read the line under the privacy section in Settings. They read the small note with a lock icon after they try parking a worry for the first time. They read the store description before they install. If they have a question, they read the support page, which answered "Can I move my history to a new iPhone?" with: "Everything is stored only on your iPhone, with no account or sync." It went on to say a backup restore would bring it along.</p>
+<p>All of those still said "only". The support page was the most specific, and now the most wrong, because the honest answer had become simply yes.</p>
+<figure><img src="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/img/sentences.png" alt="The same promise in three places, before and after" loading="lazy"><figcaption>The settings and trial text are from the app's code. The store line is from the description in English and Korean.</figcaption></figure>
+<p>None of this changed what happened to anyone's worries. Nobody else could read them before, and nobody else can now. But a person deciding whether to write down the worst thing on their mind is reading those sentences to decide, and for four weeks two of them described an app that no longer existed.</p>
+<h2>"No analytics"</h2>
+<p>The second mismatch was shorter and had a cleaner timeline.</p>
+<p>At 1:09 in the morning on December 9 I added Apple's privacy manifest, the file where an app declares what it collects. The commit notes that usage statistics and diagnostics aren't listed, because there was no code turning them on. Eleven minutes later another commit turned them on. Once a day the app now sends an anonymous usage record, and crash diagnostics when something goes wrong. The manifest was updated in that same commit.</p>
+<p>The privacy policy wasn't. It still said the app collects no personal information and that there is no server run by the operator. The store description still said no analytics. The build with it went out on December 10.</p>
+<figure><img src="https://m1zz.github.io/notes/worryparking-where-a-worry-lives/img/said-did.png" alt="What the app said and what the released version did, September to December" loading="lazy"><figcaption>Release dates are from the app's deploy tags. The boxes mark when both were true at once.</figcaption></figure>
+<p>What the record holds is listed now in every language: the day the app was opened, its version, the kind of device, language and region, how many times it was launched, which step of the payment screen was reached, and error reports, tied to a random ID made on install. Nothing you write is on that list. It's kept in Apple's cloud database for the app, not on a server of my own. "Collects nothing" wasn't true, and neither was "no server run by the operator", so both lines came out.</p>
+<h2>December 18</h2>
+<p>Two commits, three minutes apart, at 8:26 and 8:28 in the morning.</p>
+<p>The first rewrote the sentence everywhere people meet it. The settings note now says what you write is saved on this device and in your own iCloud, where only you can read it. The note after the trial says the same about your answers. The store description in 25 languages, the README, the landing page and the support FAQ now say: no account, no ads, no tracking, and no one else can read what you write, not even the developer. The privacy summary gained the list of what the usage record contains.</p>
+<p>The second fixed the privacy policy itself in 25 languages. It names the real purchases (weekly, monthly and yearly subscriptions, a lifetime purchase, gifts and tips) and says Apple handles payment and the app only checks whether you bought something. "We do not collect personal information" became: nothing that identifies you is collected, only the anonymous usage record. The line about having no server was deleted.</p>
+<p>A hundred and fifty-seven files, against twenty-four in November.</p>
+<p>"No analytics" became "no tracking" because the first was no longer true and the second still is. The app doesn't follow anyone across other apps or websites and has no ads to follow them for. "Only on your iPhone" became "your iPhone and your own iCloud" because that's where the words are.</p>
+<p>The web pages and policy changed that morning. The two sentences inside the app change when the next update goes out.</p>
+<h2>What the line under Settings says now</h2>
+<p>In November the commit that moved the records was labelled as a storage change, and the only words that followed it went into the privacy policy. What I'd missed is that "stays on this device" had never been only a technical claim. It was a reason to write in the app at all, and it had been repeated in every place someone might stop and wonder.</p>
+<p>The new wording is longer, and it has to stay true in more places at once. Every one of them is listed in the commit now, which is the most useful thing November didn't leave behind.</p>
+<p><a href="https://m1zz.github.io/WorryParking/en/?ct=blog-en">Worry Parking</a> is on the App Store. The notification still says only which space is ready.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

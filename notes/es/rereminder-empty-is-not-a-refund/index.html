@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/">
+<title>Una respuesta vacía no es un reembolso</title>
+<meta name="description" content="Alguien usó un código para el plan de pago de mi temporizador y la app le pidió que pagara de todos modos. Una de las tres causas era una regla que borraba la compra cada vez que la App Store no tenía nada que decir.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Una respuesta vacía no es un reembolso">
+<meta property="og:description" content="Alguien usó un código para el plan de pago de mi temporizador y la app le pidió que pagara de todos modos. Una de las tres causas era una regla que borraba la compra cada vez que la App Store no tenía nada que decir.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rereminder/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Una respuesta vacía no es un reembolso", "description": "Alguien usó un código para el plan de pago de mi temporizador y la app le pidió que pagara de todos modos. Una de las tres causas era una regla que borraba la compra cada vez que la App Store no tenía nada que decir.", "datePublished": "2027-03-12", "dateModified": "2027-03-12", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/rereminder-empty-is-not-a-refund/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rereminder/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rereminder", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6752551268"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/rereminder-empty-is-not-a-refund/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/rereminder-empty-is-not-a-refund/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Una respuesta vacía no es un reembolso</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-12">12 de marzo de 2027</time></p>
+<p>Cuando una app le pregunta a la App Store qué ha comprado una persona, hay al menos dos maneras de recibir la respuesta "nada". Una es que lo compró y le devolvieron el dinero. La otra es que lo compró y la tienda no puede decírtelo en ese momento, porque ha cerrado la sesión de su cuenta, o el teléfono se acaba de restablecer, o la tienda no ha terminado de despertarse.</p>
+<p>Las dos respuestas son idénticas a la vista. Hasta el 5 de septiembre, mi app trataba las dos como un reembolso.</p>
+<p>La app es <a href="https://m1zz.github.io/Rereminder/en/?ct=blog-es">Rereminder</a>, un temporizador que suena antes del final además de al final. Tiene un plan de pago que se llama Pro. Esto va de lo peor que puede hacer un plan de pago, que es pedirle a alguien un dinero que ya ha pagado.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/latch.gif" alt="Los mismos cuatro sucesos con la regla antigua y con la nueva" loading="lazy"><figcaption>El paso 2 es todo el error. La tienda no dice nada, la regla antigua lo apunta y alguien que ya pagó ve un precio.</figcaption></figure>
+<h2>El mensaje</h2>
+<p>El aviso decía que alguien había usado un código promocional y que la app seguía pidiéndole que pagara.</p>
+<p>Le seguí la pista y encontré tres causas. Tenían una cosa en común: cada una aparecía solo cuando Pro llegaba desde fuera de la app.</p>
+<p>Eso es más frecuente de lo que parece. Si tocas mi botón de compra, la app está ahí mismo cuando la compra se completa, y todo se actualiza. Pero hay otras entradas.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/outside.png" alt="Cuatro formas en que Pro puede llegar desde fuera de la app" loading="lazy"></figure>
+<p>En todas ellas la compra ocurre en otro sitio, y la app tiene que ir a enterarse. La mía resultó ser mala enterándose, de tres maneras distintas.</p>
+<h2>Un registro que guardaba por seguridad</h2>
+<p>La primera causa fue la que hizo un daño duradero, y yo la había escrito como medida de seguridad.</p>
+<p>Preguntarle a la tienda lleva un momento y necesita conexión. Así que la app guarda su propio pequeño registro, que dice "esta persona ha pagado". Lo puse en el Keychain (el llavero), la parte del teléfono que sobrevive cuando borras una app, para que Pro volviera enseguida después de reinstalar, sin esperar a la tienda.</p>
+<p>La regla para mantener ese registro al día tenía una línea. Diga lo que diga ahora la tienda, apúntalo. Si la tienda dice Pro, el registro dice pagado. Si la tienda no dice nada, el registro dice no pagado.</p>
+<p>Esa segunda mitad es el error. Había creado el registro para cubrir los momentos en que la tienda no puede responder, y luego dejé que la tienda lo borrara justo en esos momentos. Bastaba una respuesta vacía para que desapareciera la nota que debía sobrevivir a una reinstalación.</p>
+<h2>Subir es seguro y bajar no</h2>
+<p>La reparación parte de una observación sobre las pruebas.</p>
+<p>Cuando la tienda dice "esta persona tiene Pro", puedes fiarte. Nada hace que lo diga por accidente. Cuando la tienda no dice nada, puede ser un reembolso o puede ser cualquiera de los motivos inocentes del principio de este artículo. El mismo silencio los cubre todos.</p>
+<p>Así que el registro no puede ser simétrico. Sube con la palabra de la tienda. Para bajarlo necesito una razón mejor que el silencio. A un interruptor así se le llama cerrojo, "latch" en inglés.</p>
+<p>La razón mejor existe, pero está en otro sitio. La lista que yo leía es la de las cosas que tienes en este momento, y una compra reembolsada simplemente no aparece en ella. Por eso desde ahí no podía distinguir los casos. La tienda guarda además un historial completo de compras, y en ese historial una compra reembolsada sigue figurando, marcada con la fecha en que se retiró.</p>
+<p>Así que ahora, cuando el registro dice pagado y la lista actual de la tienda vuelve vacía, la app lee el historial antes de hacer nada.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/revoked.png" alt="Los cinco casos del historial de compras y qué le pasa al registro en cada uno" loading="lazy"><figcaption>Son los cinco casos de las pruebas de la app para esta regla.</figcaption></figure>
+<p>La primera fila es la que más importa. Un historial vacío es ausencia de pruebas, y la función responde "no". Ahí dejé un comentario que dice que responder "sí" traería de vuelta el error que este código vino a arreglar. Un solo cierre de sesión borraría la compra de alguien que pagó.</p>
+<p>La cuarta fila está para quien pide un reembolso y más tarde vuelve a comprar. Mientras una sola compra del historial siga siendo válida, ha pagado.</p>
+<h2>Dos funciones que nadie llamaba</h2>
+<p>Las otras dos causas tenían que ver con el momento.</p>
+<p>Canjear un código siempre va igual. Sales de la app, se abre la App Store, lo canjeas y vuelves. Para que la app se entere, tiene que preguntarle otra vez a la tienda cuando vuelve a primer plano. Yo había escrito una función para eso, y cuando busqué en el proyecto los sitios que la llamaban, no había ninguno.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/callers.png" alt="Dos funciones a las que nadie llamaba, y desde dónde se llaman ahora" loading="lazy"></figure>
+<p>A una segunda función, la que carga los productos y los precios, tampoco la llamaba nadie. Esa podía dejar la pantalla de pago mostrando un precio que era un texto vacío.</p>
+<p>La tercera causa estaba en las pantallas. La comprobación de "¿esta persona es Pro?" era una simple consulta que las vistas leían una vez, al dibujarse. Después de una compra, una restauración o un código, la respuesta cambiaba y a las pantallas no se les avisaba. Un candado seguía puesto en una función que ya era tuya hasta que cerrabas la app y la volvías a abrir. Cinco pantallas leen esa comprobación, y ahora las cinco están atentas al cambio.</p>
+<p>Cualquiera de las tres habría bastado para ponerle un botón de "pagar" delante a alguien que acababa de canjear un código. Por el aviso no puedo saber cuál fue.</p>
+<h2>El mismo agujero, una promesa más allá</h2>
+<p>Trece días después llegó otro mensaje. Esta persona había tenido Pro de por vida, y ahora ya no estaba.</p>
+<p>No lo había comprado. Cuando añadí las primeras funciones de pago en febrero, le di Pro gratis, para siempre, a todo el que ya usaba la app, porque habían llegado cuando todo era gratis. Esa promesa también necesitaba un registro, y yo lo había guardado en los ajustes corrientes de la app.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-empty-is-not-a-refund/img/kept.png" alt="Dónde se guardaban los dos tipos de derecho, antes y después del 18 de septiembre" loading="lazy"></figure>
+<p>Los ajustes corrientes se borran con la app. Si eras uno de esos primeros usuarios, quitabas la app y la volvías a instalar, tu promesa se iba con ella. Las pistas que la app había usado en febrero para reconocer a un usuario anterior estaban guardadas en el mismo sitio, y también se fueron. Así que no quedaba nada a partir de lo cual restaurarla.</p>
+<p>Había dedicado el 5 de septiembre a hacer que el registro de compra fuera difícil de perder, y no había mirado el registro de al lado. Los dos son promesas del mismo peso. Uno estaba en el Keychain y el otro estaba en los ajustes.</p>
+<p>Ahora el registro de gratis para siempre se guarda en los dos sitios, y con cualquiera de ellos basta. Una segunda marca en el Keychain, que reciben quienes pagaron pronto o a quienes se les prometió Pro, también cuenta como prueba. La app comprueba todo esto al iniciarse y cuando tocas Restore Purchases (restaurar compras). En Ajustes hay además una línea, "Had Pro before but it is gone?" (¿tenías Pro y ha desaparecido?), que hace la misma comprobación cuando la tocas.</p>
+<h2>Lo que decidí no automatizar</h2>
+<p>Había un arreglo más fácil, y no lo elegí.</p>
+<p>Podría haber repetido la prueba de reconocimiento de febrero con cualquiera que pareciera haber perdido Pro. Pero esa prueba solo significaba algo el día en que se ejecutó por primera vez, cuando la versión de pago acababa de llegar y un teléfono o tenía historia con la app o no la tenía. Meses después, un usuario recién llegado acumula el mismo tipo de historia en unos días. Repetirla sería repartir Pro de por vida a gente que instaló la app la semana pasada.</p>
+<p>Así que la recuperación solo mira los registros del Keychain. Eso deja a algunas personas a las que el código no puede ayudar. Si restableciste el teléfono, o reinstalaste antes de que existiera la copia del Keychain, en el dispositivo no hay nada que encontrar. A ellas la línea de Ajustes se lo dice, y les pide que me escriban con el formulario de comentarios de esa misma pantalla. Yo lo resuelvo a mano.</p>
+<p>Es más lento que una suposición automática, y creo que es el coste correcto. Un "no" equivocado a alguien a quien le hice una promesa es malo, y puedo corregirlo cuando me escribe. Un "sí" equivocado a todo el mundo no se puede retirar.</p>
+<h2>Cómo está ahora</h2>
+<p>Los planes han cambiado desde septiembre. Hay suscripciones anuales junto a la compra única, y una suscripción no puede ser un cerrojo, porque se supone que termina. En su lugar recibe una marca con fecha de caducidad. La misma regla de este artículo vale para ella. Una respuesta vacía de la tienda no quita la marca. Se cierra sola cuando pasa la fecha, y solo se quita antes cuando el historial muestra un reembolso.</p>
+<p>Doce pruebas vigilan ahora estas reglas. La primera del archivo lleva el nombre de aquello en lo que me equivoqué, y comprueba que una lista vacía no es un reembolso.</p>
+<p><a href="https://m1zz.github.io/Rereminder/en/?ct=blog-es">Rereminder</a> se descarga gratis. Si alguna vez pagaste por Pro y estás viendo un precio, abre Ajustes y toca "Had Pro before but it is gone?". Si con eso no vuelve, escríbeme desde esa misma pantalla.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

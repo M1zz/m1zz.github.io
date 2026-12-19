@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<title>The backup that could erase the backup</title>
+<meta name="description" content="Every safety net in my restaurant diary had one path where it destroyed what it was meant to protect. In November I went looking for them.">
+<link rel="canonical" href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The backup that could erase the backup">
+<meta property="og:description" content="Every safety net in my restaurant diary had one path where it destroyed what it was meant to protect. In November I went looking for them.">
+<meta property="og:url" content="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RestaurantMap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The backup that could erase the backup", "description": "Every safety net in my restaurant diary had one path where it destroyed what it was meant to protect. In November I went looking for them.", "datePublished": "2027-02-21", "dateModified": "2027-02-21", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RestaurantMap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Insaeng Matjip", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755934548"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="es">Español</a></nav>
+<article>
+<h1>The backup that could erase the backup</h1>
+<p class="meta">By Leeo · <time datetime="2027-02-21">February 21, 2027</time></p>
+<p>Until November 2, if my app couldn't open its own database when it started, it deleted it. Every file. Then it made a fresh, empty one and carried on as if nothing had happened. The only trace was a line in the app's log, with a warning sign in front of it. It said this could not be undone.</p>
+<p>That code had been there for almost a year. The comment above it gave the reason. If an update changed the shape of the stored data and the old files wouldn't load, the app would rather start clean than not start at all. From the inside, that looks like a fix. From the outside, you open your restaurant diary and it's empty.</p>
+<p>I make <a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-en">Insaeng Matjip</a>, a map and diary of the restaurants you go to. Every visit, rating, photo and note lives on your phone, and on the paid plan you can back it all up to iCloud. This is about November, when I went through the code looking for every way it could lose your records, and found that nearly every one of them ran through something built to keep them safe.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/paths.png" alt="Eight ways records could be lost, and when each was closed" loading="lazy"><figcaption>Every row comes from a commit message or a code comment written when the hole was closed.</figcaption></figure>
+<h2>Don't delete what you can't read</h2>
+<p>The first fix was the plainest. On November 2 the app stopped deleting a database it couldn't open and started moving it aside instead. The files go into a separate folder named with the time, and the app starts a new store next to it.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/quarantine.png" alt="What the app did with a database it couldn&#x27;t open, before and after November 2" loading="lazy"><figcaption>From the startup code on either side of the November 2 commit.</figcaption></figure>
+<p>If even the new store can't be made, the app runs on a temporary one held in memory for that session, and that had been silent too. So now it says so, once, when it opens. "Your saved records haven't been deleted. Anything you add now won't be saved, so please close the app and open it again."</p>
+<p>Just after midnight I found the same mistake in a smaller place. You can add your own kinds of food, and the app keeps that list separately. If it couldn't read the list, it started with an empty one, and the next time it saved, the empty list replaced the one it couldn't read. A single update that changed how the list was stored would have been enough. Now the unreadable copy is kept to one side under its own name, so the next save can't erase it.</p>
+<p>Those two commits don't say what led to them. The next round, three weeks later, does.</p>
+<h2>Reading for the ways things disappear</h2>
+<p>On the morning of November 25 I did that properly, across the whole app. The commit that came out of it says so in its first line. I couldn't read the real crash reports, so this was found by reading code. It lists the places the app could crash, and then a separate list headed "places where records disappear".</p>
+<p>The worst one was in restoring from a backup. Restoring did three things, and saved after each. First it deleted everything on the phone and saved. Then it added the records from the backup and saved. Then it attached the photos and saved. If the second step failed, because the backup file was damaged or the phone ran out of space, the first step had already been saved. You'd tapped "Restore" and ended up with nothing at all.</p>
+<p>The fix was to make deleting and adding one change, saved once. If anything goes wrong, the whole thing is undone and the phone is exactly as it was before you tapped.</p>
+<p>There were others on the same list. Moving photos from the app's old storage into the records had deleted the old files first and saved once at the very end. Now it saves after each visit and deletes the old file only after that. And if the restore couldn't download a photo because the connection dropped, it skipped that photo and carried on. Now it stops before it touches anything on the phone.</p>
+<h2>The fix had a hole in it</h2>
+<p>An hour and a quarter later, a second read of that morning's fix found what it had missed.</p>
+<p>Deleting and adding were now one save. Attaching the photos was still a separate one. So picture the phone running low on space, which is exactly when large photos are the first thing to fail. The records come back from the backup, the photos don't, and the restore stops there.</p>
+<p>That's bad, but it gets worse at the next backup. To keep iCloud tidy, the backup removes photos that no visit refers to any more. After a half-finished restore, no visit refers to any of them. So the next backup, run from the same phone, would delete the photos from iCloud as well. On a new phone, those may well have been the last copies.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/restore.gif" alt="A restore that runs out of space while attaching photos, the old way and the new way" loading="lazy"><figcaption>A made-up example: 40 places and 120 photos in the backup, 32 places and 96 photos on the phone.</figcaption></figure>
+<p>At 12:28 the photos went into the same single save. Either the whole restore lands, records and photos together, or none of it does.</p>
+<h2>That afternoon</h2>
+<p>At 3:55 that afternoon came a third round, and this one was about the backup.</p>
+<p>Remember the temporary store, the one the app falls back to when it can't open the real one. In that state, the phone looks empty. If you tapped "Back up" from there, the app would happily upload that emptiness over your real backup in iCloud, and clean up all the photos that no longer belonged to anything. Restoring was broken in the opposite way. It would say it had finished, then everything would be gone the next time you opened the app, because nothing in a temporary store survives. Now both buttons refuse to run in that state and tell you to restart the app first.</p>
+<p>The same thing could happen on a brand new phone. You install the app, go to Settings, and press "Back up" before "Restore from iCloud". The phone has nothing, so the backup becomes nothing. Now the app checks first. If the phone has no restaurants, or fewer than half of what the backup has, it stops and asks.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/ask.png" alt="The question the app asks before shrinking a backup, and when it asks it" loading="lazy"><figcaption>The alert text is the app's own English. The table is the rule copied from the backup code.</figcaption></figure>
+<p>There was one more path. Before it overwrites the backup, the app reads the old one, to compare and to skip photos that are already uploaded. If that read failed because you were offline, the app treated it as "there is no backup yet" and went ahead. Now a read that fails stops the backup, and only a backup file that's actually broken is allowed to be replaced. Old photos are deleted only after the new backup has been saved in full.</p>
+<h2>Screenshots on a connected Mac</h2>
+<p>A week later, on December 1, I was making App Store screenshots for the Mac version. The screenshot mode clears the app's data and fills it with sample restaurants, so every language gets the same pictures. On a test build for the Mac, though, the app is connected to my own iCloud account. Clearing it there wouldn't only clear the Mac. It would clear every device signed in to that account.</p>
+<p>So the sample scenes now open on a temporary store that's never connected to iCloud. Taking screenshots no longer touches anyone's real records.</p>
+<h2>What it does now</h2>
+<p>If the database won't open, it's moved aside, not deleted, and you're told. If a list can't be read, the unreadable copy is kept. A restore is one change that either completes or leaves your phone as it was. A backup won't run from a temporary store, won't shrink your backup without asking, and won't treat a dropped connection as an empty account.</p>
+<p>Nothing in that list is a feature anyone will ever see working. If it all goes right, you'll never know it was there. The warning on that first deletion was accurate, by the way. It really couldn't be undone. That's why it isn't there any more.</p>
+<p><a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-en">Insaeng Matjip is free</a> for your first 30 restaurants. The iCloud backup is part of Pro. Before you trust it with a new phone, tap Restore first.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

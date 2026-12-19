@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/">
+<title>秋夕に4日休んだのに、アプリは「休んでいない」と言った</title>
+<meta name="description" content="そろそろ休みどきだと計算して知らせる機能を作りました。それは3か月半のあいだ、休暇の届けが付いた休みしか、休みだと信じていませんでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="秋夕に4日休んだのに、アプリは「休んでいない」と言った">
+<meta property="og:description" content="そろそろ休みどきだと計算して知らせる機能を作りました。それは3か月半のあいだ、休暇の届けが付いた休みしか、休みだと信じていませんでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "秋夕に4日休んだのに、アプリは「休んでいない」と言った", "description": "そろそろ休みどきだと計算して知らせる機能を作りました。それは3か月半のあいだ、休暇の届けが付いた休みしか、休みだと信じていませんでした。", "datePublished": "2027-04-22", "dateModified": "2027-04-22", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/goldweek-you-have-not-rested/" hreflang="es">Español</a></nav>
+<article>
+<h1>秋夕に4日休んだのに、アプリは「休んでいない」と言った</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-22">2027年4月22日</time></p>
+<p>2026年の韓国の秋は、気前のいい秋でした。秋夕(チュソク、旧暦8月の名節)の連休が木曜に始まり、週末と合わせて4日続きの休みになりました。一週間後には土曜に当たった祝日の休みが月曜に移り、その4日後にはまた金曜の祝日がありました。3週間のうちに10日、誰も休暇を1日も使わずに仕事を離れられたことになります。</p>
+<p>最後に入れた休暇が8月末の2日間だった人がいるとします。その連休が全部終わった火曜日、私のアプリが6月から使っていたルールなら、その人に、最後の休みから46日たったと告げ、いちばん深刻な区分に入れていたはずです。</p>
+<p>私は <a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek</a> を作っています。休暇の残りを数え、祝日と週末をつなぐ日を見つける iPhone アプリです。あまりに長く休んでいないとき、それに気づこうともします。これは、その二つめの部分が、何を休みだと思っていたのかという話です。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/count.gif" alt="9月21日から10月13日までのカレンダーの帯と二つのカウンター。ひとつは46まで上がり、ひとつは祝日のたびに0へ戻る" loading="lazy"><figcaption>同じ3週間を、古いルールと現在のルールで数えたものです。</figcaption></figure>
+<h2>6月のある晩</h2>
+<p>6月20日の履歴には、夜の7時4分から7時27分のあいだにコミットが四つあり、その四つでこの機能のすべてです。</p>
+<p>発想のもとは、休暇について読んだ二つのことでした。ひとつは、休んで得た元気は、仕事に戻ってひと月ほどで薄れるということ。もうひとつは、年に一度の長い休みより、2か月ごとくらいの短い休みのほうが人のためになるということ。どちらについても私は論じられる立場にありませんし、アプリは何かを診断するわけでもありません。私はそれを二つの数字として使いました。30と60です。</p>
+<p>そこから三つの計算を作りました。一つめは残量です。過去の休みがそれを満たし、長い休みほど多く満たし、30日かけてゼロまで減っていきます。二つめはその人のリズム、つまり休みと休みのいつもの間隔で、記録が何回かたまるまでは60日を代わりに使います。三つめは、その二つを先へ進めて、何も変わらなければいちばん悪い区分に入る日付を探します。</p>
+<p>7時12分には、ホーム画面に残量のゲージと、その日付を告げる一行がありました。7時27分には、状態の悪い日に通知を送り、いちばん少ない休暇で取れる近くの連休を一緒に勧められるようになっていました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/evening.png" alt="6月20日の晩のコミット6件。最初の四つは足し、最後の二つは取り除いている" loading="lazy"><figcaption>時刻はコミットのものです。最後の一件は日付が変わった直後です。</figcaption></figure>
+<p>その一覧の下のほうを見てください。夜11時40分、ゲージと予測の行がホーム画面から外れ、予測は、カレンダーの一週間を囲む点線の輪と、その上の説明カードになりました。47分後にはカードも消えました。そのコミットのメモには、軽い印だけを残す、とあります。人に付けた燃料計の寿命は4時間半でした。</p>
+<p>残ったのはその下の計算でした。そして私は、そこに何を入れているのかをよく見ていませんでした。</p>
+<h2>届けの付いた休み</h2>
+<p>この仕組みは、休みの一覧をもとに動きます。その一覧がどこから来るのかを決めるのは短い関数ひとつで、何を数えるのかはコメントに書いてありました。持ち分から引かれる休暇と、出張です。出張はいつもの日課から離れるから、という理由でした。</p>
+<p>祝日は一覧にありませんでした。休暇の隣の週末もありません。木曜と金曜の2日の休みは2日として入り、アプリは、その人が土曜には仕事に戻ったと見なしていました。</p>
+<p>その晩に書いたテスト11本はすべて通りました。そして、これを見つけられるはずのないテストでした。どれも、私が手で打ち込んだ休みの一覧を渡していたからです。渡された一覧に対して計算が合っているかは確かめても、その一覧を誰が作るのかは、どのテストも尋ねていませんでした。</p>
+<p>つまりこの機能には、申請した休みしか見えなかったのです。祝日を扱うのが仕事のすべてであるアプリにしては妙な休みのとらえ方で、それが109日間そのままでした。</p>
+<h2>本当に休んでいた日</h2>
+<p>修正の日付は10月7日で、メモにははっきり書いてあります。休暇の記録しか数えていなかったので、祝日の連休を休んだ人にも、長いこと休んでいないと言っていた。</p>
+<p>いまは、休みとは、本当に仕事を離れていた日の連なりです。アプリは二種類の起点から始めます。取った休暇と、勤務日に当たった祝日です。それぞれの起点から、つながっている休みの日をたどって外側へ歩いていきます。金曜の祝日は3日になります。月曜から金曜までの休暇は9日になります。</p>
+<p>わざと外しているものが二つあります。何もつながっていない普通の週末は、休みと見なしません。週末をすべて数えたら、休みどきの人はひとりもいなくなり、この機能は永遠に口を開かないからです。土曜に当たった祝日も起点にはなりません。その土曜は、どのみち休みだったからです。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/verdict.png" alt="10月13日のスコアの棒二本。一本はいちばん強い区分の0.71、一本はゼロ" loading="lazy"><figcaption>冒頭の人を、二つのルールで採点したものです。</figcaption></figure>
+<p>ホームのカードの言葉も、その日、四つの言語で変わりました。「休暇」とあったところが、いまは「休息」になっています。初めから言いたかったのはそちらでした。</p>
+<p>古いルールは、もう一群の人にさらに冷たく当たっていました。休暇を一度も入力していない人です。アプリには計算に使う休みがないので、休みの記録がないと告げ、冒頭の人よりも高いスコアを付けていました。10月7日のテストの一本は、その人のためのものです。履歴が空でも、10月13日の答えは2日でなければなりません。</p>
+<h2>出張は休みではない</h2>
+<p>これで、アプリに見えていなかった休みは直りました。12月に、最後の休みの日付が違うと書いてきた人がいて、今度は、アプリがそこにない休みを見ていました。</p>
+<p>6月のあのコメントに戻ります。出張は、わざと数えていました。出張は日課を断ち切ると考えたからで、それはいまも本当だと思っています。ただし休みではありません。出張から帰ったことのある人なら誰でも知っています。その一方で、これほど純粋な休みもないはずの代休は、持ち分から引かれないという理由で数えられていませんでした。そして時間単位の休暇ができてからは、用事のための2時間が、海辺で過ごす一週間と同じように時計を巻き戻していました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/kinds.png" alt="10種類の日が、6月、10月、12月にそれぞれ休みとして数えられたかどうかの表" loading="lazy"><figcaption>同じ一覧の三つの版です。</figcaption></figure>
+<p>私は「持ち分を使うか」を「休んだか」の代わりに使っていました。この二つが一致するのは、偶然のときだけです。</p>
+<p>12月16日から、アプリは尋ねるようになりました。どの休暇にも、休むために取ったのかを示すスイッチがあります。最初の位置は無理のないところにしてあります。有給休暇、半休、代休、特別休暇はオン。病気休暇、公務による休暇、出張、時間単位の休暇はオフ。そこからどちらの向きにも変えられます。配管工を待って過ごした有給休暇の1日は、休みではないと印を付けられます。静かな3日間になった病気休暇は、休みだと印を付けられます。新しいテストの一本は、11月に用事のための1日を入れ、それでも数え始めがハングルの日の連休のままであることを確かめます。</p>
+<h2>通知の中の数字</h2>
+<p>同じメッセージから、通知そのものの不具合も見つかりました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/alert.png" alt="通知の図が二つ。前のものは36日、後のものは37日と、最後の休みの日付を告げている" loading="lazy"><figcaption>ここでの月曜は11月16日で、最後の休みは10月11日に終わっています。</figcaption></figure>
+<p>以前の通知は、アプリを開いた瞬間に文面が書かれ、翌朝10時に鳴るようになっていました。ですから、届いたときには、中の数字はもう1日古くなっています。もっと悪いことに、いったん仕掛けると、アプリはそれを送信済みと見なし、一週間は触ろうとしませんでした。アプリを開いて警告を見て、その場で休みを1日入れても、翌朝には、休んでいないと告げる通知が鳴ったのです。</p>
+<p>いまは、アプリを開くたび、休暇が変わるたびに、待機中の通知を捨てて作り直します。日数は、鳴るその時刻に合わせて数えます。そしてタイトルの下には、最後の休みの日付が一行入ります。数字がおかしいと思ったら、どの日から数えているのかを見て、私に知らせられるように。</p>
+<h2>画面に残っているもの</h2>
+<p>この機能は、作ったあの晩よりも静かになりました。カレンダーはいまも、気がかりな一週間を点線の輪で囲みます。休みのペースのグラフがホーム画面に出るのは、伝えるべき警告があるときだけで、一週間たたんでおくこともできます。通知は設定にスイッチがあります。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/app.png" alt="現在の Goldweek のカレンダー。凡例に祝日、休暇、週末、点線の輪がある" loading="lazy"><figcaption>輪は凡例の最後の項目です。</figcaption></figure>
+<p>6月のあの晩を、私は計算と減り方と予測に使いました。3か月半のあいだ間違っていたのは、そこに渡していた一覧のほうです。10月のあとでさえ、今度は逆の向きに間違っていて、それを教えてくれたのは12月に届いた誰かのメッセージでした。</p>
+<p><a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek は無料でダウンロードできます</a>。休暇の記録も、休むための日だったと示すスイッチも無料です。通知の下の日付が、あなたが最後に休んだ日と違っていたら、スイッチはその休暇のページにあります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

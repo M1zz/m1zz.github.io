@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rereminder-buttons-in-the-wrong-process/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rereminder-buttons-in-the-wrong-process/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rereminder-buttons-in-the-wrong-process/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/">
+<title>잠금화면 단추를 엉뚱한 프로세스에 맞춰 고쳤다</title>
+<meta name="description" content="제 타이머의 잠금화면 일시정지 · 정지 단추가 듣지 않았습니다. 이유를 설명하고, 우회로를 만들고, 테스트까지 했습니다. 엿새 뒤에도 단추는 듣지 않았습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/rereminder-buttons-in-the-wrong-process/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="잠금화면 단추를 엉뚱한 프로세스에 맞춰 고쳤다">
+<meta property="og:description" content="제 타이머의 잠금화면 일시정지 · 정지 단추가 듣지 않았습니다. 이유를 설명하고, 우회로를 만들고, 테스트까지 했습니다. 엿새 뒤에도 단추는 듣지 않았습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/rereminder-buttons-in-the-wrong-process/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rereminder/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "잠금화면 단추를 엉뚱한 프로세스에 맞춰 고쳤다", "description": "제 타이머의 잠금화면 일시정지 · 정지 단추가 듣지 않았습니다. 이유를 설명하고, 우회로를 만들고, 테스트까지 했습니다. 엿새 뒤에도 단추는 듣지 않았습니다.", "datePublished": "2027-02-01", "dateModified": "2027-02-01", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/rereminder-buttons-in-the-wrong-process/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rereminder/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rereminder", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6752551268"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/rereminder-buttons-in-the-wrong-process/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rereminder-buttons-in-the-wrong-process/" hreflang="es">Español</a></nav>
+<article>
+<h1>잠금화면 단추를 엉뚱한 프로세스에 맞춰 고쳤다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-01">2027년 2월 1일</time></p>
+<p>폰이 잠긴 채 연단 위에 놓여 있습니다. 잠금화면에는 타이머와 동그란 단추 둘이 보입니다. 누가 발표 30분에 들어 있지 않은 질문을 해서, 손을 뻗어 일시정지를 누릅니다. 숫자는 계속 줄어듭니다.</p>
+<p>8월 22일까지 제 타이머가 그랬습니다. 단추는 그려져 있었는데, 어느 것도 아무 데도 이어져 있지 않았습니다.</p>
+<p>앱 이름은 <a href="https://m1zz.github.io/Rereminder/ko/?ct=blog-ko">두번알림</a>입니다. 끝날 때만이 아니라 끝나기 전에도 울리는 타이머입니다. 타이머가 도는 동안 iOS는 그것을 잠금화면과 폰 맨 위의 다이나믹 아일랜드에 보여 줍니다. Apple은 이것을 라이브 액티비티라고 부릅니다. 이 글은 거기 달린 단추 셋, 일시정지와 재개와 정지의 이야기입니다. 저는 그것을 한 번은 거꾸로 된 이유로 고쳤고, 그다음에 한 번 더 고쳤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/press.gif" alt="고치기 전과 후에 일시정지를 누르면" loading="lazy"><figcaption>시스템은 단추의 코드를 앱 안에서 찾습니다. 8월 22일까지는 거기에 찾을 것이 없었습니다.</figcaption></figure>
+<h2>한자리에 겹친 다섯 가지</h2>
+<p>8월 16일에 라이브 액티비티를 훑었더니 결함 다섯 개가 겹쳐 있었습니다.</p>
+<p>없앨 수가 없었습니다. 앱이 그 활동을 가리키는 손잡이를 메모리에만 들고 있어서, 앱이 한 번 닫히면 자기가 띄운 것을 끝낼 방법이 없었습니다. 앱을 껐다 켤 때마다 하나가 더 생겨 둘이 되고 셋이 됐습니다. 활동을 설명하는 선언이 두 파일에 따로 있었고, 둘이 글자 하나까지 같아야 하는데 그것을 지켜 주는 장치가 없었습니다.</p>
+<p>그리고 단추가 아무 일도 하지 않았습니다.</p>
+<p>앞의 둘은 앱의 기억을 믿지 않고 시스템에 "지금 어떤 활동이 있느냐"를 묻게 해서 고쳤습니다. 단추는 먼저 설명이 필요했습니다.</p>
+<h2>그럴듯한 설명</h2>
+<p>제가 적어 둔 설명은 이렇습니다.</p>
+<p>잠금화면은 앱이 그리지 않습니다. 앱 안에 같이 들어 있는 작은 별도 프로그램이 그립니다. 홈 화면 위젯을 그리는 것과 같은 종류라, 여기서는 위젯이라고 부르겠습니다. 앱과 위젯은 서로 다른 프로세스입니다. 서로의 메모리를 볼 수 없고 안에서 주고받는 신호도 들을 수 없습니다.</p>
+<p>제 단추는 누르면 "타이머를 멈춰라"라는 내부 신호를 보냈습니다. 단추가 위젯에 있으니 단추의 코드도 위젯에서 돈다고 생각했습니다. 위젯 안에서 보낸 신호는 앱에 닿지 않고, 그래서 아무 일도 일어나지 않는다. 눈에 보이는 것과 모두 맞아떨어졌습니다.</p>
+<p>그래서 건너갈 길을 만들었습니다. 앱과 위젯은 작은 저장 공간을 같이 씁니다. 단추가 눌리면 그 코드가 거기에 쪽지를 남깁니다. "정지, 14시 2분에 누름" 같은 것입니다. 앱은 다음에 앞으로 나올 때 쪽지를 읽습니다. 쪽지에는 10분 기한을 뒀습니다. 어제 누른 정지가 오늘 시작한 타이머를 끄면 안 되니까요. 쪽지가 기다리는 동안 단추가 죽은 것처럼 보이지 않도록 잠금화면도 그 자리에서 바꿨습니다.</p>
+<p>쪽지를 위한 테스트를 일곱 개 썼습니다. 쪽지가 한 번만 전달되는지, 가장 새것이 이기는지, 오래된 것은 버려지는지를 봤습니다. 모두 통과했습니다. 이 설명을 파일 맨 위 주석과 프로젝트 문서에 경고 표시와 함께 적어 뒀습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/belief.png" alt="8월 16일에 믿은 것과 사실" loading="lazy"></figure>
+<h2>엿새 뒤</h2>
+<p>8월 22일, 단추는 여전히 아무 일도 하지 않았습니다.</p>
+<p>그런 단추에 대한 Apple 문서에는 바로 이 일을 말하는 문장이 있습니다. "시스템은 그 앱 인텐트를 앱의 프로세스에서 실행한다. 직접 만든 앱 인텐트를 반드시 앱 타겟에 넣을 것."</p>
+<p>제가 적어 둔 것과 정반대였습니다. 단추를 그리는 것은 위젯이지만, 누르면 시스템은 앱으로 가서 거기서 단추의 코드를 돌립니다. 제 프로젝트에서 그 코드는 위젯에만 빌드되는 폴더에 있었습니다. 앱에는 들어 있지 않았습니다. 시스템은 앱에 가서 코드를 찾았고, 돌릴 것을 찾지 못했습니다.</p>
+<p>그러니 제가 만든 길은 쓰인 적이 없습니다. 쪽지를 남기는 일도 단추의 코드에 들어 있었는데, 그 코드가 어디서도 돌지 않았으니까요. 엿새 동안 앱에는 테스트도 문서도 갖춘 고침이 들어 있었습니다. 앱에 있지도 않은 문제를 위한 것이었고, 한 번도 실행되지 않았습니다.</p>
+<p>테스트가 통과한 것은 쪽지를 시험했기 때문입니다. 쪽지를 적고 다시 읽었고, 그 부분은 잘 됐습니다. 단추를 눌러 본 테스트는 없었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/days.png" alt="8월의 세 날짜" loading="lazy"><figcaption>시각은 커밋 기록에서 가져왔습니다.</figcaption></figure>
+<h2>어디를 봐야 하나</h2>
+<p>고침은 거의 아무것도 아니었습니다. 단추 셋의 코드를 두 프로그램이 함께 쓰는 폴더로 옮기고, 위젯도 그 파일을 빌드하도록 프로젝트에 한 줄을 넣었습니다. 앱은 따로 적지 않아도 가져갑니다. 양쪽에 다 있으면 시스템은 앱 쪽 것을 씁니다.</p>
+<p>제가 더 값지게 여기는 것은 확인할 방법을 찾았다는 점입니다. Xcode는 앱을 빌드할 때 그 앱이 시스템에 내놓는 동작의 목록을 적어 둡니다. 위젯에도 따로 목록이 생깁니다. 고치기 전에는 위젯의 목록에 일시정지, 재개, 정지가 있었고 앱의 목록에는 하나도 없었습니다. 이것을 읽는 데는 프로세스에 대한 이론이 필요 없습니다. 한쪽 목록에는 이름이 셋 있었고 다른 쪽에는 없었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/list.png" alt="고치기 전과 최근 빌드에서, 위젯과 앱에 적힌 단추" loading="lazy"><figcaption>아랫줄은 12월 18일에 만든 빌드의 두 목록을 검색한 결과입니다.</figcaption></figure>
+<p>이 확인법은 30초면 되는 일로 프로젝트 문서에 적어 뒀습니다. 단추가 또 조용해지면 가장 먼저 할 일입니다.</p>
+<p>그날 무엇을 확인했는지는 정확히 적어야겠습니다. 커밋에는 빌드가 통과했고, 앱의 목록에 세 이름이 들어 있었고, 테스트가 통과했다고 적혀 있습니다. 그리고 실제로 단추를 누르는 것은 확인하지 못했다고 적혀 있습니다. 제가 시뮬레이터에 쓰는 자동화로는 잠금화면 단추를 누를 수 없어서요. 이 대목은 다듬지 않고 그대로 옮깁니다.</p>
+<h2>버리지 않은 것</h2>
+<p>쪽지는 결국 쓸모가 있었습니다. 만들 때 생각한 용도는 아니었지만요.</p>
+<p>앱이 화면에 없을 때 잠금화면 단추를 누르면, 시스템은 코드를 돌리려고 앱을 뒤에서 깨웁니다. 그 순간 앱은 살아 있지만 타이머 화면은 아직 만들지 않았고, 멈추는 법을 아는 것은 그 화면 쪽입니다. 내부 신호는 나가는데 듣는 쪽이 없습니다.</p>
+<p>그래서 단추의 코드는 지금도 쪽지를 먼저 남기고 신호를 그다음에 보냅니다. 듣는 쪽이 있었다면 누른 것을 처리하고 쪽지를 지웁니다. 단추의 코드는 쪽지가 없어졌는지를 봅니다. 없어졌으면 앱이 처리한 것이고 잠금화면은 이미 사실을 보여 주고 있습니다. 쪽지가 그대로 있으면 코드가 잠금화면을 직접 바꾸고 쪽지는 나중을 위해 둡니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/note.png" alt="앱의 상태에 따라 정지를 누르면 일어나는 일" loading="lazy"><figcaption>10분 규칙은 8월 16일의 것 그대로입니다. 줄마다의 동작은 지금 코드에서 가져왔습니다.</figcaption></figure>
+<p>그림의 둘째 줄은 11월에야 채워졌습니다. 앱이 완전히 꺼진 상태에서 정지를 누르면 잠금화면의 카드는 사라져서 끝난 것처럼 보였습니다. 하지만 앱이 타이머 끝에 맞춰 걸어 둔 알림은 그대로 걸려 있었고, 멈춘 타이머인데도 제시간에 울렸습니다. 10분 안에 앱을 열지 않으면 쪽지마저 버려졌습니다. 11월 25일부터는 정지 단추가 그 알림을 직접 걷고, 다 걷을 때까지 기다립니다.</p>
+<h2>8 minutes</h2>
+<p>이튿날 카드에서 두 가지를 더 바꿨습니다.</p>
+<p>잠금화면은 저만의 초록, 주황, 빨강을 네모난 단추에 칠하고 있었는데, 앱은 사용자가 고른 테마 색과 동그란 단추를 썼습니다. 둘을 번갈아 보면 서로 다른 앱 같았습니다. 이제 카드는 앱의 색을 가져다 씁니다.</p>
+<p>다른 하나는 숫자입니다. 잠금화면의 큰 글씨에서 남은 시간이 "8 minutes"로 나왔습니다. iOS가 카운트다운을 말로 바꿔 놓아 초가 사라진 것입니다. 같은 타이머가 같은 순간 다이나믹 아일랜드의 작은 표시에는 "9:10"으로 나왔습니다. 카드가 시간을 요청하는 방식을 바꿨고, 이제는 어디서나 분과 초로 나올 것입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-buttons-in-the-wrong-process/img/ko/minutes.png" alt="잠금화면의 큰 숫자, 전과 후" loading="lazy"></figure>
+<p>"나올 것"이라고 쓴 까닭은 그 커밋도 앞의 것과 같은 식으로 끝나기 때문입니다. 색은 스크린샷으로 확인했습니다. 새 카운트다운은 시뮬레이터가 불안정해져서 화면으로 보지 못했습니다.</p>
+<h2>같은 것이 하나 더</h2>
+<p>12월 2일, 안 쓰는 코드를 치우다가 네 번째 단추 동작을 지웠습니다. 알람에서 앱을 여는 동작이었는데, 다른 셋이 예전에 가졌던 것과 같은 결함이 있었습니다. 위젯에만 빌드돼 있어서 한 번도 동작한 적이 없습니다.</p>
+<p>8월 22일의 고침에는 코드 주석 세 군데를 바로잡는 일도 들어 있었습니다. 셋 다 단추는 위젯에서 돈다고 적고 있었습니다. 그중 가장 새것은 엿새 전에 제가 우회로를 설명하려고 직접 쓴 것입니다.</p>
+<p><a href="https://m1zz.github.io/Rereminder/ko/?ct=blog-ko">두번알림</a>은 무료로 받을 수 있습니다. 타이머를 걸고, 폰을 잠그고, 일시정지를 눌러 보세요. 숫자가 계속 줄어든다면 저에게 알려 주시면 좋겠습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

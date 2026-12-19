@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/">
+<title>El cierre que necesitaba un pronóstico para ocurrir</title>
+<meta name="description" content="El pronóstico del tiempo de mi app falló en cada arranque durante once días, y el código se encogió de hombros cada vez. Inventar un pronóstico destapó dos errores en una tarde.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El cierre que necesitaba un pronóstico para ocurrir">
+<meta property="og:description" content="El pronóstico del tiempo de mi app falló en cada arranque durante once días, y el código se encogió de hombros cada vez. Inventar un pronóstico destapó dos errores en una tarde.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SkyDex/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "El cierre que necesitaba un pronóstico para ocurrir", "description": "El pronóstico del tiempo de mi app falló en cada arranque durante once días, y el código se encogió de hombros cada vez. Inventar un pronóstico destapó dos errores en una tarde.", "datePublished": "2027-03-14", "dateModified": "2027-03-14", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SkyDex/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SkyDex", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6802295390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/skydex-eleven-days-of-no-forecast/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>El cierre que necesitaba un pronóstico para ocurrir</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-14">14 de marzo de 2027</time></p>
+<p>"Nada que decir y nada que mostrar. El tablero ya está dibujando algo razonable".</p>
+<p>Es un comentario que escribí en agosto, dentro del fragmento de código que se ejecuta cuando no llega el pronóstico del tiempo. Es una frase perfectamente tranquila. También es la razón por la que, durante once días, mi app no consiguió un pronóstico en ningún arranque y yo no me enteré.</p>
+<p>Hago <a href="https://m1zz.github.io/SkyDex/en/?ct=blog-es">SkyDex</a>, una app para coleccionar los colores del cielo. En sus primeras semanas también le preguntaba al servicio meteorológico de Apple por el día de hoy, para poder decir una frase útil encima del obturador: viene lluvia, cuándo se despejará, qué hora será la más clara. Sobre el final de esa función escribí en un artículo anterior. Esta es la parte que dejé fuera, la de lo que un fallo que no ves le hace a todo lo que se construye encima.</p>
+<h2>Una forma educada de fallar</h2>
+<p>El pronóstico era un extra agradable. Si no llegaba, el tablero funcionaba igual, porque sus colores nunca dependieron del tiempo. Así que escribí el camino del fallo para que fuera educado. Había dos peticiones, una para el pronóstico y otra para la línea de atribución de Apple. Si cualquiera fallaba, la app capturaba el error, no decía nada y seguía adelante.</p>
+<p>Desde fuera, un teléfono que no podía llegar al servicio meteorológico se veía exactamente igual que un teléfono sin conexión. Y estar sin conexión es normal. Nadie reporta eso como un error.</p>
+<p>La primera señal de que algo iba mal vino de App Review, y no era sobre el fallo en absoluto.</p>
+<h2>Arreglar la parte que podían ver</h2>
+<p>La app fue rechazada por no mostrar con claridad la atribución meteorológica de Apple. Tenían razón. La atribución era una línea de texto simple al final de una hoja a la que solo llegabas tocando una bolita vacía. Ni siquiera era la marca de Apple, que el servicio meteorológico te entrega como imagen. Yo solo usaba el enlace a la página legal.</p>
+<p>La tarde del 21 de agosto la rehíce. Ahora la atribución se pide primero, como la propia marca de Apple, y si no llega, el pronóstico ni se solicita. Esa regla vive en un solo lugar, así que ninguna pantalla puede mostrar datos de Apple sin el nombre de Apple al lado. La marca aparece solo donde aparece un pronóstico: junto a la frase sobre el obturador y en la hoja de la bolita vacía.</p>
+<p>Luego quise ver dónde quedaba la marca en realidad, y no pude. No había ningún pronóstico al lado del cual ponerla. Cuando fui a investigar, el panel de desarrollador mostraba que la app había hecho cero peticiones meteorológicas con éxito. En toda su vida.</p>
+<h2>Tomar prestado un cielo que no existía</h2>
+<p>Así que inventé uno. Solo en las compilaciones de depuración, si la petición real volvía vacía, la app metía uno de relleno: 40% de nubes, todo el día. Un pronóstico real siempre le ganaría. Junto a la marca, un texto rojo decía qué mitad era inventada. La primera línea del commit es una advertencia para mí mismo en negrita: esto hay que revertirlo antes de que la app vaya a la tienda. Aunque fuera inalcanzable desde una compilación para la tienda, no quería dejar por ahí código que algún día pudiera poner el nombre de Apple en un tiempo que Apple nunca pronosticó.</p>
+<p>En el mismo commit añadí una línea de registro en los dos lugares donde se tragaban los fallos. La nota del commit lo dice claramente: sin esas líneas, lo de cero peticiones fue un descubrimiento tardío en vez de algo que habría sabido desde el principio.</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/evening.png" alt="La tarde del 21 de agosto, por hora de commit" loading="lazy"><figcaption>Dos de los arreglos eran sobre la atribución. Dos eran errores con los que tropezó el pronóstico falso. Una línea era la verdadera razón.</figcaption></figure>
+<p>Con un pronóstico en pantalla, aunque fuera falso, la app empezó a tomar caminos que nunca había tomado. Esa tarde se rompieron dos de ellos.</p>
+<h2>Las once de la noche</h2>
+<p>La frase sobre el obturador miraba las horas que quedaban del día. El código de "las horas que quedan" contaba desde la hora siguiente hasta 23, usando el rango cerrado de Swift, el de los tres puntos.</p>
+<p>A las 11 de la noche, la hora siguiente es 24. Un rango de 24 hasta 23 va hacia atrás. En Swift eso no es una lista vacía, es un cierre inesperado. Había un filtro al final de esa línea para descartar todo lo que pasara de 23, y no podía ayudar, porque la app se cierra antes de que exista la lista que el filtro tendría que mirar.</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/hours.png" alt="Las horas que quedan, calculadas con la línea antigua y con la nueva" loading="lazy"><figcaption>Ejecuté las dos versiones de verdad. La antigua va bien hasta la última hora del día.</figcaption></figure>
+<p>El arreglo son dos caracteres: contar hasta 24, sin incluirlo. De 24 hasta justo antes de 24 es un rango vacío perfectamente válido, y la línea siguiente ya sabía qué hacer con eso. Si quedan menos de dos horas, no hay nada que valga la pena decir.</p>
+<p>Este cierre le habría tocado a cualquiera, a las 11 de la noche, cualquier día en que el pronóstico funcionara. Nunca había ocurrido solo porque el pronóstico nunca había funcionado. Si Apple hubiera empezado a responder una tarde cualquiera, eso habría sido lo primero en romperse.</p>
+<h2>Preguntar dos veces</h2>
+<p>El segundo error estaba en el registro que acababa de activar. Cada arranque pedía el pronóstico dos veces en el mismo segundo, para dos lugares distintos.</p>
+<p>Cuando se abría el tablero, preguntaba de inmediato, usando la ubicación que tuviera. En un primer arranque es una provisional, que resulta ser Seúl. Un momento después el teléfono averiguaba dónde estaba de verdad, la ubicación cambiaba y eso disparaba una segunda petición. Cada petición sale de un cupo limitado, y la primera era para la ciudad equivocada, salvo que estuvieras en Seúl por casualidad.</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/requests.png" alt="Un arranque antes del arreglo y después" loading="lazy"><figcaption>Ahora la app espera. O llega la ubicación o la persona dice que no, y cualquiera de las dos es una respuesta definitiva.</figcaption></figure>
+<p>El arreglo fue dejar que la ubicación dijera que todavía estaba esperando. Mientras pudiera llegar una respuesta real y no hubiera un lugar guardado que usar en su sitio, el tablero no preguntaba. Los dos finales cuentan. Que llegue una ubicación es una respuesta, y una negativa es igual de definitiva, y en ese momento la provisional deja de ser temporal.</p>
+<p>Esa misma tarde también agrandé la marca. Estaba dibujada a 14 puntos, pero la marca de Apple lleva un margen dentro de la imagen, así que las letras salían a unos 8 o 9 puntos, y con una opacidad del 65%. Pasó a 18 puntos, ahora crece cuando agrandas el texto del teléfono, y la opacidad subió al 80%. Me di cuenta de que un tamaño fijo encoge solo para quienes lo necesitan grande, porque todo alrededor crece y la atribución se queda igual.</p>
+<h2>La verdadera razón</h2>
+<p>A las 10:49 de esa noche el propio registro del teléfono dijo por fin por qué nunca había llegado nada. Fallaba la petición de un token de seguridad al servicio meteorológico de Apple. La petición de la atribución funcionaba bien, así que la red y el framework estaban vivos. Solo se rechazaba el token.</p>
+<p>Comprobé lo que pude comprobar. El permiso para el servicio meteorológico estaba en la app firmada y en el perfil de aprovisionamiento, y ese perfil se había emitido siete minutos antes del fallo. Todo lo local estaba en orden. Lo que quedaba vivía en mi cuenta de desarrollador, y eso no lo arregla el código. Mis notas enumeran los sospechosos en orden y qué probar con cada uno.</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/chain.gif" alt="Lo que hacía cada arranque, paso a paso" loading="lazy"><figcaption>La regla era correcta. También significaba que quien revisaba nunca podría ver aquello por lo que preguntaba.</figcaption></figure>
+<p>Aquí es donde se juntaron las dos mitades de la tarde. La regla que había escrito a las 8:23, sin atribución no hay pronóstico, también iba en el otro sentido: sin pronóstico, no hay atribución. El teléfono de quien revisara toparía con el mismo fallo del token, no mostraría pronóstico y, por lo tanto, no mostraría la marca. Por bien que la colocara y la dimensionara, nadie la vería jamás.</p>
+<h2>Quitarlo</h2>
+<p>Entonces la app fue rechazada otra vez, por la misma norma. Esta vez el mensaje no era "falta la atribución". Era "tu app parece usar el servicio meteorológico y no podemos confirmarlo, envía una grabación o dinos que no lo usa".</p>
+<p>No podía enviar una grabación de algo que nunca había aparecido. El 23 de agosto quité el pronóstico: cinco archivos, el permiso y las conexiones que existían solo para servirlo. Comprobé que la app compilada ya no enlazaba el framework meteorológico en absoluto. La hoja de la bolita vacía, que antes describía el pronóstico de hoy, ahora dice simplemente que su color es el que tiene un cielo despejado a esa hora.</p>
+<p>El pronóstico falso nunca se revirtió. Se fue con todo lo demás en el mismo borrado, y solo por eso me quedo tranquilo de que ya no está. La versión completa, con la atribución bien hecha, está en una rama, por si algún día se resuelve lo de la cuenta.</p>
+<h2>Ahora</h2>
+<p>Hoy no hay tiempo meteorológico en SkyDex. El tablero está hecho de cuarenta y ocho colores fijos de cielo y nunca lo necesitó.</p>
+<p>Lo que conservaría de esa semana es la nota del commit del pronóstico falso. Dejar que la app siguiera después de un fallo estaba bien. Seguir sin una palabra en ningún sitio es lo que convirtió cero peticiones con éxito en una sorpresa el día once.</p>
+<p><a href="https://m1zz.github.io/SkyDex/en/?ct=blog-es">SkyDex está en el App Store</a>, con el tablero gratis. Si quieres saber si vale la pena esperar el atardecer de mañana, tendrás que mirar hacia arriba.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

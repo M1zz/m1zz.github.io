@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rereminder-the-wall-and-the-presenters/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rereminder-the-wall-and-the-presenters/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rereminder-the-wall-and-the-presenters/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/">
+<title>I put the paywall in front of the only people who would pay</title>
+<meta name="description" content="For six months my timer charged by the bell. I changed the number four times before I saw that the bells were the wrong thing to count.">
+<link rel="canonical" href="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I put the paywall in front of the only people who would pay">
+<meta property="og:description" content="For six months my timer charged by the bell. I changed the number four times before I saw that the bells were the wrong thing to count.">
+<meta property="og:url" content="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rereminder/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "I put the paywall in front of the only people who would pay", "description": "For six months my timer charged by the bell. I changed the number four times before I saw that the bells were the wrong thing to count.", "datePublished": "2027-04-26", "dateModified": "2027-04-26", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rereminder/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rereminder", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6752551268"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/rereminder-the-wall-and-the-presenters/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/rereminder-the-wall-and-the-presenters/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rereminder-the-wall-and-the-presenters/" hreflang="es">Español</a></nav>
+<article>
+<h1>I put the paywall in front of the only people who would pay</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-26">April 26, 2027</time></p>
+<p>You're giving a thirty-minute talk tomorrow. You'd like your phone to nudge you at ten minutes to go, again at five, and once more at one. In March, in my timer app, the first of those bells cost nothing. When you tapped to add the second, a screen came up asking for money.</p>
+<p>Someone else had the same app open that day, running 25 minutes of work with one bell near the end. They never met that screen, that day or any other.</p>
+<p>The app is <a href="https://m1zz.github.io/Rereminder/en/?ct=blog-en">Rereminder</a>, a timer that rings before the end as well as at the end. This is about how I charged for it. I tried five rules in six months, and the first four were the same mistake with a different number in it.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/wall.gif" alt="The same two timers set up under five versions of the rules" loading="lazy"><figcaption>A pomodoro and a talk, under each rule the app has had. The outcomes come from running the rules, which I copied out of each version of the code.</figcaption></figure>
+<h2>Charging by the bell</h2>
+<p>Purchases arrived on February 21. The free version allowed two bells before the end, and Pro allowed as many as you wanted. Pro also had custom alert messages and label colours, which are the sort of thing an app locks when it doesn't yet know what it's selling.</p>
+<p>Nine days later I decided the free version was too generous. The note on that change says that people weren't buying because free already covered them, and that the app should lock things that change how you use it. So presentation mode and overtime tracking moved to Pro, the messages and colours became free, and the bell limit went from two to one.</p>
+<p>The logic of that last part is easy to follow. The app is about getting more than one warning, so one warning is free and the rest is the product.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/limits.png" alt="The free bell limit from February to August" loading="lazy"><figcaption>Dates are from the commit log.</figcaption></figure>
+<h2>Five more tries</h2>
+<p>In May I softened it by giving the extra bells a trial. You could start five timers with more bells than the limit. After that a paywall appeared with a second button on it, "Try 5 more times". After ten there was only the price.</p>
+<p>It was still a count. I'd added a second count on top of the first.</p>
+<h2>A number that would have fooled me</h2>
+<p>On August 22 I sat down to decide the limit properly, and found I had nothing to decide it with.</p>
+<p>The app counts, without knowing who you are, how many bells people set. The obvious thing was to look at that for free users and see what they wanted. Then I noticed what the figure would say. Free users were capped at one bell, so a chart of free users would show nearly everybody on one bell. I would have read that as proof that one is plenty. It would have been a chart of my own rule.</p>
+<p>The only people whose bell counts weren't squeezed by the limit were the ones who had already paid. So I split the figure by plan, and wrote the test down beside it: if paying users mostly set far more bells than the limit, the limit can go up and there's still something to sell.</p>
+<p>Eleven minutes later I raised the limit back to two. The reasoning in that commit is the closest I'd come so far to the real problem. With one bell, the sentence "it warns you several times" isn't true. One warning before the end is something the clock app already does. People were meeting the wall before they'd had the thing the app is for.</p>
+<p>I added one more softener that day. If you hit the limit, the app let you through once a day and told you it would be Pro next time. I noted that the only way to judge the idea was whether people who got that pass paid later.</p>
+<p>It was in the code for eight days.</p>
+<h2>Who was at the wall</h2>
+<p>On August 30 I stopped adjusting the number and looked at who it stopped.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/who.png" alt="When each kind of user first sees the paywall, under five rule versions" loading="lazy"><figcaption>Bells per timer down the side, rule versions across the top.</figcaption></figure>
+<p>Read the bottom row. Someone who needs three bells is dividing time into parts. That's a person giving a talk, teaching a class or running a workshop, and under every rule from February to May they reached the paywall on the first day or the sixth. Now read the top row. Someone who needs one bell never reached it at all.</p>
+<p>Under the two-bell rules the pomodoro user and the person timing a meeting both passed through untouched. In the spring, under the one-bell rule, everyone who wanted a second warning was stopped, which is everyone who had installed the app for its actual purpose.</p>
+<p>I'd had it the wrong way round. The people most likely to pay for a talk timer are the ones who give talks, and they were the ones I turned away before the app had done anything for them. The people who would never need to pay were the only ones getting the full experience. And what they were getting, with one bell, was close to the timer already on their phone.</p>
+<p>Nobody pays for an app they've stopped opening. The wall stood right where the reason to keep opening it was.</p>
+<h2>Selling a different thing</h2>
+<p>So the bells became free, all of them. The limit, the trial on it and the once-a-day pass were deleted the same afternoon.</p>
+<p>That left the question of what Pro was. Forty-five minutes later I had one sentence for it, and it went on the paywall as the headline.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/sold.png" alt="What the paywall said and sold in March and at the end of August" loading="lazy"></figure>
+<p>The idea was that a presenter's real work is in the setup. You work out your sections and your bells once, and you want them back next week. So saving and loading templates became the paid part, along with getting your last setup back on the dial when you reopen the app. Session mode sat in the same purchase, where each section has a name and your notes. I renamed that from presentation mode, because a Pilates teacher doesn't read "presentation" as meaning them.</p>
+<p>Two things I left free on purpose. The watch and Mac apps stayed free, since a timer buzzing on a teacher's wrist in the middle of a class is the only advertising this app gets. And the app kept quietly storing a free user's last setup even though it wouldn't show it to them, so that it would be there the moment they paid.</p>
+<h2>What the change took from people</h2>
+<p>I had moved the wall, and I hadn't thought about the people who were already inside the old one.</p>
+<p>Before August 30, free users could save three templates and their dial came back the way they'd left it. After it, both were Pro. They gained unlimited bells and lost two things they had been using, and the app told them nothing. People who had bought Pro earlier got a screen explaining what was changing for them. The free users were the only group who didn't get one.</p>
+<p>On September 17 I wrote that screen. It lists what you gained, what moved to Pro, what stayed and why, in that order. My notes from that day say that explaining without giving anything back reads as "you've lost this, please pay". So templates made before the change load for free again. On the same day I gave the app a budget for mentioning Pro at all: three times per install, once per place, and never twice within three days.</p>
+<h2>Asking later</h2>
+<p>The last move, on November 1, was about when to ask.</p>
+<p>An install now gets everything, with no walls and no mention of Pro, until it reaches a threshold. I wrote the threshold carefully, because I'd been here before. If it counted timers, someone doing four pomodoros a day would reach it in days, and a teacher with three classes a week would reach it last. That's the August mistake again. So it counts different days on which you finished a timer, fourteen of them, or five finished sessions, whichever comes first.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/days.png" alt="When a pomodoro user and a teacher reach the first mention of paying" loading="lazy"><figcaption>Worked out from the two thresholds in the code. The top half is the version I didn't build.</figcaption></figure>
+<p>After the threshold, the free app is wider than it was in September. Your last setup comes back. Saved templates load. Overtime is free. You can save three new templates, and you see the last thirty days of history along with everything from before the threshold. The paid plans are for what piles up, which is unlimited templates and full history, and for session mode, which you can run five times first and five more if you ask.</p>
+<p>So "the app remembers your setups" lasted about two months as the thing behind the wall. I don't mind that. It was the first sentence that described what a presenter would pay for, and moving half of it to free was a much smaller step than finding it.</p>
+<figure><img src="https://m1zz.github.io/notes/rereminder-the-wall-and-the-presenters/img/app.png" alt="Setting three bells, session mode, and a session running" loading="lazy"><figcaption>Rereminder today. The left screen is the one that used to stop at one bell.</figcaption></figure>
+<h2>What I can't tell you</h2>
+<p>Whether it worked. I'm not going to print sales figures, and without them all I could say is "better" or "worse". I'd rather say nothing than that.</p>
+<p>I can tell you what I'd check first next time, before touching any number. I'd take two real people, one who uses the app for what it's for and one who uses it like the timer they already own. Then I'd walk both through the rules by hand and see which one gets stopped. I changed the number four times before I did that.</p>
+<p><a href="https://m1zz.github.io/Rereminder/en/?ct=blog-en">Rereminder</a> is free to download, and so is every bell you add to it. Where the limit used to be in the code there's now a comment, telling whoever reads it not to bring it back.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

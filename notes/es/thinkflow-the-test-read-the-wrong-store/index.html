@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/">
+<title>La prueba nunca leyó mi archivo</title>
+<meta name="description" content="Una prueba del plan anual de mi app fallaba de vez en cuando. Culpé al simulador, luego a un ajuste de un archivo y luego a la propia app. Solo una de esas culpas estaba equivocada, y fue la primera.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La prueba nunca leyó mi archivo">
+<meta property="og:description" content="Una prueba del plan anual de mi app fallaba de vez en cuando. Culpé al simulador, luego a un ajuste de un archivo y luego a la propia app. Solo una de esas culpas estaba equivocada, y fue la primera.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ThinkFlow/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "La prueba nunca leyó mi archivo", "description": "Una prueba del plan anual de mi app fallaba de vez en cuando. Culpé al simulador, luego a un ajuste de un archivo y luego a la propia app. Solo una de esas culpas estaba equivocada, y fue la primera.", "datePublished": "2027-03-18", "dateModified": "2027-03-18", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ThinkFlow/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ThinkFlow", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779270691"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/thinkflow-the-test-read-the-wrong-store/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>La prueba nunca leyó mi archivo</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-18">18 de marzo de 2027</time></p>
+<p>El 1 de diciembre le di a una de las pruebas de mi app una salida. Si no conseguía que una compra quedara registrada después de tres intentos, se detenía, llamaba al problema «el entorno del simulador» y se marcaba como omitida. Ni aprobada ni fallida. Omitida.</p>
+<p>Lo que estaba omitiendo resultó ser la señal más clara del verdadero problema. La prueba nunca había leído la tienda que yo había escrito para ella.</p>
+<p>La app es <a href="https://m1zz.github.io/ThinkFlow/en/?ct=blog-es">ThinkFlow</a>, una app de notas para ideas que necesitan más de una sentada. Desde el 7 de noviembre tiene un plan de pago. Puedes tener cinco hilos gratis, y Pro te da todos los que quieras, más widgets y un temporizador para pensar en la pantalla de bloqueo. Pro se ofrece semanal, mensual, anual o de por vida.</p>
+<p>Esto trata de la prueba que comprueba eso, y de las tres cosas distintas a las que culpé cuando fallaba.</p>
+<h2>Una tienda de mentira</h2>
+<p>No puedes gastar dinero de verdad cada vez que quieres comprobar una pantalla de compra. Por eso Apple te deja escribir un pequeño archivo que describe tus productos: sus nombres, precios, periodos de suscripción y ofertas. Cuando una prueba abre ese archivo, obtiene una tienda de mentira. Comprar es instantáneo y gratis, y puedes hacer borrón y cuenta nueva entre una prueba y otra.</p>
+<p>El archivo de ThinkFlow entró con el plan de pago el 7 de noviembre, junto con un conjunto de pruebas. La mayoría comprueba reglas que no necesitan ninguna tienda, como el límite de cinco hilos. Unas pocas usan la tienda de mentira. Una comprueba que todos los productos que vende la app estén en el archivo, y que el plan anual venga con la oferta que le da el archivo: el primer año a mitad de precio. Otra compra el plan anual y comprueba que se abre Pro.</p>
+<p>Durante tres semanas eso era todo lo que sabía de ellas. Estaban ahí.</p>
+<h2>El primer diagnóstico: el simulador</h2>
+<p>El 1 de diciembre la prueba de la compra anual fallaba con tanta frecuencia que me senté con ella.</p>
+<p>El síntoma era extraño. La prueba compraba el plan anual y luego buscaba un registro de la compra, y no había ninguno. La lista de transacciones estaba vacía. El error decía que no había cuenta. Comprar algo que no deja rastro parecía un mal día de la tienda de mentira.</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/diagnoses.png" alt="Tres tarjetas: 1, 8 y 18 de diciembre, cada una con lo que se culpó y lo que se cambió" loading="lazy"><figcaption>De los commits. La primera tarjeta es la única que culpó a algo de fuera del proyecto.</figcaption></figure>
+<p>Así que escribí la prueba para que se las arreglara. Intenta la compra. Si no hay registro, inténtalo de nuevo, hasta tres veces. Si sigue sin haber nada, omítela, porque sin compra no hay nada que juzgar. Y si hay un registro pero Pro no se abre, falla de todos modos, porque eso sería culpa de la app.</p>
+<p>Es una regla que suena razonable. Separa «la máquina de pruebas me falló» de «mi app está rota», y solo informa de lo segundo. El problema es que decide cuál es cuál solo por el síntoma. Yo había decidido que una lista vacía significaba la máquina.</p>
+<p>Tres días después hice un cambio más, y ese sí era correcto: las pruebas que usan la tienda de mentira ahora se omiten cuando se ejecutan en un iPhone de verdad. El archivo vive en el proyecto, en mi Mac, y un teléfono que ejecuta las pruebas no puede verlo.</p>
+<h2>El segundo diagnóstico: un valor en un archivo</h2>
+<p>El 8 de diciembre apareció la verdadera razón, y llevaba ahí desde el primer día.</p>
+<p>El archivo de la tienda de mentira tiene al final una pequeña sección de ajustes. La mayoría son cuestiones de orden. Una entrada es un identificador interno de la app, y en el archivo de ThinkFlow estaba puesta en «0».</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/line.png" alt="La línea de ajustes del archivo de StoreKit antes y después del 8 de diciembre" loading="lazy"><figcaption>El único cambio de ese commit. Los productos y los precios no se movieron.</figcaption></figure>
+<p>Un valor ahí les dice a las herramientas de Apple que ese archivo es una copia vinculada a la configuración real de productos en App Store Connect, y no un archivo que escribiste tú. Así que StoreKit no usaba lo que había en el archivo. Pasaba de largo por la tienda de mentira hasta la tienda de pruebas de la propia Apple, el sandbox, y le mostraba a la prueba los productos configurados allí.</p>
+<p>Esos productos son bastante reales, pero no son los de mi archivo.</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/paths.png" alt="De dónde creía la prueba que sacaba los productos, y de dónde los sacaba en realidad" loading="lazy"><figcaption>Del commit del 8 de diciembre. Cada línea del recuadro rosa era un síntoma que yo había visto.</figcaption></figure>
+<p>El sandbox daba los precios en dólares. Su plan anual no tenía descuento de primer año, así que fallaba la comprobación de la mitad de precio. Y cuando la prueba compraba allí una suscripción, recibía «no hay cuenta». La lista vacía de transacciones de la que había culpado al simulador una semana antes era esto.</p>
+<p>El arreglo fue dejar ese valor vacío. Entonces el archivo se lee como lo que es, un archivo local, y la prueba ve la tienda para la que se escribió. La comprobación de la mitad de precio y la prueba de la compra anual volvieron a ejecutarse como debían.</p>
+<p>Pon las dos semanas una al lado de la otra y el primer parche se ve distinto. La regla era omitir la prueba cuando la compra de una suscripción no dejara registro. El sandbox daba exactamente eso, todas las veces. Así que la condición que había construido para reconocer una máquina caprichosa era la condición que aparecía cuando la prueba hablaba con la tienda equivocada. Durante una semana, la señal más clara del problema se informó como una prueba omitida.</p>
+<h2>El tercer diagnóstico: la app llegó antes</h2>
+<p>Diez días después, el 18 de diciembre, la comprobación de productos volvió a fallar. No siempre. Solo a veces, y más cuando la Mac estaba ocupada.</p>
+<p>Esta vez el archivo estaba bien. El problema era la app.</p>
+<p>Cuando una prueba se ejecuta, no lo hace por su cuenta. Primero arranca la app, y la prueba corre dentro de ella. Y cada vez que ThinkFlow pasa al frente, le pide a Apple los productos más recientes y comprueba tus compras, por si compraste Pro en otro dispositivo o recibiste un reembolso. Para una persona, eso es lo que debe hacer. Cuando es una prueba la que abre la app, significa que la app le está pidiendo productos al sandbox real en el mismo momento en que la prueba monta su tienda de mentira.</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/race.gif" alt="Dos ejecuciones de la misma prueba, una en una máquina tranquila y otra en una ocupada" loading="lazy"><figcaption>Dibujado a partir de la explicación del commit del 18 de diciembre, no medido. Lo que importa es el orden de las barras, no su longitud.</figcaption></figure>
+<p>En una máquina tranquila, la prueba solía conseguir primero su propia tienda. En una ocupada, la petición de la app podía llegar antes, se tomaba el plan anual del sandbox, y otra vez no había primer año a mitad de precio.</p>
+<p>El arreglo fue pequeño. Si a la app la ha abierto una prueba, no va a buscar productos cuando pasa al frente. En todos los demás casos sigue haciéndolo.</p>
+<h2>El mismo síntoma, tres veces</h2>
+<p>Mira otra vez las tarjetas y algo salta a la vista. El síntoma del 8 de diciembre y el del 18 eran el mismo: la prueba veía un plan anual sin descuento de primer año. Las dos veces la causa también era la misma. Algo que no era mi archivo le estaba respondiendo a la prueba. La primera vez fue un ajuste que la mandaba al sandbox. La segunda fue la app, que iba allí por su cuenta.</p>
+<p>Y el síntoma del 1 de diciembre, la compra sin registro, venía también del mismo sitio. Las tres veces, la prueba fue sincera sobre lo que veía. Era yo quien seguía dando por hecho que miraba adonde yo le había señalado.</p>
+<p>El 18 de diciembre las pruebas pasaron a formar parte de una lista corta de cosas que tienen que funcionar en cada versión. La de las compras dice: cinco hilos gratis, una propina que no desbloquea nada y un plan anual que muestra el precio de su primer año y abre Pro cuando lo compras. Cada una de esas comprobaciones se ejecuta contra la tienda de mentira. Hicieron falta tres intentos para asegurarse de que esa es la tienda que de verdad ve.</p>
+<p><a href="https://m1zz.github.io/ThinkFlow/en/?ct=blog-es">ThinkFlow se puede descargar gratis</a>, y los primeros cinco hilos no cuestan nada. En algún lugar del proyecto hay un pequeño archivo que se hace pasar por una tienda, y últimamente las pruebas sí lo están leyendo.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

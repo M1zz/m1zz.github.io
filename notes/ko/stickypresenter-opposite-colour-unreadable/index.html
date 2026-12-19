@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-opposite-colour-unreadable/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-opposite-colour-unreadable/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-opposite-colour-unreadable/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/">
+<title>새빨간색은 어두운 색이다</title>
+<meta name="description" content="슬라이드 색을 따라 입고 숫자는 보색으로 칠하는 타이머를 만들었다. 배경 3,960개에 대 보니 거의 절반에서 숫자가 사라졌다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/stickypresenter-opposite-colour-unreadable/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="새빨간색은 어두운 색이다">
+<meta property="og:description" content="슬라이드 색을 따라 입고 숫자는 보색으로 칠하는 타이머를 만들었다. 배경 3,960개에 대 보니 거의 절반에서 숫자가 사라졌다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/stickypresenter-opposite-colour-unreadable/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "새빨간색은 어두운 색이다", "description": "슬라이드 색을 따라 입고 숫자는 보색으로 칠하는 타이머를 만들었다. 배경 3,960개에 대 보니 거의 절반에서 숫자가 사라졌다.", "datePublished": "2027-04-20", "dateModified": "2027-04-20", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/stickypresenter-opposite-colour-unreadable/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/stickypresenter-opposite-colour-unreadable/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-opposite-colour-unreadable/" hreflang="es">Español</a></nav>
+<article>
+<h1>새빨간색은 어두운 색이다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-04-20">2027년 4월 20일</time></p>
+<p>새빨간색 옆에 그늘진 연못 같은 탁한 청록을 놓아 보세요. 색 고르는 창에서는 빨강이 두 배 밝다고 나옵니다. 눈이 실제로 받아들이는 빛으로 재면 둘은 거의 똑같습니다. 그 청록 위에 빨간 숫자를 쓰면 숫자가 사라집니다.</p>
+<p>이걸 알게 된 건 제 타이머가 정확히 그렇게 했기 때문입니다. 어느 슬라이드에나 어울리게 하려고 기능을 만든 바로 그날 오후였습니다.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">StickyPresenter</a>는 발표하는 사람을 위한 Mac 앱입니다. 슬라이드 위에 메모와 남은 시간을 띄워, Keynote를 벗어나지 않고 시간을 볼 수 있게 합니다. 남은 시간은 작은 정사각형 창에 뜨고, 보통 프로젝터 화면 한쪽 구석에 있어서 청중도 함께 봅니다. 이 글은 그 네모가 무슨 색이어야 하느냐는 이야기입니다.</p>
+<h2>슬라이드의 색을 빌리다</h2>
+<p>8월 19일, 시스템 · 밝게 · 어둡게 다음에 네 번째 테마를 넣었습니다. 이름은 카멜레온입니다.</p>
+<p>생각은 단순했습니다. 타이머가 뒤에 깔린 화면의 색을 읽어 자기 배경으로 씁니다. 숫자와 시간이 흐르는 링은 색상환 반대편의 색, 보색으로 칠해서 눈에 띄게 합니다. 남색 슬라이드에는 앰버색 숫자, 빨간 슬라이드에는 청록 숫자.</p>
+<p>색을 읽는 건 쉬운 쪽입니다. 0.9초마다 타이머 밑의 화면을 가로세로 24픽셀로 아주 작게 찍어 색 하나로 평균 냅니다. 슬라이드가 넘어가는 속도를 따라가기엔 충분하고 배터리에는 거의 부담이 없습니다. 이때 타이머는 자기 자신을 사진에서 빼야 합니다. 빼지 않으면 자기 배경을 읽고, 그 색으로 칠하고, 그걸 또 읽습니다.</p>
+<p>보색만으로는 안 된다는 건 알고 있었습니다. 색상은 반대여도 밝기가 같으면 하나 위에 다른 하나를 읽을 수 없습니다. 그래서 첫 버전은 숫자의 밝기도 반대쪽 끝으로 밀었습니다. 어두운 슬라이드면 숫자를 최대 밝기로, 밝은 슬라이드면 낮게. 회색이나 흰 슬라이드처럼 반대편이 없는 화면에서는 검정이나 흰색을 썼습니다.</p>
+<p>이 버전은 오후 4시 조금 전에 앱에 들어갔습니다.</p>
+<h2>두 시간 뒤</h2>
+<p>내보내기 전에, 손에 있던 슬라이드 몇 장이 아니라 배경색을 넓게 펼쳐 놓고 대 봤습니다. 배경마다 타이머가 칠할 색을 셈하고 둘 사이의 명암비를 쟀습니다.</p>
+<p>명암비는 비율입니다. 1대1이면 두 색의 밝기가 같아 글자가 안 보입니다. 흰 바탕의 검은 글자가 21대1입니다. 글자가 읽히는 흔한 기준은 4.5대1입니다.</p>
+<p>그날 저녁 메모에는 3,960개 조합을 확인했고 그중 45.8%가 4.5대1에 못 미쳤다고 적혀 있습니다. 최악은 1.00이었습니다. 어떤 슬라이드에서는 숫자와 배경의 밝기가 똑같았습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/img/ko/slides.gif" alt="같은 슬라이드 여섯 장에 규칙 셋" loading="lazy"><figcaption>첫 칸은 단순한 생각으로, 앱에 들어간 적이 없습니다. 가운데가 그날 오후 버전입니다. 3:1 미만은 주황.</figcaption></figure>
+<p>이 글을 쓰면서 오후 버전을 옛 코드에서 그대로 옮겨, 크기가 같은 격자에 돌려 봤습니다. 색상 36가지, 채도 11단계, 명도 10단계입니다. 4.5대1 미만이 42.6%, 3대1 미만이 전체의 4분의 1이었습니다. 메모에는 격자를 어떻게 나눴는지가 없어 소수점까지 맞지는 않습니다. 최악은 똑같이 1.00입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/img/ko/rates.png" alt="규칙마다 얼마나 자주 못 미치나" loading="lazy"><figcaption>이 글을 위해 배경색 3,960개에 다시 돌렸습니다. 그냥 보색은 거의 모든 슬라이드에서 쓸모가 없습니다.</figcaption></figure>
+<h2>빨간 숫자가 사라진 까닭</h2>
+<p>최악의 경우들에는 공통점이 있었습니다. 어두운 청록 슬라이드를 예로 들면, 첫 버전은 슬라이드가 어둡다고 보고 숫자를 최대 밝기로 올렸습니다. 청록의 반대편은 빨강이니 타이머는 밝은 빨강을 칠했습니다.</p>
+<p>문제는 색 고르는 창의 "밝기"가 눈에 보이는 밝기가 아니라는 데 있습니다. 그 슬라이더는 그 색을 얼마나 켰는지를 말합니다. 최대 밝기의 순수한 빨강도 우리 눈에는 대부분 어둡습니다. 눈은 빨강이나 파랑보다 초록에 훨씬 민감하니까요. 그 청록 슬라이드에는 초록이 많았습니다. 제대로 재면 밝은 빨강과 탁한 청록이 내는 빛의 양이 같습니다.</p>
+<p>"숫자를 밝은 끝으로 밀어라"는 빛에 관한 규칙처럼 들렸지만 실은 슬라이더에 관한 규칙이었습니다. 많은 색 짝에서는 둘이 대충 맞습니다. 맞지 않는 곳에서 타이머가 사라졌습니다. 예외를 하나씩 더할 수도 있었습니다. 그보다 짐작을 그만두는 편이 나아 보였습니다.</p>
+<h2>빨강을 전부 대 보기</h2>
+<p>그날 저녁, 첫 버전에서 두 시간쯤 뒤에 짐작을 찾기로 바꿨습니다.</p>
+<p>여전히 반대편 색상을 씁니다. 다만 밝기 하나를 셈해 놓고 바라는 대신, 그 색상을 채도 9단계와 명도 20단계, 모두 180가지로 만들어 슬라이드와의 실제 명암비를 하나하나 잽니다. 그리고 순서대로 고릅니다. 첫째, 색이 또렷하면서 명암비가 4.5 이상인 것. 없으면 색이 또렷하면서 3 이상인 것. 그래도 없으면 3 이상인 아무것, 보통은 그 색의 짙고 어두운 쪽입니다. 그것마저 없을 때만 검정이나 흰색으로 갑니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/img/ko/candidates.png" alt="어두운 청록 슬라이드 하나에 대한 후보 전부" loading="lazy"><figcaption>저녁 버전이 하는 찾기를 그림으로 펼쳤습니다. 오후 버전은 맨 오른쪽 밝은 끝으로 건너뛰어 명암비가 전혀 없는 색에 닿았습니다.</figcaption></figure>
+<p>바닥은 4.5가 아니라 3대1입니다. 대충 넘긴 게 아닙니다. 타이머 숫자는 크고 굵고 링은 두꺼운 선이라, 이런 큰 글자와 도형에는 3대1이 흔한 최저 기준입니다. 되도록 4.5를 맞추되, 그걸 위해 색 있는 타이머를 검은 타이머로 바꾸지는 않기로 했습니다.</p>
+<p>같은 배경 3,960개에서 새 규칙은 한 번도 3 아래로 내려가지 않습니다. 최악이 3.00입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/img/ko/map.png" alt="채도가 같은 배경 180개, 전과 후" loading="lazy"><figcaption>격자의 한 단면. 네모마다 배경이고, 그 위의 숫자가 각 버전이 칠할 색입니다.</figcaption></figure>
+<p>대가는 그림의 아래쪽 줄에 보입니다. 어둡고 탁한 슬라이드에서 숫자는 제가 상상한 빛나는 보색이 아닙니다. 더 짙거나 더 옅은 보색입니다. 눈이 실제로 읽을 수 있는 색이 그것이니까요.</p>
+<h2>뜻이 있는 색</h2>
+<p>이튿날 아침, 이 모든 것을 비켜 가는 색 셋을 찾았습니다.</p>
+<p>타이머에는 집중과 휴식이 번갈아 오는 뽀모도로 모드가 있습니다. 집중은 토마토색, 휴식은 민트색이라 흘깃 봐도 지금이 어느 쪽인지 압니다. 시간이 다 되면 링은 또 다른 빨강이 됩니다. 셋 다 고정된 색이었습니다. 카멜레온은 이 색들에 배경을 입혀 놓고 그 배경에 대 보지는 않았고, 그래서 빨간 슬라이드 위에서 집중 링이 그냥 묻혔습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-opposite-colour-unreadable/img/ko/pomodoro.png" alt="슬라이드 여섯 장 위의 집중 · 휴식 색" loading="lazy"><figcaption>점 아래 숫자가 명암비. 위는 고정색, 아래는 8월 20일에 바꾼 뒤의 같은 색.</figcaption></figure>
+<p>여기서는 보색을 쓸 수 없었습니다. 빨간 슬라이드에서 초록으로 바뀌는 집중 링은 더 이상 집중을 뜻하지 않습니다. 그래서 이 색들은 제 색상을 그대로 두고 채도와 명도만 같은 180단계 찾기로 움직입니다. 토마토는 어떻게든 빨강으로, 민트는 어떻게든 초록으로 남습니다. 배경 3,600개에서 세 색 모두 3대1 아래로 내려간 적이 없습니다.</p>
+<p>4분의 1이 지날 때마다 반짝이는 작은 점도 모양만 다른 같은 문제를 겪었습니다. 처음엔 앰버색을 써 봤습니다. 밝은 슬라이드에서 찾기가 앰버를 읽히게 하려고 어둡게 만들었는데, 어두운 앰버는 갈색입니다. 색은 옮겨지면서도 뜻을 잃을 수 있습니다. 지금 점은 회색이고, 3대1을 넘는 회색 중에 가운데에 가장 가까운 것을 고릅니다. 그래야 링의 일부처럼 보이는 검정이나 흰 덩어리가 되지 않습니다.</p>
+<p>그날 오전 늦게, 끝이 가까우면 숫자를 붉게 바꾸는 경고를 넣었을 때는 처음부터 같은 조정을 거치게 했습니다.</p>
+<h2>화면을 봐도 되느냐고 묻기</h2>
+<p>색이 기대는 것이 하나 더 있었고, 그건 셈이 아니었습니다.</p>
+<p>타이머 뒤의 색을 읽으려면 macOS의 화면 기록 권한이 필요합니다. 첫 버전은 카멜레온을 고르는 순간 설명 없이 시스템 경고를 띄웠습니다. 타이머 앱이 화면을 녹화하겠다는 건 이상한 부탁입니다. 거부하면 macOS는 다시 묻지 않았고, 테마는 아무 표시 없이 보통 테마로 돌아갔습니다.</p>
+<p>10월 2일, 시스템이 묻기 전에 짧은 설명을 앞에 두었습니다. 앱이 무엇을 읽는지, 타이머 바로 뒤의 색을 1초에 한 번쯤 읽는다는 것, 그 화면은 색을 셈하는 데만 쓰고 저장하거나 어디로도 보내지 않는다는 것. 이미 거부했다면 시스템 설정의 그 자리를 바로 여는 단추가 있습니다.</p>
+<h2>지금</h2>
+<p>카멜레온 테마를 고르면 슬라이드가 바뀔 때마다 1초쯤 뒤에 타이머가 그 색을 입습니다. 숫자는 색상환 반대편에서 가져오되, 그 슬라이드에서 읽히는 세기로 칠합니다. 집중은 여전히 빨강, 휴식은 여전히 초록이고, 뒤에 무엇이 있느냐에 따라 조금 짙거나 옅을 뿐입니다.</p>
+<p>저는 여전히 보색을 좋아합니다. 타이머가 슬라이드에 원래 있던 것처럼 보이게 하는 게 보색입니다. 다만 보색이 혼자서 읽힐 거라고는 더 이상 믿지 않습니다.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">StickyPresenter는 앱스토어에 있습니다</a>. 타이머 둘과 메모 다섯 개는 무료이고, 카멜레온 테마는 Plus 요금제에 들어 있습니다. 써 보신다면 가장 어둡고 탁한 슬라이드부터 띄워 보세요. 예전에 숫자가 사라지던 곳입니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

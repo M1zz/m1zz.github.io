@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/geusaie-say-next/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/geusaie-say-next/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/geusaie-say-next/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/geusaie-say-next/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/geusaie-say-next/">
+<title>Di &quot;siguiente&quot; con las manos mojadas</title>
+<meta name="description" content="Mi temporizador de cocina pasaba al paso siguiente con una sola palabra. App Review lo rechazó por escuchar sin una señal clara, y mi primera respuesta por escrito fue que la app no tenía micrófono.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/geusaie-say-next/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Di &quot;siguiente&quot; con las manos mojadas">
+<meta property="og:description" content="Mi temporizador de cocina pasaba al paso siguiente con una sola palabra. App Review lo rechazó por escuchar sin una señal clara, y mi primera respuesta por escrito fue que la app no tenía micrófono.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/geusaie-say-next/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/geusaie/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Di \"siguiente\" con las manos mojadas", "description": "Mi temporizador de cocina pasaba al paso siguiente con una sola palabra. App Review lo rechazó por escuchar sin una señal clara, y mi primera respuesta por escrito fue que la app no tenía micrófono.", "datePublished": "2027-03-05", "dateModified": "2027-03-05", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/geusaie-say-next/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/geusaie/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Geusaie", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793473149"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/geusaie-say-next/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/geusaie-say-next/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/geusaie-say-next/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Di &quot;siguiente&quot; con las manos mojadas</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-05">5 de marzo de 2027</time></p>
+<p>La primera nota que escribí después de que App Review rechazara mi app de cocina dice que no había nada que arreglar. El rechazo era por grabar a la gente sin una señal clara. Mi nota dice que había comprobado el código y la app compilada, y que en ella no había ninguna función de micrófono ni de grabación. El siguiente paso de la lista era contestar y explicarlo.</p>
+<p>Dos minutos después la nota fue sustituida. Sí había un micrófono. Lo había puesto yo, seis días antes.</p>
+<p>Hago <a href="https://m1zz.github.io/geusaie/en/?ct=blog-es">Geusaie</a>, un temporizador de cocina para platos en los que dos sartenes te necesitan a la vez. Te dice una sola cosa cada vez, y sabe cuáles de esas cosas pueden esperar. Este texto trata de la única función que te escucha, y de las tres veces distintas en que se equivocó sobre con quién hablaba.</p>
+<h2>Manos que no puedes usar</h2>
+<p>El 24 de septiembre rehíce la pantalla de cocinar. A mitad de una receta tienes las manos mojadas, o aceite en los dedos, y el gran botón Next (siguiente) es algo que preferirías no tocar. Así que el mismo commit añadió una señal de voz. Dices la palabra para "siguiente" y la app avanza, como si hubieras pulsado el botón.</p>
+<p>Quien escucha es el reconocimiento de voz de Apple, en el propio teléfono cuando el teléfono puede con ello. La app está atenta a una sola palabra y no hace nada con lo demás. El commit fijó dos reglas. Empieza a escuchar cuando pulsas Start (empezar) en la pantalla de cocinar, porque no hay razón para tener un micrófono encendido mientras eliges una receta. Y para cuando sales de esa pantalla.</p>
+<p>Eso era todo. Abajo a la izquierda había un pequeño botón de micrófono para apagarlo, y el botón cambiaba de color cuando estaba encendido.</p>
+<h2>"La app no graba nada"</h2>
+<p>El rechazo mencionaba la norma 2.5.14, que pide a una app que obtenga un consentimiento claro y muestre una señal clara siempre que registre lo que está haciendo una persona. Lo que se estaba revisando era la compilación 3 de la primera versión.</p>
+<p>La nota de la investigación, guardada a las 12:20 del 30 de septiembre, decía que ni el código ni la app compilada tenían función de micrófono ni de grabación, ni marco de audio enlazado, ni texto de permiso del micrófono. También señalaba que el número de compilación en mi máquina era el 1 mientras que el que estaba en revisión era el 3, como algo que había que mirar.</p>
+<p>Las dos observaciones apuntaban en la dirección equivocada. El texto del permiso se había añadido en el mismo commit que la señal de voz. La app sí escuchaba. Sí pedía el micrófono. Simplemente no lo hacía notar mucho. Y, como Start encendía el micrófono por su cuenta, alguien que nunca hubiera tocado el botón del micrófono podía estar cocinando con él encendido y con solo un círculo coloreado para saberlo.</p>
+<p>A las 12:22 la nota se reescribió. La causa era la señal de voz: usa el micrófono, y la única señal de que estaba encendido era el color de un botón pequeño.</p>
+<h2>Una señal que se lee desde los fogones</h2>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/banner.gif" alt="La pantalla de cocinar con la señal antigua y la nueva" loading="lazy"><figcaption>Dibujada a partir del código. A la izquierda, lo único que cambia es el color del botón redondo.</figcaption></figure>
+<p>El arreglo entró en ese mismo minuto. Mientras el micrófono está encendido, ahora hay una banda roja encima de los botones de la pantalla de cocinar. Tiene un punto rojo que parpadea, las palabras "Mic on, listening" (micrófono encendido, escuchando), una línea que dice que solo está atenta a esa palabra y que nunca guarda audio, y un botón Off (apagar). El propio botón del micrófono también se pone rojo, y le dice a VoiceOver si está encendido.</p>
+<p>Las reglas de cuándo está encendido se hicieron más estrictas al mismo tiempo. Sigue empezando con Start. Ahora además para cuando pones la receta en pausa, cuando el plato está hecho y cuando cambias a otra app, y vuelve cuando reanudas o regresas. Una excepción importa más que las demás. Si lo apagas tú, se queda apagado. Poner en pausa y reanudar no lo volverá a encender, y volver a la app tampoco.</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/mic-rules.png" alt="Cuándo está encendido el micrófono durante una sesión de cocina" loading="lazy"><figcaption>Cada columna es algo que haces tú. Las grises están apagadas porque tú lo dijiste.</figcaption></figure>
+<p>La lista de tareas de ese día tiene una línea más, todavía sin marcar: comprobar la banda y el punto naranja en un iPad de verdad, y después volver a enviar. El punto naranja es la señal propia de iOS de que se está usando un micrófono. La banda es la app diciéndolo con sus propias palabras, en un sitio que se puede leer desde el otro lado de la encimera.</p>
+<p>La primera versión se volvió a enviar como compilación 5 el 2 de octubre.</p>
+<h2>Veintitrés idiomas, una palabra coreana</h2>
+<p>El 22 de octubre la app ganó veintitrés idiomas. La señal de voz, en cambio, seguía configurada para escuchar en coreano la palabra coreana para siguiente. Así que cada traducción tenía que pedirle a la gente que dijera una palabra en coreano. En inglés la banda decía que escuchaba solo la palabra coreana para "siguiente", con la palabra misma impresa en letras coreanas.</p>
+<p>Las traducciones lo hicieron con fidelidad. Siete textos en el cuerpo principal y dos más en otro sitio, en veintitrés idiomas: 207 lugares en los que una pantalla en alemán, en tailandés o en turco te pedía que pronunciaras coreano encima de una sartén.</p>
+<p>Dos días después la señal de voz empezó a escuchar en el idioma en que está la pantalla, atenta a la palabra que hay en el botón Next de ese idioma. El alemán escucha weiter. El francés, suivant. El japonés, 次へ y algunas variantes habladas. Cada una de las 207 frases se reescribió para que coincidiera, y la versión que salió ese mismo día fue la primera en otros idiomas. Ninguna de las instrucciones con la palabra coreana le llegó a nadie.</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/words.png" alt="El texto de ayuda en alemán el 22 y el 24 de octubre, y la palabra que escucha cada idioma" loading="lazy"><figcaption>Del archivo de traducciones de la app antes y después del 24 de octubre.</figcaption></figure>
+<p>El árabe llegó el 22 de noviembre y escucha التالي.</p>
+<h2>Oír el final de una frase</h2>
+<p>La regla para decidir que has dicho la palabra es corta, y la mayor parte trata de no dispararse dos veces.</p>
+<p>La app mira solo las dos últimas palabras de lo que ha oído hasta el momento. El reconocimiento de voz va corrigiendo una sola frase que crece, y si la app la mirara entera, un "next" de antes seguiría coincidiendo. Las mayúsculas, los acentos y los caracteres de ancho completo se ignoran, así que "Next", "next" y "NEXT" son lo mismo. Después de dispararse, espera un segundo y medio antes de poder hacerlo de nuevo, y desecha lo que había oído para que la misma palabra no se capture dos veces. Si no entra ningún sonido, se rinde después de ocho reinicios en lugar de dar vueltas para siempre.</p>
+<p>En octubre esas reglas recibieron pruebas, una para la palabra de cada idioma, para que un cambio en la lista no pueda romper el japonés en silencio mientras yo estoy mirando el alemán.</p>
+<h2>Un micrófono sin nada dentro</h2>
+<p>El 6 de diciembre recorrí la app buscando maneras en que pudiera cerrarse, y encontré una en el código que escucha. Cuando la app le pide al sistema el audio del micrófono, el formato puede volver vacío, cero hercios y cero canales, o distinto de lo que el hardware está dando en realidad. Puede ocurrir cuando no hay un micrófono utilizable, o cuando la ruta del audio acaba de cambiar. Dárselo así al motor de audio no falla con educación. Detiene la app.</p>
+<p>Por eso la app comprueba ahora el formato primero. Si parece estar mal, no escucha, y el botón del micrófono se atenúa y deja de responder. Next se puede seguir pulsando.</p>
+<p>También hay un interruptor de mi lado, añadido en octubre, que desactiva toda la función de voz para todo el mundo sin necesidad de una actualización. Desaparecen el botón del micrófono y la señal de voz, y los botones se quedan. Afecta solo a esa función y a nada más.</p>
+<h2>Lo que no puedo decirte</h2>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/cook.png" alt="La pantalla de cocinar tal como se publica, con el botón del micrófono abajo a la izquierda" loading="lazy"><figcaption>De las capturas de la tienda, con el micrófono apagado.</figcaption></figure>
+<p>No sé con qué frecuencia oye "siguiente" cuando no lo has dicho. No hay nada en los registros en un sentido ni en otro. La banda, al menos, hace fácil ver cuándo está escuchando, y con un toque se queda apagado durante el resto de ese plato.</p>
+<p><a href="https://m1zz.github.io/geusaie/en/?ct=blog-es">Geusaie</a> está en el App Store. Si tienes las manos limpias, el botón funciona igual de bien.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

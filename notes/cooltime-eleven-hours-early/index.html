@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<title>I sent the products almost eleven hours before the screen that sells them</title>
+<meta name="description" content="An App Review rejection for missing in-app purchases, traced back by commit times to one Thursday in November, and the two small rules it left in my app.">
+<link rel="canonical" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I sent the products almost eleven hours before the screen that sells them">
+<meta property="og:description" content="An App Review rejection for missing in-app purchases, traced back by commit times to one Thursday in November, and the two small rules it left in my app.">
+<meta property="og:url" content="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "I sent the products almost eleven hours before the screen that sells them", "description": "An App Review rejection for missing in-app purchases, traced back by commit times to one Thursday in November, and the two small rules it left in my app.", "datePublished": "2027-04-12", "dateModified": "2027-04-12", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/cooltime-eleven-hours-early/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/" hreflang="es">Español</a></nav>
+<article>
+<h1>I sent the products almost eleven hours before the screen that sells them</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-12">April 12, 2027</time></p>
+<p>On November 10, App Review sent my app back. The reviewer had been given nine things to buy inside it: Plus weekly, Plus monthly, Plus yearly, and six more. They couldn't find any of them.</p>
+<p>There was nothing to find. The build they had was made at 11:55 on the morning of November 6. The screen that sells those nine things went into the code at 10:38 that night.</p>
+<p>I make <a href="https://m1zz.github.io/CoolTime/en/?ct=blog-en">CoolTime</a>, an app that puts a game-style cooldown on spending. You say how long to wait between two takeaways, or two new pairs of trainers, and a dial goes dark when you use it and slowly fills back up. This is about the week it got a paywall, and how I found out the paywall wasn't in the build that went to review with it.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/day.gif" alt="November 6 into 7, from the commit times" loading="lazy"><figcaption>Commit times from the history. The build for review was made before the plans existed.</figcaption></figure>
+<h2>One Thursday</h2>
+<p>The order of that day is all in the history.</p>
+<p>At 11:55 I made build 4, version 1.0.4. At 8:54 in the evening I wrote its release notes. They're about Siri, which can now tell you whether an item is ready to use, about finding items from iPhone search, about daily backups and VoiceOver. Nothing about prices, because that build had none.</p>
+<p>At 10:38 p.m. the plans arrived in one large commit. A free plan with up to five cooldowns, plus the warning before you break one, the notes, the costs, the notification when a cooldown ends, the overall statistics and a CSV export. Plus, which removes the five-item limit and sends a cheer at the halfway point. Pro, which adds home and lock screen widgets and a breakdown of how well you keep each cooldown. Each could be bought by the week, the month or the year, Plus could also be bought once for life, and there were two more for moving up to Pro for life. Nine products in all.</p>
+<p>The same commit added a number to the code: the last build before the paywall. Anyone whose first download was that build or earlier keeps the widget and the statistics they already had, as Pro. The number is 4.</p>
+<p>So the build the code itself describes as "before the paywall" is the one that went to review with nine in-app purchases attached.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/together.png" alt="The nine products, and what build 4 said about itself" loading="lazy"><figcaption>The comment is quoted from build 4's own code.</figcaption></figure>
+<p>There's a line in build 4 that makes this almost funny now. A file that describes how the app is set up has a comment about payments. It says there are none, and that there is no StoreKit or paywall code anywhere in the app. It was true. It was also the build the products were attached to.</p>
+<h2>The rule written at five in the morning</h2>
+<p>Before any of that came back, there was one more thing I worried about, and it went in at 5:13 the next morning.</p>
+<p>A paywall depends on things outside the app. The products have to exist in App Store Connect, they have to be approved, and the phone has to be able to load them. If a build reaches people before the products are live, the app knows there's a limit of five, but there's nothing to buy. You'd be blocked by a purchase you couldn't make.</p>
+<p>So the rule is: if this phone has never once managed to load the Plus and Pro products, nothing is limited. Not the number of cooldowns, not the statistics, not the widget. The first time the products do load, the app writes that down in a place the widget can read too. From then on the limits apply, even if the phone goes offline for a while.</p>
+<p>The widget has its own version of the same caution. If the app hasn't yet written down which plan you're on, the widget stays open. The comment explains why: an empty value means the app hasn't read your receipt yet, not that you're on the free plan, and someone who paid shouldn't see a locked widget just because they updated and haven't opened the app.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/guard.png" alt="Five situations run through the rule" loading="lazy"><figcaption>The app's conditions copied into a small table. The third column is the widget, which only reads what the app has written.</figcaption></figure>
+<p>Two minutes later, at 5:15, I changed the website. It had said "Every feature is free" since before any of this. It now says free for up to five items, and lists what Plus and Pro add.</p>
+<p>None of this would have helped the reviewer. The rule is for people who can't buy. The reviewer could have bought, if the screen had been there.</p>
+<h2>Eleven days</h2>
+<p>The rejection came on November 10. The guideline was 2.1(b), and the gist was that the reviewer couldn't find the in-app purchases.</p>
+<p>My next commit about it is from November 21.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/weeks.png" alt="The sixteen days between build 4 and build 5" loading="lazy"><figcaption>What the commits in between were about, by date.</figcaption></figure>
+<p>In between, the history is busy with other things. The app's records started syncing through your own iCloud. A Vision Pro version arrived, and an Apple Watch app. There were rounds of App Store keyword changes. Nothing in the commits says why the reply waited, and I'm not going to guess.</p>
+<p>When I did come back to it, I wrote a short document before touching anything else. Its first section is the cause, with the two commit times from this post. The second is a warning in bold: don't reply before a new build is attached. Build 4 would get the same rejection again, because no reply can add a screen to a build that doesn't have one.</p>
+<p>Then the steps. Rename the rejected version from 1.0.4 to 1.0.5, because the release notes already say 1.0.5. Make sure the new build number is above 4, so it falls after the "before the paywall" line. Walk through the purchase steps once on a test device. Check that all nine products are still attached to the submission. Then reply.</p>
+<p>The reply in that document is short. It apologises, says the build they reviewed was uploaded before the purchase screen was added, and then gives the path: home screen, the gear icon at the top left, Settings, the first row. It lists which card shows which product. Two of the nine only appear in certain situations, an upgrade for people who already own Plus for life and a lifetime offer for people with an active subscription, so the reply explains how to make each of them appear.</p>
+<h2>Making the note travel with the build</h2>
+<p>The last part is the one I think about most.</p>
+<p>That path through the app, home screen to gear to Settings to the first row, was written for one reply. Next time there's a new product, or the settings screen moves, the person reviewing it will have the same question, and I'd have to remember to answer it again.</p>
+<p>So on November 22, at 10:01 p.m., I moved it. The path now lives in the file that holds the app's store text, under a heading for review notes, next to the description and keywords. Whenever the app is submitted, that section goes into the notes field for the reviewer. It isn't something I type in by hand any more. It's part of the app's paperwork, and it's checked into the same place as the code it describes.</p>
+<p>Six minutes later, at 10:07 p.m., I made build 5.</p>
+<p>The document ends with two sentences for next time. When you submit in-app purchases, attach a build that contains the screen that sells them, and check that the commit the build was made from comes after the paywall commit. And for products that only appear under certain conditions, write down in the review notes how to make them appear.</p>
+<p>The first of those is the whole story in one line. I had the right products and the right screen. They just went out in the wrong order, by ten hours and forty-three minutes.</p>
+<h2>Where things are now</h2>
+<p>In <a href="https://m1zz.github.io/CoolTime/en/?ct=blog-en">CoolTime</a> you can keep cooldowns on five things for free, with the warning before you break one, the notification when a cooldown ends, your overall statistics and a CSV export. Plus takes away the limit. Pro adds the widgets and the per-item breakdown. If you first downloaded the app up to build 4, the widget and the statistics stay open for you. And if you ever open it on a phone that can't reach the App Store's products, it won't lock anything at all.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

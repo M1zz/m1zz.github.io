@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dalbit-230-megabytes-of-rain/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dalbit-230-megabytes-of-rain/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dalbit-230-megabytes-of-rain/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/">
+<title>10分間の波の音は、開くと231MBになります</title>
+<meta name="description" content="私の睡眠アプリは、再生を押すと固まっていました。理由は6月に見つけて書き留めてあったのに、5か月のあいだ避けて通っていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/dalbit-230-megabytes-of-rain/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="10分間の波の音は、開くと231MBになります">
+<meta property="og:description" content="私の睡眠アプリは、再生を押すと固まっていました。理由は6月に見つけて書き留めてあったのに、5か月のあいだ避けて通っていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/dalbit-230-megabytes-of-rain/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Dalbit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "10分間の波の音は、開くと231MBになります", "description": "私の睡眠アプリは、再生を押すと固まっていました。理由は6月に見つけて書き留めてあったのに、5か月のあいだ避けて通っていました。", "datePublished": "2027-02-17", "dateModified": "2027-02-17", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/dalbit-230-megabytes-of-rain/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Dalbit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Dalbit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1626715109"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/dalbit-230-megabytes-of-rain/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/dalbit-230-megabytes-of-rain/" hreflang="es">Español</a></nav>
+<article>
+<h1>10分間の波の音は、開くと231MBになります</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-17">2027年2月17日</time></p>
+<p>私のアプリにある、10分間の波の音のファイルは9.6MBです。私が書いていたやり方では、スマホが最初の波を鳴らす前に、このファイルを231MBにまで開く必要がありました。そのあいだ、画面のほかのものは何も動けません。10月に人が使っていたバージョンでは、約2秒かかっていました。</p>
+<p>押したばかりのボタンを見つめる2秒は長いものです。暗闇の中で横になっていて、そのボタンが月なら、もっと長く感じます。</p>
+<p>私は<a href="https://m1zz.github.io/Dalbit/en/?ct=blog-ja">Dalbit</a>を作っています。音を聞きながら眠るためのアプリです。雨や波のような背景音を選び、水滴や鳥、シンギングボウルのような小さな音を重ね、眠ったあとにすべてを静かに消していくタイマーをかけます。これは、その音を扱うコードにあった一つの考え方の話で、間違っているとわかってから、どれだけ長くそれを持ち続けたかという話です。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/img/sizes.png" alt="アプリの四つの音のファイルサイズと、開いたあとの大きさ" loading="lazy"><figcaption>アプリに入っている音のファイルから測りました。オレンジの棒は、以前のコードが音を出す前にメモリの中に作っていた大きさです。</figcaption></figure>
+<h2>たたまれた音と、開かれた音</h2>
+<p>mp3 はぎっしりたたまれています。耳が気づかないものを捨て、残りをコンパクトな形で収めています。スピーカーはその形を使えません。音が出る前に、何かがそれをただの数字に戻さなければなりません。ごく短い一瞬ごとに、耳ごとに一つずつです。</p>
+<p>音質の高いファイルなら、片耳につき1秒で48,000個の数字になります。私のコードは、その一つを4バイトで持っていました。10分間の波をそうやって開くと231MB。ファイルのおよそ24倍です。</p>
+<p>やり方は二つあります。音が鳴っている場所の少し先だけを少しずつ開き、聞き終わったら捨てる。あるいは、全部を一度に開いてメモリに置き、そこから鳴らす。</p>
+<p>11月まで、アプリは後者でした。これには本物の魅力があります。いったん音が開いてしまえば、繰り返すのは簡単で、ストレージが遅いせいで途切れることもありません。代償は最初に、音が始まる前に、全額まとめてやって来ます。しかもコードはその代償をメインスレッドで払っていました。画面を描き、指に応える、スマホのその同じ部分でです。</p>
+<h2>6月：名前を付けて、よけて通った</h2>
+<p>6月22日、月がカクつきました。Dalbit では、月を横にスワイプすると次の音に移り、月が転がっていきます。ときどき、その転がりの最初のひとコマが引っかかりました。</p>
+<p>その朝に理由を見つけ、はっきり書き留めました。スワイプが音を鳴らすコードを呼び、そのコードが mp3 を丸ごとメインスレッドで開き、数十ミリ秒のあいだ画面が描けなくなる。ときどきしか起きないのは、ファイルの長さ、鳴っている重ね音の数、そのファイルを最近読んだかどうかで変わるからです。</p>
+<p>診断は正しいものでした。それをどう使ったかは、別の話です。</p>
+<p>転がるのには0.6秒かかります。そこで、スワイプしたら色と名前はすぐに変え、音を読み込むのは最後のスワイプから0.62秒待つようにしました。すばやく5回スワイプしても、開かれるのは最後の音だけです。残したコメントには、引っかかりはもう止まった月の上で起きるので、誰も気づかない、とあります。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/img/wait.gif" alt="三つの時間の流れ。6月のスワイプ、バージョン4.1.1で再生を押したとき、今再生を押したとき" loading="lazy"><figcaption>図です。2秒という値は、バージョン4.1.1のハングの報告から取りました。6月の引っかかりは数十ミリ秒と記録されていて、見えるように実際より大きく描いています。</figcaption></figure>
+<p>転がりはなめらかになりました。引っかかりはどこへも行っていません。画面が止まっている瞬間に移しただけで、スワイプのときには見えなくなりました。再生を押して、月が応えるのを待ちながら見ているあの瞬間には、何の役にも立っていませんでした。</p>
+<h2>10月：札を付けた</h2>
+<p>10月、時間がどこで使われているかを見るために、アプリのあちこちにログと計測の印を付けました。その一つが、背景音を開くコードを囲むものでした。その横に、これがアプリのすることの中でいちばん重い、と書きました。</p>
+<p>つまり10月の時点で、原因は6月のコミットに書いてあり、コードの中ではそれをいちばん重い段階だと呼ぶ札が付いていたのです。札の下のコードは、そのままでした。</p>
+<h2>11月12日：あの2秒</h2>
+<p>そして、バージョン4.1.1についての報告が届きました。人のスマホが固まっていて、報告はあの関数を指していました。再生を押すと、アプリは48kHzのステレオ10分間をおよそ230MBに開き、画面が約2秒止まっていました。</p>
+<p>修正はその晩に入りました。アプリは、背景音をそもそも開かなくなりました。ファイルそのものをオーディオシステムに渡し、システムが鳴らしながらストレージから読んでいきます。繰り返すために、ファイル全体を2回分、列に並べます。1回分が使い切られるたびに、もう1回分を並べます。列にはいつも2回分あるので、一方の終わりが次の始まりと隙間なくつながります。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/img/loop.png" alt="以前の繰り返し方と、新しい繰り返し方" loading="lazy"><figcaption>以前は、ファイル全体が開かれるまで何も鳴りませんでした。今は鳴らしながらファイルを読み、予備の1回分がいつも待っています。</figcaption></figure>
+<p>ほかより気を遣った点が一つあります。音を止めたときにも、アプリには1回分が終わったという知らせが届きます。それを信じてしまうと、停止を押したあとにもう1回分を並べることになります。そこで、繰り返しが始まるたびに番号を付け、古い番号の1回分は何も並べられないようにしました。</p>
+<h2>11月21日：同じ癖が、ほかの場所すべてに</h2>
+<p>背景音は一か所でした。一か所だけではありませんでした。</p>
+<p>11月21日、ミックスを作る画面で音を次々に試し聴きすると落ちる、というクラッシュを追いました。重ねる音にも、同じ癖の写しがありました。加えた音はすべて丸ごと開かれ、次回は速いようにとキャッシュにしまわれます。そのキャッシュを空にするものは何もありませんでした。修正の説明には、そのとおりに書いてあります。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/img/studio.png" alt="重ねられる音と、丸ごと開いたときに一つひとつが使うメモリ" loading="lazy"><figcaption>アプリのファイルから測りました。City Rain だけで10分近くあります。</figcaption></figure>
+<p>それらの音のほとんどは、数秒間の水のしたたりや鳥の声です。ほとんど何もかかりません。City Rain は10分近くあり、開くと205MBになります。重ねる音を全部足すと482MBで、そのすべてが、開かれた背景音と、開かれた単独の音の隣で、まだメモリに残っている可能性がありました。コミットは、ライブラリ全体を開いた大きさを約3.8GBとしています。今は、重ねた音もそれぞれ自分のファイルを持ち、背景音と同じように鳴らしながら読みます。</p>
+<p>同じ日の午後、単独の音を鳴らす経路も同じことをしているのを見つけ、それも変えました。そして、その大きな写しをすべて取り除くと、その陰に隠れていたクラッシュが二つ現れました。</p>
+<p>一つ目はタイミングの問題です。重ねた音が1回分を終えると、次の1回分はバックグラウンドのスレッドで手配され、そのコードが、鳴っている音のリストに書き込んでいました。ちょうど同じ瞬間にメインスレッドで音を足したり外したりすると、アプリの二つの部分が一つのリストを同時に変えることになります。これで落ちることがあります。今は、次の1回分もメインスレッドで手配します。</p>
+<p>二つ目は形式の問題です。アプリのファイルの多くは44.1kHzで、24kHzのものがいくつか、48kHzのものもいくつかあります。背景音のプレーヤーは、最初に鳴らしたファイルの形式に合わせて一度だけ配線されていました。レートの違う背景音に飛ぶと、配線がファイルと合わなくなります。今はアプリが確かめて、形式が変わればプレーヤーをつなぎ直します。</p>
+<p>スマホのオーディオセッションを有効にする処理も、メインスレッドから外しました。たいていは速いのですが、必ず速いという保証はないからです。</p>
+<h2>証明させる</h2>
+<p>これらのクラッシュはどれも、私がさっと試すだけでは起きません。音を何度も切り替えるか、長いあいだ鳴らし続けなければならないからです。</p>
+<p>そこで、それをするテストを書きました。一つは、音を鳴らして次の音へ切り替えるのを20回繰り返します。一つは100秒間鳴らします。1分ほどのところでアプリが初めて画面を暗くするので、それを越えるのに十分な長さです。もう一つは、本物のスマホを、1分ほどで起きる自動ロックに任せ、90秒の時点でアプリがまだ生きて鳴っているかを確かめます。シミュレーターと iPhone 16 Plus で通りました。</p>
+<p>これは睡眠アプリです。起きているあいだに壊れれば、気づいてもう一度開けます。眠ったあとに壊れても、誰も見ていません。音が予定より早く終わるだけで、朝になっても、いつ終わったのかはわかりません。あの長いテストは、そのためにあります。</p>
+<h2>残ったもの</h2>
+<p>12月6日、ハングの報告に戻りました。二つありました。4.1.1のものはこの話で、もう直っています。4.1.0のものには、アプリ自身のコードの跡がまったくないので、何だったのかは言えません。</p>
+<p>今、音を鳴らすコードの上には警告があります。音のファイルを丸ごと開くなと書いてあり、わかりやすいように、いちばん長いファイルの大きさも添えてあります。重ねる音のほうにも、230MBという数字の入った同じような警告があります。6月の私は事実をすべて持っていて、引っかかりを隠すほうを選びました。コードの上に書かれた数字は、よけて通りにくいものです。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-230-megabytes-of-rain/img/app.png" alt="今の Dalbit。押して鳴らす月と、音を重ねる画面" loading="lazy"><figcaption>今のアプリです。</figcaption></figure>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-ja">Dalbit は無料でダウンロードできます</a>。10分近くある City Rain を加えて、月を押してみてください。今は、始まる前に開くものは何もありません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

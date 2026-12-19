@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/catchslide-the-squashed-slide/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/catchslide-the-squashed-slide/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/catchslide-the-squashed-slide/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/catchslide-the-squashed-slide/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/catchslide-the-squashed-slide/">
+<title>台形は、あなたが座っていた場所を覚えている</title>
+<meta name="description" content="最前列から撮ったスライドは台形になります。長方形に戻すのは簡単です。正しい長方形に戻すには、5か月と、レンズから得るひとつの数字が必要でした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/catchslide-the-squashed-slide/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="台形は、あなたが座っていた場所を覚えている">
+<meta property="og:description" content="最前列から撮ったスライドは台形になります。長方形に戻すのは簡単です。正しい長方形に戻すには、5か月と、レンズから得るひとつの数字が必要でした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/catchslide-the-squashed-slide/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SlideSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "台形は、あなたが座っていた場所を覚えている", "description": "最前列から撮ったスライドは台形になります。長方形に戻すのは簡単です。正しい長方形に戻すには、5か月と、レンズから得るひとつの数字が必要でした。", "datePublished": "2027-04-04", "dateModified": "2027-04-04", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/catchslide-the-squashed-slide/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SlideSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CatchSlide", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790835318"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/catchslide-the-squashed-slide/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/catchslide-the-squashed-slide/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/catchslide-the-squashed-slide/" hreflang="es">Español</a></nav>
+<article>
+<h1>台形は、あなたが座っていた場所を覚えている</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-04">2027年4月4日</time></p>
+<p>最前列に座って、上にあるスクリーンを撮ってみてください。スライドの下側は上側よりあなたに近いので、写真では上のほうが狭くなります。台形になるのです。</p>
+<p>では、その4つの角を引っぱって長方形にします。長方形の高さはどれくらいであるべきでしょうか。写真は教えてくれません。正面から見た背の低いスライドと、向こうへ傾いた背の高いスライドが、まったく同じ台形を作ることがあります。12月17日まで、私のアプリは推測していて、最前列からはその推測が外れていました。</p>
+<p>私は<a href="https://m1zz.github.io/SlideSnap/en/?ct=blog-ja">CatchSlide</a>という、講義スライド用のカメラアプリを作っています。写真の中からスライドを見つけ、平らにし、その講演のほかのスライドと一緒にまとめます。見つける部分については以前に書きました。今回は、角がわかったあとの話です。そして、アプリがある形を切り取っているのに、別の形を描いていた緑の線の話です。</p>
+<h2>辺を測る</h2>
+<p>最初の5か月、平らにする処理はこう動いていました。4つの角を取る。上と下の辺を測って平均すると、幅になる。左と右の辺を測って平均すると、高さになる。台形を、その幅と高さの長方形に引き伸ばす。</p>
+<p>正面からなら完璧です。16:9のスライドは16:9になります。困るのは、傾いたスライドの遠い側の辺が、ただ狭くなるだけではないことです。向こうへ傾いているので、スライド全体が写真の中で短くなります。辺の平均は幅を直してくれますが、つぶれた高さはそのまま残します。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-the-squashed-slide/img/squashed.png" alt="40度下から撮った16:9のスライドを、古い決まりと新しい決まりで平らにしたもの" loading="lazy"><figcaption>同じ4つの角に、2つの決まり。古いほうは幅を高さの2.25倍にします。本物の16:9のスライドは1.78です。</figcaption></figure>
+<p>40度は、アプリのテストが急な角度の撮影に使っている角度です。このとき古い決まりは、16:9のスライドを、幅が高さの2.25倍のものに変えてしまいます。載っているものはすべて、5分の1ほどつぶれます。円は楕円になり、文字は横に広く、背が低くなります。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-the-squashed-slide/img/angles.png" alt="カメラの角度が大きくなるにつれ、古い決まりと新しい決まりが16:9からどれだけ離れるか" loading="lazy"><figcaption>古い決まりが正しいのはゼロ度のときだけです。新しい決まりは、テストが試すすべての角度で正しくなります。</figcaption></figure>
+<p>古い決まりが正しいのは、スクリーンの真正面にいるときだけです。10度では1%あまりのずれで、誰も気づかないでしょう。25度では9%です。講義室の最前列は10度ではありません。</p>
+<h2>レンズが知っていること</h2>
+<p>足りないのは、ものがどれだけ離れているかという情報で、1枚の写真はそれを失っています。けれども、すべてを失ったわけではありません。</p>
+<p>カメラが平らな長方形を見るとき、4つの角がどう寄り集まるかは2つのことで決まります。ひとつは長方形の傾き。もうひとつはレンズ、正確に言えばどれだけ広く写すかです。広角のレンズは、傾いた長方形を、狭いレンズよりも強い台形に曲げます。レンズがわかっていれば、写真を逆向きにたどれます。それぞれの角がほかの角よりどれだけ奥にあるかを割り出し、スライドを立体としてカメラの前に戻して、そこで測るのです。</p>
+<p>これは、ホワイトボードをカメラで読み取っていた人たちの古い手法で、コードにはその論文が引いてあります。アプリに必要だったのはレンズでした。iPhoneのカメラはどれだけ広く写すかを報告するので、アプリはそこから、写真の長い辺を基準に測った焦点距離を割り出します。メインカメラではおよそ0.75です。ズームするとこれが変わります。2倍に寄るのは、半分の広さで写すレンズと同じだからです。そこでアプリは、シャッターを押したときに使っていたズームを掛けます。</p>
+<p>そして、その数字をスライドと一緒に書き留めます。あとで角をドラッグして直すと、推測ではなく、撮ったときと同じレンズでもう一度平らになります。</p>
+<h2>その数字が大事な理由</h2>
+<p>レンズを間違えると何が起きるかを、アプリのテストが作る角を使って確かめました。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-the-squashed-slide/img/lens.png" alt="4つの場合。ズームを無視したもの、ズームを含めたもの、焦点距離を短く見積もったもの、同じ見積もりを標準の形に合わせたもの" loading="lazy"><figcaption>灰色が本当の形です。輪郭線は、決まりがそこから作った形です。</figcaption></figure>
+<p>4:3のスライドを2倍ズームで撮り、計算にはふつうのレンズだったと伝えると、結果は11%広くなりすぎます。ズームを数字に入れるのはそのためです。</p>
+<p>小さな間違いは話が別です。アプリが検出する角はフレームごとに少し揺れますし、焦点距離が数パーセントずれれば、答えも数パーセント動きます。そこで、もう一段あります。スライドはほぼ必ず3つの形のどれかです。16:9、16:10、4:3。縦でも横でも、答えがそのどれかの3%以内に収まれば、アプリはその形をそのまま使います。1倍のレンズを9%短く見積もると、16:9のスライドは1.82になります。2.3%のずれなので、1.78に戻されます。3%より離れているものは、測ったままにします。すべてのスクリーンがその3つのどれかというわけではないからです。</p>
+<p>修正の当て方にも、もうひとつ選択がありました。測った形と平らにした画像が食い違うとき、アプリは必ず短い辺を伸ばします。長い辺を縮めることはけっしてありません。縮めればピクセルを捨てることになり、スライドのピクセルの大半は、あとで読んだり検索したりしたい文字だからです。</p>
+<h2>同じ計算を逆向きに</h2>
+<p>4つの角を立体に戻せるようになると、それがそこで筋の通ったものかどうかも尋ねられるようになりました。どの席から見た本物の長方形でも、組み立て直せば角は直角のままです。角のひとつが何か明るいもののほうへ引きずられた輪郭は、そうなりません。平らにする処理の修正から11分後、この確認が、どんなスライドにも作れない形を候補の一覧からはじいていました。</p>
+<p>そちらの話は別の記事に書いたので、ここまでにします。同じ数行の計算が、両方の仕事をしています。</p>
+<h2>違う形を描いていた線</h2>
+<p>その2時間前、12月16日の遅い時間に、シャッターが切れたときに見えるものを変えていました。以前は白いフラッシュでした。今は、緑の線が、撮った範囲のまわりを左上から一周します。線が閉じると、平らになったスライドがその場所から浮かび上がり、サムネイルへ飛んでいきます。コミットには、フラッシュでは実際に何が撮れたのかわかりにくかった、とあります。</p>
+<p>40分後、緑の線が別の問いに答えていることに気づきました。線は、ライブのカメラが追いかけていた輪郭のまわりに描かれていました。すばやくて粗い輪郭です。写真を保存するとき、アプリは写真全体をもう一度探し、そこで切り取っていました。たいていは、両者はよく一致します。一致しないときは、結果はきれいにまっすぐなスライドなのに、撮った瞬間の線は、それとは少し違う台形のまわりに描かれていたことになります。</p>
+<p>スマートフォンを横向きにすると、もっとひどくなりました。</p>
+<figure><img src="https://m1zz.github.io/notes/catchslide-the-squashed-slide/img/sideways.gif" alt="スマートフォンを横に持ったとき。同じ角の数字を写真にそのまま使った場合と、90度回してから使った場合" loading="lazy"><figcaption>間違いを描いた図です。画面は縦のままなので、見えているものに対して写真は4分の1回転しています。</figcaption></figure>
+<p>スマートフォンを回してもアプリの画面は縦のままなので、プレビューは景色を4分の1回転した状態で見せます。写真はそうなりません。アプリは、画面で測った角の位置を、両方の向きが同じであるかのように、そのまま写真に使っていました。コミットには、手で固定しておいたスライドの位置で切り取る場合にも同じ問題があった、と書いてあります。</p>
+<p>修正は、順番を変えることでした。今はシャッターを押すと、ライブの輪郭はしまい込まれ、アプリはまず、写真のどこを切り取るかを決めます。カメラは、写真がプレビューに対して何度回っているかを報告するので、画面から来た角は、使う前にすべてその分だけ回します。それから、その形のまわりに緑の線を描き、平らになったスライドがそこから飛び出し、保存されるのもその同じ形です。押した瞬間から輪郭はひとつだけで、線が見せているのはその輪郭です。</p>
+<h2>記録にすでにあったもの</h2>
+<p>履歴をさかのぼると、これが最初の兆しではありませんでした。10月27日に、同じ考えの入った短いコミットがあります。画面の輪郭は、がたつかないように、わざとなめらかに動かしています。つまり、スライドより少し遅れて付いてきます。保存した写真の中でスライドをもう一度見つけられず、ライブの角に頼るしかないとき、このコミットは、画面に描かれたなめらかにした角ではなく、最後に検出した角を使うようにしていました。</p>
+<p>つまりアプリは、目のために描くものと、ファイルのために切り取るものは別だということを、一度学んでいたのです。12月に私は、きれいな緑の線でその2つをまたつないでしまい、もう一度切り離すことになりました。</p>
+<p>台形の問題で予想していなかったのは、ここです。平らにするには、レンズから得る数字がひとつ余分に必要でした。何を平らにしたのかを見せるには、どの4つの角の話をしているのかについて、アプリのすべての部分が一致している必要がありました。</p>
+<p><a href="https://m1zz.github.io/SlideSnap/en/?ct=blog-ja">CatchSlideは無料でダウンロードでき</a>、最初の10件のプレゼンテーションには費用がかかりません。12月17日より前に撮ったスライドが少しつぶれて見えたら、開いて角をひとつ、少しだけ動かしてみてください。新しい計算でもう一度平らになります。古いスライドにはレンズの数字が書き留められていないので、いちばんありそうな推測として、メインカメラのレンズを使います。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

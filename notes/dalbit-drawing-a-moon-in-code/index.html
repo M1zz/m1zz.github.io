@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dalbit-drawing-a-moon-in-code/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dalbit-drawing-a-moon-in-code/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dalbit-drawing-a-moon-in-code/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/">
+<title>Noise makes clouds, not a moon</title>
+<meta name="description" content="I drew the moon in my sleep app with code instead of a picture. It took one long evening to make it look like a moon, and three more months to notice it had clouds.">
+<link rel="canonical" href="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Noise makes clouds, not a moon">
+<meta property="og:description" content="I drew the moon in my sleep app with code instead of a picture. It took one long evening to make it look like a moon, and three more months to notice it had clouds.">
+<meta property="og:url" content="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Dalbit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Noise makes clouds, not a moon", "description": "I drew the moon in my sleep app with code instead of a picture. It took one long evening to make it look like a moon, and three more months to notice it had clouds.", "datePublished": "2027-04-05", "dateModified": "2027-04-05", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Dalbit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Dalbit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1626715109"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/dalbit-drawing-a-moon-in-code/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/dalbit-drawing-a-moon-in-code/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/dalbit-drawing-a-moon-in-code/" hreflang="es">Español</a></nav>
+<article>
+<h1>Noise makes clouds, not a moon</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-05">April 5, 2027</time></p>
+<p>Look at the moon on a clear night and you'll see dark patches on it. On a phone screen, painted on a ball, those same patches look like clouds drifting across it. I found that out from my own app's screenshots, about three months after I'd drawn the moon.</p>
+<p>I make <a href="https://m1zz.github.io/Dalbit/en/?ct=blog-en">Dalbit</a>, an app for falling asleep to sound. You build a mix of rain, birds, water drops and so on, and you play it by touching a moon in the middle of the screen. On August 20 that moon turned from a flat drawing into a real 3D ball that catches light from one side. Its surface isn't a photo or an image file. The app paints it with code when it starts, so every crater on it comes out of a formula.</p>
+<p>That evening was a series of moons that looked like something else. This is the list, in the order I found them.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/img/stages.png" alt="Four stages of the moon&#x27;s surface from the evening of August 20" loading="lazy"><figcaption>Baked with a Python copy of the app's surface code at each stage and lit simply. The lighting isn't the app's, and crater positions may differ slightly.</figcaption></figure>
+<h2>Clouds</h2>
+<p>The first version, at 18:02, used noise. Noise is the standard tool for making natural-looking surfaces in code. You layer random bumps of different sizes on top of each other and get something that looks like terrain, or marble, or smoke.</p>
+<p>What it didn't look like was the moon. I wrote the reason in the next commit, a couple of hours later: noise is a cloud stain, not a moon surface. The moon looks like the moon because of three things noise doesn't make. Round craters, which are bowls with a raised rim around them. Seas, which are wide, smooth, dark plains. And rays, the bright streaks thrown out from the biggest craters.</p>
+<p>So I drew those three on purpose. There are 110 craters. Each is a dug-out bowl with a ridge around the edge. Most are small and a few are big, and the big ones are drawn first so the small ones land on top of them, the way real craters overlap. Spreading them evenly over a ball needs a small trick: if you pick the height on the ball evenly instead of the angle, they don't bunch up at the poles. The seas come from very slow noise, and fewer craters survive on top of them, because on the real moon lava covered the old ones.</p>
+<h2>Too bright</h2>
+<p>The first render of that, at 20:25, was white. The lit side was so bright that the craters on it vanished. Everything I had just added was only visible on the edge where the light fell away.</p>
+<p>I turned the light down from 6200 to 3900 and made the difference between the bright highlands and the dark seas a little smaller. That's panels two and three above. Same surface, and only the light changed.</p>
+<h2>Too soft</h2>
+<p>At 23:20 the moon was the right shape and too blurry. The reason is arithmetic.</p>
+<p>The texture was 768 pixels wide, wrapped all the way around the ball. You only ever see half of a ball, so 384 of those pixels faced you. On screen the moon was 220 points wide, which is 660 real pixels on a 3x phone. The phone was stretching 384 pixels over 660. That's blur, no matter how good the craters are.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/img/texels.png" alt="Texture pixels facing you at 768 and 1536 wide, against the 660 pixels on screen" loading="lazy"><figcaption>The numbers from the commit. At 1536, 768 pixels face you, a little more than the screen needs.</figcaption></figure>
+<p>Doubling to 1536 fixes the numbers, and it had a cost. The code checked every crater for every pixel of the texture. At 1536 by 768 that's more than 100 million checks, every time the app starts. So the craters were sorted into 96 bands by latitude, and each row of pixels only checks the craters that can reach it. To keep a grey ball from sitting there while all that runs, the app first puts on a small 384-wide version, then swaps in the sharp one when it's ready.</p>
+<p>The edge needed its own fix. Near the rim of a ball you look at the surface at a steep angle, and the texture gets squeezed. Without a setting called anisotropic filtering, which samples more carefully along that squeeze, the craters on the edge smeared. The commit calls this the spot where the difference in sharpness was biggest.</p>
+<h2>Scratches and stamps</h2>
+<p>Sharper showed two more problems.</p>
+<p>The rays looked like scratches. Bright straight streaks on a clean grey ball read as damage. I cut their strength from 0.20 to 0.075 and the number of streaks from 11 to 6, until they were a faint smear.</p>
+<p>The crater rims looked drawn on, like someone had used a stamp. Each crater's floor was a bit darker and its rim a bit brighter, and the code switched between the two in a single step. A hard step makes a hard line, and a perfect circle with a hard line around it reads as ink. That line became a smooth blend.</p>
+<h2>Backwards</h2>
+<p>That same night I found the moon turned the wrong way. Drag your finger right and the face of the moon went left.</p>
+<p>The flat version of the moon, before August 20, had been right. When I moved to 3D, I had put a minus sign in front of the turning angle. The 3D system didn't need it. A positive angle already moves the front of the ball to the right, the same as the old drawing. The minus came out.</p>
+<h2>Clouds, again</h2>
+<p>That was the evening. The moon went out to people with dark, sharp-edged seas on it.</p>
+<p>On November 21 I looked at it again and saw clouds. The seas were half as bright as the land around them, and they had crisp edges. On a ball that was also lit from one side, a dark shape with a crisp edge doesn't read as the ground. It reads as a shadow cast from above, by something floating over the surface.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/img/seas.png" alt="The same moon with August&#x27;s seas and November&#x27;s" loading="lazy"><figcaption>Baked with a copy of the app's surface code, before and after November 21, seen from the same side.</figcaption></figure>
+<p>Here is a screenshot from the app's own folder, saved on October 9. The store pictures are made from it. That big patch across the middle is a sea.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/img/app.png" alt="The app on October 9 with a dark sea across the moon" loading="lazy"><figcaption>From the app's own screenshot folder.</figcaption></figure>
+<p>So I did to the seas what I'd done to the rays. They went from about half the brightness of the land to nearly as bright, 0.38 to 0.68, and their edges got much wider so there's no line to catch the eye. The comment above that code now says why. The moon's shadow comes from the direction of the light, and a sea should only be a faint pattern in the ground.</p>
+<p>The same day the 3D moon got that shadow from light. Until then it was always full. Now while you listen the light slowly swings round to the side, the way it does between a full and a half moon, and when you stop it swings back.</p>
+<p>The seas had been made with noise all along. The first note I wrote that evening in August already said what noise looks like on a ball.</p>
+<h2>A moon you push</h2>
+<p>There was one more thing that night, and this one you feel rather than see. Turning the moon caught.</p>
+<p>The screen part of the app tells the 3D part where the moon should be facing. I had been asking for those changes with an animation, and the 3D view doesn't animate them. It jumps. So when you let go, or swiped to the next sound, the moon snapped to its new angle in one frame.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-drawing-a-moon-in-code/img/spin.gif" alt="Three ways the moon has turned a full circle for one swipe" loading="lazy"><figcaption>Run from the app's spring settings, slowed to half speed.</figcaption></figure>
+<p>Now the screen part only names the angle it wants, and the 3D part chases it a little every frame, like a weight on a spring. It's tuned so it never overshoots. My first setting was the one that keeps the moon close behind your finger, and for a full turn to the next sound that was wrong. It shot off and was over almost at once, and it looked like a flick. The same evening it got a second, softer setting for long distances. Far from the target the moon starts slowly. Close, it stays right on your finger. A full turn settles in about 0.8 seconds.</p>
+<h2>What I still don't know</h2>
+<p>All of this was checked on a simulator. On August 20 I wrote down that battery and heat on a real phone hadn't been measured, and that for a sleep app someone should leave it on for a few hours to see. I left a switch so the old flat moon could come back if it was a problem. That note is still unticked.</p>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-en">Dalbit is free to download</a>. Next time the sky is clear, compare its moon with the real one. The seas on mine are quieter than the ones up there, on purpose.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

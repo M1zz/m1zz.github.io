@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<title>파는 화면보다 열한 시간 가까이 먼저 상품을 보냈습니다</title>
+<meta name="description" content="인앱 구매를 찾을 수 없다는 심사 거절을 커밋 시각으로 되짚어 11월의 어느 목요일에 닿았고, 그 일이 앱에 작은 규칙 둘을 남겼습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="파는 화면보다 열한 시간 가까이 먼저 상품을 보냈습니다">
+<meta property="og:description" content="인앱 구매를 찾을 수 없다는 심사 거절을 커밋 시각으로 되짚어 11월의 어느 목요일에 닿았고, 그 일이 앱에 작은 규칙 둘을 남겼습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "파는 화면보다 열한 시간 가까이 먼저 상품을 보냈습니다", "description": "인앱 구매를 찾을 수 없다는 심사 거절을 커밋 시각으로 되짚어 11월의 어느 목요일에 닿았고, 그 일이 앱에 작은 규칙 둘을 남겼습니다.", "datePublished": "2027-04-12", "dateModified": "2027-04-12", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/" hreflang="es">Español</a></nav>
+<article>
+<h1>파는 화면보다 열한 시간 가까이 먼저 상품을 보냈습니다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-04-12">2027년 4월 12일</time></p>
+<p>11월 10일, 앱 심사가 제 앱을 돌려보냈습니다. 심사하는 사람은 앱 안에서 살 수 있는 것 아홉 개를 받아 들고 있었습니다. Plus 주간, Plus 월간, Plus 연간, 그리고 여섯 개 더. 그중 하나도 찾지 못했습니다.</p>
+<p>찾을 것이 없었습니다. 심사받은 빌드는 11월 6일 오전 11시 55분에 만든 것이었습니다. 그 아홉 개를 파는 화면은 같은 날 밤 10시 38분에 코드에 들어갔습니다.</p>
+<p>저는 돈 쓰는 일에 게임처럼 쿨타임을 거는 앱 <a href="https://m1zz.github.io/CoolTime/ko/?ct=blog-ko">쿨타임</a>을 만듭니다. 배달 음식이나 새 운동화를 두 번 사이에 얼마나 기다릴지 정하면, 쓸 때 다이얼이 어두워졌다가 천천히 다시 찹니다. 이 글은 그 앱에 페이월이 붙은 주의 이야기이고, 그 페이월이 함께 심사에 간 빌드에 없었다는 것을 어떻게 알았는지에 대한 이야기입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/ko/day.gif" alt="커밋 시각으로 본 11월 6일에서 7일" loading="lazy"><figcaption>커밋 시각 그대로입니다. 심사용 빌드는 요금제가 생기기 전에 만들어졌습니다.</figcaption></figure>
+<h2>어느 목요일</h2>
+<p>그날의 순서는 모두 기록에 있습니다.</p>
+<p>오전 11시 55분에 1.0.4 버전, 빌드 4를 만들었습니다. 저녁 8시 54분에 그 빌드의 릴리즈 노트를 썼습니다. Siri에게 지금 써도 되는지 물을 수 있다, iPhone 검색에서 항목을 연다, 매일 백업한다, VoiceOver로 쓰기 편하다. 값 이야기는 없습니다. 그 빌드에는 값이 없었으니까요.</p>
+<p>밤 10시 38분, 큰 커밋 하나로 요금제가 들어왔습니다. 무료는 쿨타임 다섯 개까지, 그리고 깨기 전 경고, 메모, 비용, 끝 알림, 전체 통계, CSV 내보내기. Plus는 다섯 개 한도를 없애고 절반쯤 왔을 때 응원 알림을 보냅니다. Pro는 홈 · 잠금 화면 위젯과 항목마다 얼마나 지켰는지 보는 통계를 더합니다. 칸마다 주 · 월 · 연 단위로 살 수 있고, Plus는 평생으로도 살 수 있고, 평생 Pro로 올려 사는 상품이 둘 더 있었습니다. 모두 아홉 개.</p>
+<p>같은 커밋이 코드에 숫자 하나를 넣었습니다. 페이월 전 마지막 빌드. 그 빌드 이하로 처음 받은 사람은 이미 쓰던 위젯과 통계를 빼앗기지 않고 Pro로 남습니다. 그 숫자가 4입니다.</p>
+<p>그러니까 코드 스스로 '페이월 전'이라고 부르는 그 빌드가, 인앱 구매 아홉 개를 달고 심사에 간 빌드였습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/ko/together.png" alt="아홉 개의 상품과 빌드 4가 스스로 한 말" loading="lazy"><figcaption>주석은 빌드 4 코드에서 그대로 옮겼습니다.</figcaption></figure>
+<p>지금 보면 웃음이 나는 줄이 빌드 4에 있습니다. 앱이 어떻게 짜여 있는지 적은 파일에 결제에 관한 주석이 있습니다. 결제 없음, 앱 안에 StoreKit도 페이월 코드도 없다. 맞는 말이었습니다. 그리고 상품이 붙어 간 것이 바로 그 빌드였습니다.</p>
+<h2>새벽 다섯 시에 쓴 규칙</h2>
+<p>거절이 오기 전에 마음에 걸리는 것이 하나 더 있었고, 다음 날 새벽 5시 13분에 들어갔습니다.</p>
+<p>페이월은 앱 밖의 것에 기댑니다. 상품이 App Store Connect에 있어야 하고, 승인돼야 하고, 폰이 그것을 불러올 수 있어야 합니다. 상품이 서기 전에 빌드가 사람들에게 닿으면, 앱은 다섯 개 한도는 알지만 살 것이 없습니다. 살 수 없는 것 때문에 막히게 됩니다.</p>
+<p>그래서 규칙은 이렇습니다. 이 폰이 Plus와 Pro 상품을 한 번도 불러오지 못했다면 아무것도 막지 않는다. 쿨타임 개수도, 통계도, 위젯도. 상품을 처음 불러온 순간 앱은 위젯도 읽을 수 있는 자리에 그 사실을 적어 둡니다. 그 뒤로는 폰이 잠깐 오프라인이어도 한도가 섭니다.</p>
+<p>위젯에도 같은 조심이 따로 있습니다. 앱이 아직 어느 칸인지 적어 두지 않았다면 위젯은 열린 채로 있습니다. 주석이 이유를 말합니다. 값이 비어 있다는 것은 앱이 아직 영수증을 못 읽었다는 뜻이지 무료라는 뜻이 아니다. 돈을 낸 사람이 업데이트하고 앱을 열기 전이라는 이유로 잠긴 위젯을 보면 안 된다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/ko/guard.png" alt="다섯 경우를 규칙에 넣어 본 표" loading="lazy"><figcaption>앱의 조건을 작은 표로 옮겼습니다. 셋째 칸은 위젯이고, 위젯은 앱이 적어 둔 것만 읽습니다.</figcaption></figure>
+<p>2분 뒤인 5시 15분에는 소개 페이지를 고쳤습니다. 이 모든 일 전부터 "모든 기능이 무료"라고 적혀 있었습니다. 이제는 다섯 개까지 무료라고 적고, Plus와 Pro가 무엇을 더하는지 늘어놓습니다.</p>
+<p>이 중 어느 것도 심사하는 사람에게는 도움이 되지 않았을 것입니다. 이 규칙은 살 수 없는 사람을 위한 것입니다. 심사하는 사람은 화면만 있었다면 살 수 있었습니다.</p>
+<h2>열하루</h2>
+<p>거절은 11월 10일에 왔습니다. 가이드라인 2.1(b), 요지는 인앱 구매를 찾을 수 없다는 것이었습니다.</p>
+<p>그 일에 관한 제 다음 커밋은 11월 21일입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/ko/weeks.png" alt="빌드 4에서 빌드 5까지의 열엿새" loading="lazy"><figcaption>그사이 커밋이 다룬 것을 날짜별로 놓았습니다.</figcaption></figure>
+<p>그사이 기록은 다른 일로 바쁩니다. 기록이 사용자 본인의 iCloud로 이어지기 시작했고, Vision Pro 판과 Apple Watch 앱이 들어왔고, 스토어 검색어를 몇 차례 고쳤습니다. 답장이 왜 기다렸는지는 커밋에 없고, 짐작해서 쓰지 않겠습니다.</p>
+<p>돌아왔을 때 무엇보다 먼저 짧은 문서를 썼습니다. 첫 절은 원인이고, 이 글의 두 커밋 시각이 그대로 적혀 있습니다. 둘째 절은 굵은 글씨의 경고입니다. 새 빌드를 붙이기 전에 답장하지 않는다. 빌드 4로는 같은 거절이 다시 온다. 화면이 없는 빌드에 답장으로 화면을 더할 수는 없으니까요.</p>
+<p>그다음은 순서입니다. 거절된 1.0.4를 1.0.5로 바꾼다. 릴리즈 노트가 이미 1.0.5로 적혀 있기 때문입니다. 새 빌드 번호는 4보다 커야 '페이월 전' 선 뒤에 섭니다. 시험 기기에서 구매 순서를 한 번 따라가 본다. 아홉 개 상품이 제출에 그대로 붙어 있는지 본다. 그러고 나서 답장한다.</p>
+<p>문서 속 답장은 짧습니다. 사과하고, 심사한 빌드는 구매 화면을 넣기 전에 올린 것이었다고 말하고, 길을 알려 줍니다. 홈 화면, 왼쪽 위 톱니바퀴, 설정, 첫 줄. 어느 카드에 어느 상품이 있는지 적습니다. 아홉 중 둘은 어떤 때만 보입니다. Plus를 평생으로 가진 사람에게만 보이는 올려 사기, 구독 중인 사람에게만 보이는 평생 전환. 그래서 각각을 어떻게 띄우는지도 적었습니다.</p>
+<h2>메모가 빌드를 따라가게</h2>
+<p>제가 가장 자주 떠올리는 것은 마지막 부분입니다.</p>
+<p>홈 화면에서 톱니바퀴, 설정, 첫 줄로 가는 그 길은 답장 한 번을 위해 쓴 것이었습니다. 다음에 새 상품이 생기거나 설정 화면이 바뀌면 심사하는 사람은 같은 것을 물을 테고, 저는 또 답하는 것을 기억해야 합니다.</p>
+<p>그래서 11월 22일 밤 10시 1분에 그 길을 옮겼습니다. 이제는 앱의 스토어 문구를 담은 파일 안, 설명과 검색어 옆의 '심사 메모' 절에 있습니다. 앱을 제출할 때마다 그 절이 심사 메모 칸에 들어갑니다. 더는 손으로 치는 것이 아닙니다. 앱의 서류 한 장이 되어, 그것이 설명하는 코드와 같은 곳에 함께 남습니다.</p>
+<p>6분 뒤인 밤 10시 7분에 빌드 5를 만들었습니다.</p>
+<p>문서는 다음을 위한 두 문장으로 끝납니다. 인앱 구매를 제출할 때는 그 상품을 파는 화면이 든 빌드를 같이 붙이고, 그 빌드를 만든 커밋이 페이월 커밋 뒤인지 본다. 조건이 맞아야 보이는 상품은 보이게 하는 순서를 심사 메모에 적는다.</p>
+<p>첫 문장이 이 이야기 전부입니다. 상품도 맞았고 화면도 맞았습니다. 순서가 틀렸을 뿐입니다. 10시간 43분만큼.</p>
+<h2>지금은</h2>
+<p><a href="https://m1zz.github.io/CoolTime/ko/?ct=blog-ko">쿨타임</a>에서는 다섯 가지에 쿨타임을 무료로 걸 수 있고, 깨기 전 경고, 끝 알림, 전체 통계, CSV 내보내기가 함께 옵니다. Plus는 한도를 없애고, Pro는 위젯과 항목별 통계를 더합니다. 빌드 4까지 처음 받은 사람에게는 위젯과 통계가 계속 열려 있습니다. 그리고 App Store의 상품에 닿지 못하는 폰에서 연다면, 앱은 아무것도 잠그지 않습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

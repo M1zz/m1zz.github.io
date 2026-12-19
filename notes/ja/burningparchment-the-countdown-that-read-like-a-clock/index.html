@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-the-countdown-that-read-like-a-clock/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-the-countdown-that-read-like-a-clock/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-the-countdown-that-read-like-a-clock/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/">
+<title>5:23:41は、時刻ではない</title>
+<meta name="description" content="8か月のあいだ、就寝までの残り時間は時、分、秒で刻んでいました。そのあと、それが時計のように読めること、そして就寝時間を過ぎると数が増えはじめることに気づきました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/burningparchment-the-countdown-that-read-like-a-clock/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="5:23:41は、時刻ではない">
+<meta property="og:description" content="8か月のあいだ、就寝までの残り時間は時、分、秒で刻んでいました。そのあと、それが時計のように読めること、そして就寝時間を過ぎると数が増えはじめることに気づきました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/burningparchment-the-countdown-that-read-like-a-clock/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "5:23:41は、時刻ではない", "description": "8か月のあいだ、就寝までの残り時間は時、分、秒で刻んでいました。そのあと、それが時計のように読めること、そして就寝時間を過ぎると数が増えはじめることに気づきました。", "datePublished": "2027-04-16", "dateModified": "2027-04-16", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/burningparchment-the-countdown-that-read-like-a-clock/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/burningparchment-the-countdown-that-read-like-a-clock/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/burningparchment-the-countdown-that-read-like-a-clock/" hreflang="es">Español</a></nav>
+<article>
+<h1>5:23:41は、時刻ではない</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-16">2027年4月16日</time></p>
+<p><a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-ja">Burning Parchment</a>は、1日を、起きた瞬間から寝る時間まで燃えていく羊皮紙として見せます。炎の下には、残り時間の数字があります。ホーム画面のウィジェットでは、5月から10月まで、その数字はこう出ていました。5:23:41。</p>
+<p>10月15日から、同じウィジェットは「5h 23m」と言います。これは、2月のダイナミックアイランドから10月まで、残り時間が刻みつづけた8か月の話です。そのほとんどを私は秒がうまく動くようにすることに使い、最後に秒を外しました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/img/same-widget.png" alt="同じウィジェットの、前とあと" loading="lazy"><figcaption>ウィジェットの配置をもとに、この記事のために描きました。羊皮紙は簡略にしてあります。</figcaption></figure>
+<h2>ひとりでに動く秒</h2>
+<p>iPhoneのウィジェットは、ずっと動いているわけではありません。アプリは、ある時点のウィジェットの絵を並べた一覧を前もってシステムに渡し、その時が来ると、システムが入れ替えます。数字を毎秒変えたければ、1時間に3,600枚が必要です。</p>
+<p>抜け道がひとつあります。システムには、自分で数えるタイマーの文字があります。日付を渡すと、その日付までの距離を時、分、秒で描き、アプリが何もしなくても毎秒刻みます。2月10日、ダイナミックアイランドがまさにそれになりました。小さな等幅の文字で、就寝までを1秒ずつ刻む残り時間です。</p>
+<p>5月14日、ホーム画面のウィジェットにも同じものを付けました。コミットの理由はこうです。設定を変えたあとでも、システムが新しい絵を求めてくるのを待たずに、残り時間が秒まで生きているように。その数か月の記録を見ると、毎秒動く残り時間に向かって、私は作りつづけていました。</p>
+<h2>食い違う2つの時計</h2>
+<p>刻むウィジェットには、止まっているウィジェットにはない問いが生まれます。何に向かって刻むのか。アプリとウィジェットはそれぞれ就寝時間を知っていなければならず、いつも一致していたわけではありません。</p>
+<p>最初の食い違いは5月13日で、静かなものでした。ウィジェットはアプリと共有する保存場所から就寝の時を読み、まだ何も保存されていないときのために、初期値の23を用意していました。ところが、その読み方は、何もないときに「なし」ではなく0を返します。そのうしろの初期値は一度も使われず、設定のないウィジェットは深夜0時に向かって数えていました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/img/midnight.png" alt="一度も使われなかった初期値" loading="lazy"><figcaption>5月13日のコミットから。キーは本物です。</figcaption></figure>
+<p>同じ日、ウィジェットは就寝時間を、アプリが伝える残り秒数から割り出すようになりました。同じ点から始められるようにです。5月25日には、就寝の時と分から直接計算するやり方に戻りました。その日のコメントには、もう一方のやり方ではタイミングの競り合いが起きて食い違う、とあります。5月29日、バージョン1.0.5のコミットは、ウィジェットとアプリの食い違いを挙げ、修正はまた反対を向きました。ウィジェットは、アプリが保存した正確な就寝時間を読み、それを優先します。</p>
+<p>就寝時間はどこから来るのかという問いに、2週間半で3つの違う答えを出したことになります。どれも秒のためでした。分を見せるウィジェットなら、数秒ずれていても誰も気づきません。アプリの横で刻むウィジェットが1秒ずれていれば、壊れて見えます。</p>
+<h2>傾いた時計</h2>
+<p>8月18日、ウィジェットの残り時間が片側に寄っていました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/img/width.png" alt="タイマーは、いちばん長くなったときの分まで場所を取っている" loading="lazy"><figcaption>8月18日のコミットから。システムが取っていた場所がわかるように、ここでは枠を描いています。</figcaption></figure>
+<p>システムのタイマーの文字は、桁が変わってもがたつかないように、表示するかもしれないいちばん長い数字の幅をあらかじめ取ります。その取った枠の中で、文字は左から始まっていました。つまり、中央にそろえたはずの残り時間は、枠としては中央、数字としては傾いていたのです。修正では、ウィジェットの大きさごとに、そろえ方をはっきり決めました。小と大は中央、中とロック画面は左で、こちらは上下の文字と並びます。</p>
+<p>ふつうの1行の文字なら、こうしたことは何ひとつ起きなかったはずです。</p>
+<h2>10月15日</h2>
+<p>10月15日、おもに4種類の新しい炎についてのコミットの中で、ウィジェットの部分はこう始まります。ウィジェットが、残り時間ではなく5:23:41のような時計の数字を出していた、と。</p>
+<p>タイマーの文字の悪いところは3つあり、コミットはそのすべてを挙げています。</p>
+<p>1つめは、その読まれ方です。「5:23:41」は時刻の形をしています。本物の時計がすぐそこにあるホーム画面では、その形の数字はもうひとつの時計に読めます。</p>
+<p>2つめは、就寝時間を過ぎたあとに起きることです。タイマーの文字は日付に向かって数えます。日付を過ぎると、反対向きに数えつづけます。ウィジェットの絵は1分ごとなので、次に眠りの画面が来るまでのあいだ、就寝が午後11時のウィジェットには、ストップウォッチのように就寝から増えていく0:01、0:02、0:03が出ることがありました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/img/bedtime.gif" alt="就寝時間を過ぎるとき、前と新しいもの" loading="lazy"><figcaption>この記事のために描きました。1コマごとに10秒ずつ進みます。</figcaption></figure>
+<p>3つめは、アプリが落ちることでした。Live Activityは、いまから就寝までという範囲で数えるタイマーを使っていました。就寝時間を過ぎ、アプリがそれを終える前のわずかなあいだに描かれると、範囲は逆向きになり、いまから過去へ向かうことになって、落ちることがありました。</p>
+<p>ウィジェットの修正は、システムに刻んでもらうのをやめることでした。もともと、次の2時間ぶんの絵を1分に1枚ずつ作っていました。いまは、それぞれの絵が自分の言葉、「1h 23m」や「23m」を持ち、あいだでは何も動きません。分は切り捨てるので、就寝が近づくと、次の絵が眠る心臓を連れてくるまで「0m」になります。最大で1分だけ正確さが落ちますが、違う方向に数えることは決してありません。</p>
+<h2>画面の上のアイランド</h2>
+<p>ダイナミックアイランドには、さらに2日かかりました。</p>
+<p>10月25日、いつ現れるかを変えました。それまでは一日じゅう出ていて、コミットには、肝心の理由が書かれています。画面のいちばん上に触れると、アプリが開いてしまうのです。Live Activityはタップするとそう動き、アプリの側では変えられません。そこで、残り時間は初期設定では寝る前の最後の1時間だけ出るようになりました。オフにすることも、一日じゅうにすることもできます。</p>
+<p>10月26日、こちらも秒をなくしました。コミットには、タイマーの「1:23:41」が時刻のように読めた、とあります。いまの残り時間は、時間の長さとして書くシステムの相対表示を使い、就寝時間を過ぎると、何も数えずに「Sleeping」（眠っています）と言います。Live Activityは、就寝時間で古くなることもシステムに伝えるようになりました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-the-countdown-that-read-like-a-clock/img/months.png" alt="残り時間の8か月" loading="lazy"><figcaption>日付はコミットから。</figcaption></figure>
+<h2>秒は何のためだったのか</h2>
+<p>メイン画面には、アプリを開いて動かしているあいだ、炎の下にいまも秒が出ます。1秒が過ぎていくのを本当に眺められるのは、そこだけです。ウィジェットとアイランドは、ちらっと見るものです。Burning Parchmentが伝えたいのは1日の形、ページがどれだけ残っているかで、ちらっと見たときには「5h 23m」がそれを言ってくれます。</p>
+<p>秒がしたことといえば、仕事を生むことでした。秒まで一致しなければならない、就寝時間の2つの出どころ。数字を横へ押しやる、あらかじめ取った幅。ゼロを過ぎても進む数。逆向きになりうる範囲。どれも本物の問題へのもっともな修正でしたが、1分に1回だけ変わる文字の行なら、どれも存在しなかったはずです。</p>
+<p>その仕事は、11月2日にもうひとつ消えました。アプリはまだ、ウィジェットのために正確な就寝時間を毎秒保存していました。ウィジェットは10月15日に読むのをやめていたので、アプリも書くのをやめました。</p>
+<h2>いま</h2>
+<p>いま、ウィジェットは1分に1回変わります。Live Activityは最後の1時間に時間と分を出し、そのあとは眠っていますと言います。動いているのは、いまも炎です。</p>
+<p>ホーム画面で静かに燃えていく1日がほしくなったら、<a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-ja">Burning ParchmentはApp Storeにあります</a>。ウィジェットとロック画面の残り時間も付いてきます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

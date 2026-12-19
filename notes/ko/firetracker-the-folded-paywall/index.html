@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<title>만들고, 접고, 다시 편 페이월</title>
+<meta name="description" content="10월에 이미 돈을 내고 산 앱에 유료 칸을 만들었습니다. 엿새 뒤 한 줄로 껐습니다. 11월에 다시 열 때 일의 대부분은 앱을 산 사람을 알아보는 데 들었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="만들고, 접고, 다시 편 페이월">
+<meta property="og:description" content="10월에 이미 돈을 내고 산 앱에 유료 칸을 만들었습니다. 엿새 뒤 한 줄로 껐습니다. 11월에 다시 열 때 일의 대부분은 앱을 산 사람을 알아보는 데 들었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FireTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "만들고, 접고, 다시 편 페이월", "description": "10월에 이미 돈을 내고 산 앱에 유료 칸을 만들었습니다. 엿새 뒤 한 줄로 껐습니다. 11월에 다시 열 때 일의 대부분은 앱을 산 사람을 알아보는 데 들었습니다.", "datePublished": "2027-03-28", "dateModified": "2027-03-28", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FireTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Toesagak", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779654854"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/" hreflang="es">Español</a></nav>
+<article>
+<h1>만들고, 접고, 다시 편 페이월</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-28">2027년 3월 28일</time></p>
+<p>10월에 돈을 내고 앱을 샀다고 해 봅니다. 일주일 뒤 업데이트가 오고, 전에 쓰던 계산기를 열었더니 자물쇠와 가격이 뜹니다.</p>
+<p>제 앱에서 거의 그렇게 될 뻔했습니다. 그렇게 만드는 코드가 다 쓰여 본줄기에 합쳐진 채 스물두 시간쯤 있었습니다. 그러고는 한 줄로 껐습니다. 커밋에 적힌 이유는 짧습니다. 지금은 구매형 앱이니 프로 기능을 모두 연다.</p>
+<p>저는 언제 일을 그만둘 수 있는지 셈해 주는 앱 <a href="https://m1zz.github.io/FireTracker/ko/?ct=blog-ko">퇴사각</a>을 만듭니다. 가진 것과 빌린 것을 적으면 날짜를 하나 알려 줍니다. 이 글은 그 앱의 페이월 이야기입니다. 만들고, 같은 주에 접고, 한 달 뒤 다시 만들었습니다. 두 번째에는 코드의 대부분이 무언가를 파는 일이 아니었습니다. 이미 낸 사람을 알아보는 일이었습니다.</p>
+<h2>한나절에 붙은 기능 셋</h2>
+<p>10월 13일, 다른 갈래에서 앱을 무료와 유료로 나눴습니다. 새 파일 맨 위에 원칙을 적었습니다. 이 앱의 질문, 언제 퇴사할 수 있나에 답하는 데 필요한 것은 전부 무료다. 자산 기록, 대시보드, 여정 탭, 생애주기 계산, 백업, 앱 잠금은 잠그지 않는다. 자산 개수도 막지 않는다. 자산을 다 못 넣으면 답 자체가 틀리기 때문이다.</p>
+<p>유료 쪽 이름은 퇴사각 프로였고, 한 번 사면 끝나는 상품이었습니다. 계산기 넷, 계산 무제한 저장, 매매 원장, 스크린샷으로 종목 한 번에 넣기가 들어 있었습니다. 그 뒤 50분 사이 커밋 두 개가 네 가지를 더 얹었습니다. 퇴사하는 날 미리보기, 석 달마다 오는 리포트, 홈 화면 위젯, iCloud 동기화.</p>
+<p>이미 앱을 쓰던 사람을 위한 규칙도 있었습니다. 빌드 5 이하로 처음 받은 사람은 전부 그대로 쓴다. 자물쇠가 생기기 전부터 쓰던 기능이니까요. 앱은 App Store 영수증을 읽어 이것을 가립니다. 영수증에는 처음 받은 빌드 번호가 남아 있습니다.</p>
+<h2>그사이 본줄기에서는</h2>
+<p>그 갈래가 기다리는 동안 본줄기는 계속 나갔습니다. 10월 16일, 버전 1.2.0에 새 첫 화면, 매달 알림, 그리고 따로 만든 위젯이 들어갔습니다. 이 위젯은 아무 칸 뒤에도 있지 않았습니다. 앱에 그냥 딸려 왔습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/ko/branches.png" alt="두 갈래가 각자 위젯을 만들고 10월 19일에 합쳐지는 시간표" loading="lazy"><figcaption>커밋 시각은 기록 그대로입니다. 주황 갈래가 페이월이 있는 쪽입니다.</figcaption></figure>
+<p>10월 19일 새벽 1시 6분에 둘을 합쳤습니다. 합친 커밋은 "두 갈래가 같은 곳을 따로 고쳐서 이렇게 정리했다"로 시작해, 양쪽에서 무엇을 남겼는지 적습니다. 위젯이 둘이었습니다. 하나는 무료, 하나는 프로로 팔 것. 무료 쪽은 이미 1.2.0으로 나간 뒤였습니다. 그래서 본줄기 위젯을 남기고 다른 하나를 뺐고, 같은 이유로 프로 목록에서 '홈 화면 위젯'을 지웠습니다.</p>
+<p>그대로 쓰는 사람의 선도 옮겼습니다. 합친 커밋에 따르면 빌드 6과 7이 위젯, 캡처 가져오기, 계산기를 담은 채 나갔습니다. 그러니 빌드 7 이하로 처음 받은 사람은 그대로 쓴다. 기준이 5에서 7로 올라갔습니다.</p>
+<p>이 규칙을 실제 사람에게 돌려 보면 실수가 보입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/ko/who.png" alt="세 시기의 규칙에 같은 다섯 사람을 넣은 표" loading="lazy"><figcaption>칸마다 그날 코드에 있던 판정을, 지어낸 같은 다섯 사람에게 돌렸습니다.</figcaption></figure>
+<p>둘째 줄을 봅니다. 빌드 8 때 앱을 산 사람은 앞사람들처럼 App Store 값을 냈습니다. 그런데 합친 규칙으로는 선 밖이라, 돈 내고 산 계산기에 자물쇠가 뜹니다. 그 뒤에 산 사람도 모두 그렇습니다. 숫자를 5에서 7로 옮긴 것은 두 빌드의 구매자를 더 지켰을 뿐, 다음 구매자에게는 아무것도 해 주지 않았습니다.</p>
+<p>10월 규칙에는 셋째 줄의 구멍도 있었습니다. 영수증을 읽어야 했고, 못 읽으면 아니라고 답했습니다. 비행기에서 업데이트하면 전파가 잡힐 때까지 잠겼을 것입니다.</p>
+<h2>한 줄</h2>
+<p>그날 밤 11시 15분, '페이월 켜기'라는 설정 하나를 넣고 거짓으로 뒀습니다. 커밋 메시지는 앞에서 옮긴 그 문장입니다. 이것이 꺼져 있으면 잠긴 것이 없고, 페이월이 뜨지 않고, 설정의 프로 칸도 사라집니다.</p>
+<p>스위치 옆 주석에는 다시 켤 때 할 일이 적혀 있습니다. 페이월이 들어간 첫 빌드는 기준 빌드보다 커야 그 전에 산 사람이 산 것을 그대로 쓴다. 9분 뒤, 스위치가 꺼진 채로 스토어에 보낼 1.2.0 빌드를 만들었습니다. 기록에는 합친 때와 접은 때 사이에 만든 빌드가 없습니다. 제가 아는 한 잠긴 판은 제 컴퓨터를 떠난 적이 없습니다.</p>
+<p>접어 둔 데도 값이 있었고, 다음 기능이 그것을 보여 줬습니다. 10월 29일, 다른 사람에게 프로를 사 주는 선물하기를 만들었습니다. 설정의 선물 줄은 페이월이 켜져 있을 때만 보입니다. 커밋이 이유를 적습니다. 페이월이 꺼진 지금은 모두가 프로라 선물이 열어 줄 것이 없다. 다 만든 선물이 할 일 없이 숨어 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/ko/tiers.gif" alt="세 시점에 기능마다 열림 · 잠김 · Plus · Pro 였던 것" loading="lazy"><figcaption>시점마다 코드의 기능 목록입니다. 자산 기록과 날짜 보기는 늘 무료라 넣지 않았습니다.</figcaption></figure>
+<h2>다시 열 때</h2>
+<p>11월 7일 페이월이 다른 모양으로 돌아왔습니다. 앱은 무료 다운로드가 되고, 무료 · Plus · Pro 세 칸을 두고, 칸마다 구독과 평생 구매를 팝니다. 왜 이렇게 바꿨는지는 커밋에 없습니다. 대신 제목에 붙여 둔 조건이 있습니다. 앱값 낸 분은 Pro 평생.</p>
+<p>그 조건이 일의 대부분이었습니다. '앱값을 냈다'는 말하기는 쉬워도 가리기는 까다롭습니다. 새 규칙은 순서대로 묻습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/ko/flow.png" alt="앱이 이미 낸 사람을 가리는 순서" loading="lazy"><figcaption>지금 코드 그대로입니다. 예는 모두 Pro 평생으로 갑니다.</figcaption></figure>
+<p>먼저, 키체인에 표시가 있나. 키체인은 앱이 비밀번호 같은 것을 두는 폰 안의 자리이고, 보통 앱 자료와 달리 앱을 지웠다 다시 깔아도 남습니다. 표시가 있으면 Pro이고 더 묻지 않습니다.</p>
+<p>다음, 영수증을 읽을 수 있나. 읽을 수 있고 처음 받은 빌드가 12 이하면 산 사람입니다. 빌드 12가 유료 다운로드로 판 마지막 빌드입니다. 그 숫자 위 주석은 무료 판은 반드시 그보다 큰 빌드여야 하고, 앱 값을 무료로 내리는 날과 같은 날 내야 한다고 경고합니다.</p>
+<p>셋째, 영수증을 못 읽으면, 대개 오프라인이라는 뜻인데, 다른 것을 묻습니다. 이 판이 내 폰에서 처음 열렸을 때 이미 자산이나 기록이 있었나. 막 무료로 받은 사람의 앱은 비어 있습니다. 몇 달 써 온 사람의 앱은 그렇지 않습니다. 이 답은 그 첫 실행 때 적어 두고 바꾸지 않습니다. 나중에 자산을 넣어도 셈에 들지 않습니다.</p>
+<p>어느 단계에서든 예가 나오면 키체인에 표시를 남깁니다. 그래서 이 질문은 한 번만 답하면 됩니다.</p>
+<p>같은 다섯 사람을 넣으면 산 사람은 모두 다 열린 채로 나옵니다. 비행기에서 업데이트한 사람도, 앱을 지웠다 다시 깐 사람도요.</p>
+<h2>위젯은 다시 Pro로</h2>
+<p>11월의 칸에는 10월의 실수와 닮아 보이는 것이 하나 있습니다. 합칠 때 이미 나눠 준 것이라 프로 목록에서 뺀 위젯이 다시 Pro에 들어가 있습니다.</p>
+<p>다른 점은 누가 영향을 받느냐입니다. 그 위젯을 무료로 쓰던 사람은 모두 돈을 낸 판에서 받았고, 위 규칙으로 모두 Pro 평생입니다. 자물쇠를 만나는 사람은 위젯을 써 본 적 없는 새 무료 사용자입니다. 쓰던 것을 잃는 사람은 없습니다.</p>
+<p>같은 커밋은 가게 반대편을 지키는 장치도 하나 넣었습니다. 어떤 기기에서 Plus와 Pro 상품을 App Store에서 한 번도 불러오지 못했다면, 그 기기에서는 아무것도 잠그지 않습니다. 상품이 생기기 전에 빌드가 먼저 사람들에게 닿아도, 살 수 없는 것 때문에 막히는 사람이 없게 하려는 것입니다. 한 번이라도 상품을 본 기기는 오프라인이어도 정상대로 잠깁니다.</p>
+<p>10월 29일부터 숨어 있던 선물도 그제야 나왔습니다. 드디어 열어 줄 것이 생겼으니까요.</p>
+<h2>지금의 값</h2>
+<p>가진 것과 빚을 모두 적고 퇴사할 수 있는 날짜를 보는 것은 <a href="https://m1zz.github.io/FireTracker/ko/?ct=blog-ko">퇴사각</a>에서 무료이고, 10월 13일에 적은 원칙 그대로입니다. 계산기와 매매 원장은 Plus, 그날의 나 미리보기, 분기 리포트, iCloud 동기화, 종목 가져오기, 위젯은 Pro입니다. 무료가 되기 전에 앱을 샀다면 할 일은 없습니다. 앱을 열면 이미 냈다는 것을 앱이 알아서 가립니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

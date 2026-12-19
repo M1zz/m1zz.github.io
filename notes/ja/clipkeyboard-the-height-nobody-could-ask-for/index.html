@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<title>標準キーボードと同じ高さにしたら、かえって悪くなりました</title>
+<meta name="description" content="iPhoneのキーボードは、標準キーボードの高さを尋ねることができません。測る方法を見つけて1ポイントまで合わせたら、自分のキーがつぶれました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="標準キーボードと同じ高さにしたら、かえって悪くなりました">
+<meta property="og:description" content="iPhoneのキーボードは、標準キーボードの高さを尋ねることができません。測る方法を見つけて1ポイントまで合わせたら、自分のキーがつぶれました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "標準キーボードと同じ高さにしたら、かえって悪くなりました", "description": "iPhoneのキーボードは、標準キーボードの高さを尋ねることができません。測る方法を見つけて1ポイントまで合わせたら、自分のキーがつぶれました。", "datePublished": "2027-02-23", "dateModified": "2027-02-23", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="es">Español</a></nav>
+<article>
+<h1>標準キーボードと同じ高さにしたら、かえって悪くなりました</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-23">2027年2月23日</time></p>
+<p>iPhone 15では、標準キーボードは高さ852ポイントの画面のうち336ポイントを使います。どのアプリでも、それを知ることができます。キーボードが出るたびに教えてもらえるからです。知ることができない唯一の種類のプログラムが、別のキーボードです。</p>
+<p>私の作っている<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>は、その一つです。何度も打つものを保存すると、どのアプリの中でも押せるキーになります。標準キーボードから切り替えたとき、2つは同じスマホのものだと感じられるべきです。長いあいだ、そうではありませんでした。私のキーボードは高さが違い、出てくるときに目に見えて跳ねました。</p>
+<p>どの高さにするかが落ち着くまで、8月の終わりから11月の半ばまでかかりました。いちばん誇れないのは、答えがぴったり正しかった10時間です。</p>
+<h2>もうない帯から来た数字</h2>
+<p>高さは254という定数でした。横のコメントが計算を説明していました。メインの部分が200、下の帯が54。その帯は、少し前に取り除かれていました。すぐ次の関数のコメントに、そう書いてあります。54ポイントだけが、数字の中に残っていたのです。</p>
+<p>跳ねることには、別の原因がありました。私は254を控えめにお願いしていました。iOSがあとから反映してもよい優先度です。そのためiOSは、まず自分で選んだ高さでキーボードを立て、それから私のお願いに気づき、片方からもう片方へ動かしていました。キーボードは出るたびに、一瞬だけよりよい高さを見せて、それから私の高さへ滑っていたのです。</p>
+<p>コードには、これを防ぐためと書かれた行がすでにありました。症状は知っていました。理由は見つけていませんでした。</p>
+<p>後半は簡単に直せました。しっかりお願いすれば、最初のレイアウトがそのまま最後のものになります。前半には本当の数字が必要で、キーボードには尋ねる相手がいません。</p>
+<h2>台帳</h2>
+<p>キーボードは標準キーボードを測れません。でも、一緒に入っているアプリなら測れます。アプリは普通のアプリで、その中の入力欄をタップすると標準キーボードが出て、iOSが大きさを教えてくれます。</p>
+<p>そこで8月30日、アプリがその大きさを、アプリとキーボードの両方が読める小さな保存場所に書くようにしました。私はこれを台帳と呼んでいます。画面の大きさと向きごとに1行です。同じスマホでも、横にするとキーボードの高さがまったく違うからです。</p>
+<p>信用できない数字は受けつけません。外付けのキーボードをつないだときに出る細い帯、iPadの浮いたキーボード、画面の5分の1より小さいもの、5分の3より大きいもの。その判定の上に理由を書きました。台帳のまちがった値は、値がないより悪い。一度入ると、何にも置き換えられないからです。</p>
+<p>まだアプリを開いたことのない人の台帳には何もないので、キーボードは画面の高さから見積もります。</p>
+<p>どれも、動いているところを見ることはできませんでした。その日はシミュレータがソフトウェアキーボードを出してくれず、コミットの最後のメモにもそう書いてあります。実機ではまだ未確認。</p>
+<h2>見えなかった85ポイント</h2>
+<p>その夜、iOS 26のiPhone 17 Proで、私のキーボードは標準より89ポイント高く立っていました。始める前より、まちがいが大きくなっていました。</p>
+<p>原因はiOS 26がしていることでした。以前は、他社製のキーボードは、キーボードを切り替える地球儀のキーを自分で描いていました。今は、地球儀とマイクの並ぶ列をシステム自身が描きます。キーボードの画面の下、その外側にです。その列の高さは、キーボードには知らされません。こうした余白を尋ねる普通のやり方では、どの辺もゼロが返ってきます。</p>
+<p>そこで、外側から測りました。Safariのアドレスバーがどこに来るかを使います。314.6ポイントをお願いすると、キーボード全体は399.7になりました。何もお願いしないと、iOSは私の画面に268をくれて、全体は353.0でした。どちらも差は85です。何をお願いしても足される定数でした。</p>
+<p>台帳にあるのは標準キーボード全体の高さで、私はそのすべてを自分の分としてお願いしていたのです。8月31日の午前1時31分、85を引きました。もう一度測ると、差は89ポイントから4ポイントに縮まっていました。</p>
+<h2>ぴったり正しかった10時間</h2>
+<p>次のコミットは、同じ日の朝11時25分です。引用した一文で始まっています。キーボードが低すぎる、つぶれている。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/rules.png" alt="8月の2日間の3つのルールを、3台のスマホで" loading="lazy"><figcaption>3つの版のルールをスクリプトに写したものです。真ん中と右の列は、その朝に書いた表と一致します。</figcaption></figure>
+<p>その下の一行が、この話全体の中で私がいちばんよく覚えているものです。計算は合っていた、前提がまちがっていた。</p>
+<p>標準キーボードは、高さのすべてをキーに使います。私のは違います。上にカテゴリのタブの列を置き、スニペットは残りを使います。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/rows.png" alt="ClipKeyboardのカテゴリの列とキー" loading="lazy"><figcaption>アプリのキーボードのプレビューから。</figcaption></figure>
+<p>2つのキーボードに同じ合計を与えると、キーの列を失うのは私のほうだけです。しかもスマホを持っている人にとっては、1列分よりひどいものでした。前の日まで、キーボードは89ポイント高すぎたのです。それがすべて消えるのを、見たばかりでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/spend.png" alt="同じスマホで、4つのキーボードが高さをどう使うか" loading="lazy"><figcaption>852ポイントの画面です。線は標準キーボードの上端です。</figcaption></figure>
+<p>そこで、ルールの意味を変えました。台帳が教えてくれるのは、もう私のキーボードの高さではありません。標準キーボードがキーに与えている広さで、私のキーも同じだけもらいます。カテゴリの列はその上に乗ります。私のキーボードは、標準よりちょうどその1列分だけ高くなります。それで正しいと決めました。標準キーボードにないものを描いているのですから。</p>
+<p>その周りに柵を2つ立てました。小さなスマホでもスニペットが6つ見えるようにする下限と、入力しているところを決して隠さないための、画面の55%という上限です。</p>
+<p>見積もりも同じ向きにまちがっていました。台帳が空の人には、画面の36%と見積もっていました。4台のiPhoneの実測を並べると、37.1%から41.3%でした。私の見積もりは、そのすべてより低かったのです。その人たちは、最初の1秒からつぶれたキーボードを使っていました。今は39%です。</p>
+<h2>3つの高さと、動かないスライダー</h2>
+<p>2週間後、全員に1つの高さを選ぶのをやめました。設定に3つの選択肢ができました。「Same as system」(標準と同じ)は、カテゴリの列をキーの分から取るので、合計が標準キーボードと1ポイントまで同じになり、切り替えても動くものがありません。「Standard」(標準)は8月31日のルール。「Roomy」(ゆったり)はキーの列をもう1つ足します。</p>
+<p>みんなをつぶしたあのぴったり同じ高さが、自分で選ぶものとして戻ってきました。キーボードが大きすぎるというレビューと、急に大きさが変わるというレビューは、同じものを求めていたのです。</p>
+<p>つなぎ込みながら、その場所にあった昔の設定が、一度も仕事をしていなかったことに気づきました。「button height」(ボタンの高さ)というスライダーです。値は下限にしか使われず、最近のiPhoneでは下限が働くことはありません。端から端まで動かしても、キーボードは1ポイントも動きませんでした。</p>
+<h2>自分を測るキーボード</h2>
+<p>8月に、台帳を埋めるコードの上に注意書きを残していました。これを絶対にキーボードの中から動かすな。自分を測り、それを標準の高さとして書き、その答えの上にまた積み上げてしまうから。</p>
+<p>10月の終わり、まさにそれが起きていました。考えもしなかった道からです。測るのはアプリの中です。でも、ほかのキーボードを1つもオンにしていない人がいます。私のアプリの入力欄をタップすると、出てくるのは私のキーボードです。アプリはそれを律儀に測り、標準キーボードとして台帳に書きました。次のとき、私のキーボードはその数字を受け取り、その上に自分のカテゴリの列を乗せます。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ledger.gif" alt="出るたびに大きくなるキーボードの、修正前と修正後" loading="lazy"><figcaption>10月29日の前と後の台帳のルールを、852ポイントの画面で6回動かしたものです。</figcaption></figure>
+<p>出るたびに1列ずつ高くなり、上限に当たるまで続きました。2つ目のキーボードがない人のほうが、ある人よりキーボードが高かったのは、これが理由です。8月の60%の判定では引っかかりませんでした。画面の55%のキーボードというのは、ごくありそうな数字だからです。</p>
+<p>今のアプリは、私のキーボードの高さと同じになるものは書きません。台帳を読むときも、縦向きの画面の45%を超えるものは無視します。これで、すでにまちがっていた台帳も直ります。</p>
+<h2>41、46、43</h2>
+<p>同じ日に、直しすぎました。上限のことが頭にあったので、55%から、標準キーボードのいちばん高い値の41%に下げたのです。でもiPhoneの標準キーボードは、もともと39%から41%のところにあります。私のキーボードはいつも上限に貼りついたままになり、3つの選択肢には選ぶ余地がほとんどなくなりました。</p>
+<p>それが続いたのは、朝の8時48分から夜の11時21分までです。キーが低すぎました。上限を55%に戻し、46%の下限を足しました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/steps.png" alt="画面に占めるキーボードの割合の下限と上限、日付ごと" loading="lazy"><figcaption>10週間で5つの版の柵です。</figcaption></figure>
+<p>11月1日、下限は言語で分かれました。そのころにはこのキーボードで文字も打てるようになっていて、Pro Maxの英語配列では、46%だと4段の文字で使いきれないほどの高さになったからです。4段の配列は43%、5段の配列と小さなスマホは46%です。11月11日には、「Same as system」に下限が効かなくなりました。その変更のメモは1行です。いちばん低い設定でも、まだ高かった。</p>
+<p>こうしてこの選択肢は、また名前のとおりに動くようになりました。8月のある朝の1時31分に手にしていた高さに戻るのに、秋をまるごと使いました。今度は、それを求める人だけのものです。</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardはApp Storeにあります</a>。高さの設定は最初「Standard」で、今お使いのキーボードより1列分だけ高くなります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

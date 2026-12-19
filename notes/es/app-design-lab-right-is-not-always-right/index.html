@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/">
+<title>¿De qué lado está ahora el borde final?</title>
+<meta name="description" content="Una app que enseña a distribuir pantallas está llena de frases sobre la izquierda y la derecha. Traducirla al árabe obligó a decidir cuáles debían invertirse y cuáles no pueden moverse nunca.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="¿De qué lado está ahora el borde final?">
+<meta property="og:description" content="Una app que enseña a distribuir pantallas está llena de frases sobre la izquierda y la derecha. Traducirla al árabe obligó a decidir cuáles debían invertirse y cuáles no pueden moverse nunca.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/HigGym/app/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "¿De qué lado está ahora el borde final?", "description": "Una app que enseña a distribuir pantallas está llena de frases sobre la izquierda y la derecha. Traducirla al árabe obligó a decidir cuáles debían invertirse y cuáles no pueden moverse nunca.", "datePublished": "2027-04-01", "dateModified": "2027-04-01", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/app-design-lab-right-is-not-always-right/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/HigGym/app/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "App Design Lab", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6808132576"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/app-design-lab-right-is-not-always-right/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/app-design-lab-right-is-not-always-right/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>¿De qué lado está ahora el borde final?</h1>
+<p class="meta">Por Leeo · <time datetime="2027-04-01">1 de abril de 2027</time></p>
+<p>En la primera lección de mi app, una tarjeta lo dice sin rodeos: “La tarea más frecuente de esta pantalla va abajo, en el extremo derecho”. En árabe, esa frase dice el extremo izquierdo. Otra lección explica que el centro del borde derecho es donde descansa tu pulgar derecho. En árabe, esa sigue diciendo derecho.</p>
+<p>Las dos son correctas, y lo son por motivos distintos. Averiguar cuál era cuál es la parte de la traducción al árabe sobre la que quiero escribir.</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-es">App Design Lab</a> es una app para iPhone que enseña diseño de interfaces usando pantallas en lugar de leyendo sobre ellas. Cada lección te da una pequeña app que tiene algo mal, te deja probarla y luego te muestra qué estaba mal y por qué. Casi todo lo que enseña trata de dónde van las cosas: arriba o abajo, cerca del pulgar o fuera de su alcance, en el borde inicial o en el borde final.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/mirror.png" alt="La versión corregida de la lección 1 en inglés y en árabe" loading="lazy"><figcaption>Capturas reales de la misma lección. En árabe, el botón de editar y el de nueva nota se han pasado al otro lado.</figcaption></figure>
+<h2>Una lección sobre lados, en un idioma que se lee desde el otro lado</h2>
+<p>El 22 de noviembre, a las 13:31, el árabe entró en la app. Ese único commit rellenó 3712 textos, con las cantidades escritas en las seis formas de plural que tiene el árabe, y dio la vuelta a toda la interfaz para que se lea de derecha a izquierda.</p>
+<p>Darle la vuelta a la interfaz es la parte fácil. iOS hace casi todo por ti si la app está construida de la forma habitual. Sabe que el árabe se lee desde la derecha, así que pone el botón de volver a la derecha, el título a la derecha y, a la izquierda, los botones que van al final de una línea.</p>
+<p>La parte difícil era que esta app no tiene solo una interfaz. Tiene lecciones, y las lecciones están hechas de frases como “una sola cápsula de acciones arriba a la derecha (borde final)”. En un iPhone en árabe, el borde final está a la izquierda. Una lección que dice “arriba a la derecha” mientras la pantalla de al lado muestra el botón arriba a la izquierda está enseñando algo incorrecto, de la forma más confusa posible.</p>
+<p>Así que las frases sobre dónde está algo en la pantalla se movieron con la pantalla. “Arriba a la derecha (borde final)” pasó a ser arriba a la izquierda. “El extremo derecho de abajo” pasó a ser el extremo izquierdo de abajo. La nota de ejemplo de la tarjeta “What I wrote” (lo que escribí) se queja ahora de tener que estirar el pulgar hasta la parte superior izquierda de la pantalla.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/reason.png" alt="Las tarjetas de explicación de la lección 1, en inglés y en árabe" loading="lazy"><figcaption>La tarjeta con las decisiones que tomó esta app dice extremo derecho en inglés y extremo izquierdo en árabe.</figcaption></figure>
+<p>Y los teléfonos dibujados dentro de las lecciones también se reflejaron. Esas pantallitas se construyen a partir de una descripción que dice cosas como “este botón está a tantos puntos del borde derecho”. En árabe, la app lee ahora “derecho” como “el lado final” y lo empuja al otro lado, para que el dibujo coincida con la frase que tiene al lado.</p>
+<h2>El pulgar no se mueve</h2>
+<p>Luego están las frases sobre las manos.</p>
+<p>“El centro del borde derecho es donde el pulgar derecho llega con más comodidad.” Está en una lección sobre un editor de video con una barra de herramientas en mitad de su borde derecho, y todo el sentido de la lección es qué tapa tu pulgar cuando descansa ahí.</p>
+<p>Quien lee árabe y sostiene el teléfono con la mano derecha tiene el pulgar a la derecha, como todo el mundo. Reflejar la pantalla no refleja la mano. Así que el commit estableció una regla, escrita en una línea: las frases sobre la posición en pantalla pasan al lado que de verdad se ve, y las frases sobre pulgares y manos se quedan como están.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/flip.gif" alt="Un teléfono dibujado de izquierda a derecha y de derecha a izquierda" loading="lazy"><figcaption>Un dibujo de la regla, no de la app. Los botones cambian de lado, el panel de código no, y el pulgar tampoco.</figcaption></figure>
+<p>Esa regla deja algo sin resolver, y la animación lo muestra. En árabe, el botón de nueva nota de la lección 1 acaba abajo a la izquierda, y un pulgar derecho sigue estando a la derecha. El texto de la lección dice que ahí el pulgar está más cerca. Si un lector diestro de árabe lo siente así, no lo sé, y nada en mis notas dice que lo comprobara. Una de las entradas de referencia de la propia app advierte justo de esto desde julio: el borde inicial pasa a ser el lado derecho en los idiomas que se leen de derecha a izquierda, y si una herramienta de verdad tiene que estar en la izquierda física, revisa bien tu intención.</p>
+<h2>Lo que nunca debe invertirse</h2>
+<p>Hay cosas que están mal con solo darles la vuelta.</p>
+<p>Una es el código. Las lecciones muestran fragmentos cortos de Swift en un panel oscuro, y el código se lee de izquierda a derecha en todos los idiomas. Así que el panel está fijado de izquierda a derecha, haga lo que haga el resto de la pantalla.</p>
+<p>Eso no bastaba del todo. Cuando una línea de código empieza con un comentario en árabe, el teléfono mira la primera letra de verdad, ve árabe y decide que la línea entera va de derecha a izquierda. Las dos barras que abren el comentario acaban en el extremo derecho. Así que ahora cada línea del panel empieza con una marca invisible que dice “esta línea va de izquierda a derecha”. Solo se añade para mostrarla. El código que copias es exactamente el que se escribió.</p>
+<p>La otra era la tipografía. Los paneles de código usan una fuente de ancho fijo, en la que todas las letras ocupan lo mismo. La que usa la app no tiene letras árabes, así que el texto árabe compuesto con ella se descompone. En árabe, esos lugares usan ahora la fuente normal del sistema.</p>
+<p>Lo más delicado eran los trozos de código dentro de frases normales. Una lección dice algo como “pásalo a la barra inferior (.bottomBar)”. En una frase en árabe, el teléfono tiene que decidir a qué lado pertenecen el punto y los paréntesis. Si se le deja solo, decide mal.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/bidi.png" alt="Una frase en árabe con un nombre de código, y una línea de código con un comentario en árabe, sin el arreglo y con él" loading="lazy"><figcaption>Dibujado con la composición de texto del propio Mac. La frase es una versión abreviada del texto de la lección, y la línea del comentario está inventada para el ejemplo.</figcaption></figure>
+<p>El arreglo es cercar el nombre de código: una marca invisible antes y otra después, que le dicen al teléfono que componga lo de dentro por su cuenta y no deje que se mezcle con la frase que lo rodea. Bastante más de cien frases de las lecciones en árabe llevan ahora esas marcas.</p>
+<p>Las flechas de la interfaz fueron en sentido contrario. Las de volver, siguiente y “abrir esto” apuntaban antes a lados fijos. Se cambiaron por el tipo de flecha que sigue el sentido de lectura, así que en árabe “siguiente” apunta a la izquierda.</p>
+<h2>Los números y el calendario</h2>
+<p>No todas las regiones de habla árabe escriben los números igual. En un teléfono configurado para Arabia Saudí, el sistema puede escribir los números con dígitos arábigo-índicos, ١٢٣, mientras que el texto de la lección usa 123. Los dos acabarían en una misma pantalla. Las fechas de esa región pueden salir en el calendario de la hégira.</p>
+<p>Para el árabe, la app usa ahora los dígitos del 0 al 9 y el calendario gregoriano en todas partes. Los demás idiomas conservan lo que tenga configurado el teléfono.</p>
+<figure><img src="https://m1zz.github.io/notes/app-design-lab-right-is-not-always-right/img/rules.png" alt="Qué cambia en árabe y qué no" loading="lazy"><figcaption>Las decisiones del commit del 22 de noviembre, en un solo lugar.</figcaption></figure>
+<h2>El Mac no se enteró</h2>
+<p>App Design Lab también funciona en el Mac. A las 14:02, media hora después de que entrara el árabe, le siguió un arreglo para el Mac. Estaba dibujando las lecciones y la biblioteca desde la izquierda.</p>
+<p>En el Mac, el ajuste de derecha a izquierda que le di a la ventana principal no llegaba a las hojas ni a las vistas a pantalla completa que se abren encima. Cada una empezaba de cero, de izquierda a derecha. El arreglo no fue ingenioso. A cada pantalla que presenta la app se le aplica ahora directamente la disposición árabe. Los demás idiomas no se tocan.</p>
+<p>La nota de esa versión tiene tres líneas en todos los idiomas: ya puedes aprender en árabe, en árabe las pantallas empiezan por la derecha y en el Mac los ejemplos conservan la forma de un iPhone.</p>
+<h2>Sigue siendo una lección sobre lados</h2>
+<p>Las reglas salieron de una tarde de commits, y el mensaje del commit las contiene todas. Lo que no contiene es a nadie que lea árabe diciéndome que las lecciones tienen sentido. Esa es la parte que más me gustaría oír.</p>
+<p><a href="https://m1zz.github.io/HigGym/app/en/?ct=blog-es">App Design Lab</a> tiene ya 25 idiomas, y las tres primeras lecciones son gratis en todos. Si lees árabe, empieza por la lección 1 y dime si abajo a la izquierda es adonde quiere ir tu pulgar.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

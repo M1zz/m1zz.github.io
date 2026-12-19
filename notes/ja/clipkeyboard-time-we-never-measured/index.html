@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<title>節約した時間を、私たちは一度も測っていませんでした</title>
+<meta name="description" content="私のキーボードアプリは、節約できた時間を伝えていました。4日間で計算を5回書き直してから、それが推測だと認めて、いちばん上の行から外しました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="節約した時間を、私たちは一度も測っていませんでした">
+<meta property="og:description" content="私のキーボードアプリは、節約できた時間を伝えていました。4日間で計算を5回書き直してから、それが推測だと認めて、いちばん上の行から外しました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "節約した時間を、私たちは一度も測っていませんでした", "description": "私のキーボードアプリは、節約できた時間を伝えていました。4日間で計算を5回書き直してから、それが推測だと認めて、いちばん上の行から外しました。", "datePublished": "2027-04-03", "dateModified": "2027-04-03", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/" hreflang="es">Español</a></nav>
+<article>
+<h1>節約した時間を、私たちは一度も測っていませんでした</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-03">2027年4月3日</time></p>
+<p>銀行の口座番号を私のアプリに保存して、1回押します。8月20日まで、アプリは数秒節約できたと言っていました。同じ長さのあいさつ文を保存して押すと、節約できたのはまったく同じ時間です。口座番号がどこにあるかを思い出さなくて済むことと、「ありがとうございます」と打たなくて済むことは、アプリから見れば同じ親切でした。</p>
+<p>私は<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>という、何度も打つもののためのキーボードを作っています。住所、メールアドレス、税番号を保存すると、それからはそれぞれが1つのキーです。アプリは、どれだけ押したかを記録し、その横に2つ目の数字を出します。節約した時間です。</p>
+<p>この記事は、その2つ目の数字の話です。8月の4日間で、その裏の計算を5回作り直しました。最後の変更は、それを見出しとして扱うのをやめることでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/formulas.png" alt="保存した6つの値を、5つの版の計算式で" loading="lazy"><figcaption>オレンジは、違う2つのものに同じ答えが出たところです。</figcaption></figure>
+<h2>1行の計算</h2>
+<p>最初の式は1行でした。文字数を4で割って、1を引く。1秒に4文字というのは、人がスマホでどれくらいの速さで打つかについての、私の控えめな推測でした。</p>
+<p>それが数えていたのは、打つことだけです。でも打つことは、このアプリが省いてくれるもののうち、いちばん小さな部分です。誰かに口座番号を聞かれたとき、20桁を打つのは数秒です。時間がかかるのは、銀行のアプリを開き、ロックを通り、口座を見つけ、コピーして戻ってくることです。8月20日のメモには、昔の式はこのアプリがいちばん役に立つ場面を、いちばん小さく数えていたとあります。</p>
+<p>そこでその夜、1回押すことを3つに分けました。まず、値を取りに行く時間。頭の中にあれば0秒、別のアプリにあれば8秒、そのアプリにロックがあれば20秒、引き出しの中の何かに印刷されていれば30秒です。次に、打つ時間。数字は言葉より遅くします。そして1桁のまちがいが困る値には、数秒の確認。キーボードを開いてキーを押す分として、合計から1秒を引きます。そうしないと、1文字のスニペットまで得になってしまいます。</p>
+<p>一緒に、2つのルールを入れました。どの数字も仮定なので、画面はその仮定を1つずつ見せなければなりません。見て「これは甘いな」と思えるように。そして、まちがうしかないところでは、低いほうにまちがえる。</p>
+<h2>低すぎるのも、まちがい</h2>
+<p>2つ目のルールは、3日しかもちませんでした。</p>
+<p>8月22日、値を見つけたあとに起きることが、どの部分にも入っていないと気づきました。長押しして、端をつまんで動かし、コピーして、戻って、貼り付ける。それに8秒を足し、取りに行く時間も、私が考えた幅の短いほうから上げました。同じ日、合計の理由を見せるための内訳の画面が、1分より短い行をすべて「0 min」(0分)と表示していることも見つけました。</p>
+<p>23日の午後、さらに進みました。そのコミットの先頭のメモには、大きすぎる数字だけが嘘ではない、とあります。低すぎる数字は、アプリがしていることを隠してしまいます。</p>
+<p>例にしたのはGitHubのトークンです。開発者が自分を証明するために貼り付ける、長くてでたらめな文字の並びです。40文字で、アプリが見分けられるものは何もないので、ただの文章として数えられていました。打つのに12秒。これを打つ人はいません。GitHubを開き、設定を探し、トークンを作るか見つけるかして、コピーして戻ってきます。</p>
+<p>アプリの中からは、それが見えません。そこで下限を足しました。どの1回も、少なくとも30秒は節約する。わざわざ保存したのなら、毎回そのことで手間をかけたくなかったはずだ、という理屈です。1時間後、下限を2分に上げました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/afternoon.png" alt="8月23日の午後、コミットごとに" loading="lazy"><figcaption>2時間たらずで6つのコミットです。グレーのものは、あとで出てきます。</figcaption></figure>
+<h2>2分がしたこと</h2>
+<p>下限を上げたら、計算よりもっとまちがっていたものが見えてきました。</p>
+<p>1つ目は、古い記録のことです。アプリは押した瞬間に、その日の式で秒数を書き込んでいました。だから先週の1回には、先週の値段がついたままです。もっと悪いことに、通算の合計はいつもその場で計算し直していました。同じ1回が、今週のレシートでは9秒、通算のほうでは30秒になりえます。1つの出来事に、1つの画面で2つの数字があるなら、少なくとも片方は嘘です。</p>
+<p>2つ目は、穴でした。アプリは値を種類に分け、その種類が取りに行く時間を決めます。ところが種類は、値がクリップボードか共有シートから来たときにしか入っていませんでした。アプリを開いて自分で口座番号を打ち込むと、種類はまったくありません。そして式は「種類なし」を「頭の中にあるちょっとした文章」と読んでいました。手で打った口座番号も、カード番号も、パスポート番号も、ずっとあいさつ文として数えられていたのです。世界を5つの種類に分けておきながら、ほとんどのスニペットをその外に置いていました。</p>
+<p>3つ目は、自分との約束でした。口座番号は、あいさつ文の2倍より多く節約していなければならない、というテストがありました。すべての下に2分の下限を置くと、それを満たすには銀行アプリが4分以上かからなければなりません。その数字は守れませんでした。テストを、比率ではなく順番を確かめるものに変えました。</p>
+<p>そして新しい下限の下では、ほとんどすべてが同じ答えになりました。メールアドレスは2分。住所も2分。トークンも2分。それを超えるのは、ロックのかかったアプリや紙の書類から来る値だけです。内訳の画面に、この下限は測ったものではなく、私が決めた最低の値だという行を足しました。そのころには、その行が合計のほとんどだったからです。</p>
+<h2>起きなかったこと</h2>
+<p>2分の下限から25分後、この記事の題名のもとになったコミットを書きました。</p>
+<p>「節約した時間」とは、起きなかったことに、どれだけかかったかです。手でやっていた世界はありませんでした。だから、測ったこともありません。本当に数えていたのは、押した回数だけでした。なのに画面は、私の推測をいちばん大きな文字で、ただ一つの事実を脚注として見せていました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/receipt.png" alt="変更前と変更後のレシートの合計" loading="lazy"><figcaption>回数がいちばん上に来ました。時間は残り、横に「推定」という言葉がつきました。</figcaption></figure>
+<p>そこで、レシートの合計は「27分」から「32回」に変わりました。時間も、もっと小さく、手でやっていたらかかった時間として、「(estimate)」(推定)をつけて載せています。なくしはしませんでした。「27分」には、「32回」では感じないものを人は感じます。ただ、文字の大きさは、どちらになら私が誓えるかを今は表しています。いちばん下の行にははっきり書いてあります。回数は本当に数えたもの、時間は推定です。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/press.gif" alt="5つの式と、1つの回数" loading="lazy"><figcaption>同じ5回について、それぞれの版の式が出した推定です。回数は一度も変わっていません。</figcaption></figure>
+<p>推測を測ったものに置き換えられるところが、1つだけありました。スニペットを作るとき、値を私の編集画面で打ちます。それはあなた自身が、そのスマホで、その種類の文章を打っているところです。そこでアプリは今、それを静かに、端末の中だけで計っています。貼り付けたものは捨て、考えて止まっていた間は除き、十分に見たあとは、私の1秒4文字の代わりにあなたの速さを使います。</p>
+<h2>見せびらかすこと</h2>
+<p>この数字をそこまで気にしたのは、みんなに友だちへ見せてほしかったからです。</p>
+<p>8月20日、3つに分けた式と同じ夜、ストーリー用の短い縦の動画を足しました。数字が0から上がっていき、最後で止まります。23日には、あの午後の真ん中で、そのままInstagramに送るボタンを足しました。85分後になくなりました。持っていないFacebookのIDが必要で、ボタン1つのために、自分のコードをほかの会社のルールに結びつけるものだったからです。</p>
+<p>動画は残り、6時10分のあとに言葉が変わりました。「打ち直さずに済んだ時間」が「手でやっていたら」になり、その横に同じ大きさで本当の回数が並びました。知らない人に届く絵は、推測を事実のように着飾らせるのに、いちばん向かない場所です。</p>
+<p>4日後、時間を思い浮かべやすくするために、物に変えてみました。走った距離、歌の数、コーヒーの杯数。最初の版には下限があり、上限がありませんでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/ramen.png" alt="同じ141時間を、ラーメンと、そのあとマラソンに" loading="lazy"><figcaption>それぞれの比べ方に上限をつける前と、つけたあとです。</figcaption></figure>
+<p>長く使っている人には、インスタントラーメン1,218袋という答えが出ました。冗談に見えますし、その下の小さくて正直な行まで信じにくくなります。今はどの比べ方にも上限があり、その上を引き継ぐ大きな単位を用意しています。</p>
+<h2>テストが守るもの</h2>
+<p>下限は今も2分で、レシートは今も回数が先頭です。2分はまた動くだろうと思っています。</p>
+<p>私が指さしたいのは、テストのほうです。ほとんどは、秒数をまったく書いていません。取りに行かなければならない値は、同じ長さのただの文章より高いこと。内訳の行を足すと合計になること。数字を打つのが言葉より速いとは決して数えないこと。それを確かめています。これらなら、私は責任を持てます。秒数は私のいちばんましな推測で、アプリも今はそう言っています。</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardはApp Storeにあります</a>。アプリが印刷するレシートで、いちばん大きな数字は、ちゃんと数えたほうです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

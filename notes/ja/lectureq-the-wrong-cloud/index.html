@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/">
+<title>間違ったクラウドに同期しかけたノート</title>
+<meta name="description" content="匿名の使用回数を送れるように、ノートアプリに iCloud の許可を一つ与えました。アプリのデータベースはそれを招待と受け取り、次の起動でクラッシュしました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="間違ったクラウドに同期しかけたノート">
+<meta property="og:description" content="匿名の使用回数を送れるように、ノートアプリに iCloud の許可を一つ与えました。アプリのデータベースはそれを招待と受け取り、次の起動でクラッシュしました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/LectureQ/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "間違ったクラウドに同期しかけたノート", "description": "匿名の使用回数を送れるように、ノートアプリに iCloud の許可を一つ与えました。アプリのデータベースはそれを招待と受け取り、次の起動でクラッシュしました。", "datePublished": "2027-03-08", "dateModified": "2027-03-08", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/LectureQ/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "LectureQ", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6794597095"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/lectureq-the-wrong-cloud/" hreflang="es">Español</a></nav>
+<article>
+<h1>間違ったクラウドに同期しかけたノート</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-08">2027年3月8日</time></p>
+<p>10月16日、アプリのプライバシーポリシーを書き直しました。以前のものには、何も集めず、何も送らず、サーバーと話すことは一度もない、とありました。新しいものには、匿名の使用回数をいくつか送るようになると書き、含まれないものも並べました。名前、連絡先、位置情報、そして書いたものすべてです。講義も質問も答えもノートも、今ある場所にとどまります。</p>
+<p>この文は、私が書くつもりだったコードについては本当でした。およそ9時間半後、実際に書いたコードについては、完全には本当でないとわかりました。誰の Mac からも、何も出てはいませんでした。けれども次のコミットには、一つでも事情が違っていれば、ノートがまるごと、その回数のためのコンテナにアップロードされていただろう、とあります。</p>
+<p><a href="https://m1zz.github.io/LectureQ/en/?ct=blog-ja">LectureQ</a>は、講義の最中に浮かんだ質問のためのノートです。浮かんだときに質問を打ち込むと、アプリがその時刻を覚えていて、あとで隣に答えを書きます。7月に Mac アプリとして始まり、11月からは iPhone と iPad でも動きます。中にあるのはすべて自分で書いたものです。だから、それがどこに保存されるかが大事なのです。</p>
+<h2>許可リストの1行</h2>
+<p>Apple のプラットフォームのアプリは、できることを、アプリに付いてくる許可のリストで求めます。使用回数を iCloud で送るために、LectureQ には新しい項目が一つ必要でした。iCloud コンテナ、つまり名前の付いた保存場所を使う許可です。与えたコンテナは、匿名の統計を集めるものでした。10月16日の17時14分、ネットワークを使う許可と一緒にそれを加えました。</p>
+<p>アプリの片隅だけの変更に見えました。統計のコードがコンテナを使い、ほかのものはそこにあることすら知らないはずでした。</p>
+<p>知っているものが、ほかにありました。ノートそのものは、SwiftData で作ったデータベースに入っています。アプリのデータを保存するための Apple のフレームワークです。SwiftData の保存場所を用意するときには、iCloud で同期するかどうかを言うことができます。何も言わなければ、初期値は「automatic」（自動）です。自動とは、こういう意味です。アプリの許可リストに iCloud コンテナがあれば、最初のものを使って同期を始める。</p>
+<p>その日の午後まで、リストは空だったので、自動は何の意味も持ちませんでした。17時14分より後、リストにはちょうど一つの項目があり、それが統計のコンテナでした。</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/path.gif" alt="一つの許可がノートを間違ったコンテナへ向かわせた道筋と、そのあとの二つの修正" loading="lazy"><figcaption>同じ設定の三つの状態です。10月16日、10月17日、11月14日のコミットから描き直しました。</figcaption></figure>
+<h2>代わりにクラッシュした理由</h2>
+<p>ノートを救ったのは、データベースがそもそも開けなかったことでした。</p>
+<p>iCloud で同期するには、データの形について決まりがあります。保存するすべての値に初期値が必要です。別の端末から半分だけ埋まった状態で届いたレコードでも、意味が通るようにするためです。LectureQ のノートは、その決まりに従っていませんでした。同期するつもりがなかったからです。そのため、保存場所が同期を始めようとすると、開くのを拒みました。エラーコードは134060でした。</p>
+<p>そのあとに起きたことは、この話のどれよりも前に決まっていました。7月の、いちばん最初のバージョンで、データベースが開かないときにアプリが何をすべきかを決めてありました。当時のメモにはこうあります。ファイルを消さない、アプリを止める、データの損失を防ぐ。コードは1行で、開発者用のログにメッセージを残して、プログラムをわざと終わらせます。空のノートで黙って始め直し、もとのノートの上に書き込んでしまうアプリより、クラッシュするほうがましだ、という考えでした。</p>
+<p>それで、アプリは起動した瞬間に落ちました。修正は翌朝2時39分に入り、メッセージにはこんな一文があります。たとえ開いていたとしても、ノートは統計のコンテナへ上がっていただろう。</p>
+<h2>9時間半</h2>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/hours.png" alt="10月16日の17時14分から10月17日の2時39分までの年表" loading="lazy"><figcaption>コミットの時刻はリポジトリから取りました。このあとの次のビルドは10月23日に作られました。</figcaption></figure>
+<p>短いあいだのことでした。二つのコミットのあいだに、ビルドは作られていません。次のビルドは10月23日のバージョン1.0.1で、修正からほぼ1週間後でした。壊れたバージョンはストアに届いていません。</p>
+<p>これは何より運のおかげです。もしノートがたまたま同期の決まりに従っていたら、保存場所は開き、クラッシュも起きず、問題の最初のしるしは、私が起動回数を数えるのに使っているコンテナの中に、誰かの講義ノートが置かれていることだったでしょう。クラッシュのほうが、よい結末でした。</p>
+<h2>はっきり「いいえ」と言う</h2>
+<p>修正そのものは、一語でした。保存場所の設定は、今は同期しないとはっきり言います。automatic ではなく none です。スクリーンショットに使うサンプルのノートの設定にも、同じものを入れました。コミットには、プライバシーポリシーと同じく、データはこの Mac にとどまる、とあります。</p>
+<p>18秒後、二つ目のコミットがアプリで初めてのユニットテストを加えました。13個あり、ほとんどは別のこと、たとえばノートの取り込みや時刻の計算についてのものです。一つが、このことについてのものでした。アプリが実際に使う本物の保存場所の設定を作り、二つのことを確かめます。iCloud コンテナが一つも指定されていないこと、そして、講義をエラーなしに保存できること。アプリの中で、アプリと同じ許可を持って動くので、データベースと同じリストを見ています。誰かがコンテナを加えて設定を忘れたら、ビルドが出る前に失敗します。</p>
+<h2>そのあと、同期させたくなった</h2>
+<p>1か月後、決まりをひっくり返す必要が出ました。11月14日、LectureQ は Mac と iPhone と iPad の一つのアプリになりました。講義中に Mac で打った質問が、帰り道のスマホにもある。それが狙いでした。それは iCloud の同期で、ちょうど止めてテストまで付けた、そのものです。</p>
+<p>今度は、わかったうえでやりました。ノートの中のすべての値に初期値を付け、レコードどうしのつながりを任意にしました。10月に保存場所を開けなくしたのが、この決まりです。アプリは自分の名前の付いた専用のコンテナを持ち、許可リストには今、二つの項目があります。ノートのコンテナが最初です。</p>
+<p>ですから、今なら automatic でも、おそらく正しいほうを選びます。私はそれに頼っていません。設定はノート自身のコンテナを直接名指しし、上のコメントが理由を述べています。もう一方のコンテナは匿名の統計とフィードバックのためのもので、ノートがそこへ行ってはならない、と。</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/tests.png" alt="11月14日の前と後の、同じテスト" loading="lazy"><figcaption>テストの中身はそのままで、期待するものが変わりました。</figcaption></figure>
+<p>テストも、同じ夜に変わりました。以前は、保存場所にコンテナがないことを確かめていました。今は、コンテナがアプリ自身のものと完全に一致すること、そしてそれが統計のコンテナではないことを確かめます。二つ目の確認は、10月の出来事のためのものです。リストの順番が変わったり、誰かが設定から名前を外したりすれば、テストがそう知らせます。</p>
+<h2>開けなかったときに起きること</h2>
+<p>クラッシュそのものは、まだ残っていました。10月には、場違いなところでの正しいふるまいでした。誰も壊していないファイルを守るために、使っている人の目の前でアプリを閉じ、私しか読まないメッセージを残していたのです。</p>
+<p>11月2日、それも変わりました。</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/fail.png" alt="ノートが開けないときにアプリがすること。11月2日の前と後" loading="lazy"><figcaption>最初のメッセージは韓国語から訳したものです。アラートはアプリの文章から描き直したもので、スクリーンショットではありません。</figcaption></figure>
+<p>今は、ノートが開けなくても、アプリはやはりファイルに触れません。この起動のあいだだけ、メモリの中に空のノートを開き、そのことを伝えます。アラートには、保存した記録は削除されていないこと、今加えるものは保存されないこと、アプリを閉じてもう一度開いてほしいことが書かれています。アプリが対応しているすべての言語で出ます。</p>
+<p>クラッシュほど派手ではなく、もっと正直です。ファイルは前と同じように安全です。違うのは、何が起きているかがわかり、開くと消えてしまうアプリを抱えたまま取り残されないことです。</p>
+<h2>初期値を書き出す</h2>
+<p>許可は統計のコードのために加えたもので、触ってもいない別のコードのすることを変えました。データベースに、iCloud を呼び出す私の行は一つもありませんでした。許可リストを読み、それに従って動いたのです。</p>
+<p>だから今は、大事な設定を全部書き出しています。初期値が望みどおりのときでもです。ノートは自分のコンテナを名指しします。サンプルのノートは同期しないと言います。そしてテストが答えを確かめます。次にあのリストに1行加えるとき、私がこのことを覚えているかどうかには頼りません。</p>
+<p><a href="https://m1zz.github.io/LectureQ/en/?ct=blog-ja">LectureQ は App Store にあります</a>。Mac、iPhone、iPad で使えます。最初の10回の講義は無料で、端末どうしの同期も無料です。同期は、自分の iCloud とアプリ専用のコンテナを通ります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

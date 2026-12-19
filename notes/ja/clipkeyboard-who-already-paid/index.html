@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-who-already-paid/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-who-already-paid/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-who-already-paid/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/">
+<title>私のアプリでいちばん難しい質問は「誰がもう払ったのか」でした</title>
+<meta name="description" content="キーボードアプリを有料から無料に変えたとき、早くに買った人にはすべてを残すと約束しました。それが誰なのかを見分けるのに、6か月と、3回の審査落ちと、4つのサンプルが必要でした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-who-already-paid/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="私のアプリでいちばん難しい質問は「誰がもう払ったのか」でした">
+<meta property="og:description" content="キーボードアプリを有料から無料に変えたとき、早くに買った人にはすべてを残すと約束しました。それが誰なのかを見分けるのに、6か月と、3回の審査落ちと、4つのサンプルが必要でした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-who-already-paid/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "私のアプリでいちばん難しい質問は「誰がもう払ったのか」でした", "description": "キーボードアプリを有料から無料に変えたとき、早くに買った人にはすべてを残すと約束しました。それが誰なのかを見分けるのに、6か月と、3回の審査落ちと、4つのサンプルが必要でした。", "datePublished": "2027-04-30", "dateModified": "2027-04-30", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-who-already-paid/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-who-already-paid/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-who-already-paid/" hreflang="es">Español</a></nav>
+<article>
+<h1>私のアプリでいちばん難しい質問は「誰がもう払ったのか」でした</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-30">2027年4月30日</time></p>
+<p>Appleはどのアプリにも、その人が最初にいつダウンロードしたかがわかるレシートを渡します。App Reviewが使うテスト用の端末では、その日付は2013年8月1日です。10月19日まで、私のアプリはその日付を読み、無料になった日よりずっと前だと判断して、審査の人を、いちばん古くからの有料のお客さまの一人として扱っていました。</p>
+<p>私は<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>という、住所や口座番号、いつも送る返信など、何度も打つもののためのキーボードを作っています。2026年2月までは有料アプリでした。そのあと無料になり、有料のアップグレードがつきました。そのとき、私は1つ約束をしました。もうここにいる人には、すべてを残す。この記事は、その約束のうち簡単そうに聞こえるほう、つまりそれが誰なのかを見分けることを、アプリが何回まちがえたかという話です。</p>
+<h2>約束</h2>
+<p>無料版は、韓国時間で2月21日の0時14分に公開されました。4月22日、無料版でできることに制限をかけ始める前に、コミットが安全網と呼んでいるものを書きました。</p>
+<p>前からいる人を見分ける方法は、2つありました。一度でもProがオンになったことがあれば、「前に払った」という印を書き、それは消えません。新しい版が初めて起動したときにスニペットが1つでも保存されていれば、「前からの人」という別の印を書きます。どちらの印もスマホの中にあり、どちらか1つですべての制限が外れます。</p>
+<p>どちらのルールももっともらしく聞こえます。この記事の残りの問題はどれも、このどちらかから来ています。</p>
+<h2>二度払う</h2>
+<p>最初のひびは5月に見つかりました。有料アプリを買った人が、入れ直したり、新しいスマホに移ったりすると、空のアプリから始まります。スニペットも印もないので、アプリは新しい人と見て、Proを買うように求めました。</p>
+<p>5月29日、スマホに頼らない確認を足しました。レシートはApple IDに結びついていて、最初にダウンロードした日付が入っています。だから日付が切り替えより前の人は、有料アプリを買った人です。最初にダウンロードしたバージョンの欄もあり、そちらのほうがきれいにできたはずです。でもiOSでは、そこに入るのは人が目にするバージョンではなくビルド番号なので、信用できませんでした。</p>
+<p>線は、切り替えの翌日の2月22日の0時に引きました。コードのコメントが理由を書いています。本当に買った人を1人でも取りこぼすほうが、無料になった初日にダウンロードした人を何人か通してしまうより悪いからです。</p>
+<p>その前の日、App Reviewは関係のある理由でビルドを退けていました。以前の購入を復元するボタンが、購入画面にしかなかったのです。すでに払った人は、自分のものを取り戻すために、売り込みの中に入っていかなければなりませんでした。設定にもボタンを置きました。</p>
+<h2>4日違いの2つの変更</h2>
+<p>8月、アプリが起動時にするすべてのことを整理し直しました。それは別の話です。ここで大事なことは1つです。手順は今、決まった順番で動きます。まずデータ、次に、何を払ったかの確認です。</p>
+<p>これで、「サンプルのスニペットを置く」が「スニペットを数える」の前になりました。8月16日のことです。</p>
+<p>8月の2週間ほど、新しくインストールしてもサンプルはまったく入りませんでした。最初の画面を、案内のついた空の一覧にするために、私が外していたからです。8月20日、4つを戻しました。自分で作るように頼むより、チュートリアルが指さす本物があったほうがいいからです。</p>
+<p>どちらの変更も、支払いのコードには触れていません。合わさると、こうなりました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/img/launch-order.gif" alt="8月20日の前と後の、新しいインストールの最初の起動" loading="lazy"><figcaption>同じ2つの手順の、違う順番です。確認は、スニペットがあるかどうかしか聞きません。誰が作ったかはわかりません。</figcaption></figure>
+<p>新しくインストールしたアプリが起動し、サンプルを4つ置き、それから、この人にスニペットがあるかを聞きます。4つ見つかるので、前からの人と印をつけ、すべてをずっと開けます。アプリを持ってから1秒もたっていないスマホで、です。</p>
+<h2>確認</h2>
+<p>見つけたのは9月17日、誰かが払ったとアプリが判断する道をすべてたどっていたときでした。まちがった答えが3つありました。</p>
+<ul><li>8月から、新しくインストールした人が、サンプルのせいで前からの人と印をつけられていた。</li><li>返金しても、何も取り消されなかった。「前に払った」の印はProがオンになるたびに書かれるので、Proを買ってからお金を取り戻した人は、そのまま持ち続けた。</li><li>半額の案内は、逆の向きだった。別の商品を売っていたのに、アプリは定価の商品しか探さないので、半額を払った人がProをまったくもらえないことがあった。</li></ul>
+<p>2つ目と3つ目は、まっすぐ直せました。Proを開けるはずの商品は、今はすべて数えます。「前に払った」の印は、レシートが切り替えより前のダウンロードだと言う人にだけ書き、すでにスマホにある印も、一度だけレシートと照らし合わせます。</p>
+<p>1つ目は、もっと気をつける必要がありました。まちがった印を持つ人たちは、何もしていません。アプリを入れたら、すべて開いていただけです。印をただ消せば、次の起動で、その人のスニペットのいくつかがキーボードから隠れます。それは、アプリがスニペットを消したのとまったく同じに見えます。そこで、レシートが切り替えのあとのダウンロードだと示す人は、印を外して、代わりに7日間のお試しにしました。前に一度使っていれば、ありません。知らせは2回。すぐに1回と、お試しの最後の日に、明日から無料プランになると伝える1回です。保存したものは、何も消していません。</p>
+<h2>1台のスマホにしかなかった印</h2>
+<p>9日後、ある人から連絡がありました。アプリを入れ直したら、Proがなくなり、復元のボタンも何もしない、と。</p>
+<p>翌日書いたコミットが、それが誰かを説明しています。その人は、何も買っていませんでした。サンプルが通してしまった一人だったのです。そのProはスマホの中の印で、入れ直しがそれを消し、新しい数え方はもう書き直しません。復元はAppleに尋ねますが、返すべき購入はAppleにありません。その人から見れば、持っていたものがなくなり、それを取り戻すボタンは壊れていました。</p>
+<p>それで、設計全体の何がまちがっていたかがわかりました。アプリがスマホの上で判断したものは、すべて消えうる。そして復元は、決して戻せない。復元が知っているのは、Appleが知っていることだけだからです。何かを生涯残すという約束を、入れ直しで消えるものの上に置くことはできません。</p>
+<p>そこで9月27日から、生涯のProは1か所からだけ来ます。Appleのレシートの日付です。アプリは、「前からの人」の印を書くのを完全にやめました。昔の有料版が残した旗を数えるのもやめました。その版を持っていた人は、日付だけで全員わかるからです。そして復元は今、3つのどれかを言います。復元した。復元するものがない。App Storeにつながらなかった。前は、何も言わないことがありました。</p>
+<p>10月、切り替えより前にアプリを買った人から、復元すると「復元するものはありません」と出る、と連絡がありました。入れ直した直後のスマホには、まだレシートがないことがあります。アプリは読むものがなく、それを「購入なし」と伝えていたのです。10月15日から、復元はApp Storeに新しいレシートを求めます。それでも読めなければ、失敗したと言います。払った人に、払っていないと言うことはありません。</p>
+<h2>最初から払っていた審査の人</h2>
+<p>最後の2つの問題はApp Reviewから来て、どちらも同じバージョンに届きました。</p>
+<p>10月16日、購入画面が、PlusとProの2つのプランを並べて売るようになりました。翌日、ビルド33が退けられました。審査の人が設定を開くと、Proはすでに有効だという行があり、申し込む画面までたどり着けなかったのです。</p>
+<p>原因は、4月の行でした。ベータを試す人がすべてを試せるように、Appleのテスト環境から入れたものは、アプリがすべての機能を開けていました。App Reviewも同じ環境から入れます。このルールでは、4月からの審査の端末はどれも、アプリが完全に開いた状態を見ていたことになります。自動で開けるのを、私のMacから直接入れたビルドだけに限りました。同じ日に、ビルド34と35が続きました。</p>
+<p>35も退けられました。同じ画面で、今度の理由はレシートでした。テストのレシートにある最初のダウンロード日は、2013年8月1日です。私の新しくて慎重なルールは、2026年2月22日より前にダウンロードした人は有料アプリを買った人だ、と言っていました。審査の人は、12年半の余裕で条件を満たしていたのです。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/img/receipts.png" alt="切り替えの日付と3つのレシートがある、2013年から2027年の年表" loading="lazy"><figcaption>テスト用のレシートが、まちがった理由で、ルールの正しい側に入っています。</figcaption></figure>
+<p>10月19日、ルールに条件がもう1つつきました。レシートは、本物のApp Storeのものでなければなりません。テストのレシートでも、試す人がするように買うことはできますが、何かを受け継ぐことはできません。昔のルールで印がついたスマホは、もう一度確かめます。そうしなければ、一度「はい」と言われた端末は、二度と聞かれないままだったでしょう。</p>
+<h2>5人と、6つのルール</h2>
+<p>これを書きながら、それぞれの日付のルールを小さなスクリプトに書き、同じ5人で動かしてみました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/img/five-people.png" alt="6つの日付のルールの下での、5種類の人" loading="lazy"><figcaption>緑は、すべての制限が外れていたという意味です。9月17日のお試しは、まちがって開いていた人だけのものです。</figcaption></figure>
+<p>何度も見てしまうのは、8月20日の列です。全員が緑です。2025年に払った人も、返金を受けた人も、昨日入れた人も、アプリが買えるかを確かめるのが仕事の人も。全員に「はい」と言うアプリは、内側からは壊れているように見えません。払っていないものが開いているからといって、連絡してくる人はいません。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-who-already-paid/img/timeline.png" alt="5月から10月までの、審査落ちと連絡と変更" loading="lazy"><figcaption>日付はコミットから。2件の連絡は、どちらも修正が何かを取り去ったあとに来ました。</figcaption></figure>
+<p>人が連絡してくるのは、修正が何かを取り去ったあとでした。そしてどちらの人にも、もっともな言い分がありました。一人は、私のアプリ自身からProだと言われていました。もう一人は、払っていました。</p>
+<h2>今の形</h2>
+<p>ルールは今、一文に収まります。App Store自身のレシートが、ClipKeyboardを2026年2月22日より前に初めてダウンロードしたと言っていれば、生涯のProです。それ以外はすべて、Appleの知っている購入から来ます。だから復元は、どのスマホでも、いつでも同じ答えを返します。</p>
+<p>例外が1つあり、コードに書いてあります。「前からの人」の昔の印がまだ残っていて、まだ一度もレシートを読めていないスマホは、読めるまで印を残します。アップデート後の最初の起動がオフラインだった場合などです。電波が悪かっただけの本当に前からの人を、締め出さないためです。もう誰もその印を書かないので、減っていくだけです。</p>
+<p>ClipKeyboardが有料だったころに買った人は、何もする必要はありません。新しい人の初日にはサンプルが今も入っています。そして今はもう、ただのサンプルです。<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardはApp Storeにあります</a>。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

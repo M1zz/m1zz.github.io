@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<title>炎が、画面のすべてを描き直させていた</title>
+<meta name="description" content="アプリの炎を豊かにしつづけ、そのあと軽くしようとしました。本当の重さは別のところにありました。炎の時計が、画面全体を1秒に30回計算し直させていたのです。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="炎が、画面のすべてを描き直させていた">
+<meta property="og:description" content="アプリの炎を豊かにしつづけ、そのあと軽くしようとしました。本当の重さは別のところにありました。炎の時計が、画面全体を1秒に30回計算し直させていたのです。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "炎が、画面のすべてを描き直させていた", "description": "アプリの炎を豊かにしつづけ、そのあと軽くしようとしました。本当の重さは別のところにありました。炎の時計が、画面全体を1秒に30回計算し直させていたのです。", "datePublished": "2027-03-04", "dateModified": "2027-03-04", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/" hreflang="es">Español</a></nav>
+<article>
+<h1>炎が、画面のすべてを描き直させていた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-04">2027年3月4日</time></p>
+<p><a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-ja">Burning Parchment</a>は、1日を、起きた瞬間から眠る瞬間まで燃えていく1枚の羊皮紙として見せるアプリです。炎の線がページを横切り、燃えたところは小さな灰の山に落ち、その下の数字が残り時間を教えます。</p>
+<p>炎がこのアプリのすべてです。だから今年の大半、私は手をかける場所はそこだと思っていました。これは、それがどれだけ高くついたか、そして最初に手を付けたのがその費用の違う部分だったことの話です。コミットの記録には、いまも説明しきれない1行があります。11月27日に、私はアプリが1時間に67秒固まっていたと書いたのです。</p>
+<h2>月ごとに豊かになる炎</h2>
+<p>炎が重くなっていった記録は、読みやすいものです。一歩ごとに、それだけのコミットがあるからです。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/timeline.png" alt="炎が重くなった時と、軽くなった時" loading="lazy"><figcaption>日付と説明はコミットから取りました。</figcaption></figure>
+<p>2月10日、寝る時間の画面で燃える心臓に、キャンバスに描いた残り火の粒が35個、3つだった炎が8つ、3層の光が付きました。10月には炎に色のテーマができました。10月15日には4種類になりました。初期設定のろうそく、山火事、くすぶり、火の粉です。そのうち2つはグラフィックスチップ上の小さなプログラムとして動き、揺らぎにはノイズを使い、縁には光を付けています。10月25日、ろうそくが本物らしくなりました。立ち上がる炎、炭のように光る縁、それに沿った焦げた帯、紙に落ちる光、かすかな煙がコミットに挙がっています。</p>
+<p>どのコミットにも、測った数字は添えられていません。</p>
+<h2>最初のしるし：設定の画面が引っかかった</h2>
+<p>11月2日、設定の画面をスクロールすると引っかかりました。コミットに出てくる、重さの最初のしるしです。そして修正は、いちばん目につく無駄に向かいました。</p>
+<p>設定は、メイン画面の上にシートとして開きます。その下の羊皮紙は、あなたが設定にいるあいだじゅう、全速力で燃えていました。締め切りの画面、切れ端、灰の壺、息で火を消す画面のうしろでも同じで、アプリが前面にないときでさえそうでした。炎を選ぶ新しい画面は、本物の炎が燃えるカードを横に並べたものですが、横へ流れて見えなくなったカードも燃えていました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/behind.png" alt="燃える羊皮紙の上に開いた設定" loading="lazy"><figcaption>本物の画面を2枚、この図のために重ねました。数字はコミットにあったものです。</figcaption></figure>
+<p>修正は、誰にも見えないものを描くのをやめることでした。隠れた羊皮紙は止まります。火を消したあとの画面のように、動くものがない画面は描き直しをやめます。並んだカードで燃えるのは中央の1枚だけで、画面の外のカードは止まります。コミットには、シミュレータで設定を開いたとき、アプリのCPUが約65%から12から18%になったと記録されています。</p>
+<p>同じ午後、同じ考え方で、さらに2つ片づけました。ウィジェットが読みもしない値を、アプリが毎秒、ウィジェットのために保存していました。そして毎分、ウィジェットに読み直しを頼んでいました。どちらもなくしました。日付を整形する道具をそれぞれに作っていた19か所は、ひとつを共有するようになりました。</p>
+<h2>それから炎を軽くした</h2>
+<p>7分後、「軽い炎」という設定を足しました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/steps.png" alt="描く回数は半分、速さは同じ" loading="lazy"><figcaption>コードでは、炎の時計は1コマごとに0.05進みます。軽い炎は1コマおきに描き、2歩進みます。</figcaption></figure>
+<p>軽い炎は、1秒に30回ではなく15回描きます。ゆっくり燃えて見えないように、1回描くごとに、炎の時計を1歩ではなく2歩進めます。絵の数は半分でも、炎が1秒に進む距離は変わりません。設定は無料で、アプリの説明には、電池を節約して熱を抑えるために炎を描く回数を減らす、とあります。</p>
+<p>そのための小さな見張りも書きました。羊皮紙が見えて燃えているあいだ、アプリがどれだけプロセッサを使ったかを10秒ごとに読みます。1分の平均がコア1つの60%を超えるか、スマートフォンがかなり熱くなっていると知らせたら、軽い炎に切り替えますかと一度だけ尋ねます。二度とは尋ねません。コミットには、軽い炎にすると、シミュレータでメイン画面が約28%から22%になったとあります。</p>
+<p>振り返ると、ここで私は違うほうを向いていました。その日したことはどれも、費用は炎だと決めてかかっていたのです。隠れた羊皮紙は本物の無駄でしたが、軽い炎は、炎を減らすための方法でした。見張りの中のしきい値には、実機では調整していない、というコメントがいまも残っています。</p>
+<h2>ビルドの寄り道</h2>
+<p>11月8日は、別の種類の速さに取り組みました。アプリをビルドするとき、4つの関数が、型を確かめるだけで1つ200ミリ秒以上かかっていて、いちばん遅いものは753でした。ひとつのファイルは3,143行に膨らんでいました。関数とファイルを分けました。それでビルドは速くなりましたが、動いているアプリはそのままでした。ただ、同じコミットで、描いている途中に起きていたことも2つやめています。同じ保存値をひとつの画面で何度も読み解くことと、今日の日付が必要になるたびに日付を整形する道具を作ることです。</p>
+<p>役に立つ仕事でした。ただ、問題はそこではなかったのです。</p>
+<h2>11月27日</h2>
+<p>肝心の修正が触ったのは、2つのファイルでした。コミットの文は「1時間に67秒固まっていた」という言葉で終わり、本文には3つの原因が並んでいます。</p>
+<p>1つめは、炎の時計です。メイン画面は、炎の位相と粒を、自分の状態の一部として持っていました。時計は1秒に30回刻み、刻むたびに、画面に状態が変わったと告げます。つまり1秒に30回、画面全体が自分を計算し直していました。残り時間の文字も、進み具合のバーも、就寝の予定から読む値も、羊皮紙の周りのすべてが、炎と一緒に。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/redraw.gif" alt="1コマごとに計算し直されていたもの。前とあと" loading="lazy"><figcaption>本物のメイン画面の上に描きました。オレンジの枠が、1秒に30回計算し直されていた範囲です。</figcaption></figure>
+<p>修正では、時計に小さな入れ物をひとつ与え、それを読む絵だけを枠で囲みました。炎、残り火、灰、焦げた縁です。画面のほかの部分は、時計の声を聞かなくなりました。炎そのものは何も変わっていません。同じ炎が、同じ30コマで、同じ仕事をしています。変わったのは、炎が動くたびに、アプリのどれだけの部分が最初からやり直さなければと思い込んでいたか、です。</p>
+<p>2つめの原因は、就寝の予定です。1秒に1回、進み具合、残り秒数、そのほか数個の値を、変わったかどうかにかかわらず書き込んでいました。この値の公開のしかたでは、新しい値が前と同じでも、書き込むだけで、それを見ているすべてに更新を知らせます。そのため1秒に1回、アプリ全体が描き直されていました。いまは、値が違うときだけ書き込みます。</p>
+<p>3つめは、ロック画面に置ける残り時間の表示、Live Activityです。それをオフにしていたり、システムが断ったりすると、アプリは毎秒、もう一度始めようとしていました。いまは、就寝1回につき1回だけ試します。</p>
+<h2>67秒はどこから来たのか</h2>
+<p>ここは慎重に書きます。この数字はコミットの文にあるだけで、リポジトリのほかのどこにもありません。どうやって測ったのか、どのスマートフォンか、何時間分なのか、コミットには書かれていません。修正についての私の主張からは外し、表には、コミットがそう言っていたこととしてだけ載せました。</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/numbers.png" alt="コミットに残っている数字のすべて" loading="lazy"><figcaption>測った数字は3つで、そのうち2つはシミュレータです。固まりは、修正のあとに測り直していません。</figcaption></figure>
+<p>コードから言えるのは、3つの原因がどれも一日じゅう動いていたことと、どれも炎が細かすぎるせいではなかったことです。11月2日、通常の炎のメイン画面は、シミュレータで約28%でした。その一部は炎でした。周りの画面の計算し直しがどれだけを占めていたかは、言えません。27日のあとは何も測り直していないからです。</p>
+<h2>2月の自分に言うなら</h2>
+<p>軽い炎はいまもアプリにあり、見張りもいまも一度だけ尋ねます。間違ってはいません。古めのスマートフォンもありますし、半分の頻度で描く炎は、用意しておく意味のあるものです。ただ、それを作ったのは、炎が高くつくと思っていたからで、そう思っていたのは、一年じゅう足しつづけてきたのが炎だったからです。</p>
+<p>炎そのものが高くついたことは、一度もありませんでした。高くついたのは、画面のすべてがその話を聞かされていたことです。</p>
+<p>今夜、あなたの1日が燃えていくのを眺めてみたくなったら、<a href="https://m1zz.github.io/BurningParchment/en/?ct=blog-ja">Burning ParchmentはApp Storeにあります</a>。初期設定はろうそくで、スマートフォンが熱くなるようなら、設定で軽くできます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

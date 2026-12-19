@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/">
+<title>불꽃이 화면 전체를 다시 그리고 있었다</title>
+<meta name="description" content="앱의 불꽃을 계속 더 화려하게 만들다가, 그다음엔 더 가볍게 만들려 했습니다. 진짜 비용은 다른 데 있었습니다. 불꽃의 시계 때문에 화면 전체가 1초에 30번 다시 계산되고 있었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="불꽃이 화면 전체를 다시 그리고 있었다">
+<meta property="og:description" content="앱의 불꽃을 계속 더 화려하게 만들다가, 그다음엔 더 가볍게 만들려 했습니다. 진짜 비용은 다른 데 있었습니다. 불꽃의 시계 때문에 화면 전체가 1초에 30번 다시 계산되고 있었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BurningParchment/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "불꽃이 화면 전체를 다시 그리고 있었다", "description": "앱의 불꽃을 계속 더 화려하게 만들다가, 그다음엔 더 가볍게 만들려 했습니다. 진짜 비용은 다른 데 있었습니다. 불꽃의 시계 때문에 화면 전체가 1초에 30번 다시 계산되고 있었습니다.", "datePublished": "2027-03-04", "dateModified": "2027-03-04", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/burningparchment-sixty-seven-seconds/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BurningParchment/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Burning Parchment", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758995390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/burningparchment-sixty-seven-seconds/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/burningparchment-sixty-seven-seconds/" hreflang="es">Español</a></nav>
+<article>
+<h1>불꽃이 화면 전체를 다시 그리고 있었다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-04">2027년 3월 4일</time></p>
+<p><a href="https://m1zz.github.io/BurningParchment/ko/?ct=blog-ko">불타는 내인생</a>은 하루를 양피지 한 장으로 보여 줍니다. 일어난 순간부터 잠자리에 드는 순간까지 종이가 탑니다. 불길이 종이를 가로지르고, 탄 부분은 작은 재 더미로 떨어지고, 아래의 카운트다운이 얼마나 남았는지 알려 줍니다.</p>
+<p>이 앱은 불꽃이 전부라서, 올해 대부분 저는 불꽃을 공들일 곳으로 여겼습니다. 이 글은 그 값이 얼마였는지, 처음에 그 값의 엉뚱한 부분을 쫓았던 이야기, 그리고 아직도 다 설명하지 못하는 커밋 한 줄에 관한 것입니다. 11월 27일, 저는 앱이 시간당 67초 멈춰 있었다고 적었습니다.</p>
+<h2>달마다 더 화려해진 불</h2>
+<p>불꽃이 무거워진 기록은 읽기 쉽습니다. 걸음마다 커밋이 따로 있으니까요.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/ko/timeline.png" alt="불이 무거워진 날과 가벼워진 날" loading="lazy"><figcaption>날짜와 설명은 커밋에서 가져왔습니다.</figcaption></figure>
+<p>2월 10일, 취침 화면의 타는 하트에 캔버스로 그린 불씨 입자 35개가 붙었고, 불꽃은 3개에서 8개가 됐고, 빛무리는 세 겹이 됐습니다. 10월에는 불꽃 빛깔 테마가 생겼습니다. 10월 15일에는 불꽃이 네 종류가 됐습니다. 기본인 촛불, 들불, 숯불, 불티. 그중 둘은 그래픽 칩에서 도는 작은 프로그램으로, 일렁임에 노이즈를 쓰고 가장자리에 빛을 둘렀습니다. 10월 25일에는 촛불이 실사처럼 바뀌었습니다. 커밋에는 위로 솟는 불, 숯처럼 달아오른 경계, 그 경계를 따라 그을린 띠, 종이를 비추는 불빛, 옅은 연기가 적혀 있습니다.</p>
+<p>이 커밋들 가운데 잰 숫자가 붙은 것은 하나도 없습니다.</p>
+<h2>첫 신호: 설정이 끊겼다</h2>
+<p>11월 2일, 설정 화면을 스크롤하면 끊겼습니다. 커밋에 비용이 처음 드러난 곳이 여기이고, 고친 것은 가장 눈에 띄는 낭비부터였습니다.</p>
+<p>설정은 메인 화면 위에 시트로 열립니다. 설정에 있는 내내 그 아래 양피지가 제 속도로 타고 있었습니다. 데드라인 화면, 조각, 재 항아리, 불을 끄는 화면 뒤에서도 그랬고, 앱이 앞에 없을 때도 그랬습니다. 새로 만든 불꽃 고르기, 카드마다 진짜 불이 타는 캐러셀에서는 옆으로 밀려난 카드들까지 타고 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/ko/behind.png" alt="타는 양피지 위의 설정" loading="lazy"><figcaption>실제 화면 두 장을 이 그림을 위해 겹쳐 놓았습니다. 숫자는 커밋에 적힌 그대로입니다.</figcaption></figure>
+<p>고친 방법은 아무도 못 보는 것을 그리지 않는 것이었습니다. 가려진 양피지는 멈춥니다. 불을 끈 뒤처럼 움직이는 것이 없는 화면은 다시 그리지 않습니다. 캐러셀에서는 가운데 카드만 타고, 화면 밖 카드는 멈춥니다. 커밋에는 설정을 연 채 시뮬레이터에서 CPU가 약 65%에서 12~18%로 내려갔다고 적혀 있습니다.</p>
+<p>같은 오후, 같은 생각으로 두 가지를 더 정리했습니다. 앱은 위젯이 읽지도 않는 값을 매초 저장하고 있었고, 1분마다 위젯에 새로 고치라고 하고 있었습니다. 둘 다 없앴습니다. 날짜 포맷터를 저마다 만들던 19곳은 하나를 같이 쓰게 됐습니다.</p>
+<h2>그다음엔 불을 가볍게 했다</h2>
+<p>7분 뒤, 가벼운 불꽃이라는 설정을 더했습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/ko/steps.png" alt="그리는 횟수는 절반, 빠르기는 그대로" loading="lazy"><figcaption>코드에서 불꽃 시계는 한 프레임에 0.05씩 갑니다. 가벼운 불꽃은 한 프레임 걸러 그리고 두 걸음을 갑니다.</figcaption></figure>
+<p>가벼운 불꽃은 1초에 30번이 아니라 15번 그립니다. 그래도 느리게 타지 않도록, 한 번 그릴 때마다 불꽃 시계를 한 걸음이 아니라 두 걸음 보냅니다. 1초 동안 불이 가는 거리는 같고, 그림만 절반입니다. 이 설정은 무료이고, 앱 안의 설명에는 불꽃을 덜 자주 그려서 배터리와 발열을 줄인다고 적혀 있습니다.</p>
+<p>이를 위한 작은 감시꾼도 만들었습니다. 양피지가 보이며 타는 동안, 10초마다 앱이 쓴 프로세서 시간을 읽습니다. 1분 평균이 코어 하나의 60%를 넘거나, 휴대폰이 심하게 뜨겁다고 알리면, 가벼운 불꽃으로 바꿀지 한 번 묻습니다. 두 번은 묻지 않습니다. 커밋에는 가벼운 불꽃을 켜면 시뮬레이터에서 메인 화면이 약 28%에서 22%가 됐다고 적혀 있습니다.</p>
+<p>돌아보면 여기서 방향이 틀어졌습니다. 그날 한 일은 모두 비용이 불꽃이라고 전제했습니다. 가려진 양피지는 진짜 낭비였지만, 가벼운 불꽃은 불을 덜 갖는 방법이었습니다. 감시꾼의 기준값 옆에는 실기기에서 아직 맞춰 보지 않은 값이라는 주석이 지금도 달려 있습니다.</p>
+<h2>빌드로 돌아간 길</h2>
+<p>11월 8일에는 다른 종류의 속도를 다뤘습니다. 앱을 컴파일할 때 타입 검사에만 200밀리초 넘게 걸리던 함수가 넷이었고, 가장 느린 것은 753밀리초였습니다. 한 파일은 3,143줄이 돼 있었습니다. 함수를 나누고 파일을 쪼갰습니다. 그건 앱을 빌드하는 속도를 빠르게 했고 돌아가는 앱은 그대로 두었습니다. 다만 같은 커밋에서 그리는 도중에 일어나던 두 가지는 멈췄습니다. 한 화면에서 같은 저장값을 여러 번 해독하던 것과, 오늘 날짜가 필요할 때마다 날짜 포맷터를 새로 만들던 것.</p>
+<p>쓸모 있는 일이었습니다. 문제는 아니었을 뿐입니다.</p>
+<h2>11월 27일</h2>
+<p>정말 중요했던 고침은 파일 두 개를 건드렸습니다. 커밋 제목은 "시간당 67초 멈춰 있었다"로 끝나고, 본문에 원인 셋이 적혀 있습니다.</p>
+<p>첫째는 불꽃의 시계였습니다. 메인 화면이 불꽃의 위상과 입자를 자기 상태로 들고 있었습니다. 시계는 1초에 30번 째깍였고, 째깍일 때마다 화면에게 상태가 바뀌었다고 알렸습니다. 그래서 1초에 30번, 화면 전체가 처음부터 다시 계산됐습니다. 카운트다운 글자, 진행 막대, 취침 일정에서 읽어 오는 값, 양피지 둘레의 모든 것이 불꽃과 함께요.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/ko/redraw.gif" alt="매 프레임 다시 계산되던 범위, 전과 후" loading="lazy"><figcaption>실제 메인 화면 위에 그렸습니다. 주황 테두리가 1초에 30번 다시 계산되던 부분입니다.</figcaption></figure>
+<p>고친 방법은 시계에 자기만의 작은 객체를 주고, 그 시계를 읽는 그림만 테두리 안에 넣는 것이었습니다. 불꽃, 불씨, 재, 탄 경계. 화면의 나머지는 더 이상 시계 소식을 듣지 않습니다. 불꽃 자체는 하나도 바뀌지 않았습니다. 같은 불꽃이, 같은 30프레임으로, 같은 일을 합니다. 바뀐 것은 불꽃이 움직일 때마다 처음부터 다시 해야 한다고 믿는 앱의 범위였습니다.</p>
+<p>둘째는 취침 일정이었습니다. 1초에 한 번 진행률, 남은 초, 그 밖의 값 몇 개를 바뀌었든 안 바뀌었든 다시 썼습니다. 이 값들을 내보내는 방식에서는 값을 쓰기만 해도, 새 값이 옛 값과 같아도, 지켜보는 모든 것에게 바뀌었다고 알립니다. 그래서 1초에 한 번, 앱 전체가 다시 그려졌습니다. 이제는 값이 다를 때만 씁니다.</p>
+<p>셋째는 실시간 현황, 잠금 화면에 떠 있을 수 있는 카운트다운이었습니다. 사용자가 꺼 두었거나 시스템이 거절하면, 앱은 1초마다 다시 켜려고 했습니다. 이제는 취침 시각마다 한 번만 시도합니다.</p>
+<h2>67초는 어디서 왔나</h2>
+<p>여기서는 조심하고 싶습니다. 이 숫자는 커밋 메시지에 있고, 레포의 다른 어디에도 없습니다. 커밋은 그 숫자를 어떻게 쟀는지, 어느 휴대폰에서, 몇 시간 동안이었는지 말하지 않습니다. 그래서 이 숫자를 고침의 효과로 내세우지 않았고, 표에도 커밋이 말한 것으로만 넣었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/burningparchment-sixty-seven-seconds/img/ko/numbers.png" alt="커밋이 남긴 숫자 전부" loading="lazy"><figcaption>잰 것은 셋, 그중 둘은 시뮬레이터입니다. 멈춤은 고친 뒤 다시 재지 않았습니다.</figcaption></figure>
+<p>코드로 말할 수 있는 것은, 세 원인 모두 하루 종일 돌고 있었고, 그중 어느 것도 불꽃이 너무 섬세해서 생긴 것이 아니었다는 점입니다. 11월 2일, 보통 불꽃을 켠 메인 화면은 시뮬레이터에서 약 28%였습니다. 그중 일부는 불꽃이었습니다. 얼마가 불꽃 둘레에서 화면이 다시 계산되던 몫이었는지는 말할 수 없습니다. 27일 뒤로 아무것도 다시 재지 않았기 때문입니다.</p>
+<h2>2월의 나에게 할 말</h2>
+<p>가벼운 불꽃은 지금도 앱에 있고, 감시꾼도 지금도 한 번 묻습니다. 틀린 것은 아닙니다. 오래된 휴대폰도 있고, 절반만 그리는 불을 고를 수 있게 하는 건 합당합니다. 다만 저는 불꽃이 비싸다고 믿어서 그걸 만들었고, 그렇게 믿은 것은 한 해 내내 덧붙여 온 것이 불꽃이었기 때문입니다.</p>
+<p>비싼 것은 불꽃이 아니었습니다. 화면의 모든 것이 불꽃 소식을 들어야 했던 것이 비쌌습니다.</p>
+<p>오늘 밤 하루가 타 내려가는 것을 보고 싶다면 <a href="https://m1zz.github.io/BurningParchment/ko/?ct=blog-ko">불타는 내인생은 앱스토어에 있습니다</a>. 기본은 촛불이고, 휴대폰이 따뜻해지면 설정에서 가볍게 바꿀 수 있습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

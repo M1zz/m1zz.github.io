@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<title>Tres versiones perdidas por la palabra Mac</title>
+<meta name="description" content="Mi control remoto para iPhone maneja un temporizador en un Mac. En dos días, los servidores de Apple rechazaron sin ruido tres versiones seguidas, por una frase de Siri.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tres versiones perdidas por la palabra Mac">
+<meta property="og:description" content="Mi control remoto para iPhone maneja un temporizador en un Mac. En dos días, los servidores de Apple rechazaron sin ruido tres versiones seguidas, por una frase de Siri.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Tres versiones perdidas por la palabra Mac", "description": "Mi control remoto para iPhone maneja un temporizador en un Mac. En dos días, los servidores de Apple rechazaron sin ruido tres versiones seguidas, por una frase de Siri.", "datePublished": "2027-02-12", "dateModified": "2027-02-12", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Tres versiones perdidas por la palabra Mac</h1>
+<p class="meta">Por Leeo · <time datetime="2027-02-12">12 de febrero de 2027</time></p>
+<p>"Start a Mac timer with Remote Controller" (inicia un temporizador del Mac con Remote Controller). Es una frase perfectamente correcta para decirle a Siri. Remote Controller es mi app para iPhone, un control remoto de un temporizador que funciona en un Mac, y esa frase lo inicia.</p>
+<p>Para la noche del 28 de octubre, esa frase me había costado tres versiones de la app. Cada una se subió sin quejas, entró en el procesamiento de Apple y nunca salió por el otro lado. Entre la primera y la tercera, lo único que cambié fue el número de versión y el título de las notas de la versión.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-es">StickyPresenter</a> es una app de Mac para gente que da charlas. Hace flotar notas y una cuenta atrás sobre tus diapositivas, y una app de iPhone aparte te deja iniciar, pausar y ajustar el temporizador desde el otro lado de la sala. Esto va de la parte de hacer una app que ningún usuario ve jamás: los números y los textos cortos que la tienda lee antes que ninguna persona, y cuántas veces fue ahí donde murió una versión.</p>
+<h2>Los números solo suben</h2>
+<p>Las primeras lecciones fueron sobre números, y una de ellas tuve que aprenderla tres veces.</p>
+<p>Toda app tiene dos números. La versión es la que ves en la tienda, como 1.0.5. El número de compilación es un contador de cada subida. Yo daba por hecho que una versión nueva empezaría su propia cuenta. El 19 de agosto subí la 1.0.5 de la app de Mac como compilación 1, y la tienda la rechazó.</p>
+<blockquote><p>Este paquete no es válido. El valor de la clave CFBundleVersion [1] en el archivo Info.plist debe contener una versión superior a la de la versión subida anteriormente [6].</p></blockquote>
+<p>En una app de Mac, el número de compilación es un solo contador para toda la vida de la app. Nunca retrocede, pase lo que pase con la versión. La 1.0.4 había sido la compilación 6, así que la 1.0.5 pasó a ser la 7. Escribí la regla en el archivo del proyecto y en mi lista de tareas para no volver a hacerlo.</p>
+<p>El 25 de agosto volví a hacerlo, de una forma más ingeniosa. Calculé el número siguiente a partir de mi propia copia del código, que iba atrasada. La versión anterior, la 1.0.6, ya se había subido como compilación 8, pero mi copia no se había puesto al día, así que elegí el 8. La tienda respondió con la misma frase y otro número entre los corchetes. Esa vez la lección fue traer el código más reciente antes de contar.</p>
+<p>Después subí la 1.0.8 como compilación 1. La misma respuesta, con un 9 entre los corchetes.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/builds.png" alt="Los números de compilación de la app de Mac, con los tres intentos rechazados" loading="lazy"><figcaption>Cada marca naranja es una subida que la tienda devolvió antes de que nadie la mirara.</figcaption></figure>
+<p>Parte de la razón por la que seguía tropezando es que el control remoto del iPhone sigue otra regla. En iOS, una versión nueva puede volver a contar desde 1. La 1.0.8 del control remoto era de verdad la compilación 1, y estaba bien. Dos apps en un mismo proyecto, con reglas opuestas sobre el mismo número. La nota que encabeza el archivo con los números del control remoto dice ahora, con todas las letras, que no hay que copiar la regla de la app de Mac ni intentar llevar las dos a la par.</p>
+<h2>Un dispositivo que no pensaba admitir</h2>
+<p>Al día siguiente del primer rechazo, rechazaron el control remoto por otro tipo de razón.</p>
+<blockquote><p>... tienes que incluir todas las orientaciones Portrait, PortraitUpsideDown, LandscapeLeft y LandscapeRight para admitir la multitarea del iPad.</p></blockquote>
+<p>No me había propuesto hacer una app de iPad. El proyecto decía que el control remoto funcionaba en iPhone y iPad, y una app de iPad tiene que funcionar en todas las orientaciones. Un control remoto que sostienes con una mano va en vertical por naturaleza, y cada línea de texto de sus pantallas estaba escrita para un teléfono. Así que lo dejé solo para iPhone. En un iPad se puede instalar y usar igual que cualquier otra app de iPhone.</p>
+<p>Todo esto era molesto, y nada de ello era misterioso. La tienda decía qué no le gustaba, citaba el número y cortaba el paso en la puerta. Octubre fue distinto.</p>
+<h2>28 de octubre</h2>
+<p>Esta es la noche del control remoto, tal como la cuenta el registro.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/day.png" alt="Las subidas del control remoto y sus notas de la versión durante dos días" loading="lazy"><figcaption>Las horas son de los commits. Las compilaciones 4, 5 y 6 nunca llegaron a revisión.</figcaption></figure>
+<p>La noche del 27 de octubre subí la versión 1.0.9 como compilación 4. Era una grande para el control remoto: 24 idiomas y una explicación mucho mejor de qué hacer cuando no encuentra tu Mac.</p>
+<p>No le llegó a nadie. Al atardecer siguiente, a las 19:16, moví sus notas de la versión a un título nuevo, para que el mismo texto saliera con lo que viniera después. Cuatro minutos más tarde subió la compilación 5, como 1.0.10. A las 20:30 volví a cambiar el título para que coincidiera con ese número. A las 22:17 lo cambié otra vez, porque la 1.0.10 tampoco le había llegado a nadie. A las 22:30, la compilación 6, como 1.0.11.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/notes.gif" alt="Las mismas notas de la versión bajo cuatro títulos" loading="lazy"><figcaption>El archivo real. El texto no cambió nunca, solo el número de encima.</figcaption></figure>
+<p>Las notas son el registro más claro de ese día. Todas las versiones del texto son las mismas cuatro líneas, sobre idiomas y conexión, y no dejaban de prometérselas a un número que no llegaba.</p>
+<h2>Una palabra</h2>
+<p>A las 23:32 quité una frase de la app, en los 24 idiomas.</p>
+<p>El commit tiene una sola oración. Dice que "Start a Mac timer with …" fue rechazada en todos los idiomas con las palabras "cannot contain mac" (no puede contener mac), y que eso era lo que había hecho fallar las compilaciones 4, 5 y 6 durante el procesamiento. La única frase que le queda a Siri es "Start a timer with Remote Controller" (inicia un temporizador con Remote Controller).</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/lines.png" alt="Las dos líneas que detuvieron una subida" loading="lazy"><figcaption>De los commits del 28 de octubre y del 9 de noviembre. La palabra Mac sigue en la segunda línea.</figcaption></figure>
+<p>La frase había entrado el 17 de octubre, cuando le añadí atajos de Siri al control remoto. La compilación 4 fue la primera subida que la llevaba dentro. Así que el control remoto no podía publicarse mientras existiera esa frase. Se había traducido a todos los idiomas que habla la app, y la rechazaron en todos y cada uno.</p>
+<p>La compilación 7 subió veinte minutos después del arreglo. A partir de ahí, las notas de la versión dejaron de mudarse.</p>
+<h2>Otra vez, once días después</h2>
+<p>El 5 de noviembre el control remoto ganó una app para Apple Watch. La muñeca recibe un toque cinco minutos y un minuto antes del final, y puedes iniciar o pausar el temporizador desde el reloj. Una de sus acciones de Siri venía con una descripción: "inicia o pausa el temporizador de tu Mac a través del control remoto del iPhone".</p>
+<p>El 9 de noviembre, la compilación 10 del control remoto se topó con el mismo código de error. Esta vez la palabra era iPhone. El arreglo llegó ocho minutos después del commit de la compilación 10. Ya había aprendido dónde mirar.</p>
+<p>Esta es la parte que no entiendo del todo. La nueva descripción sigue diciendo "your Mac" (tu Mac). El commit señala que una descripción que mencionaba Mac ya había pasado en el lado del iPhone, así que dejé esa palabra en paz, y el comentario que puse después en el código dice que pasó. Por lo que puedo ver en mis propios registros, lo que se comprueba son los nombres de dispositivos, y el lugar donde aparecen importa. A una frase que dices en voz alta se le aplica una regla más estricta que a una oración que describe una acción. Cuento lo que pasó, no una regla que haya visto escrita.</p>
+<h2>Nombres que siguen ocupados</h2>
+<p>No todo lo que perdí fue una compilación.</p>
+<p>A principios de noviembre configuré los planes de pago. Los identificadores de producto, los nombres internos que usa una tienda para algo que puedes comprar, se crearon primero en la app equivocada, el control remoto en lugar de la app de Mac, y después se borraron. Un identificador de producto borrado no se puede volver a usar. Así que el 7 de noviembre los planes de la app de Mac recibieron identificadores nuevos, acabados en .mac. Es el único lugar del proyecto donde añadir la palabra Mac arregló algo.</p>
+<h2>Una lista que conservo</h2>
+<p>Vistos en conjunto, los mensajes de la tienda son en realidad educados. Cada uno cita la línea que no le gustó.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/said.png" alt="Los rechazos de la tienda, citados, con lo que cambió" loading="lazy"><figcaption>Citas de los mensajes de los commits, recortadas donde se indica.</figcaption></figure>
+<p>Lo que tienen en común es que ninguno trataba de lo que hace la app. Trataban de un contador que yo había entendido mal, de un dispositivo en el que no había pensado y de unas pocas palabras que había escrito para Siri sin imaginar que alguien las revisaría.</p>
+<p>La acción del reloj lleva ahora una advertencia encima de su descripción, en el código, para quien la edite después. Dice que un nombre de dispositivo como iPhone bloquea la subida, y que Mac pasó.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-es">StickyPresenter está en la App Store</a>, con la app de Mac y el control remoto del iPhone en la misma página. Puedes pedirle a Siri que inicie un temporizador. Eso sí, no menciones el Mac.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

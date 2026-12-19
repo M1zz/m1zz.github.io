@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-you-have-not-rested/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/">
+<title>추석 나흘을 쉬었는데 앱은 못 쉬었다고 했다</title>
+<meta name="description" content="쉴 때가 됐는지 셈해 알려 주는 기능을 만들었습니다. 석 달 반 동안 그 기능은 휴가 신청서가 딸린 휴식만 휴식으로 쳤습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="추석 나흘을 쉬었는데 앱은 못 쉬었다고 했다">
+<meta property="og:description" content="쉴 때가 됐는지 셈해 알려 주는 기능을 만들었습니다. 석 달 반 동안 그 기능은 휴가 신청서가 딸린 휴식만 휴식으로 쳤습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "추석 나흘을 쉬었는데 앱은 못 쉬었다고 했다", "description": "쉴 때가 됐는지 셈해 알려 주는 기능을 만들었습니다. 석 달 반 동안 그 기능은 휴가 신청서가 딸린 휴식만 휴식으로 쳤습니다.", "datePublished": "2027-04-22", "dateModified": "2027-04-22", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/goldweek-you-have-not-rested/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/goldweek-you-have-not-rested/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/goldweek-you-have-not-rested/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/goldweek-you-have-not-rested/" hreflang="es">Español</a></nav>
+<article>
+<h1>추석 나흘을 쉬었는데 앱은 못 쉬었다고 했다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-04-22">2027년 4월 22일</time></p>
+<p>2026년 가을은 넉넉했습니다. 추석 연휴가 목요일에 시작해 주말까지 나흘이 이어졌습니다. 한 주 뒤에는 토요일에 걸린 개천절이 월요일로 쉬는 날을 넘겼고, 그 나흘 뒤에는 금요일 한글날이 왔습니다. 3주 안에 열흘을, 연차 하루 쓰지 않고 쉰 셈입니다.</p>
+<p>마지막으로 낸 휴가가 8월 말의 이틀이었던 사람이 있다고 합시다. 그 연휴들이 다 지난 화요일, 제 앱이 6월부터 써 온 규칙은 그 사람에게 마지막 휴식 뒤 46일이 지났다고 하고 가장 심각한 칸에 넣었을 겁니다.</p>
+<p>저는 <a href="https://m1zz.github.io/Goldweek/ko/?ct=blog-ko">골드위크</a>를 만듭니다. 남은 휴가를 세어 주고, 공휴일과 주말을 이어 주는 하루를 찾아 주는 아이폰 앱입니다. 너무 오래 쉬지 않았을 때 알아차리려고도 합니다. 이 글은 그 둘째 기능이 무엇을 휴식이라 여겼는지에 관한 이야기입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/count.gif" alt="9월 21일부터 10월 13일까지의 달력 띠와 두 숫자. 하나는 46까지 오르고 하나는 연휴마다 0으로 돌아간다" loading="lazy"><figcaption>같은 3주를 예전 규칙과 지금 규칙으로 센 모습입니다.</figcaption></figure>
+<h2>6월의 어느 저녁</h2>
+<p>6월 20일 기록에는 저녁 7시 4분부터 7시 27분 사이에 커밋 넷이 있고, 그 넷이 이 기능의 전부입니다.</p>
+<p>생각은 휴가에 관해 읽은 두 가지에서 나왔습니다. 하나는 쉬고 얻은 기운이 복귀하고 한 달쯤이면 사라진다는 것, 다른 하나는 한 해에 긴 휴가 한 번보다 두어 달마다 짧게 쉬는 편이 낫다는 것입니다. 제가 그 옳고 그름을 따질 사람은 아니고, 앱이 무엇을 진단하지도 않습니다. 저는 그것을 숫자 둘로 썼습니다. 30과 60.</p>
+<p>거기서 셈 세 가지를 만들었습니다. 첫째는 잔량입니다. 지난 휴식이 채워 주고, 길게 쉴수록 더 채우며, 30일에 걸쳐 0으로 빠집니다. 둘째는 그 사람의 주기, 곧 평소 휴식 사이의 간격입니다. 기록이 몇 번 쌓이기 전에는 60일을 대신 씁니다. 셋째는 앞의 둘을 앞으로 굴려, 이대로면 가장 나쁜 칸에 들어서는 날짜를 찾습니다.</p>
+<p>7시 12분에는 현황 화면에 잔량 게이지와 그 날짜를 알려 주는 선이 있었습니다. 7시 27분에는 나쁜 날에 알림을 보내고, 연차가 가장 적게 드는 가까운 연휴를 함께 권할 수 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/evening.png" alt="6월 20일 저녁의 커밋 여섯 개. 앞의 넷은 더하고 뒤의 둘은 뺀다" loading="lazy"><figcaption>시각은 커밋에서 가져왔습니다. 마지막 줄은 자정을 막 넘긴 때입니다.</figcaption></figure>
+<p>그 목록의 아래쪽을 보세요. 밤 11시 40분에 게이지와 예측선이 현황에서 빠지고, 예측은 달력의 한 주를 두른 점선 고리와 그 위의 안내 카드가 됐습니다. 47분 뒤에는 카드도 빠졌습니다. 그 커밋에 남긴 말은 가벼운 표시만 남긴다는 것입니다. 사람에게 단 연료 게이지는 네 시간 반을 갔습니다.</p>
+<p>남은 것은 그 밑의 셈이었고, 저는 거기에 무엇을 넣고 있는지 제대로 들여다보지 않았습니다.</p>
+<h2>신청서가 딸린 휴식</h2>
+<p>엔진은 휴식 목록을 받아 일합니다. 그 목록이 어디서 오는지는 짧은 함수 하나였고, 무엇을 세는지는 주석에 적혀 있었습니다. 연차에서 빠지는 휴가, 그리고 출장. 출장은 일상에서 벗어나는 일이니까요.</p>
+<p>공휴일은 목록에 없었습니다. 휴가에 붙은 주말도 없었습니다. 목요일과 금요일 이틀 휴가는 이틀로 들어갔고, 앱은 그 사람이 토요일에 복귀했다고 봤습니다.</p>
+<p>그날 저녁에 쓴 시험 열한 개는 모두 통과했고, 이것을 잡아낼 수 없는 시험이었습니다. 하나같이 제가 손으로 적은 휴식 목록을 엔진에 건넸습니다. 주어진 목록에 대해 셈이 맞는지를 확인했을 뿐, 그 목록을 누가 만드는지는 어느 시험도 묻지 않았습니다.</p>
+<p>그래서 이 기능은 신청한 휴식만 볼 수 있었습니다. 공휴일을 다루는 것이 일의 전부인 앱치고는 이상한 휴식관이었고, 109일 동안 그대로였습니다.</p>
+<h2>실제로 쉰 날</h2>
+<p>고침은 10월 7일이고, 기록에 그대로 적혀 있습니다. 휴가 기록만 세서, 공휴일 연휴를 쉬어도 오래 못 쉰 것으로 나왔다.</p>
+<p>이제 휴식은 실제로 연달아 쉰 날들입니다. 앱은 두 가지 기준점에서 시작합니다. 낸 휴가, 그리고 평일에 걸린 공휴일. 거기서 붙어 있는 쉬는 날을 따라 앞뒤로 걸어 나갑니다. 금요일 공휴일은 사흘이 되고, 월요일부터 금요일까지의 휴가는 아흐레가 됩니다.</p>
+<p>일부러 빼는 것이 둘 있습니다. 아무것도 붙지 않은 평범한 주말은 휴식이 아닙니다. 주말마다 휴식으로 치면 쉴 때가 된 사람이 없어지고, 이 기능은 영영 입을 열지 않습니다. 토요일에 걸린 공휴일도 기준점이 아닙니다. 그 토요일은 어차피 쉬는 날이었으니까요.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/verdict.png" alt="10월 13일의 점수 막대 둘. 하나는 가장 강한 경고 칸의 0.71, 하나는 0" loading="lazy"><figcaption>글머리의 그 사람을 두 규칙으로 채점했습니다.</figcaption></figure>
+<p>현황 카드의 낱말도 그날 네 언어에서 바뀌었습니다. "휴가"라고 적혀 있던 자리가 "휴식"이 됐습니다. 처음부터 뜻한 것은 그쪽이었습니다.</p>
+<p>예전 규칙이 더 박하게 대한 사람들이 또 있습니다. 휴가를 한 번도 넣지 않았다면 앱에는 셈할 휴식이 없었고, 그래서 휴식 기록이 없다고 말하며 위의 그 사람보다 높은 점수를 주었습니다. 10월 7일에 쓴 시험 하나가 그 사람 몫입니다. 기록이 비어 있어도 10월 13일의 답은 이틀이어야 합니다.</p>
+<h2>출장은 휴식이 아니다</h2>
+<p>그것으로 앱이 못 보던 휴식은 고쳤습니다. 12월에 누군가 마지막 휴식 날짜가 틀렸다고 알려 왔고, 이번에는 앱이 없는 휴식을 보고 있었습니다.</p>
+<p>6월의 그 주석으로 돌아가 보세요. 출장은 일부러 셌습니다. 출장이 일상을 끊는다고 봤고 지금도 그렇게 생각합니다. 그렇다고 휴식은 아닙니다. 다녀와 본 사람은 압니다. 반면 대체휴무는, 휴식치고 그보다 순수한 것도 드문데, 연차에서 빠지지 않는다는 이유로 세지 않았습니다. 시간 단위 휴가가 생긴 뒤로는 볼일로 낸 두 시간이 바닷가에서의 한 주처럼 시계를 되돌렸습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/kinds.png" alt="날의 종류 열 가지가 6월 · 10월 · 12월에 휴식으로 세어졌는지를 적은 표" loading="lazy"><figcaption>같은 목록의 세 가지 판입니다.</figcaption></figure>
+<p>"연차가 나가는가"를 "쉬었는가" 대신 쓰고 있었던 겁니다. 그 둘이 맞아떨어지는 것은 우연일 때뿐입니다.</p>
+<p>12월 16일부터 앱은 물어봅니다. 휴가마다 쉬려고 쓴 휴가인지를 정하는 스위치가 있습니다. 처음 값은 그럴듯하게 잡혀 있습니다. 연차 · 반차 · 대체휴무 · 특별휴가는 켜짐, 병가 · 공가 · 출장 · 시간 단위 휴가는 꺼짐. 어느 쪽으로든 바꿀 수 있습니다. 수리 기사를 기다리느라 쓴 연차 하루는 휴식이 아니라고 표시하면 됩니다. 조용한 사흘이 된 병가는 휴식이라고 표시하면 됩니다. 새 시험 하나는 11월에 볼일로 연차 하루를 넣고, 그래도 셈이 한글날 연휴에서 이어지는지를 확인합니다.</p>
+<h2>알림 속의 숫자</h2>
+<p>같은 의견이 알림 자체의 흠도 드러냈습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/alert.png" alt="알림 그림 둘. 앞의 것은 36일, 뒤의 것은 37일과 마지막 휴식 날짜를 말한다" loading="lazy"><figcaption>여기서 월요일은 11월 16일, 마지막 휴식은 10월 11일에 끝났습니다.</figcaption></figure>
+<p>예전 알림은 앱을 연 순간에 글이 쓰이고 이튿날 아침 열 시에 울리게 맞춰졌습니다. 그러니 도착했을 때 그 안의 숫자는 이미 하루 묵은 것이었습니다. 더 나쁜 것은, 한 번 맞춰 두면 앱이 그것을 보낸 것으로 치고 일주일 동안 건드리지 않았다는 점입니다. 앱을 열어 경고를 보고 그 자리에서 휴가를 하루 잡아도, 아침이면 못 쉬었다는 알림이 울렸습니다.</p>
+<p>지금은 앱을 열 때마다, 휴가가 바뀔 때마다 기다리던 알림을 버리고 다시 만듭니다. 숫자는 울리는 그 시각을 기준으로 셉니다. 제목 아래에는 마지막 휴식 날짜가 한 줄 붙습니다. 숫자가 틀렸다 싶으면 어느 날부터 센 것인지 보고 제게 알려 줄 수 있도록요.</p>
+<h2>화면에 남은 것</h2>
+<p>이 기능은 만든 날 저녁보다 조용해졌습니다. 달력은 지금도 마음 쓰이는 한 주에 점선 고리를 두릅니다. 쉬어 온 흐름을 그린 그래프는 알릴 경고가 있을 때만 현황에 나타나고, 일주일 접어 둘 수 있습니다. 알림은 설정에서 끌 수 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-you-have-not-rested/img/ko/app.png" alt="지금 골드위크의 달력. 범례에 공휴일, 연차, 주말, 그리고 점선 고리가 있다" loading="lazy"><figcaption>고리는 범례의 마지막 항목입니다.</figcaption></figure>
+<p>6월의 그 저녁은 셈과 감쇠와 예측에 썼습니다. 석 달 반 동안 틀려 있던 것은 그 셈에 넣어 준 목록이었습니다. 10월 뒤에도 반대쪽으로 여전히 틀려 있었고, 12월에 온 의견 하나가 그것을 보여 주었습니다.</p>
+<p><a href="https://m1zz.github.io/Goldweek/ko/?ct=blog-ko">골드위크는 무료로 받을 수 있고</a>, 휴가를 세는 일도 쉬려고 쓴 날이라고 표시하는 스위치도 돈이 들지 않습니다. 알림 아래 날짜가 마지막으로 쉰 날이 아니라면, 스위치는 그 휴가의 화면에 있습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

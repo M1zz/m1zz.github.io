@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/">
+<title>Mi app no era lenta. Estaba esperando.</title>
+<meta name="description" content="Cuatro versiones seguidas de mi app de teclado no llegaron al App Store. El fallo que detuvo la última casi no usó tiempo de procesador, y ese único número cambió lo que yo estaba buscando.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mi app no era lenta. Estaba esperando.">
+<meta property="og:description" content="Cuatro versiones seguidas de mi app de teclado no llegaron al App Store. El fallo que detuvo la última casi no usó tiempo de procesador, y ese único número cambió lo que yo estaba buscando.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mi app no era lenta. Estaba esperando.", "description": "Cuatro versiones seguidas de mi app de teclado no llegaron al App Store. El fallo que detuvo la última casi no usó tiempo de procesador, y ese único número cambió lo que yo estaba buscando.", "datePublished": "2027-04-21", "dateModified": "2027-04-21", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-waiting-not-working/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Mi app no era lenta. Estaba esperando.</h1>
+<p class="meta">Por Leeo · <time datetime="2027-04-21">21 de abril de 2027</time></p>
+<p>El informe del fallo tenía dos líneas sobre el tiempo. En el tramo anterior a que iOS diera por perdida mi app, el procesador del teléfono hizo 22,46 segundos de trabajo. La parte de mi app fue de 0,135 segundos.</p>
+<p>Hago <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard</a>, un teclado para las cosas que escribes una y otra vez, como una dirección o un número de cuenta. Las guardas en la app y se convierten en teclas. Este artículo trata de un mes de agosto en el que la app no se le abría a un revisor del App Store, de lo que hice antes de saber por qué y de cómo un solo número de un informe resultó importar más que todo lo que había supuesto.</p>
+<h2>Cuatro versiones que no salieron</h2>
+<p>La versión 4.4.3 era la última que tenía la gente. Después, la 4.4.4, la 4.4.5, la 4.4.6 y la 4.4.7 se compilaron, se numeraron y se documentaron, y ninguna llegó al App Store. El commit de las notas de la 4.4.6 lo dice claramente. Quien actualizara saltaría directamente de la 4.4.3 a lo que viniera después.</p>
+<p>La 4.4.7 al menos tenía un motivo registrado. App Review la detuvo porque fallaba al arrancar. La abrí en el simulador, el iPhone suplente que funciona en un Mac, y se abrió bien. Todas las veces.</p>
+<p>No es tan raro como suena. Mucho de lo que hace una app al arrancar solo ocurre en un teléfono de verdad. La mía tenía una lista de esas cosas justo al principio: preparar iCloud, registrar el trabajo en segundo plano, suscribirse a los informes de rendimiento del propio teléfono, leer el almacén de claves y valores de iCloud. El simulador se salta muchas a propósito. Así que el código del centro del arranque era un código que yo nunca ejecutaba mientras construía la app.</p>
+<h2>Recordar en lugar de impedir</h2>
+<p>El 16 de agosto no sabía cuál de ellas era. Así que escribí algo que no necesitaba saberlo.</p>
+<p>El commit resume la idea en una línea. Hay fallos que no se pueden capturar, así que, en vez de intentar pararlos, recuérdalos. El arranque se convirtió en una serie de pasos con nombre, y antes de cada uno la app anota dónde está y lo guarda en disco enseguida. Si la app muere, la próxima vez el nombre sigue ahí.</p>
+<p>A partir de eso, el siguiente arranque puede actuar. Si el anterior no terminó, la app se abre en un modo seguro que se salta los pasos opcionales. Si el mismo paso opcional detiene dos veces un arranque, se desactiva hasta la próxima versión. Los pasos que protegen tus datos y tus compras no se desactivan nunca, porque saltárselos hace más daño que un fallo. El nombre del paso que falló también se me envía una vez, que era la única manera de enterarme de un fallo que nunca ocurre en mi propia mesa.</p>
+<p>También moví después de la primera pantalla todo lo que la primera pantalla no necesita. iOS le da a una app un tiempo limitado para mostrar algo y, si tarda demasiado, el sistema la cierra y lo archiva como un fallo. Así que, cuanto menos ocurra antes de la primera pantalla, mejor.</p>
+<p>Todo eso era sensato. Nada de eso era un diagnóstico. Era una red, colgada porque no podía ver dónde estaba la caída.</p>
+<h2>Veintidós segundos de nada</h2>
+<p>Al día siguiente había un informe de fallo de un teléfono real con la 4.4.6. El 18 de agosto lo cotejé con la compilación archivada y convertí las direcciones en bruto en nombres de funciones de mi propio código. El commit dice que se redujo a una línea.</p>
+<p>Pero el número que cambió la búsqueda vino antes.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/cpu.png" alt="Tiempo de CPU de todo el teléfono comparado con el de mi app durante el bloqueo" loading="lazy"><figcaption>Las dos cifras del informe del fallo. La barra de mi app está ahí. Solo que es muy corta.</figcaption></figure>
+<p>Si una app es lenta porque hace demasiado, su propio tiempo de procesador es alto. Está ocupada y se le acaba el tiempo. El de la mía era casi cero. El teléfono estaba ocupado con otra cosa, y mi app estaba ahí sentada.</p>
+<p>Así que había estado buscando la clase de cosa equivocada. Código de arranque lento, un archivo pesado, demasiado trabajo antes de la primera pantalla. Lo que tenía que encontrar era una línea que se paraba y esperaba a algo que no contestaba.</p>
+<p>Esto es lo que mostró el informe descifrado.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/stack.png" alt="La cadena de llamadas desde dibujar la primera pantalla hasta la espera" loading="lazy"><figcaption>Del informe, de arriba abajo. Cada casilla llamó a la de debajo.</figcaption></figure>
+<p>Mientras dibujaba la primera pantalla, la app tocó por primera vez su servicio de copias de seguridad. Crear ese servicio significaba pedir el contenedor de iCloud de la app. En el código parece que creas un valor corriente. Por debajo, envía un mensaje a un proceso aparte del sistema que se encarga de iCloud y espera una respuesta. Cuando ese proceso no contesta, el código que preguntó simplemente se queda quieto. No hay error que capturar. Solo espera.</p>
+<p>Estaba casi en el peor lugar posible. En el hilo que dibuja la pantalla, así que no podía aparecer nada. Dentro de una preparación que solo se ejecuta una vez, así que cualquier otra cosa que necesitara el servicio de copias hacía cola detrás. Y en un código que el simulador se salta por completo.</p>
+<p>La línea tenía una buena razón para estar ahí. En junio descubrí que la copia automática solo empezaba si en algún momento habías abierto la pantalla de copias. A quien no la abría nunca, nunca se le hacía copia. Así que hice que la app arrancara el servicio al iniciar. La idea era correcta. Hacerlo mientras se dibujaba la primera pantalla era lo equivocado.</p>
+<h2>Hacerlo imposible, no solo incorrecto</h2>
+<p>El arreglo del 18 de agosto no fue una regla como «no crees el contenedor en el hilo principal». Reglas así se olvidan. Fue un único lugar en el código que crea contenedores, y a nada más se le permite hacerlo.</p>
+<p>Ese lugar está hecho para que el trabajo ocurra siempre lejos de la pantalla. Cualquier código puede pedirle un contenedor, incluido el que dibuja la pantalla. El código que pide se aparta y espera sin bloquear, y la pantalla sigue dibujándose. El propio servicio de copias ya no toca iCloud al arrancar. Lo hace la primera vez que de verdad copia algo.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/watchdog.gif" alt="El primer arranque antes y después del cambio" loading="lazy"><figcaption>Un dibujo de los dos órdenes, no una grabación. Antes, la pantalla espera a iCloud. Después, nadie espera a iCloud.</figcaption></figure>
+<p>Seis sitios de la app habían estado creando contenedores por su cuenta. Los seis pasan ahora por ese único lugar. Uno de ellos era el motor de sincronización, que también arranca cada vez que vuelves a la app, así que podría haber causado el mismo bloqueo fuera del arranque. Un pequeño script rechaza ahora cualquier commit que cree un contenedor en otro sitio.</p>
+<p>El commit termina con un aviso para mí. Este camino se salta en el simulador, así que 731 pruebas superadas no demuestran nada sobre él. No publiques sin abrir la app en frío en un iPhone de verdad.</p>
+<h2>La red tenía un agujero</h2>
+<p>Mientras leía el informe encontré algo peor sobre la red de dos días antes.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/markers.png" alt="Pasos del arranque con y sin marca para la primera pantalla" loading="lazy"><figcaption>Los nombres son los nombres reales de los pasos en el código.</figcaption></figure>
+<p>La protección anotaba un nombre antes de cada paso. Entre el último paso anterior a la primera pantalla y el primero posterior no había ningún nombre. Ahí es exactamente donde ocurrió este fallo.</p>
+<p>Si el fallo de la 4.4.6 hubiera ocurrido con la protección puesta, el siguiente arranque habría encontrado «tips» como último nombre escrito, el paso que prepara los pequeños consejos que muestra la app. Le habría echado la culpa a tips. Después de dos así, habría desactivado tips para el resto de la versión. La causa real habría seguido congelando la app, y mi propio informe habría señalado a la única parte inocente.</p>
+<p>Así que el hueco recibió un nombre, first-frame (primera pantalla), y es uno de los pasos que nunca se pueden desactivar. No fue lo último en lo que se equivocó la protección. Más tarde contó como arranque atascado el de la app despertándose en segundo plano, sin ninguna pantalla. Eso está en otro artículo.</p>
+<h2>386 líneas</h2>
+<p>Esa misma tarde escribí las notas de la siguiente versión, la 4.4.8.</p>
+<p>En el proyecto había una costumbre. Una versión que no salía quedaba absorbida por la siguiente, así que sus notas llevaban todo lo de las anteriores. Es razonable cuando se salta una versión. Se habían saltado cuatro.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/notes.png" alt="Número de líneas de las notas de versión, de la 4.4.3 a la 4.4.8" loading="lazy"><figcaption>Contadas en los archivos tal como estaban el 18 de agosto.</figcaption></figure>
+<p>El primer borrador de la 4.4.8 tenía 386 líneas. Tres minutos después de hacer el commit lo recorté a 84, y conservé solo lo que había cambiado en esta versión: la app que se congelaba al abrirse, la recuperación tras un arranque fallido y un arreglo de la sincronización.</p>
+<p>El commit del recorte es honesto sobre el coste. Si solo salen estas notas, todo lo hecho en esas cuatro versiones llega sin que nadie lo haya presentado nunca: el teclado en la primera pantalla, los fragmentos con imagen, leer texto de una foto, la extensión para compartir, copiar desde el Centro de control, los ajustes ordenados. La gente lo recibiría todo sin que nadie le dijera que estaba ahí.</p>
+<p>También dice lo que no se recortó. Las comprobaciones antes de publicar siguieron igual de largas, porque esta compilación sería la primera en sacar todo ese código del edificio. Había que registrar dos productos nuevos en la tienda, y la estructura de datos de iCloud tenía que publicarse antes que la app. Unas notas más cortas no significaban una lista más corta de cosas que podían salir mal.</p>
+<h2>Lo que miro primero ahora</h2>
+<p>El documento que guardo sobre este fallo termina con tres pasos para la próxima vez.</p>
+<ul><li>Mira primero el tiempo de procesador de la propia app. Cerca de cero significa que estaba esperando. Cerca del total, que estaba trabajando de verdad. Son dos búsquedas distintas.</li><li>Coteja el informe con la compilación archivada y descífralo antes de suponer. Esta vez bastó con ese paso.</li><li>Lee la cadena de llamadas descifrada de abajo arriba. La última línea es la que llamó a las demás.</li></ul>
+<p>El primero es el paso que más me habría ahorrado. La red del 16 de agosto no fue un desperdicio. Todavía me envía el nombre del último paso cuando un arranque no termina. Pero la construí porque no podía ver, y el informe me lo habría enseñado si hubiera leído antes el número de arriba.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard está en el App Store</a>. Si alguna vez se te queda parada al abrirse, al menos recibiré el nombre del paso en el que se detuvo.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

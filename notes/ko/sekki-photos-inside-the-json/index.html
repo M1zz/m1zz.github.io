@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<title>식단 일기가 점심 하나 저장할 때마다 지난 점심을 전부 다시 쓰고 있었다</title>
+<meta name="description" content="식후 사진을 찍다가 앱이 꺼졌습니다. 카메라가 범인처럼 보였습니다. 진짜 무게는 한 끼 저장할 때마다 통째로 다시 쓰이던 370MB 파일이었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="식단 일기가 점심 하나 저장할 때마다 지난 점심을 전부 다시 쓰고 있었다">
+<meta property="og:description" content="식후 사진을 찍다가 앱이 꺼졌습니다. 카메라가 범인처럼 보였습니다. 진짜 무게는 한 끼 저장할 때마다 통째로 다시 쓰이던 370MB 파일이었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "식단 일기가 점심 하나 저장할 때마다 지난 점심을 전부 다시 쓰고 있었다", "description": "식후 사진을 찍다가 앱이 꺼졌습니다. 카메라가 범인처럼 보였습니다. 진짜 무게는 한 끼 저장할 때마다 통째로 다시 쓰이던 370MB 파일이었습니다.", "datePublished": "2027-02-09", "dateModified": "2027-02-09", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/" hreflang="es">Español</a></nav>
+<article>
+<h1>식단 일기가 점심 하나 저장할 때마다 지난 점심을 전부 다시 쓰고 있었다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-09">2027년 2월 9일</time></p>
+<p>9월 11일 자정을 막 넘겨 남긴 커밋은 아이폰 16 한 대의 숫자 셋으로 시작합니다. 370.8MB 짜리 파일 하나, 313.8MB 짜리 파일 하나, 그리고 앱이 가장 많이 썼을 때의 메모리 1.89GB.</p>
+<p>앱은 <a href="https://m1zz.github.io/RoutineCamera/ko/?ct=blog-ko">세끼</a>입니다. 사진으로 쓰는 식단 일기입니다. 먹기 전에 한 장, 원하면 먹은 뒤에 한 장 더 찍어서, 둘을 나란히 놓고 실제로 얼마나 먹었는지 봅니다. 제가 쫓던 문제는 그 두 번째 사진에서 일어났습니다. 빈 그릇을 찍는 동안 앱이 꺼졌습니다.</p>
+<p>그러면 카메라를 의심하게 되고, 카메라에도 실제로 문제가 있었습니다. 그런데 위의 숫자 셋은 다른 이야기를 합니다. 사진을 한 장 더할 때마다 그동안 찍은 사진 전부를 다시 저장하던 일기의 이야기입니다.</p>
+<h2>서랍 하나에 든 일기</h2>
+<p>아이폰은 앱마다 설정을 넣어 두는 작고 편한 자리를 줍니다. 값과 이름을 건네면 파일로 저장해 줍니다. "다크 모드: 켬" 같은 것을 넣으라고 만든 자리입니다.</p>
+<p>세끼는 일기 전체를 거기에 넣었습니다. 끼니 기록을 모두 목록 하나에 담고, 그 목록을 글자로 바꿔 이름 하나로 저장했습니다. 끼니 기록에는 사진이 들어 있었습니다. 사진을 가리키는 주소가 아니라 사진 그 자체가, 글자로 풀어 쓴 채로요. 그림을 글자로 풀면 3분의 1쯤 커집니다.</p>
+<p>첫날에는 문제가 없습니다. 첫날의 목록은 기록 세 개니까요.</p>
+<p>한 끼를 저장할 때마다 앱은 목록 전체를 사진까지 다시 글자로 바꿨고, 폰은 파일 전체를 다시 썼습니다. 넉 달째에 점심을 저장하면 첫 달의 아침까지 다시 씁니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/ko/numbers.png" alt="폰 한 대에서 본 숫자 셋" loading="lazy"><figcaption>고친 커밋에 적힌 숫자입니다. 옛 사본은 아래에서 설명합니다.</figcaption></figure>
+<p>370.8MB 가 그 파일이었습니다. 313.8MB 는 그 파일의 옛 사본이었습니다. 홈 화면 위젯이 일기를 읽을 수 있게 일기를 공용 자리로 옮긴 적이 있는데, 옮기는 코드가 옛 데이터를 복사만 하고 원본을 지우지 않았습니다. 아무도 읽지 않는 그 사본이 진짜 일기만큼 자리를 차지하고 있었습니다.</p>
+<p>1.89GB 는 저장의 값이었습니다. 370MB 의 글자를 쓰려면 기록, 그 안의 사진, 만들고 있는 글자를 한꺼번에 메모리에 올려야 합니다.</p>
+<h2>이미 줄였던 사진</h2>
+<p>묘한 것은 사진 크기를 이미 손본 적이 있다는 점입니다. 7월 14일에 친구에게 올리는 사진을 줄였습니다. 긴 변 1024픽셀에 더 세게 압축해서. 그 커밋에는 보내는 양이 10~20배 줄었다고 적혀 있습니다.</p>
+<p>그건 네트워크로 나가는 사본이었습니다. 앱이 자기 몫으로 두는 사진은 여전히 원본이었고, 카메라는 폰이 찍을 수 있는 가장 큰 크기로 맞춰져 있었습니다. 고치면서 쓴 코드 주석에 따르면 4800만 화소 카메라에서는 한 장이 10MB 가까이 될 수 있었습니다.</p>
+<p>여행 가방은 줄여 놓고 집에 두는 짐은 그대로였던 셈입니다.</p>
+<h2>꺼지는 순간을 고르다</h2>
+<p>파일 옆에 놓고 보면 꺼진 까닭이 보입니다. 다 먹은 그릇을 찍습니다. 앱이 그 끼니를 저장합니다. 저장은 수백 MB 를 다시 쓰는 일이고, 그동안 메모리가 2GB 가까이 오릅니다. 어느 순간 iOS 가 이 앱이 너무 많이 쓴다고 보고 멈춥니다.</p>
+<p>폰에는 그 흔적도 있었습니다. 일기 파일 옆에 쓰다 만 임시 파일이 여러 개 있었습니다. 폰은 새 판을 다른 자리에 먼저 쓰고 마지막에 바꿔 끼웁니다. 남은 임시 파일은 시작했다가 끝나지 못한 저장들이었습니다. 바꿔 끼우기 전에 앱이 사라졌으니까요.</p>
+<p>같은 커밋은 진짜 카메라 버그도 고쳤습니다. 연결되지 않은 출력으로 사진을 찍던 것, 첫 셔터를 처리하는 중에 두 번째로 누른 것, 여러 곳에서 동시에 바꾸던 카메라 설정. 어느 것이 어느 꺼짐을 일으켰는지는 기록에 없습니다. 쓸수록 날마다 나빠지는 쪽은 저장이었고, 이 글은 그쪽 이야기입니다.</p>
+<h2>사진을 꺼내다</h2>
+<p>고친 방법은 사진을 기록의 일부로 보지 않는 것이었습니다. 이제 사진은 한 장씩 자기 파일이 되고, 이름은 날짜 · 끼니 · 식전이나 식후로 만듭니다. 2026-09-10_lunch_before.jpg 같은 꼴입니다. 기록에는 그 이름만 남습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/ko/per-save.png" alt="저장 한 번에 쓰는 양, 예전과 지금" loading="lazy"><figcaption>앱의 기록 형식 그대로 계산한 크기입니다. 9월 전에는 카메라가 원본 크기로 찍었으니 실제 사진은 대개 이 견본보다 훨씬 컸습니다.</figcaption></figure>
+<p>예전 값은 그동안 찍은 사진마다 늘어납니다. 새 값은 사진 한 장과 이름 목록이고, 목록은 작게 머뭅니다. 업데이트 뒤 첫 실행에서 있던 사진을 다시 압축하지 않고 한 장씩 파일로 옮겼고, 잊혀 있던 사본도 지웠습니다.</p>
+<p>새 사진은 한 변 2048픽셀로 저장하고, 카메라도 4800만 화소가 아니라 그 크기를 만들 수 있는 가장 작은 해상도로 찍습니다.</p>
+<h2>세 단계, 이 순서로</h2>
+<p>사진을 파일로 빼면 새 문제가 생깁니다. 예전에 저장은 한 가지 일이었습니다. 되거나 안 되거나. 이제는 사진 파일들과 그것을 가리키는 목록이 따로 있고, 둘 사이에서 앱이 멈출 수 있습니다.</p>
+<p>그래서 저장은 정해진 순서를 따릅니다. 먼저 새 사진 파일을 씁니다. 그다음 목록을 새것으로 바꿔 넣습니다. 그 뒤에야 아무것도 가리키지 않는 파일을 지웁니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/ko/steps.gif" alt="저장의 세 단계와 단계마다 앱이 꺼졌을 때 남는 것" loading="lazy"><figcaption>지금 저장이 따르는 순서, 일기를 쓰는 코드에서 옮겼습니다.</figcaption></figure>
+<p>첫 단계에서 멈추면 예전 목록은 그대로이고 예전 사진을 가리킵니다. 새 사진은 아무도 가리키지 않는 떠돌이 파일로 남았다가 다음 저장 때 치워집니다. 둘째 단계에서 멈추면 바꿔 넣기가 한 번에 일어나므로 예전 목록이든 새 목록이든 온전한 것 하나가 남습니다. 아직 아무것도 지우지 않았으니 어느 목록이 가리키는 사진이든 디스크에 있습니다. 셋째 단계에서 멈추면 새 일기와 떠돌이 파일 몇 개가 남습니다.</p>
+<p>목록이 없는 사진을 가리키는 순간은 어디에도 없습니다. 사진 파일을 아예 못 쓰면 그 사진은 예전처럼 기록 안에 남고 실패는 로그에 적힙니다. 끼니가 빈 자리를 가리킨 채 남는 일은 없습니다.</p>
+<h2>큰 고침이 못 고친 것</h2>
+<p>여기서 끝났다고 말하고 싶습니다. 실제로는 석 달 동안 이어진 작은 고침의 시작이었고, 대부분은 같은 무게가 다른 자리에서 드러난 것이었습니다.</p>
+<p>첫째는 처음 버그만큼 위험했습니다. 11월 3일에 보니, 앱이 저장된 일기를 읽지 못하면 빈 일기로 시작했습니다. 그리고 다음 저장이 그 빈 일기로 진짜 일기를 덮었습니다. 커밋은 그 일이 언제 일어나는지 짚어 둡니다. 저장 형식을 바꾼 업데이트 뒤입니다. 바로 9월에 그런 업데이트를 했었습니다. 이제 읽지 못한 일기는 덮지 않고 다른 이름으로 옆에 남깁니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/ko/after.png" alt="9월부터 11월까지 이어진 고침" loading="lazy"><figcaption>대부분 화면을 그리는 줄에서 무거운 일을 빼낸 것입니다.</figcaption></figure>
+<p>나머지는 잃는 문제가 아니라 멈추는 문제였습니다. 앱에는 화면을 그리고 손가락에 반응하는 일의 줄이 하나 있습니다. 그 줄에 느린 일을 올리면 앱 전체가 멈춥니다. 세끼는 거기에 느린 일이 많았습니다. 11월 6일에 앱 잠금, 사진 앨범에 저장, 음식 분석을 그 줄에서 내렸고, 사진 칸을 다시 그릴 때마다 원본 사진을 풀던 것도 그만뒀습니다. 11월 7일에는 일기 저장을 따로 줄 세우고, 앱이 백그라운드로 가기 전에 밀린 저장을 마치게 했습니다. 11월 20일에는 아무 말 없이 실패하던 저장과 동기화 단계를 찾아 저마다 기록을 남기게 했습니다. 읽지 못한 습관 기록이 빈 채로 시작해 그 빈 것을 iCloud 까지 맞출 수 있었습니다.</p>
+<p>11월 28일에는 마지막 큰 일, 사용자가 직접 일으키는 사진 일을 옮겼습니다. 갓 찍은 2048픽셀 사진에 날짜 도장 새기기, 앨범에서 고른 4800만 화소 사진 줄이기, 마지막 사진 압축이 모두 같은 줄에서, 끼니를 남길 때마다 돌고 있었습니다.</p>
+<p>12월 6일에는 예전 버전에서 들어온 크래시 보고를 훑었습니다. 그때는 모두 이미 바꾼 코드 안에 있었습니다. 사진 앨범에 저장, 앱 잠금, 음식 분석.</p>
+<h2>지금 한 끼의 값</h2>
+<p>이제 한 끼를 저장하면 사진 한 장과 짧은 이름 목록을, 화면과 떨어진 곳에서, 어디서 멈춰도 되는 순서로 씁니다. 사진은 셀 수 있는 파일이고, 일기는 읽을 수 있는 목록입니다.</p>
+<p>잊혀 있던 사본은 없어졌습니다. 일기 옆에 쌓이던 임시 파일은 저장이 잘렸다고 폰이 알려 주던 방식이었고, 새 순서에서는 남아도 문제 될 것이 없습니다. 1년 치 점심이 쌓인 <a href="https://m1zz.github.io/RoutineCamera/ko/?ct=blog-ko">세끼</a>를 열어도, 오늘 점심을 저장하는 값은 첫 점심 때와 거의 같습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

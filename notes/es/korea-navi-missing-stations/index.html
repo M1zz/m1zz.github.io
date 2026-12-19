@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-missing-stations/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-missing-stations/">
+<title>City Hall faltó en la línea 1 durante cinco meses</title>
+<meta name="description" content="Escribí las líneas del metro de Seúl en una tarde y creí que esa parte estaba terminada. La lista siguió estando mal de maneras nuevas, y cada una pedía su propio tipo de arreglo.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/korea-navi-missing-stations/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="City Hall faltó en la línea 1 durante cinco meses">
+<meta property="og:description" content="Escribí las líneas del metro de Seúl en una tarde y creí que esa parte estaba terminada. La lista siguió estando mal de maneras nuevas, y cada una pedía su propio tipo de arreglo.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/korea-navi-missing-stations/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "City Hall faltó en la línea 1 durante cinco meses", "description": "Escribí las líneas del metro de Seúl en una tarde y creí que esa parte estaba terminada. La lista siguió estando mal de maneras nuevas, y cada una pedía su propio tipo de arreglo.", "datePublished": "2027-04-23", "dateModified": "2027-04-23", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/korea-navi-missing-stations/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-missing-stations/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-missing-stations/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/korea-navi-missing-stations/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>City Hall faltó en la línea 1 durante cinco meses</h1>
+<p class="meta">Por Leeo · <time datetime="2027-04-23">23 de abril de 2027</time></p>
+<p>Hasta el 26 de octubre, si le preguntabas a mi app de metro cuántas paradas había de Dongdaemun a Seoul Station por la línea 1, decía que dos. Son cinco. Tres estaciones en pleno centro de Seúl, Jongno 5-ga, Jongno 3-ga y City Hall (el ayuntamiento), no aparecían en ese tramo de la app.</p>
+<p>Hago <a href="https://m1zz.github.io/KORA/en/?ct=blog-es">Korea Navi</a>, una app que te lleva por el metro de Corea y te dice cuándo bajarte, con cada estación nombrada en coreano, inglés, japonés y chino. Todas las rutas que encuentra parten de una simple lista de estaciones, una por línea, escritas en orden. Las líneas de Seúl las escribí el primer día y las traté como la parte terminada, la de abajo del todo, la que no tendría que volver a mirar.</p>
+<p>Esto trata de cuántas maneras tiene de estar mal una lista de estaciones, y de lo que cada una le pidió a la app.</p>
+<h2>Una estación es su nombre</h2>
+<p>Hay una decisión de diseño detrás de casi todo lo que sigue. En mi app, una estación es su nombre en coreano. La línea 1 es una lista de nombres, y la línea 2 también. Dos líneas se encuentran allí donde el mismo nombre aparece en ambas. Nadie escribe los transbordos. Salen solos de la ortografía.</p>
+<p>Es sencillo, y significa que las listas cargan con más peso del que parece. Un nombre que falta no es solo un punto que falta en un mapa. Es un transbordo que falta, un número de paradas equivocado y un momento equivocado para bajarse.</p>
+<h2>Traducido, no transcrito</h2>
+<p>El primer problema fueron los nombres en inglés, el segundo día.</p>
+<p>Los nombres de las estaciones coreanas se transcriben con letras latinas, no se traducen. Soyosan es Soyosan, aunque san signifique montaña. Unas pocas estaciones tienen nombres oficiales en inglés que sí son traducciones, como City Hall, y esos se quedan. Cuando repasé la lista el 26 de mayo, ocho estaciones estaban traducidas a un inglés que no usa ningún cartel de Corea. «Soyo Mountain». «Osan College». «Dongdaemun-gu Entrance» para una estación que en realidad lleva el nombre de la Universidad Dongguk.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/names.png" alt="Nueve nombres de estación en inglés antes y después del 26 de mayo" loading="lazy"><figcaption>Quien está en el andén lee en la pared la columna de la derecha. La de la izquierda solo existió en mi app.</figcaption></figure>
+<p>Arreglar ocho nombres es fácil. No crear un noveno es la parte que dura. Así que añadí dos comprobaciones. Una se ejecuta dentro de la app mientras la desarrollo y protesta si algún nombre en inglés contiene una palabra como Mountain, Hospital u Office, salvo que esa estación esté en la lista de traducciones oficiales. La otra es un pequeño script que lee el mismo archivo sin pasar por la app. En su primera ejecución, 383 estaciones pasaron y 31 estaban en la lista oficial.</p>
+<p>Once minutos después de ese commit, la comprobación de dentro de la app atrapó uno que se me había escapado. Seokchon Ancient Tombs pasó a ser Seokchongobun.</p>
+<h2>El mismo nombre dos veces</h2>
+<p>El siguiente problema vino de los nombres en chino, unas horas más tarde, justo después de medianoche.</p>
+<p>Los nombres en chino vivían en un diccionario, una tabla que va de cada nombre coreano a su nombre en chino. Tres estaciones, Itaewon, Gwanghwamun y Yeouido, estaban escritas dos veces. Swift se da cuenta al compilar la app, pero solo como advertencia, y la app se compila igual. Luego, cuando la app llena esa tabla por primera vez, se detiene. Una clave duplicada en una tabla así no es un error que deje pasar.</p>
+<p>Por eso, cuando en junio añadí tres estaciones al norte de Danggogae en la línea 4, dejé una de ellas fuera del archivo de coordenadas a propósito. Byeollae Byeolgaram ya estaba en esa tabla. Escribirla otra vez habría cerrado la app la primera vez que alguien buscara una ubicación. Esa ampliación se había inaugurado en 2022, así que, durante las primeras cuatro semanas que trabajé en la app, su línea 4 terminaba donde terminaba antes la línea real.</p>
+<h2>Un nombre, cuatro líneas</h2>
+<p>En julio añadí el resto del país: Busan, Daegu, Gwangju, Daejeon, Incheon, GTX-A y un grupo de líneas más nuevas en torno a Seúl, 928 estaciones en total.</p>
+<p>Ahí los nombres dejaron de bastar. Busan tiene una estación City Hall. Daejeon también. Si una estación es su nombre, y las líneas se encuentran donde coinciden los nombres, entonces la línea 1 de Busan cruza ahora la línea 2 de Seúl.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/cities.png" alt="Cuatro líneas con una estación llamada City Hall, unidas por el nombre y mantenidas aparte" loading="lazy"><figcaption>Es un dibujo, no una pantalla. Las líneas y los nombres de la derecha son los de la app.</figcaption></figure>
+<p>Dos cambios lo impidieron. Cada línea pertenece ahora a una región, y una ruta no puede pasar de una región a otra. Y unas treinta estaciones que comparten nombre con otra de otro lugar recibieron una etiqueta entre paréntesis: City Hall (Busan), City Hall (Daejeon), Yangpyeong (Seoul), Bujeon en la línea Donghae. Cuando la app pregunta por una de ellas al servicio de llegadas en tiempo real, vuelve a quitar los paréntesis, porque el servicio solo conoce el nombre a secas. Antes de publicar esa versión, la comprobación de transbordos encontró cero enlaces entre regiones.</p>
+<p>La misma versión arregló una estación que simplemente faltaba. En la línea Gyeongui-Jungang, Hongik University no estaba en la lista. Además, la Sinchon de esa línea estaba enredada con la Sinchon de la línea 2, que es otra estación.</p>
+<h2>Tres estaciones en el centro</h2>
+<p>Y llegó el 26 de octubre, y la línea con la que empecé.</p>
+<p>La línea 1 iba de Dongdaemun directa a Jonggak, y de Jonggak directa a Seoul Station. Así estaba en el segundo commit de todo el proyecto, el 25 de mayo, dieciocho minutos después del primero. Durante cinco meses la app no dio ninguna señal, porque no tenía manera de saberlo. No había nada roto que notar. Las rutas salían. Solo que eran cortas.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/line1.png" alt="La línea 1 entre Dongdaemun y Seoul Station en la lista de la app, antes y después del 26 de octubre" loading="lazy"><figcaption>Las tres estaciones en rojo estuvieron todo el tiempo en el centro de Seúl. La línea de la app pasaba de largo por ellas.</figcaption></figure>
+<p>Ese hueco estropeaba dos cosas. El número de paradas salía con tres de menos. Y City Hall es donde la línea 1 se encuentra con la línea 2. Sin City Hall en la línea 1, la app no podía ver ese transbordo.</p>
+<p>El arreglo fue una línea de datos, más las coordenadas y los nombres en inglés y japonés de Jongno 5-ga, la única de las tres estaciones que la app no conocía por ningún otro lado. Más útil a la larga es una prueba que ahora se ejecuta con las demás. Recorre la línea 1 desde Dongdaemun y comprueba que los cinco nombres siguientes son Jongno 5-ga, Jongno 3-ga, Jonggak, City Hall y Seoul Station, y que City Hall está en la línea 1. Si la lista vuelve a perderlas, las pruebas lo dirán.</p>
+<h2>La costura del círculo</h2>
+<p>La línea 2 tenía el problema contrario. Estaban todas las estaciones. Lo malo era dónde empezaba la lista.</p>
+<p>La línea 2 es un círculo. Una lista tiene que empezar en algún sitio, y la mía empieza en City Hall y da la vuelta hasta Chungjeongno, que es la parada justo anterior a City Hall. En la lista están en extremos opuestos. En el tren están a una parada.</p>
+<p>La app sabía que la línea 2 era un círculo. Lo usaba para decir en qué sentido giraba el tren. Pero el paso que recortaba un viaje de la lista no lo usaba. Miraba las dos posiciones y tomaba las estaciones que había entre ellas, y eso está bien para una línea recta. Si le pedías de City Hall a Chungjeongno, tomaba la lista entera, 42 paradas por el camino largo.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-missing-stations/img/loop.gif" alt="Un viaje de Hongik University a City Hall por la línea 2, recortado de la lista de la manera antigua y de la nueva" loading="lazy"><figcaption>Las dos son ese único paso de la app, antes y después del 20 de noviembre, aplicado a la lista real de la línea 2 de la app.</figcaption></figure>
+<p>Desde el 20 de noviembre, en un círculo, la app mide los dos sentidos y toma el más corto. De Hongik University a City Hall se pasó de 38 paradas a 5. La prueba nueva pide de City Hall a Chungjeongno y espera recibir exactamente esos dos nombres.</p>
+<h2>La que encontró otra persona</h2>
+<p>El 4 de diciembre arreglé tres cosas que habían avisado personas que usan la app, y una de ellas era una estación que faltaba. La línea 8 iba de Bokjeong directa a Sanseong, y Namwirye no estaba. Entró ese mismo día, con sus nombres en inglés, japonés y chino.</p>
+<p>Son cinco meses, una tabla de nueve nombres, una comprobación de traducciones, un duplicado que cerraba la app, una regla de regiones, unos treinta paréntesis, dos pruebas y un aviso de fuera. Nada de eso dependió de que el código que busca rutas fuera listo o no. Todo salió de las listas.</p>
+<h2>Qué son ahora las listas</h2>
+<p>Lo que más ha cambiado es cómo pienso en los datos. El primer día eran la parte que había terminado. Ahora cada tipo de error que ha ocurrido tiene algo que lo atraparía la próxima vez: la comprobación de traducciones para los nombres en inglés, la regla de regiones para los nombres que comparten varias ciudades y una prueba para cada uno de los dos tramos que estaban mal. Las estaciones que faltan son el único tipo que nada atrapa por sí solo. Tres estaban en el centro de Seúl y una la encontró otra persona.</p>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-es">Korea Navi está en el App Store</a>, y buscar una ruta es gratis. Si una estación que usas no está, o el número de paradas entre dos estaciones parece corto, vale la pena que me lo cuentes. La última persona que lo hizo es la razón de que la línea 8 tenga Namwirye.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

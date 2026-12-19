@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<title>3つの誤診と、どのクラッシュも同じに見えた理由</title>
+<meta name="description" content="ほぼ1年間、私のアプリが送ってくるクラッシュの報告は、すべて同じ場所、始まりのところで途切れていました。それに気づくまでに、3つの問題をどう読みまちがえたかという話です。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="3つの誤診と、どのクラッシュも同じに見えた理由">
+<meta property="og:description" content="ほぼ1年間、私のアプリが送ってくるクラッシュの報告は、すべて同じ場所、始まりのところで途切れていました。それに気づくまでに、3つの問題をどう読みまちがえたかという話です。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "3つの誤診と、どのクラッシュも同じに見えた理由", "description": "ほぼ1年間、私のアプリが送ってくるクラッシュの報告は、すべて同じ場所、始まりのところで途切れていました。それに気づくまでに、3つの問題をどう読みまちがえたかという話です。", "datePublished": "2027-03-30", "dateModified": "2027-03-30", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-three-wrong-diagnoses/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-three-wrong-diagnoses/" hreflang="es">Español</a></nav>
+<article>
+<h1>3つの誤診と、どのクラッシュも同じに見えた理由</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-30">2027年3月30日</time></p>
+<p>ほぼ1年間、私のアプリが送ってくるクラッシュの報告は、どれもちょうど4,000文字でした。約4,000ではありません。ちょうどです。しかもどれも同じ場所で終わっていました。アプリのいちばん始まり、クラッシュしてもしなくても同じになる部分です。</p>
+<p>私は<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>を作っています。住所、あいさつ文、口座番号など、打つのが面倒なものを保存すると、ほかのどのアプリの中でも使えるキーボードのキーになります。この記事は、夏の終わりの5週間の話です。アプリが何度か使う人のスマホで固まり、私は3回続けて原因をまちがえました。どの回も、実際には確かめていないことを確信していました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/days.png" alt="コミットの記録から見た5週間" loading="lazy"></figure>
+<h2>早く閉じすぎた固まり</h2>
+<p>8月23日の夕方6時58分、バージョン5.0.1から報告が届きました。アプリが1.28秒固まったというものです。</p>
+<p>固まりの報告は、サンプルの一覧です。アプリが止まっているあいだ、スマホは1秒に約100回、何をしているかを見て書き留めます。これは最初から最後まで、1本の道だけをたどっていました。そういうときはたいてい、たくさんのことが少しずつ遅いのではなく、1つの呼び出しが1か所にとどまって待っています。</p>
+<p>きちんと読むには、アプリのシンボルが要ります。アドレスを関数の名前に変えるファイルです。保存したビルドを見て、いちばん新しいのが4.4.8だったので、5.0.1のものは持っていないと結論しました。報告も、いちばん深いところの手前で途切れていました。そこで翌朝、こう書きました。原因は未確認。</p>
+<p>それでも、形の合うものは取り除きました。アプリが前面に来ると、保存をすすめるために、今コピーしたばかりのものを調べます。その確認が、画面も描くメインスレッドで動いていました。クリップボードを読むのは値を読むだけに見えますが、実際は別のプロセスとの会話です。ユニバーサルクリップボードがオンで、Macで何かをコピーした直後なら、Macを待ちます。8月24日の11時38分、自動でクリップボードを読む処理をすべてメインスレッドの外に移しました。</p>
+<p>翌日の夕方、5.0.1のビルドを見つけました。ずっと保存フォルダの中にありました。固まりの21分前に作られたものです。私はいちばん新しいビルドをまちがった場所で探し、そこでやめていたのです。シンボルをつけると、固まりは、画面が現れるときに動くコードがメインキューから取り出される、ちょうどその場所にありました。クリップボードの確認があったのも、そこです。未確認と書いた推測が、正しかったのです。</p>
+<p>つまり最初の誤診は、原因についてではありませんでした。「これは知りようがない」というもので、探し終えていない人が書いたのです。今その文書には、次に来る人のための1行があります。保存フォルダをすべて、日付で探すこと。</p>
+<h2>わかりやすい容疑者</h2>
+<p>8月29日、別の種類の報告が5.0.4から届きはじめました。iOSがアプリを強制終了したものです。アプリが時間内に画面を描き終えなかったり、終わるように言われたのに終わらなかったりすると、iOSは待つのをやめて終わらせます。</p>
+<p>こうした報告には、終わらせられるまでにアプリが使ったプロセッサの時間も書いてあります。これは、与えられた時間のほとんどでした。ある報告では、10秒のうち9.7秒。アプリは待って止まっていたのではなく、全力で働いていたのです。</p>
+<p>5.0.4の中で、それほど働けるものは何か。候補はちょうど1つでした。この版では、アプリが節約した時間を見せて共有できる短い動画を足していたのです。1080×1920が102コマ。共有シートを開いた瞬間から、すべてのコマをメインスレッドで描いていました。</p>
+<p>それを直しました。描画はメインスレッドの外に移り、シートを閉じると今は中止されます。シミュレータでは、メインスレッドが止まる最長の時間が484ミリ秒から60ミリ秒になりました。同じコミットに、これは確認されていないとも書きました。修正前でも、シミュレータでは10秒にまったく近づかなかったのです。実機のほうが動画の書き出しが速いので、シミュレータを助けていた小さな間がなくなるのだろう、と推測しました。その推測を試すことはできませんでした。</p>
+<p>そう言っておくだけの慎重さはありました。それでも文書には、それが原因であるかのように書いていました。</p>
+<h2>ぴったり合った1つの報告</h2>
+<p>2時間後、ある報告が手元にありました。それを送ったスマホのiOSのバージョンは、たまたまシンボルが私のMacにあり、ぴったり一致しました。はじめて、システムの側の積み重なりを名前で読めました。</p>
+<p>そこに動画はありませんでした。あったのはフォーカスでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/loop.gif" alt="フォーカスの繰り返しの、修正前と修正後" loading="lazy"><figcaption>積み重なりが示していたことを、普通の言葉で。前は、各手順が上の手順の中から呼ばれていました。</figcaption></figure>
+<p>アプリには、テンプレートの空欄に色をつける、自分で作った入力欄があります。SwiftUIがそれを描き直すとき、私のコードはその欄にカーソルを置くべきかを確かめ、そうなら、その場ですぐ置いていました。カーソルを欄に置くのは、値を設定するだけのことに聞こえます。違います。画面の階層を上に向かって知らせが走り、欄は編集が始まったと答えます。私のコードはその答えに「フォーカス中」をtrueにしました。描き直しの真っ最中に、状態を変えたのです。SwiftUIは、状態が変わると描き直します。そしていちばん上に戻ります。</p>
+<p>直し方は、ひと呼吸待つことでした。カーソルは描き直しが終わってから動きます。「フォーカス中」がこれから入れる値をもう持っているなら、書き直しもしません。そのテストは、値を確かめません。いつ変わるかを確かめます。昔のコードに戻して動かすと、4つのうち2つが失敗しました。</p>
+<p>それから動画の文書に戻り、いちばん上に書き足しました。この診断は外れ。消しませんでした。状況を原因として扱うと何が起きるかの記録として、残してあります。動画の修正そのものは、よい修正でした。ただ、この問題の修正ではありませんでした。</p>
+<h2>自分のコードが見えなかった理由</h2>
+<p>残ったのは、最初に聞くべきだった質問です。なぜ、何かを見るのに運よく一致するiOSのバージョンが必要だったのか。なぜこの報告のどれにも、自分のコードが出てこなかったのか。</p>
+<p>アプリは、Appleのそのためのしくみを使って自分のクラッシュと固まりの報告を集め、私が読める保存場所に送ります。送る前に、コードは各積み重なりを文字にまとめ、4,000文字で切っていました。</p>
+<p>困ったのは、その文字の形でした。積み重なりは、入れ子のデータとして字下げつきでやってきます。だからどのフレームも、1つ前の中に入っていて、さらに字下げされます。フレームが進むほど、使う文字が増えます。しかも、そのフレームがどのライブラリのものかという名前は、中に入った子のあとに書かれていました。文字が最初のフレームの子の中へ入ってしまうと、名前を書くために戻ってくることは二度とありませんでした。</p>
+<p>自分の目で見るため、同じ形式で作りものの39フレームの積み重なりを用意し、その切り方を再現してみました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/cut.png" alt="切ったあとの積み重なりに残ったもの" loading="lazy"><figcaption>作りものの積み重なりで再現したものです。実際の報告も同じでした。13フレームで、ライブラリの名前はゼロです。</figcaption></figure>
+<p>残るのは13フレームで、ライブラリの名前は1つもありません。その13は、ローダー、main、実行ループという、どのアプリにもある部分です。アプリが本当に止まった深いところは、いつも切られる側でした。残ったものでクラッシュをまとめると、ほとんどが1件だけの組になります。どのクラッシュがいちばん多いのかを聞くことはできませんでした。どれも関係があるようには見えなかったからです。</p>
+<p>8月30日、アプリは1フレームに短い1行を、止まったところから番号をつけて送るようになりました。長くなりすぎたら、大事なほうではなく、根元の側のフレームを落とします。テストのサンプルデータは、1文字ずつ手で書きました。辞書から作ると、キーの順番が入れ替わってしまうからです。そして事故の全部は、キーの順番でした。</p>
+<p>すでに集めた報告は、直しようがありませんでした。捨てるしかなかったのです。</p>
+<h2>上下さかさま</h2>
+<p>1か月後の9月29日、その修正のあとにアプリが送った固まりの報告は、すべて同じ題でした。どれも、アプリのmain関数を犯人と名指ししていました。</p>
+<p>新しいコードは、積み重なりのどちらの端が根元かについて、思い込みをしていました。根元は外側にあると考え、いちばん深いフレームを先頭に置くために、一覧をひっくり返していたのです。実際には、いちばん深いフレームはもともと外側にありました。コードは正しい一覧をさかさまにしていました。そのあと犯人を選ぶ処理が、上から見て最初に出てくる私のフレームを取ります。それはいつもmainでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/order.png" alt="9月29日の前と後に送られた、同じ積み重なり" loading="lazy"></figure>
+<p>テストはずっと通っていました。サンプルデータを、コードと同じ思い込みで書いていたからです。2つは互いに一致して、両方ともまちがっていました。</p>
+<p>修正では、そこについて何も思い込まないようにしました。フレームを見ます。システムのローダーが先頭にあれば、一覧はさかさまなので、ひっくり返します。今のテストには、両方の形が入っています。</p>
+<h2>確信の3つの形</h2>
+<p>振り返ると、3つのどれも難しいバグではありませんでした。どれも、私がまちがった向きに確信していただけです。「これは知りようがない」。実際には知れたのに。「これが原因だ」。その場でいちばんありそうなだけだったのに。「この端が根元だ」。コードとテストが一致していたのは、両方とも私が書いたからでした。</p>
+<p>変わったのは、ほとんどが書き留め方です。フォーカスの繰り返しについての文書は、確認されたことと、状況からそう見えるだけのことの2つに分かれています。いちばん下の確認表には、私を1か月早く救ってくれたはずの質問があります。違うiOSのバージョンからの報告に、同じフレームが出てくるか。出てくるなら、それがアプリのものです。1つも出てこないなら、アプリのフレームは最初から報告に入っていません。そして積み重なりを読むコードは、形式についての私の考えをもう信用しません。毎回、目の前にあるものを見ます。</p>
+<p>11月には、読めるようになった積み重なりが、私なら絶対に見なかったところを指しました。アプリとキーボードの両方が、共有の設定ファイルを待っていたのです。画面を描くたびに、お試し期間のタイマーをそこへ書き込んでいたからでした。今は1時間に1回だけ書きます。</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardはApp Storeにあります</a>。もし固まることがあっても、今送られてくる報告は、始まりではなく、止まったところで終わっています。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

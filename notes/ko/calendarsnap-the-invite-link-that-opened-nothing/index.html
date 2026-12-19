@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/">
+<title>눌러도 아무것도 열리지 않던 초대 링크</title>
+<meta name="description" content="아이 일정을 다른 폰과 함께 보는 기능을 두 번 만들었습니다. 그 뒤로도 초대는 계속 실패했고, 원인 하나를 고칠 때마다 그 뒤에 다음 원인이 서 있었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="눌러도 아무것도 열리지 않던 초대 링크">
+<meta property="og:description" content="아이 일정을 다른 폰과 함께 보는 기능을 두 번 만들었습니다. 그 뒤로도 초대는 계속 실패했고, 원인 하나를 고칠 때마다 그 뒤에 다음 원인이 서 있었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "눌러도 아무것도 열리지 않던 초대 링크", "description": "아이 일정을 다른 폰과 함께 보는 기능을 두 번 만들었습니다. 그 뒤로도 초대는 계속 실패했고, 원인 하나를 고칠 때마다 그 뒤에 다음 원인이 서 있었습니다.", "datePublished": "2027-02-15", "dateModified": "2027-02-15", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/calendarsnap-the-invite-link-that-opened-nothing/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/calendarsnap-the-invite-link-that-opened-nothing/" hreflang="es">Español</a></nav>
+<article>
+<h1>눌러도 아무것도 열리지 않던 초대 링크</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-15">2027년 2월 15일</time></p>
+<p>링크를 채팅창에 붙여 보냅니다. 받은 사람이 누릅니다. 웹 페이지가 하나 열리고 접근 권한 어쩌고 하는 말이 나오고, 거기서 끝입니다. 링크가 열어야 할 앱은 끝내 켜지지 않습니다. "아무 일도 안 일어나는데?"라는 답이 오고, 보낸 쪽에서 보면 링크는 멀쩡합니다.</p>
+<p>저는 <a href="https://m1zz.github.io/CalendarSnap/ko/?ct=blog-ko">아이일정</a>을 만듭니다. 어린이집에서 오는 월간 일정표나 안내문을 찍으면, 앱이 날짜를 읽어 알림이 붙은 일정으로 바꿔 줍니다. 사진은 대개 한 사람이 찍습니다. 견학 날을 알아야 하는 사람은 두세 명입니다. 그래서 7월에, 다른 사람을 초대해 같은 일정을 함께 보고 고칠 수 있게 하는 일을 시작했습니다.</p>
+<p>이 글은 "공유가 된다"에서 "상대 폰에서도 공유가 된다"까지의 몇 달 이야기입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/ko/flow.gif" alt="채팅에서 상대 폰까지 가는 초대가 네 군데에서 멈추는 모습" loading="lazy"><figcaption>멈춘 자리 하나가 찾아서 고친 원인 하나입니다. 넷 다 동시에 있었습니다.</figcaption></figure>
+<h2>같은 기능을 두 번 만들었다</h2>
+<p>첫 판은 7월 14일 자입니다. 애플의 iCloud 공유를 씁니다. 아이와 일정을 모두 주인의 iCloud 안 공유 공간 하나에 넣고, 동기화 엔진이 그 공간에 들어온 폰들을 최신으로 맞춥니다. 초대받은 사람은 보기만 하는 게 아니라 일정을 더하고 고칠 수 있습니다.</p>
+<p>이 판은 바로 나가지 않았습니다. 앱은 다른 갈래에서 계속 나갔습니다. 7월 중순에는 문자를 붙여 넣어 일정을 더하는 기능이, 8월에는 옆으로 찍은 달력을 읽는 고침이 나갔습니다.</p>
+<p>8월 20일 아침, 그 8월 판 위에서 같은 기능을 다시 만들었습니다. 생김새가 달랐습니다. 기록 하나를 뿌리로 두고 일정을 모두 그 아래 매달았고, 앱을 열 때와 저장하고 조금 뒤, 그리고 '지금 동기화'를 누를 때 맞췄습니다. 푸시는 쓰지 않아 실시간은 아니었습니다. 새 파일 두 개에 900줄쯤이었습니다.</p>
+<p>80분쯤 뒤 8월 판을 7월 갈래에 합쳤습니다. 다시 20분쯤 뒤 두 번째 판도 합쳤는데, 커밋에 무엇을 남겼는지 적혀 있습니다. "문서만 반영, 구 구현은 제외". 같은 데이터 위에서 동기화 두 벌이 돌면 서로 싸웁니다. 7월 코드가 남았습니다.</p>
+<p>8월 판이 남긴 것도 하나 있었습니다. 개인정보처리방침입니다. 예전 방침은 어떤 데이터도 폰 밖으로 나가지 않는다고 했고, 공유가 생기는 순간 그 말은 사실이 아니게 됐습니다. 8월 글이 더 정직해서 그것을 가져왔고, 같은 합치기에서 한 줄을 바로잡았습니다. 아이 프로필 사진은 공유되지 않는다고 적혀 있었는데, 7월 코드에서는 공유되고 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/ko/branches.png" alt="기능의 두 판마다 이어진 커밋 줄" loading="lazy"><figcaption>두 줄의 커밋 전부. 두 번째 판은 8월 20일에 문서만 합쳐졌고, 10월 25일에 한 번 더 지워졌습니다.</figcaption></figure>
+<p>뺐다고 다 사라진 것은 아니었습니다. 10월의 다음 작업, 23개 언어 번역까지 포함한 일이 8월 커밋에서 출발했습니다. 그래서 두 번째 판은 그 갈래 안에 실려 3주를 더 다녔고, 10월 25일 합치기에서 두 번째로 지워야 했습니다.</p>
+<h2>그 가족 공유가 아닙니다</h2>
+<p>7월 판에서 이 설정의 이름은 '가족 공유'였습니다. 애플에도 같은 이름의 기능이 있습니다. 가족끼리 애플 계정의 구입 항목을 나눠 쓰는 기능입니다. 첫 커밋 한 시간쯤 뒤에 이름을 바꿨습니다. '가족 공유'는 '일정 공유'로, '가족 초대하기'는 '초대해서 함께 보기'로. 아래 안내에는 애플 가족 공유와 상관없고 배우자, 조부모, 돌봄 선생님 누구든 초대할 수 있다고 적었습니다.</p>
+<p>코드 안의 이름은 그대로 뒀습니다. 사람이 읽는 말만 바꿨습니다.</p>
+<p>그날 오후에는 초대 창, 즉 누구와 나눌지 고르는 애플의 표준 창이 뜨자마자 사라졌습니다. 설정은 이미 앱 위로 올라온 시트입니다. 그 위에 애플의 창을 또 얹는 방식이, 시스템이 보기에 이미 무언가를 띄우고 있는 상태를 만들어서 새 창을 취소해 버렸습니다. 애플의 창을 감싸지 않고 맨 위 화면에 바로 건네는 것으로 고쳤습니다.</p>
+<p>여기까지는 제 폰에서 보였습니다. 나머지는 남의 폰에서 일어났습니다.</p>
+<h2>문이 잠겨 있었다</h2>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/ko/note.png" alt="공유 설정 아래 안내 글의 세 판" loading="lazy"><figcaption>코드에 있는 문구 그대로입니다. 카카오톡 안내가 가장 늦게 붙었습니다.</figcaption></figure>
+<p>iCloud 의 공유 공간에는 누가 들어올 수 있는지 정하는 규칙이 있습니다. 주인이 이름으로 초대한 사람만, 또는 링크가 있는 누구나. 제 코드는 모든 공유를 '초대한 사람만'으로 만들었습니다. 7월의 이름 바꾸기에서 애플의 창에 '링크가 있는 누구나'를 고를 수 있게 하기는 했지만, 공유는 닫힌 채로 태어났고, 그게 중요하다는 말은 어디에도 없었습니다.</p>
+<p>'초대한 사람만'은 애플의 창에서 전화번호나 이메일로 사람을 고르면 됩니다. 링크를 복사해 채팅에 붙이면 안 됩니다. 그런데 설정 아래 안내가 권한 것이 바로 그것이었습니다. 그 링크를 누른 사람은 명단에 없습니다. iCloud 웹 페이지가 막고, 앱은 열리지 않고, 초대를 받아들이는 코드는 한 번도 불리지 않습니다. 앱 안에는 들여다볼 것이 없었습니다. 앱에게 아무도 묻지 않았으니까요.</p>
+<p>두 번째 원인은 초대를 받아들이는 코드 안에 있었습니다. 맨 앞에 조용한 출구가 둘 있었습니다. 다른 앱의 링크면 돌아간다. 이 폰이 이미 주인이면 돌아간다. 두 번째 검사는 내 링크를 내가 누른 경우 하나를 위한 것이었습니다. 그런데 '초대해서 함께 보기'를 한 번만 눌러 봐도, 그냥 무엇인지 보려고 눌러도, 그 폰은 주인이 됐습니다. 그래서 초대 화면을 한 번 열어 본 사람이 나중에 배우자에게 진짜 링크를 받아 누르면, 아무 일도 없었습니다. 안내도 오류도 없이.</p>
+<p>세 번째는 때였습니다. 참여한 직후에는 공유 공간이 아직 안 보일 때가 있습니다. 코드는 한 번 찾아보고, 없으면 멈췄습니다. 참여는 성공했는데 일정은 0개일 수 있었습니다.</p>
+<p>셋을 고친 커밋은 9월 1일 자입니다. 새 공유는 링크가 있는 누구나 들어오게 만들고, 예전에 '초대한 사람만'으로 만든 공유는 다음에 쓸 때 열어 줍니다. 조용한 출구는 이제 멈춘 까닭을 말합니다. 내가 만든 링크라고, 이미 내 일정을 공유 중이라고, 이미 참여 중인 공유라고. 그 밖의 실패는 시스템이 준 오류 문장을 그대로 보여 줘서, iCloud 로그인이 안 된 것과 권한 문제가 다르게 보입니다. 참여한 뒤에는 1.5초 간격으로 네 번까지 더 찾아보고 나서야 "아직 받아온 일정이 없어요"로 물러납니다.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/ko/failures.png" alt="여섯 가지 실패와 7월 · 9월 · 10월 판이 한 일" loading="lazy"><figcaption>판마다 커밋 본문과 초대 수락 코드를 읽어 옮겼습니다.</figcaption></figure>
+<p>이 고침은 제가 내보내는 줄과 떨어져 있다가, 10월 13일에야 거기 닿았습니다. 다음 고침과 같은 날입니다.</p>
+<h2>수첩에는 다 보냈다고 적혀 있었다</h2>
+<p>10월 13일, 진짜 두 번째 폰에서 공유가 실패했습니다. 초대는 통했습니다. 폰은 참여했습니다. 일정은 오지 않았습니다.</p>
+<p>저장할 때마다 일정을 전부 올리지 않으려고, 주인의 폰은 작은 수첩을 둡니다. 일정마다 마지막으로 보낸 내용의 지문을 적어 둡니다. 저장하면 견줘 보고 바뀐 것만 보냅니다. 수첩과 서버가 같은 말을 하는 동안에는 싸고 합리적인 방법입니다.</p>
+<p>같은 말을 하지 않았습니다. iCloud 는 앱 하나에 세계를 둘 둡니다. 만드는 중인 빌드가 쓰는 곳과 앱스토어에서 받은 앱이 쓰는 곳. 제 폰은 그동안 개발 빌드를 돌렸고, 개발 빌드는 모든 것을 개발용 세계에 올려 두었습니다. 그러다 진짜 앱을 돌리자 다른 세계에 말을 걸었고, 그 세계는 비어 있었습니다. 수첩에는 다 보냈다고 적혀 있으니 보낼 것이 없었습니다. 주인의 폰은 만족했고, 서버는 비어 있었고, 초대받은 폰은 충실하게 아무것도 받지 않았습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-invite-link-that-opened-nothing/img/ko/notebook.png" alt="폰에는 다 올렸다고 적힌 일정 다섯 개가 개발용 서버에는 있고 앱스토어용 서버에는 없다" loading="lazy"><figcaption>폰의 표시는 한 서버에는 맞고 다른 서버에는 틀렸습니다.</figcaption></figure>
+<p>그래서 이제 공유를 시작할 때는 수첩을 믿지 않습니다. 지문을 모두 지우고 전부 다시 보냅니다. 본 적 있는 일정의 목록은 남겨 두어서, 지운 일정은 상대 쪽에서도 지워집니다.</p>
+<p>같은 날 친척뻘 문제도 하나 나왔습니다. 올리기 오류를 삼키고 있었습니다. 네트워크가 끊긴 정도면 괜찮습니다. 동기화 엔진이 알아서 다시 시도합니다. 서버가 기록을 아예 거절하면 얘기가 다릅니다. 예를 들어 기록의 꼴을 앱스토어용 세계에 올려 두지 않았을 때입니다. 제 할 일 목록에는 그 단계가 '수동, 필수, 공유 실패 1순위 원인'이라고 적혀 있었습니다. 그걸 빼먹으면 앱은 아무 말도 하지 않았습니다. 이제 그런 오류는 번호와 함께 화면에 나옵니다.</p>
+<p>주인 문제도 반대쪽에서 다시 나왔습니다. 공유를 멈춰도 폰의 역할이 초기화되지 않았고, 공유를 만들다 실패해도 주인으로 남았습니다. 둘 다 이제 되돌립니다. 그리고 아무도 들어오지 않은 내 공유를 가진 채 다른 사람의 링크를 누르면, 앱이 빈 공유를 접고 그쪽에 참여합니다.</p>
+<p>채팅 문제에도 한 줄이 더 붙었습니다. 설정 아래 안내는 이제 링크는 메시지로 보내는 게 가장 확실하고, 카카오톡으로 받았다면 링크를 길게 눌러 Safari 로 열라고 말합니다.</p>
+<h2>초대받은 사람에게 일정이 안 들어오던 문제를 고쳤어요</h2>
+<p>10월 마지막 주에 나간 1.0.5 의 릴리즈 노트에 들어간 한 줄입니다. 그전에는 그렇지 않았다는 말을 가장 담백하게 할 수 있는 방법이었습니다.</p>
+<p>지금 여섯 갈래를 다시 보면, 제가 걱정하던 부분에서 나온 것은 하나도 없습니다. 두 사람이 같은 일정을 고치면 어떻게 되는지, 어느 저장이 이기는지, 자기 일정을 가진 사람이 참여할 때 일정이 두 벌이 되지 않게 하는 법. 그런 것은 첫날 아침의 7월 코드에 이미 있었습니다. 실패는 모두 가장자리에 있었습니다. 창, 문, 문턱을 넘는 첫걸음, 그리고 건너편의 빈방. 찾을 때마다 그게 문제의 전부처럼 보였습니다.</p>
+<p>지금은 공유를 새로 만드는 것이 Pro 에 들어 있습니다. 초대받은 사람은 돈을 내지 않고, 그 전부터 공유하던 사람은 그대로 씁니다.</p>
+<p><a href="https://m1zz.github.io/CalendarSnap/ko/?ct=blog-ko">아이일정</a>으로 해 보신다면 초대 링크는 문자 메시지로 보내 주세요. 카카오톡으로 보낸 링크도 이제 됩니다. Safari 로 열기만 하면요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

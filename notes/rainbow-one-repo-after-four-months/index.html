@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<title>Two apps, one database, and every shared file copied by hand</title>
+<meta name="description" content="For four months my Mac app and my iPhone app lived in separate repositories and read the same iCloud data. They kept the code that read it in step by copying files across. Then I moved them into one.">
+<link rel="canonical" href="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Two apps, one database, and every shared file copied by hand">
+<meta property="og:description" content="For four months my Mac app and my iPhone app lived in separate repositories and read the same iCloud data. They kept the code that read it in step by copying files across. Then I moved them into one.">
+<meta property="og:url" content="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ScheduleDensity/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Two apps, one database, and every shared file copied by hand", "description": "For four months my Mac app and my iPhone app lived in separate repositories and read the same iCloud data. They kept the code that read it in step by copying files across. Then I moved them into one.", "datePublished": "2027-03-31", "dateModified": "2027-03-31", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ScheduleDensity/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rainbow of Desire", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755280882"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/rainbow-one-repo-after-four-months/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/rainbow-one-repo-after-four-months/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rainbow-one-repo-after-four-months/" hreflang="es">Español</a></nav>
+<article>
+<h1>Two apps, one database, and every shared file copied by hand</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-31">March 31, 2027</time></p>
+<p>Both repositories begin the same way. Their first commit is called "initial commit after splitting the project", and the two were made on July 23 at 00:49, one second apart. From then on, one held the iPhone app and the other held the Mac app.</p>
+<p>I make <a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-en">Rainbow of Desire</a>, an iPhone app that draws how full your weeks are, with a to-do list beside it. Its Mac version reads and writes the same records in the same iCloud database. A to-do written on the Mac is a to-do on the phone. That only works if both apps agree, down to the letter, on what a to-do is.</p>
+<p>For four months they agreed by copy. When a shared file changed in one repository, I copied it into the other. On November 18 I brought the Mac repository into the iPhone one, with its whole history, and folded the copies into one folder. This is what the copying cost before that, and what the merge found.</p>
+<h2>Seventeen minutes apart</h2>
+<p>The first written warning is in an iPhone commit on August 25. Its last lines list what's left to do, and one of them says four shared files have now drifted from the Mac repository.</p>
+<p>Three days later the drift went both ways in the same evening. At 21:10 on August 28 the Mac app caught up with the iPhone app. Each step of a to-do had a "start condition", like "ready now" or "needs a decision", and the iPhone had renamed them and changed how they were judged. The Mac commit copied the names and the logic across, and says why: "both apps use the same CloudKit data, and they were calling the same thing by different names and giving different answers to the same question."</p>
+<p>At 21:27, seventeen minutes later, the iPhone commit removed the start conditions from the detail screen entirely. People opened that screen to split a to-do and set its dates, and the chips were in the way.</p>
+<p>The next morning the Mac followed again and took its own condition menu out. The commit records what it found: the step row still held a menu with nothing inside it and nothing on its label, an empty shell where the menu had been.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/twins.gif" alt="Two repositories, one evening" loading="lazy"><figcaption>August 28 and 29, with the times from each repository's commits. Each side was catching up with a version the other had already left.</figcaption></figure>
+<p>Neither app was broken. Each was correct against a version of the other that had stopped existing.</p>
+<h2>The day the copies cost something</h2>
+<p>On August 30 the Mac copied the iPhone's newest way of judging steps and wrote the rule down: the logic and its storage are shared, so they're duplicated with the same content, and if only one side changes, the two apps say different things about the same step.</p>
+<p>Two days later, on September 1, the price of that rule showed up. I was finding out why the two apps couldn't pass a single to-do between them, and on the way I found that the iPhone's copy of the models was 27 fields behind the Mac's. Same store, same records, different shapes. The iPhone saved to-dos all the time, and every save could quietly drop the fields it didn't know about.</p>
+<p>That commit ends with a warning and a plan: "As long as the two repositories copy the models by hand, they will drift again. Move them into a shared package."</p>
+<p>I didn't, not for another two and a half months. New fields kept being added twice. On September 19, for example, the iPhone added a field it had no screen for yet, because the Mac had started writing it and "the same field has to exist on both sides with the same name and type".</p>
+<h2>Two apps in the store, too</h2>
+<p>The split wasn't only in the code. In the App Store they were two different apps, with two different bundle identifiers, so they had two separate sets of things to buy.</p>
+<p>On October 17 I wrote down the six plans, three per app, with the same names and prices on both. To make a purchase in one app count in the other, each app wrote a small mark into the shared iCloud database. The same morning I turned on Family Sharing for all six. The change went into both repositories as two commits with the same message, made in the same second.</p>
+<p>On November 11 the Mac app moved onto the iPhone app's store record. It now uses the iPhone's product IDs, so one purchase covers both. It still reads the marks the old Mac app left, so anyone who bought there stays unlocked.</p>
+<h2>Bringing the history over</h2>
+<p>On November 18 at 13:53 the Mac repository came into the iPhone one, under a <code>macOS/</code> folder, with its history: 212 commits and 560 files. The commit message says the code hasn't been touched yet.</p>
+<p>At 15:42 both apps became targets in one Xcode project. From 16:18 to 21:29 eight commits each took a group of files that existed twice, kept one, and moved it to a <code>Shared/</code> folder that both targets compile.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/shared.png" alt="Eight commits on November 18" loading="lazy"><figcaption>Lines removed and added by each commit that folded two copies into one. Counted from the commits.</figcaption></figure>
+<p>Together they removed 4,759 lines and added 1,121. By the end of the evening <code>Shared/</code> held 23 files.</p>
+<h2>What "the same file" meant</h2>
+<p>I had believed most of these files were the same. The first commit of the eight, for files both apps carried, lists how the eight files it took actually compared. Three were the same. Two differed only in their comments. One had an icon only the Mac had. Two had different logging.</p>
+<p>The bigger files held real differences, and the commits list them:</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/differences.png" alt="Differences found while folding the copies together" loading="lazy"><figcaption>Each row is from a November 18 commit. The kept side is the one the merged file follows now.</figcaption></figure>
+<p>The word matcher that guesses whether a step is a five-minute job was the clearest case. The Mac version matched English words as whole words. The iPhone version matched inside words, so "some" could be found in "handsome". The Mac version knew Chinese and Japanese words for sleep when it spotted a sleep routine, and the iPhone version didn't. The Mac read the steps of an "any order" group in a different order from the iPhone, so the same to-do, from the same record, had a different next step depending on which device you looked at.</p>
+<p>None of them came with a crash or an error message. They were the slow kind of difference: two people, both of them me, making reasonable changes to two copies.</p>
+<h2>The crash that wasn't the merge</h2>
+<p>The same night, the iPhone app crashed as soon as it opened.</p>
+<p>At 21:41 I had updated a package of shared code I use across my apps, and wrote the release notes. The new version of that package had a check that built a table of the app's languages, one entry per language. It got the list from the app bundle. The iPhone app's settings file still named two languages, Korean and English, by hand, and the app's 24 language folders named them again. Korean appeared twice in the list, the table refused a duplicate key, and the app stopped.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-one-repo-after-four-months/img/crash.png" alt="Where the second Korean came from" loading="lazy"><figcaption>Two sources for the same list. One had been written by hand and never taken out.</figcaption></figure>
+<p>The fix at 22:30 removed five lines from the settings file. The language folders now say which languages the app has. At 23:05 the package itself stopped crashing on a repeated language.</p>
+<p>Nothing about the crash came from the eight commits that afternoon. It came from a list written by hand, which did no harm until new code read it alongside the folders.</p>
+<h2>One folder</h2>
+<p>The warning on September 1 asked for a shared package. What I ended up with is simpler. There's no package and no version to bump. There's a folder that two targets compile, and a change to a file there is a change for both apps in the same commit.</p>
+<p>Since then the Mac and iPhone ship from one repository, with one set of release notes. The kind of commit that said "align with iOS" has nothing left to align.</p>
+<p><a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-en">Rainbow of Desire is on the App Store</a>, on iPhone and Mac. A to-do you write on one is the same record on the other, read by the same code.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

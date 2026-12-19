@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-early-alight/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-early-alight/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-early-alight/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-early-alight/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-early-alight/">
+<title>지하철 앱이 틀릴 때 위험한 쪽은 &#x27;일찍&#x27;이다</title>
+<meta name="description" content="제 지하철 안내 앱은 정거장을 대신 세어 줍니다. 몇 주 동안 열차를 따라잡게 만드는 데 매달렸는데, 정작 위험한 것은 앱이 열차를 앞서는 쪽이었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/korea-navi-early-alight/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="지하철 앱이 틀릴 때 위험한 쪽은 &#x27;일찍&#x27;이다">
+<meta property="og:description" content="제 지하철 안내 앱은 정거장을 대신 세어 줍니다. 몇 주 동안 열차를 따라잡게 만드는 데 매달렸는데, 정작 위험한 것은 앱이 열차를 앞서는 쪽이었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/korea-navi-early-alight/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "지하철 앱이 틀릴 때 위험한 쪽은 '일찍'이다", "description": "제 지하철 안내 앱은 정거장을 대신 세어 줍니다. 몇 주 동안 열차를 따라잡게 만드는 데 매달렸는데, 정작 위험한 것은 앱이 열차를 앞서는 쪽이었습니다.", "datePublished": "2027-03-24", "dateModified": "2027-03-24", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/korea-navi-early-alight/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-early-alight/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/korea-navi-early-alight/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-early-alight/" hreflang="es">Español</a></nav>
+<article>
+<h1>지하철 앱이 틀릴 때 위험한 쪽은 &#x27;일찍&#x27;이다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-24">2027년 3월 24일</time></p>
+<p>정거장을 세어 주는 지하철 앱은 두 방향으로 틀릴 수 있습니다. 한 정거장 늦게 세면, 문이 열리고 벽에 내릴 역 이름이 보이니 폰이 따라오든 말든 그냥 내립니다. 한 정거장 앞서 세면, 폰이 여기라고 하니 내렸는데 열차는 떠나고 처음 보는 승강장에 서 있게 됩니다.</p>
+<p>앞의 실수는 아무것도 잃지 않고, 뒤의 실수는 열차 한 대를 잃습니다. 저는 거의 한 달을 이 둘이 같은 실수인 것처럼 만들었습니다.</p>
+<p><a href="https://m1zz.github.io/KORA/ko/?ct=blog-ko">한국길찾기</a>는 한국에 온 여행자에게 지하철을 안내하는 앱입니다. 두 역을 고르면 어느 열차를 탈지 알려 주고, 타고 나면 따라가다가 내릴 역 전에 알립니다. 이 글은 그 '따라가기' 이야기입니다. 앱이 어떻게 세는지, 세는 값이 어느 쪽으로 기우는지 알았을 때 무엇이 바뀌었는지, 작은 화면에 "제가 틀렸을 수도 있습니다"를 적는 데 몇 번이 걸렸는지.</p>
+<h2>시계로 세기</h2>
+<p>5월 27일의 첫 방식은 나눗셈이었습니다. 타면 단추를 누릅니다. 시간표에 그 구간이 몇 분 걸리는지 나오니 그것을 정거장 수로 나누고, 그만큼의 초가 지날 때마다 한 역씩 앞으로 갑니다. 시간표가 없는 구간은 한 정거장에 2분으로 칩니다.</p>
+<p>어디서나 돕니다. GPS가 안 닿는 지하에서는 그것이 중요합니다. 대신 눈이 없습니다. 열차가 움직이는지 서 있는지 모릅니다.</p>
+<p>그 정도는 알았기 때문에 같은 판에서 지금 역을 눌러 고칠 수 있게 했습니다. 다만 누를 수 있다는 표시는 화면 어디에도 없었습니다.</p>
+<h2>느낌으로 세기</h2>
+<p>이튿날 시계에 동료가 생겼습니다. 지상 구간에서는 GPS가 역을 짚고, 지하에서는 폰의 움직임 센서가 정차를 셉니다. 열차가 출발하고 멈추는 박자는 눈을 감고도 느껴지고, 폰도 느낄 수 있습니다. 6월 7일에 그 부분을 다시 짰습니다. 움직임을 1초에 5번 읽던 것을 25번으로 올리고, 서 있음과 달리는 중 두 상태를 따라갑니다. 달리던 것이 충분히 오래 멈추면 한 정거장으로 셉니다.</p>
+<p>6월 18일에는 네 번째 근거로 실시간 열차 정보를 잇고 넷을 섞었습니다. 그날 적은 안전 규칙을 지금 다시 읽어 볼 만합니다. 센 값은 뒤로 가지 않고, 내릴 역을 넘어가지 않습니다. 덜컹거림을 정거장으로 셀까 봐 움직임 센서는 시계보다 두 정거장까지만 앞설 수 있습니다. 실시간 정보가 이어져 있을 때는 그것이 마지막으로 확인해 준 역에서 한 정거장 넘게 앞서지 못합니다.</p>
+<p>네 규칙 모두 앞서지 않게 하는 규칙입니다. 한쪽 방향을 막는 장치를 넷이나 써 놓고도, 중요한 것이 그 방향이라는 말은 아직 하지 않았습니다.</p>
+<h2>화면이 장치를 돌아서 갔다</h2>
+<p>구멍이 있었고, 세는 쪽이 아니었습니다. 숫자가 화면에 닿기 직전의 마지막 한 줄에 있었습니다.</p>
+<p>세는 쪽은 공들여 섞은 끝에 역 하나를 내놓습니다. 그러면 화면이 그 값을 시계로만 어림한 값과 견주어 더 멀리 간 쪽을 보여 줬습니다. 5월 28일, 늘 돌고 있다고 믿을 것이 시계뿐이던 때에 값이 뒤로 밀리지 않게 넣은 비교입니다. 막는 장치가 생긴 뒤에는 시계가 그 장치를 그냥 지나가는 길이 됐습니다.</p>
+<p>두 규칙을 옮겨 같은 가상의 열차에 돌려 봤습니다. 여섯 정거장, 시간표로는 한 정거장에 2분. 두 번째 역을 지난 뒤 열차가 4분 동안 서 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/rules.png" alt="늦어진 열차의 16분 동안의 위치와, 6월 18일 규칙 · 6월 19일 규칙이 화면에 보인 역" loading="lazy"><figcaption>두 규칙 모두 앱 코드에서 옮겨 지어낸 여정 하나에 돌렸습니다. 실시간 정보가 이어져 있고 움직임 센서가 정확히 센다고 가정했습니다. 회색이 실제 열차입니다.</figcaption></figure>
+<p>6월 18일 규칙에서 화면은 12분에 "지금 내리세요!"라고 합니다. 열차는 여섯 정거장 중 네 번째 역에 있습니다. 내릴 역까지는 4분이 더 남았습니다.</p>
+<p>막는 장치와 돌아가는 길은 열두 시간쯤 같이 있었습니다. 6월 19일 새벽 3시에 화면은 세는 쪽의 값을 그대로 믿게 됐고, 커밋에는 이유가 적혀 있습니다. 늦어진 열차를 시계가 더 세지 않게 하려고. 같은 고침에서 정차를 느낀 바로 그 순간 값이 바뀌게 됐습니다. 그전에는 30초에 한 번씩만 들여다봤습니다.</p>
+<h2>한 정거장 앞서도 틀린 승강장이다</h2>
+<p>파란 선을 다시 보세요. 나아졌지만 여전히 이릅니다. 막는 장치는 한 정거장의 여유를 두기 때문에, 충분히 늦은 열차에서는 고친 쪽도 내릴 역 하나 앞에 앉아 있는 사람에게 도착을 알립니다.</p>
+<p>아홉 시간 반 뒤, 처음에 썼어야 할 문장을 적었습니다. 그날 낮 커밋의 첫 줄입니다. 더 세는 것, 그러니까 앱이 열차를 앞서는 것이 위험한 실패 방식이다.</p>
+<p>센 값을 확실하게 만들 수는 없었습니다. 할 수 있는 일은 근거들을 무엇을 알 수 있는지에 따라 나누는 것이었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/sources.png" alt="위치의 근거 다섯 가지. 셋은 확인해 줄 수 있고 둘은 어림만 한다" loading="lazy"><figcaption>위치가 확인됐는지 정할 때 코드가 나누는 방식입니다.</figcaption></figure>
+<p>시계와 움직임 센서는 어디서나 돌지만 둘 다 짐작입니다. 나머지 셋은 바깥세상과 맞춰 본 값입니다. 그래서 알림의 큰 소리를 그 셋에 묶었습니다. 내릴 역 한 정거장 전에 폰은 무조건 경고 진동을 내고 카드를 흔들었습니다. 6월 19일부터는 위치가 확인됐을 때만 그렇게 합니다. 짐작으로 가는 중이면 가벼운 진동 한 번이고, 카드에 한 줄이 더 붙습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/cards.png" alt="위치가 확인됐을 때와 어림일 때의 마지막 정거장 카드" loading="lazy"></figure>
+<p>"역 이름을 확인하고 내리세요"는 틀리는 법이 없는 것, 벽의 역명판에 일을 넘깁니다. 지하에서 안내방송을 듣거나 실시간 정보가 답하기 전까지 카드에 뜨는 것은 주황색 줄입니다. 거기서 앱은 짐작하고 있고, 그렇다고 말합니다.</p>
+<h2>"고쳐 주세요"를 말하는 네 가지 방법</h2>
+<p>뒤로 가지 않는 값에는 값이 따릅니다. 한 번 앞서면 계속 앞서 있고, 되돌릴 수 있는 것은 타고 있는 사람뿐입니다. 그래서 5월부터 누르면 열리게만 해 둔 위치 고치기가 갑자기 중요해졌습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/tries.png" alt="지금 역 카드의 네 가지 판. 위치 고치기를 보이는 방법이 다르다" loading="lazy"><figcaption>네 번의 저장 시점 코드대로 다시 그렸습니다. 문구는 앱의 것입니다.</figcaption></figure>
+<p>6월 21일 자정을 막 넘겨 카드에 한 줄을 따로 줬습니다. 여기가 아니라면 탭해서 역 바꾸기. 이제 찾을 수는 있습니다. 대신 앱이 확신하는 여정을 포함해 모든 여정에서 카드가 "틀렸을지도 모른다"는 문장을 달고 다니게 됐습니다.</p>
+<p>15분 뒤 그 줄을 다시 뺐습니다. 앱은 이미 제 확신을 등급으로 매기고 있었고, 등급이 낮을 때 띄우는 안내도 있었습니다. 그래서 카드는 앱이 시계 말고 기댈 것이 없을 때만 주황색이 됩니다. 확신할 때는 깨끗합니다.</p>
+<p>그러자 다른 문제가 남았습니다. 확신은 한순간에 돌아옵니다. 움직임 센서가 맞장구치거나 GPS가 잡히면요. 그러면 주황도 같이 꺼졌습니다. 6월 22일에 그것을 바꿨고, 기록에 이유가 있습니다. 타는 사람이 사라지는 것을 볼 수 있어야 한다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/drain.gif" alt="위치가 잡히면서 역 카드의 주황 테두리가 줄어드는 모습" loading="lazy"><figcaption>앱에서는 1.6초 걸립니다. 코드대로 그렸습니다.</figcaption></figure>
+<p>카운트다운처럼 비워지니 가는 것이 보입니다. 같은 날 카드에 작은 핀 단추가 붙어서, 확신하는 여정에서도 고칠 길이 있습니다.</p>
+<h2>센 값은 맞았는데 말이 틀렸다</h2>
+<p>12월에 제보가 하나 왔습니다. 센 값이 맞았던 여정 이야기였습니다.</p>
+<p>내릴 역 한 정거장 전에 카드는 빨갛게 바뀌고 경고를 냅니다. 거기 적힌 말이 "다음 정거장에서 내리세요"였습니다. 카드는 열차가 내릴 역의 앞 역에 닿는 순간 바뀝니다. 그려 보면 이렇습니다. 열차가 속도를 줄이고, 문이 열리고, 폰이 울리고, 빨간 카드에 내리라고 적혀 있습니다. 지금 여기서 내리라는 말로 읽혔습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-early-alight/img/ko/words.png" alt="내릴 역 하나 앞에서의 같은 순간, 옛 문장과 새 문장" loading="lazy"><figcaption>역은 2호선의 예입니다. 문장은 앱의 전과 후 그대로입니다.</figcaption></figure>
+<p>6월에 저는 잘못 세어서 한 정거장 일찍 내리게 하는 일을 막으려 했습니다. 이번에는 맞게 세고도, 평범한 한 문장으로 같은 일을 했습니다.</p>
+<p>12월 4일에 문장은 "한 정거장 더 가세요"가 됐습니다. 24개 언어 전부와 워치에서요. 지금 할 일, 그러니까 그대로 타고 있으라는 말입니다.</p>
+<p>바꾼 것은 말뿐입니다. 진동은 여전히 문이 열린 그 순간에 옵니다. 그것이 아직도 내리라는 느낌인지는 직접 타 보며 확인하지 못했습니다. 할 일 목록에 있습니다.</p>
+<h2>지금 여정에서 하는 일</h2>
+<p>세는 코드는 6월 19일의 그것입니다. 여전히 다섯 근거 중 가장 나은 것을 고르고, 뒤로 가지 않고, 느린 열차에서 한 정거장 앞서지 않는다고 장담하지 못합니다. 달라진 것은 화면이 얼마나 자신 있게 말하느냐입니다. 확인된 위치에는 큰 알림을 냅니다. 짐작에는 가벼운 진동과 역명판을 읽어 달라는 부탁을 냅니다.</p>
+<p><a href="https://m1zz.github.io/KORA/ko/?ct=blog-ko">한국길찾기</a>에서 길 찾기와 탈 열차 확인은 무료입니다. 하차 알림은 처음 세 번의 여정까지 무료이고 그 뒤로는 한 번 사면 됩니다. 마지막에 어느 카드를 받든 거기 적힌 역 이름은 한글이라, 벽의 것과 나란히 대 볼 수 있습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

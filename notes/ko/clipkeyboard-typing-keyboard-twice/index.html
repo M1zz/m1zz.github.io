@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-typing-keyboard-twice/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-typing-keyboard-twice/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-typing-keyboard-twice/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/">
+<title>자판을 두 번 만들었고, 한 번은 아무도 정하지 않은 채 잃었다</title>
+<meta name="description" content="제 키보드 앱은 한 달 동안 글자를 칠 수 있었고, 그 뒤 다섯 달 가까이 조용히 칠 수 없었습니다. 누구도 그렇게 정하지 않았습니다. 되찾으면서 밑줄 하나에 얼마나 많은 것이 숨어 있는지 배웠습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/clipkeyboard-typing-keyboard-twice/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="자판을 두 번 만들었고, 한 번은 아무도 정하지 않은 채 잃었다">
+<meta property="og:description" content="제 키보드 앱은 한 달 동안 글자를 칠 수 있었고, 그 뒤 다섯 달 가까이 조용히 칠 수 없었습니다. 누구도 그렇게 정하지 않았습니다. 되찾으면서 밑줄 하나에 얼마나 많은 것이 숨어 있는지 배웠습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/clipkeyboard-typing-keyboard-twice/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "자판을 두 번 만들었고, 한 번은 아무도 정하지 않은 채 잃었다", "description": "제 키보드 앱은 한 달 동안 글자를 칠 수 있었고, 그 뒤 다섯 달 가까이 조용히 칠 수 없었습니다. 누구도 그렇게 정하지 않았습니다. 되찾으면서 밑줄 하나에 얼마나 많은 것이 숨어 있는지 배웠습니다.", "datePublished": "2027-04-11", "dateModified": "2027-04-11", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/clipkeyboard-typing-keyboard-twice/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-typing-keyboard-twice/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-typing-keyboard-twice/" hreflang="es">Español</a></nav>
+<article>
+<h1>자판을 두 번 만들었고, 한 번은 아무도 정하지 않은 채 잃었다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-04-11">2027년 4월 11일</time></p>
+<p>6월 2일, 정리 커밋 하나가 제 키보드 앱에서 638줄을 지웠습니다. 이유는 틀린 데가 없었습니다. 쓰는 곳이 없었으니까요. 그 638줄은 보통 글을 치는 자판이었고, 쓰는 곳이 없었던 것은 나흘 전 다른 커밋이 그 자판을 여는 단 하나의 단추를 치웠기 때문입니다.</p>
+<p>저는 <a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드</a>를 만듭니다. 주소, 계좌번호, 자꾸 보내는 답장처럼 늘 치는 것을 저장해 두면 키보드의 키가 됩니다. 아이폰은 지구본 키로 키보드를 오갈 수 있어서, 오랫동안 생각은 이랬습니다. 글은 기본 키보드로 치고, 단축어가 필요할 때만 제 키보드로 건너온다. 이 글은 그 건너오기를 없애려 한 두 번의 시도, 그리고 그 사이에 아무도 정하지 않았는데 기능이 사라졌던 시간에 대한 이야기입니다.</p>
+<h2>키보드 안의 키보드</h2>
+<p>4월 27일, 키보드에 탭이 하나 더 생겼습니다. 한쪽 탭에는 단축어가, 다른 쪽에는 글자 자판이 있었습니다. 영어 QWERTY, 컴퓨터와 같은 두벌식, 그리고 많은 사람이 폰으로 처음 배운 천지인. 천지인은 모음 키가 ㅣ, ㆍ, ㅡ 셋뿐이고 모든 모음을 이 획으로 짓습니다. 자음은 키를 나눠 쓰고, 같은 키를 다시 누르면 다음 자음으로 넘어갑니다. 키 크기는 Apple 키보드를 따라 높이 42포인트, 간격 6포인트로 잡았습니다.</p>
+<p>다음 날부터 키보드는 자판 탭으로 열렸습니다.</p>
+<p>그러자 기본기의 빈 곳이 하나씩 드러났습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/img/ko/cheonjiin.png" alt="4월 29일 전과 후의 코드에 같은 천지인 획을 넣은 결과" loading="lazy"><figcaption>이 글을 쓰면서 앱의 시험 러너를 두 판의 코드로 실제로 돌렸습니다.</figcaption></figure>
+<p>4월 29일, 천지인으로 "와"를 칠 수 없었습니다. 한국어에서 가장 흔한 글자 가운데 하나인데요. 획 조합표에 겹모음 넷이 빠져 있어서 "너와" 같은 낱말이 알아볼 수 없는 글자로 나왔습니다. 그날 쓴 시험 러너는 지금도 프로젝트에 있고, 경우가 37개였습니다. 이 글을 쓰며 고치기 직전 코드로 다시 돌려 보니 다섯 개가 실패했습니다.</p>
+<p>4월 30일에는 숫자 층에 지우기 키가 없다는 것을 알았습니다. 전화번호를 치고 한 자리도 못 지웠습니다. 특수문자 층도 괄호와 통화 기호까지 코드에 다 있었는데, 거기로 가는 키가 없었습니다.</p>
+<p>5월 25일에는 빨리 치면 키보드가 버벅이고 막힌다는 의견이 왔습니다. 키를 누를 때마다, 45군데에서, 폰을 떨게 하는 물건을 새로 만들고 있었고, 그 준비 비용이 빨리 칠수록 쌓였습니다. 세 개만 만들어 돌려 쓰게 했습니다.</p>
+<p>새 기능의 평범한 한 달입니다. 고칠 것이 고쳐지고 있었습니다.</p>
+<h2>사라진 과정</h2>
+<p>5월 29일, 카테고리마다 아이콘을 고를 수 있게 키보드 위쪽 탭 줄을 고쳤습니다. 커밋 메시지는 네 가지를 적습니다. 새 아이콘 설정, 그리로 가는 링크, 앱과 카테고리 맞추기, 오래된 도움말 지우기.</p>
+<p>그런데 그 변경은 단축어와 자판을 오가던 탭도 함께 걷어냈습니다. 4월 28일부터 키보드가 열리던 기본 탭, 자판 탭도 같이 사라졌습니다. 메시지에는 그 말이 없습니다.</p>
+<p>나흘 뒤 6월 2일, 키보드에서 죽은 코드를 찾는 정리가 지나갔습니다. 어디서도 만들지 않는 자판 화면을 찾았고, 그건 사실이었고, 638줄을 지웠습니다. 다른 코드가 아직 가리키던 작은 조각 하나만 남겼습니다.</p>
+<p>두 커밋 모두 스스로 말한 일에서는 잘못한 게 없습니다. 하나는 탭 줄을 고쳤고, 하나는 아무도 부르지 않는 코드를 지웠습니다. 둘이 합쳐서 키보드가 한 달 동안 열리던 화면을 가져갔습니다. 다시 들일 때 쓴 설계 문서가 그걸 한 문장으로 적습니다. 일부러 내린 결정이 아니었다. 그 사이 보통 문장을 치고 싶은 사람은 다른 키보드로 건너가야 했습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/img/ko/timeline.png" alt="4월부터 11월까지, 자판이 없던 기간을 표시한 시간표" loading="lazy"><figcaption>날짜는 커밋 기준. 탭이 사라진 날부터 자판이 돌아온 날까지 142일.</figcaption></figure>
+<p>한글 음절을 짓는 부분은 지워지지 않았습니다. 따로 떨어진 파일에 제 시험과 함께 있었기 때문에, 여름 내내 프로젝트 안에서 멀쩡히 돌면서 어느 키와도 이어지지 않은 채 있었습니다.</p>
+<h2>진짜 키보드로 돌아오다</h2>
+<p>10월 18일 자판이 돌아왔습니다. 이번에는 기본 키보드 옆에 있는 게 아니라 기본 키보드를 대신하려고 왔습니다.</p>
+<p>23개 언어와 함께 왔고, 언어마다 그 나라 아이폰 기본 자판의 배열을 따랐습니다. 독일어는 QWERTZ, 프랑스어는 AZERTY, 러시아어는 키릴 문자 배열, 터키어는 터키어 배열, 태국어와 주음은 네 줄입니다. 키 아래에는 누른 것을 글로 바꾸는 방법이 언어마다 따로 있습니다. 대부분의 알파벳은 그대로 넣고, 한국어는 음절을 짓고, 베트남어는 Telex, 일본어는 로마자를 가나로, 중국어는 병음과 주음으로. 아이폰 키보드는 제 네모 밖에 그릴 수 없어서, 길게 누르면 나오는 글자와 중국어 후보는 맨 위 띠에 세웠습니다. 키보드는 지난번에 단축어 판이었는지 자판이었는지를 기억합니다.</p>
+<p>이틀 뒤, 혼자서는 절대 못 알아챘을 것을 고쳤습니다. 글자가 Apple 것보다 가늘고 연해 보였습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/img/ko/letter-size.png" alt="코드가 내던 두 크기의 같은 글자" loading="lazy"><figcaption>시뮬레이터에서 기본 키보드 스크린샷과 맞춰 잰 것.</figcaption></figure>
+<p>글자 크기를 키 높이에 대한 비율로 정했고, 그 비율은 높이 42.3포인트인 Apple 키에서 가져왔습니다. 제 키보드 판은 조금 낮아서 키가 40.5포인트쯤이었고, 같은 비율이 22포인트가 아니라 21포인트 글자를 냈습니다. 확실히 하려고 같은 글자를 세 가지 굵기, 21에서 23.5포인트까지의 크기로 그려서 기본 키보드 스크린샷과 하나하나 맞춰 봤습니다. 폭, 높이, 글자에 든 잉크의 양까지요. 보통 굵기 21포인트가 제 옛 키와 픽셀까지 같았으니 방법은 맞았습니다. Apple 것은 보통 굵기 22포인트에 가장 가까웠습니다. 굵기는 같았고 크기만 1포인트 달랐습니다. 이제 키가 38포인트 이상이면 글자는 22포인트입니다.</p>
+<h2>밑줄</h2>
+<p>10월 27일, 천지인이 시간에 기대지 않게 됐습니다. 전에는 자음 키를 빨리 다시 눌러야 다음 자음으로 넘어갔으니 천천히 치는 사람은 한 글자 대신 두 글자를 얻었습니다. 이제는 다른 키나 화살표 키가 돌림을 끊고, 시간 제한은 아예 없습니다. 같은 날, 짓고 있는 글자를 Apple 키보드처럼 밑줄로 보여 주기 시작했습니다. 아직 바뀔 수 있는 게 무엇인지 보이게요.</p>
+<p>쓰던 분이 신고를 주셨습니다. 저는 낱말 전체에 밑줄을 쳤는데, 기본 키보드는 아직 바뀔 수 있는 음절 하나에만 친다고요. 밑줄을 넣고 한 시간이 안 돼 그 한 음절로 좁혔습니다. 그리고 그 밑줄이 사흘 동안 버그를 불렀습니다.</p>
+<ul><li>천지인에서 점 두 개는 모음의 반쪽입니다. 그걸 옛한글 글자로 보였는데, 시스템은 그 글자를 음절의 일부로 보고 앞 글자와 합쳤습니다. 지우면 앞 음절까지 지워지거나 이미 지운 글자가 되살아났습니다.</li><li>빨리 치면 키보드가 입력칸에 커서 앞 글을 물었을 때 한두 키 전 모습을 받았습니다. 그걸 커서를 옮긴 것으로 읽고 새 음절을 시작해서, 여러 번 눌러야 하는 글자 하나가 둘로 갈렸습니다. 이제는 손이 0.3초 멎은 뒤에 확인합니다.</li><li>"아니"를 치면 "니"만 남았습니다. 다 지은 음절을 확정하려고 밑줄을 풀었는데, 풀기가 끝나기 전에 다음 밑줄 글자가 도착해 그 위를 덮었습니다.</li></ul>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-typing-keyboard-twice/img/ko/ani.gif" alt="10월 28일 고치기 전과 후에 두 음절 낱말을 치는 순서" loading="lazy"><figcaption>커밋에 적힌 순서를 그린 그림이지 녹화가 아닙니다.</figcaption></figure>
+<p>10월 29일에 하나가 더 있었습니다. 키보드를 내리거나, 메시지를 보내 입력칸이 비면 입력칸이 밑줄 글자를 스스로 확정합니다. 그런데 키보드는 같은 음절을 계속 들고 있다가 다음 키에서 한 번 더 넣어서 "안녕" 뒤에 "녕"이 또 붙었습니다.</p>
+<p>밑줄이 없으면 이 중 아무것도 일어나지 않습니다. 아직 바뀌는 글자를 보여 준다는 것은 키보드와 입력칸이 둘 다 그 글자를 제 것이라고 여긴다는 뜻이고, 둘이 어긋나는 모든 경우가 오타가 됩니다. 기본 키보드는 그걸 너무 잘해서 아무도 생각조차 안 합니다.</p>
+<p>그사이 시험도 바뀌었습니다. 4월에는 손으로 쓴 37가지였습니다. 10월 28일에는 두 한글 자판으로 가능한 음절 11,172개를 전부 치고, 받침 두 개짜리 낱말과 무작위로 치고 지우기를 천 번씩 했습니다. 11월에는 23개 언어 전부를 무작위 키로 두드려 어디가 깨지는지 보는 시험이 더해졌습니다.</p>
+<h2>이제 보이는 것</h2>
+<p>그 빈 기간을 돌아보면 눈에 띄는 것은 단계마다 얼마나 평범했는지입니다. 탭 줄 고치기는 흔한 일입니다. 아무도 부르지 않는 코드를 지우는 건 좋은 습관입니다. 사람들이 쓰던 것이 사라졌다는 신호는 커밋 메시지에 없는 한 줄뿐이었고, 없는 줄은 눈에 잘 안 띕니다.</p>
+<p>지금의 키보드는 마지막에 쓴 판으로 열립니다. 설정 ▸ 키보드 ▸ 입력 언어에서 고른 언어로 치고, 처음에는 쓰는 분의 언어와 영어로 시작합니다. 자동 고침과 낱말 추천은 아직 없습니다. 앱 안에서 볼 수 있는 앞으로 만들 기능 목록에 올라 있습니다.</p>
+<p>단축어 앞뒤의 문장을 치려고 다른 키보드로 건너가고 계셨다면, 이제 안 그러셔도 될지 모릅니다. <a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드는 App Store 에 있습니다</a>.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

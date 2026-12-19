@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/calendarsnap-the-table-read-backwards/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/calendarsnap-the-table-read-backwards/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/calendarsnap-the-table-read-backwards/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/">
+<title>Arabic reads the table from the other side</title>
+<meta name="description" content="Adding Arabic to a calendar app meant digits, date order, a second calendar, and tables that run right to left. It also turned up a bug that had nothing to do with Arabic.">
+<link rel="canonical" href="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Arabic reads the table from the other side">
+<meta property="og:description" content="Adding Arabic to a calendar app meant digits, date order, a second calendar, and tables that run right to left. It also turned up a bug that had nothing to do with Arabic.">
+<meta property="og:url" content="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Arabic reads the table from the other side", "description": "Adding Arabic to a calendar app meant digits, date order, a second calendar, and tables that run right to left. It also turned up a bug that had nothing to do with Arabic.", "datePublished": "2027-04-02", "dateModified": "2027-04-02", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/calendarsnap-the-table-read-backwards/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/calendarsnap-the-table-read-backwards/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/calendarsnap-the-table-read-backwards/" hreflang="es">Español</a></nav>
+<article>
+<h1>Arabic reads the table from the other side</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-02">April 2, 2027</time></p>
+<p>On an Arabic school notice, ١٢/٧ means the twelfth of July. Before November 22, my app would have read it as nothing at all. Teach it the digits and it reads the seventh of December. Teach it the order too and it lands on the right day, in a calendar that many Arabic-speaking phones don't use by default.</p>
+<p>I make <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-en">Kids Schedule</a>. You photograph the monthly calendar or a notice that comes home from daycare or school, and the app reads the dates and turns them into a schedule with reminders. It started in Korean. On October 22 it gained twenty-three more languages in one day, and every one of those commits has the same shape: app translation, store text, release notes.</p>
+<p>Arabic was added on the morning of November 22, and its commits have a different shape. They touch the photo reader, the date parser, the month grid, the widget and the way the app picks a calendar. Translation is one line out of seven in the first commit. This is about the other six, and about a bug the work turned up in a place I hadn't been looking.</p>
+<h2>Digits that weren't numbers</h2>
+<p>Arabic has its own digits. ١٢ is twelve. Phones in several Arabic-speaking countries show them by default, and a notice can be written with them.</p>
+<p>The app's date reader looks for patterns like "number, slash, number". I checked what the old code would do with ١٢/٧. The pattern matches, because to the pattern a digit is a digit. Then the code turns the matched text into a number, and that step only understands 0 to 9. It gets nothing back, so there is no date. The line falls through to Apple's own date finder, which also finds nothing.</p>
+<p>The fix is small. Every line the photo reader returns, and every text message pasted in, now goes through a step that swaps Arabic digits for 0 to 9 before anything else looks at it. When the app is in Arabic it also asks the photo reader to read Arabic, if the phone's version of iOS can. Until then it had only ever asked for Korean and English.</p>
+<h2>Day first</h2>
+<p>Once ١٢/٧ becomes 12/7, the old reader makes the next mistake. In Korea a date written with a slash is month first, so 12/7 is the seventh of December. Arabic notices put the day first. In Arabic the app now reads 12/7 as the twelfth of July.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/img/date.png" alt="One date read in three steps, with what the old code would have done at each" loading="lazy"><figcaption>The Saudi calendar date was worked out on a Mac for July 12, 2026.</figcaption></figure>
+<p>That's the second step in the picture. The third took longer to understand.</p>
+<h2>A calendar the phone doesn't use</h2>
+<p>A phone set to Saudi Arabia uses the Islamic calendar by default, with Arabic digits. I checked on a Mac: for that region the system's calendar is the Umm al-Qura calendar. In it, July 12, 2026 is the 27th of Muharram, 1448.</p>
+<p>Kids Schedule does its own date arithmetic everywhere. It works out which day of the week the first of the month falls on, how many days the month has, what "this Friday" means in a pasted message. If all of that followed the phone, the month grid on screen would be an Islamic month, while every event read from a notice would carry a Gregorian date. And one screen could mix ١٢ and 12.</p>
+<p>So when the app runs in Arabic, it uses the Gregorian calendar and the digits 0 to 9 for everything it shows and counts. The comment above that code gives the reason. Daycare and school notices come with Gregorian dates, and the photo reader works out Gregorian years, months and days. Every other language still follows the phone, so a Thai phone that counts years in the Buddhist era keeps doing that.</p>
+<p>The weekend moved too. The month grid colours Sunday red and Saturday blue, the Korean way. In Arabic it's Friday red and Saturday blue, the weekend in the Gulf states. The arrows for last month and next month now point along the direction of reading, so "back" faces right.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/img/app.png" alt="The app in Arabic, the scan screen and the calendar" loading="lazy"><figcaption>From the store screenshots. The week runs from the right, and Friday is red.</figcaption></figure>
+<h2>The table from the other side</h2>
+<p>Notices about outings often come as a table: date, place, class. The photo reader doesn't hand back a table. It hands back pieces of text, each with a box around where it was on the page. The app gathers the pieces that sit at the same height into one row and joins them in order from left to right, so the date comes first and the place and class follow.</p>
+<p>In an Arabic table the date column is on the right. Joined left to right, the row came out backwards: class, place, date.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/img/order.png" alt="One row of an Arabic table joined in the old order and the new" loading="lazy"><figcaption>The rule from the code, run on one row. The labels are translated so they can be read here.</figcaption></figure>
+<p>The rule now is that if any piece in a row has Arabic letters, the row is joined from the right edge. That's fourteen minutes after the first commit, and the same commit also fixed some punctuation. The settings screen names the calendars it adds, in curly quotes like ‘this’. In a right-to-left sentence those quotes paired up wrongly on screen, so in Arabic the names go in «guillemets», which Arabic uses, and lists are separated with the Arabic comma ، instead of ours.</p>
+<h2>The bug that wasn't Arabic</h2>
+<p>The first commit has one line in it that isn't about Arabic at all. "The month calendar and weekday header follow the phone's first day of the week. Only the week view did, so in regions where the week starts on Monday the weekdays were one column off."</p>
+<p>Here's what that means. The calendar tab can fold into a single week and open out into a month. Since August it opens folded, so the week row is the first thing you see. The row of weekday letters above it always started on Sunday. The month grid started on Sunday too, so the open month was fine. But the folded week asked the phone where a week begins, and in Germany, France or the UK the phone says Monday.</p>
+<figure><img src="https://m1zz.github.io/notes/calendarsnap-the-table-read-backwards/img/fold.gif" alt="The month folding into a week, before and after the fix" loading="lazy"><figcaption>The old rules run for November 2026 on a phone whose week starts on Monday.</figcaption></figure>
+<p>So on those phones the first screen of the calendar put Monday under S, Wednesday under T, and the red Sunday under the blue Saturday letter. Korean phones start the week on Sunday, so in Korea none of this could show up, and until late October the app was only in Korean. The first version in other languages went out on October 26. The fix went out on November 22 in version 1.0.8. For about four weeks, anyone whose phone starts the week on Monday saw every day in the folded week under the wrong letter.</p>
+<p>I would not have found it without Arabic. To get Friday red I had to stop assuming which column was Sunday, and the moment the header was built from the phone's first weekday, the week and the month disagreed in a way they never could in Korean.</p>
+<p>The release note for 1.0.8 says "Weeks start on the day you chose." It's true. It's also the gentlest possible way to describe a calendar that had been putting days under the wrong letters.</p>
+<h2>What I can say about it now</h2>
+<p>Everything above is in the code and the commits from that one morning. The examples I've drawn here are made up to match the rules. What the app does with a real Arabic notice, photographed at an angle on a kitchen table, I can only find out from real photos, the way everything else about reading pictures in this app was found out.</p>
+<p>The folded week is the part I'm sure of. If your phone starts the week on Monday, open the calendar tab in <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-en">Kids Schedule</a> and the 18th of November will be under W, where it belongs.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

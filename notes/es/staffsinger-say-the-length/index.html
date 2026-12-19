@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/staffsinger-say-the-length/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/staffsinger-say-the-length/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/staffsinger-say-the-length/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/staffsinger-say-the-length/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/staffsinger-say-the-length/">
+<title>Dilo a compás. No, di solo la duración.</title>
+<meta name="description" content="Dejé que la gente metiera partituras cantando los nombres de las notas con un metrónomo, así que el ritmo venía gratis. Dos meses después, lo predeterminado pasó a ser leer la duración en voz alta.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/staffsinger-say-the-length/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dilo a compás. No, di solo la duración.">
+<meta property="og:description" content="Dejé que la gente metiera partituras cantando los nombres de las notas con un metrónomo, así que el ritmo venía gratis. Dos meses después, lo predeterminado pasó a ser leer la duración en voz alta.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/staffsinger-say-the-length/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StaffSinger/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dilo a compás. No, di solo la duración.", "description": "Dejé que la gente metiera partituras cantando los nombres de las notas con un metrónomo, así que el ritmo venía gratis. Dos meses después, lo predeterminado pasó a ser leer la duración en voz alta.", "datePublished": "2027-02-22", "dateModified": "2027-02-22", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/staffsinger-say-the-length/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StaffSinger/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "StaffSinger", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779262832"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/staffsinger-say-the-length/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/staffsinger-say-the-length/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/staffsinger-say-the-length/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Dilo a compás. No, di solo la duración.</h1>
+<p class="meta">Por Leeo · <time datetime="2027-02-22">22 de febrero de 2027</time></p>
+<p>Aquí tienes un compás de música: do, re, mi y fa juntas en un tiempo, y luego sol. Si se lo leyeras en voz alta a alguien que tuviera que escribirlo, podrías decirlo de dos maneras.</p>
+<p>Podrías decir los nombres a compás, con las dos notas cortas apretadas en un solo tiempo, y dejar que quien escucha deduzca las duraciones por el momento en que las dices. O podrías decir "do negra, re negra, mi corchea, fa corchea, sol negra" a la velocidad que quieras.</p>
+<p><a href="https://m1zz.github.io/StaffSinger/en/?ct=blog-es">StaffSinger</a> empezó con la primera manera. Desde el 15 de noviembre usa la segunda por defecto.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-say-the-length/img/twoways.png" alt="El mismo compás leído de dos maneras" loading="lazy"><figcaption>Este compás es el ejemplo de la pantalla de dictado de la app. El ejemplo llegó el 15 de noviembre. La lectura a compás es de septiembre.</figcaption></figure>
+<h2>Lo que costaba era copiar</h2>
+<p>StaffSinger es una app pequeña para leer música que nunca has oído. Pones dos compases, los toca y tú cantas encima. El problema es meter los dos compases. La página impresa está ahí mismo, y aun así tienes que copiarla nota por nota.</p>
+<p>El 10 de septiembre apunté eso como la mayor fricción de la app y abrí una entrada por voz. Tocas el micrófono, oyes un compás de clics de entrada y luego dices los nombres de las notas durante los dos compases siguientes. La grabación se detiene sola.</p>
+<p>La idea que me gustaba era que una sola frase llevaba las dos mitades del problema. La sílaba dice qué nota. El momento en que la dices dice cuándo. Cada palabra reconocida vuelve con una marca de tiempo, la app convierte ese tiempo en pulsos y lo ajusta al punto más cercano de una cuadrícula. La duración de una nota es el hueco hasta la palabra siguiente. No introduces el ritmo como un paso aparte, porque ya lo has dicho.</p>
+<p>La cuadrícula era de corcheas por defecto, con opción de negras y de semicorcheas, y una salida de emergencia "sin ritmo" que ponía todas las notas con la misma duración.</p>
+<h2>Contar con el reloj correcto</h2>
+<p>Acertar con el "cuándo" pidió más cuidado del que esperaba.</p>
+<p>Las marcas de tiempo que devuelve el reconocimiento de voz se miden respecto al audio que recibió, no respecto al reloj de la pared. Si las comparas con el de la pared, el final de la entrada cae en el sitio equivocado y todas las notas se desplazan. Por eso el código del dictado cuenta las tramas de audio que llegan por el micrófono y calcula el tiempo a partir de ese número.</p>
+<p>El reconocimiento, además, se ejecuta solo en el dispositivo. La política de privacidad de la app dice que funciona completamente sin conexión, y mandar audio a un servidor rompería esa promesa.</p>
+<h2>Palabras que casi son notas</h2>
+<p>El reconocimiento de voz está entrenado con palabras, no con sílabas sueltas. Un "re" a secas vuelve a menudo como otra sílaba que suena igual, y un "fa", como otra. Así que la app guarda una lista hecha a mano de cómo es probable que se oiga cada nombre de nota.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-say-the-length/img/words.png" alt="Qué palabras oídas convierte la app en notas" loading="lazy"><figcaption>Pasadas por las mismas reglas que el código de la app. Las palabras coreanas son lo que devuelve el reconocedor coreano.</figcaption></figure>
+<p>La lista se compara de forma exacta, nunca con "contiene". El commit dice por qué en una línea: con una comparación laxa, cada geuraeseo coreano, una palabra corriente que significa "entonces", se convierte en un re. Inventar notas a partir del habla normal es mucho peor que perder una. Una nota que falta se añade con un toque. Una nota que nadie cantó primero hay que notarla y luego quitarla.</p>
+<p>Por la misma razón, algunas grafías se quedan fuera de la lista a propósito, porque son palabras coreanas de todos los días. Y una palabra hecha de un mismo nombre de nota repetido, como el "sí, sí" coreano, no son dos notas.</p>
+<p>El solfeo tampoco tiene octava. "Si do" debería subir un semitono, no bajar una séptima. La app coloca cada nota en la octava más cercana a la anterior, dentro de una cuarta hacia arriba o un tritono hacia abajo. Para saltar más lejos dices antes "agudo" o "grave".</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-say-the-length/img/octave.png" alt="Cómo elige la app una octava" loading="lazy"><figcaption>De la propia regla de octavas de la app.</figcaption></figure>
+<p>Ese commit de septiembre termina con honestidad. Las reglas pasaron 33 comprobaciones, la app se compilaba y funcionaba en el simulador, y el camino de la voz en sí seguía pendiente de comprobar en un dispositivo real, porque el simulador no podía hacer reconocimiento en coreano dentro del dispositivo.</p>
+<h2>Dos docenas de idiomas</h2>
+<p>El 24 de octubre la app salió en 24 idiomas, y el dictado tenía un problema en el que no había pensado. En los 23 idiomas que no son el coreano, seguía escuchando los nombres de las notas en coreano. Desde esa versión, fuera del coreano la app escucha en el dispositivo en inglés, de do re mi hasta ti, más rest (silencio), high (agudo), low (grave), sharp (sostenido) y flat (bemol).</p>
+<h2>Un pequeño retraso, otro ritmo</h2>
+<p>Decir los nombres a compás funciona de maravilla cuando el tiempo es limpio. Cuando no lo es, la cuadrícula hace exactamente lo que se le dijo.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-say-the-length/img/late.gif" alt="Lo que pasa cuando una palabra llega 0,2 segundos tarde" loading="lazy"><figcaption>Simulado con la regla de ajuste de la app a su tempo predeterminado de 90 pulsos por minuto, en la cuadrícula de corcheas.</figcaption></figure>
+<p>A 90 pulsos por minuto una corchea dura un tercio de segundo. Si "re" llega 0,2 segundos tarde, la app lo ajusta al medio tiempo siguiente. La nota de antes se alarga, re se acorta, y el compás tiene ahora una negra con puntillo y una corchea que nadie escribió. La regla está haciendo su trabajo. Solo que no puede distinguir una palabra tardía de una nota corta.</p>
+<h2>Leer la duración</h2>
+<p>En la mañana del 15 de noviembre, a las 9:10, añadí un ejemplo a la primera pantalla del dictado: un compás, con la palabra que hay que decir debajo de cada nota y el tiempo en el que cae. El comentario del código explica por qué. Decirle a alguien que diga los nombres de las notas a compás no se entiende hasta que ve leído un compás.</p>
+<p>Cuarenta y cinco minutos después cambió lo predeterminado. Ahora lees la partitura en voz alta como se la leerías a una persona: "do quarter note, re eighth note" (do negra, re corchea). No hay metrónomo ni compás de entrada. El micrófono sigue abierto hasta que paras, como mucho un minuto y medio. Un silencio es solo su duración, como "quarter rest" (silencio de negra). Una nota sin duración toma la de la anterior, así que "do re mi" a secas ya es una lectura completa, y después puedes tocar una nota para cambiarle la duración. Las notas aparecen en pantalla mientras todavía estás hablando.</p>
+<p>Decir los nombres a compás no desapareció. Pasó a ser una opción más del mismo menú, junto a negra, corchea y semicorchea.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-say-the-length/img/timeline.png" alt="Cómo cambió el dictado entre septiembre y diciembre" loading="lazy"><figcaption>Del historial de commits.</figcaption></figure>
+<p>El commit no dice qué me hizo cambiar lo predeterminado. Solo dice qué cambió. La animación de antes muestra lo que hace la regla del tiempo con una palabra tardía. No es un registro de algo que le pasara a nadie. Dos semanas después quité también el diálogo de confirmación que aparecía tras el dictado, así que las notas van ahora directas al pentagrama.</p>
+<h2>El mismo error dos veces</h2>
+<p>Esa noche, a las 23:31, arreglé un cierre inesperado en otra función del micrófono, la de tararear para corregir una nota. Cuando la sesión de audio acababa de cambiar, la app conectaba su escucha del micrófono con un formato de audio que ya estaba desfasado, y el motor de audio lanzaba una excepción.</p>
+<p>El 6 de diciembre, repasando los informes de cierres, encontré el mismo error todavía instalado en el dictado. Pedía el formato de la misma manera desfasada y lo pasaba igual. Ahora comprueba el formato del propio micrófono, incluido que tenga al menos un canal, y deja que el motor de audio decida el formato de la escucha.</p>
+<p>Dos días después de eso, los nombres de las notas encontraron otra entrada más. Puedes pedirle a Siri que toque unas notas, decir "do re mi sol", y la app las escribe en el pentagrama y las toca, con las mismas tres pruebas de Pro que el dictado.</p>
+<h2>Léelo como se lo leerías a un amigo</h2>
+<p><a href="https://m1zz.github.io/StaffSinger/en/?ct=blog-es">StaffSinger</a> te deja escribir y tocar dos compases de música gratis. El dictado es una de las funciones de Pro, con tres pruebas gratuitas. Ábrela, lee en voz alta el compás de ejemplo con sus duraciones, y las cinco notas aparecen a medida que las dices.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

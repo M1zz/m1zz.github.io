@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-deleting-saved-places/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-deleting-saved-places/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-deleting-saved-places/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/">
+<title>地下鉄アプリの中心だったタブと、それを消した日</title>
+<meta name="description" content="Korea Naviは、Instagramで見つけた場所を保存するアプリとして始まりました。地下鉄は3つめのタブでした。4か月後、保存のほうがなくなりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/korea-navi-deleting-saved-places/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="地下鉄アプリの中心だったタブと、それを消した日">
+<meta property="og:description" content="Korea Naviは、Instagramで見つけた場所を保存するアプリとして始まりました。地下鉄は3つめのタブでした。4か月後、保存のほうがなくなりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/korea-navi-deleting-saved-places/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "地下鉄アプリの中心だったタブと、それを消した日", "description": "Korea Naviは、Instagramで見つけた場所を保存するアプリとして始まりました。地下鉄は3つめのタブでした。4か月後、保存のほうがなくなりました。", "datePublished": "2027-02-26", "dateModified": "2027-02-26", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/korea-navi-deleting-saved-places/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-deleting-saved-places/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-deleting-saved-places/" hreflang="es">Español</a></nav>
+<article>
+<h1>地下鉄アプリの中心だったタブと、それを消した日</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-26">2027年2月26日</time></p>
+<p>私が地下鉄アプリのために初めて書いた説明文には、地下鉄という言葉がありません。readmeファイルのいちばん上に日本語で1行、こう書いてあります。Instagramで見つけて、KORAで行く。</p>
+<p>5月25日のことです。アプリにはタブが5つありました。1つめは「保存」で、誰かが投稿したカフェのリンクを貼ると、名前と住所の付いたカードになります。次が「行く」で、保存した場所をつないで経路を組む地図でした。3つめのタブが公共交通です。そのあとに、近くでいま開いている店を見る「いま」と、レビューを書く「共有」が続いていました。</p>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>は、そのアプリが行き着いた姿です。韓国を訪れる人のための地下鉄案内で、画面はひとつ、タブはありません。これは1つめのタブの話です。最初の夜に隠し、2日後に戻し、いちばん前に移し、それから4か月抱えたまま、最後に消しました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/img/tabs.gif" alt="5月から9月までの5つの時点での、アプリのタブ" loading="lazy"><figcaption>5回の保存それぞれの時点のタブバーのコードから描きました。タブ名は時期によって英語、韓国語、日本語で、ここでは訳してあります。</figcaption></figure>
+<h2>その日は3つめのタブのものになった</h2>
+<p>最初のコミットは午後12時30分です。1時25分までに、路線ごとの駅の一覧、日本語と英語の駅名、乗り換えられる駅の印、そして移動案内の最初のバージョンを入れていました。全部、3つめのタブの中です。</p>
+<p>その夜の11時51分、タブをなくしました。メモには、アプリは「次はどこへ」というひとつの問いのための1画面になった、とあります。運賃表も、路線図も、水上バスも外しました。</p>
+<p>保存は消しませんでした。隠したのです。コードに残したコメントには、裏側のデータはそのまま置いておく、とあります。アプリに送られたリンクは取っておき、「will be picked up automatically when the Save UI is reintroduced」(保存の画面が戻ったら自動的に拾われる)と。しかも、タブを隠したその同じコミットで、共有拡張を追加しています。Instagramで共有を押したときに出てくる小さな部品で、投稿をそのままアプリに送れるものです。もう存在しない画面への、新しい入り口を作っていたわけです。</p>
+<p>ですから、あの夜アプリを1画面まで削ったと言っても、半分しか本当ではありません。その裏には、もうひとつのアプリがまるごと畳んでありました。</p>
+<h2>2日で戻ってきた</h2>
+<p>5月27日の朝、2つめのタブが戻りました。名前は「行きたい」で、一覧と、場所ごとに色の付いたピンが立つ地図がありました。</p>
+<p>中心になる考えがうまくいかないとわかるまで、2時間もかかりませんでした。Instagramのリンクを貼れば、場所が手に入るはずでした。ところがInstagramは、尋ねてきたプログラムに投稿の中身を渡してくれません。私のコードは何も受け取れず、そのことを黙ったまま、リンクそのものを地図サービスで検索していました。結果は毎回、0件です。</p>
+<p>直し方は、できるふりをやめることでした。リンクを貼ると、場所の名前を自分で入力してくださいと頼むようにしたのです。その5分後には、名前とリンクだけを保存する近道も足しました。そうして保存した場所には位置がありません。地図はそれを北緯0度、東経0度と読みます。西アフリカ沖の海の上です。そのため同じ変更で、それらを地図に出さないようにもしました。</p>
+<p>「リンクを貼る」だけが約束だった機能は、「リンクを貼って、それが何だったかを入力する」になっていました。</p>
+<p>それでも続けました。5月28日、保存した場所は1つめのタブ、つまりアプリを開くと最初に出る画面になりました。場所には、韓国の地図サービスから取った写真と営業時間が付きました。共有拡張は画像の中の文字を読み、場所の名前らしい行を候補に出せるようになりました。5月29日の午前1時40分には、2つめのサービスの写真も加えて、タブを地図中心に作り直しました。その日の朝のうちに、どこから出発するかを尋ねる小さなダイアログを外し、43分後に戻しました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/img/lines.png" alt="7つの日付での、場所の保存と地下鉄案内のコードの行数" loading="lazy"><figcaption>保存ごとにSwiftファイルを数えました。共有拡張は場所の側に、ウィジェットは地下鉄案内の側に入れています。</figcaption></figure>
+<p>5月の終わりには、2つの半分はほぼ同じ大きさになっていました。</p>
+<h2>持ち続けるのに必要だったもの</h2>
+<p>機能にかかるのは、それ自身のコードだけではありません。アプリの2つの半分が、それぞれ何に寄りかかっていたかを並べてみます。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/img/needs.png" alt="場所の保存がアプリの外に必要としたものと、地下鉄案内が必要としたもの" loading="lazy"><figcaption>9月19日の直前のコードから調べました。</figcaption></figure>
+<p>右側にあるものは、ほとんどが最初からスマートフォンに入っています。左の列に並ぶのは他社のサービスばかりで、それぞれに管理する鍵があります。さらに、本体と一緒にビルドし、署名し、審査を受けなければならない小さなプログラムがもうひとつあります。</p>
+<p>そのつけを払い始めたのは審査でした。最初のバージョンは、6月の初めにAppleの審査から戻されました。理由のひとつは、スマートフォンが何語に設定されていても、許可を求める文が日本語だったことです。その文は3つありました。ひとつは写真ライブラリのもので、使っていたのは保存の機能だけです。もうひとつはカメラのもので、使っている機能はアプリのどこにもありませんでした。</p>
+<p>2つめの理由はiPadでした。その夜iPadに対応し、保存した場所のカードの並びを13インチの画面でもきれいに見せることも、その作業の一部でした。20分後、画面の回転のことでAppleにビルドを拒まれ、iPad対応をまた切りました。カードの並びは、コードに残りました。</p>
+<p>その2日後、ウィジェットが却下されました。Xcodeが作る、絵文字と時計の載った見本のウィジェットを、そのままにしていたのです。何か本物を置く必要があり、私はあの一覧を使いました。6月4日から、ウィジェットには最近保存した場所が3つ出るようになりました。</p>
+<p>同じ週に、どこからもたどり着けないコードを探しました。見つかったのは約1,500行。最初の朝に作った「行く」タブと「いま」タブ、それにレビューの画面です。最初の夜から一度も画面に出ていませんでした。それが1週間、すべてのビルドに組み込まれていました。</p>
+<h2>33回のコミット</h2>
+<p>6月5日、地下鉄の画面をすっきりさせました。そこには、いまいる駅の近くに保存した場所を近道として並べる欄がありました。それを外しました。それ以来、2つのタブはほとんど言葉を交わさなくなりました。残ったのは、場所のカードから地下鉄のタブに道順を頼むボタンひとつです。</p>
+<p>それから3か月半、アプリの開発を続けました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/img/ticks.png" alt="5月25日から9月19日までのコミットを小さな四角で並べ、場所のコードに触れたかどうかで色分けしたもの" loading="lazy"><figcaption>いちばん右の列が9月19日です。その中のオレンジの四角が、すべてを消したコミットです。</figcaption></figure>
+<p>そのあいだにアプリは、市のリアルタイムの列車データ、GPS、動き、時刻表を合わせて、列車がいまどこにいるかを割り出せるようになりました。ホームの表示を読むカメラも付きました。ソウルだけだった駅は、全国928駅に広がりました。バージョン番号は1.0.0から1.0.4になりました。</p>
+<p>6月5日のものを入れて33回のコミットがあり、そのどれも、保存した場所のファイルを変えていません。バグを直した人も、言葉をひとつ変えた人もいません。アプリの1つめのタブ、開くと最初に出る画面が、誰の手も入らないままひと夏を過ごしました。手を入れられたのは、私だけだったのに。</p>
+<p>なぜだったのかを書いたメモは、その夏にはありません。あるのは、作業を始めた日ごとに私が何を選んだかの記録で、場所の保存がそこに出てくることは一度もありませんでした。</p>
+<h2>9月19日</h2>
+<p>それを取り除いたコミットは、57ファイルに及びます。そのうち29は、ファイルごと消しました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-deleting-saved-places/img/deleted.png" alt="消したファイルを役割ごとに分け、行数を添えたもの" loading="lazy"><figcaption>29ファイルで8,313行です。コミット全体では9,299行を消しました。</figcaption></figure>
+<p>いちばん大きなまとまりが、いちばん妙なものです。保存した場所の画面に使う307個の文言を入れたファイルで、そのころにはもう何も読んでいませんでした。画面は別のやり方で文言を受け取るようになっていて、古いファイルが置き去りになっていたのです。その日消したものの3分の1以上は、とっくに何の働きもしていませんでした。</p>
+<p>残りは生きていました。画面、地図、共有拡張、2つの検索サービスとその鍵がなくなり、写真ライブラリの許可も一緒に消えました。ウィジェットは一覧を失い、道順を開くボタンひとつになりました。</p>
+<p>残しておきたかったものも、ひとつ消えました。アプリは、スマートフォンに入れてある1,836か所の駅の出入口の一覧を使って、どの出口から出ればいいかを教えられました。ただ、その仕組みは保存した場所の座標から距離を測るものでした。保存した場所がなければ測る起点がないので、それも外しました。</p>
+<p>リリースノートには、アプリは地下鉄の案内に集中したひとつの画面になりました、とあります。この決断について私が書き残したのは、それだけです。</p>
+<h2>戻ってきたもの</h2>
+<p>出口の案内は、10月13日に逆向きに組み直して戻りました。もう保存した場所からは始まりません。駅から始めて、それぞれの出口の近くに何があるかを並べます。データは、地下鉄の運営会社がソウルの1号線から8号線と9号線の一部について公開しているものです。場所の名前は、駅の表示と見比べられるように韓国語のままにしてあります。</p>
+<p>10月26日には、また場所の名前を入力できるようになりました。駅を探す欄が、82の名所も知っているのです。COEXと入力すると、サムソン駅と5番・6番出口が出て、そこから駅を選べます。どの場所もアプリに同梱したファイルに入っていて、出典も書いてあります。出口は確かめられたものだけを入れたので、82のうち7つは駅だけで出口がありません。</p>
+<p>1つめのタブがしていたことに比べれば、小さなものです。何も保存できないし、写真も出ないし、貼るリンクもありません。それでも、どこかへ向かう途中の旅行者が持つ問いには答えていますし、通信も鍵もなしで動きます。</p>
+<p>readmeはその後書き直し、Instagramはもう出てきません。あの1行はいまも最初のコミットに残っていて、11時間ほどしか続かなかったアプリを説明しています。</p>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea NaviはApp Storeにあります</a>。経路を探すのは無料です。出口の一覧は最初の3回の案内のあいだ開き、そのあとは一度きりの買い切りに含まれます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

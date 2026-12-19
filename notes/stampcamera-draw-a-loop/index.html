@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stampcamera-draw-a-loop/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stampcamera-draw-a-loop/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stampcamera-draw-a-loop/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stampcamera-draw-a-loop/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stampcamera-draw-a-loop/">
+<title>One day on the pick screen</title>
+<meta name="description" content="After I took the punch frame off my sticker camera, it needed a screen that asks what you want to keep. I changed that screen twelve times in 23 hours.">
+<link rel="canonical" href="https://m1zz.github.io/notes/stampcamera-draw-a-loop/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="One day on the pick screen">
+<meta property="og:description" content="After I took the punch frame off my sticker camera, it needed a screen that asks what you want to keep. I changed that screen twelve times in 23 hours.">
+<meta property="og:url" content="https://m1zz.github.io/notes/stampcamera-draw-a-loop/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StampCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "One day on the pick screen", "description": "After I took the punch frame off my sticker camera, it needed a screen that asks what you want to keep. I changed that screen twelve times in 23 hours.", "datePublished": "2027-03-15", "dateModified": "2027-03-15", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/stampcamera-draw-a-loop/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StampCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Punching", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779659029"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/stampcamera-draw-a-loop/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/stampcamera-draw-a-loop/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/stampcamera-draw-a-loop/" hreflang="es">Español</a></nav>
+<article>
+<h1>One day on the pick screen</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-15">March 15, 2027</time></p>
+<p>Put your finger on a photo and drag it round in a circle. Where does the circle end? Not where it started. Your finger lands a little short, or a little past, or a few millimetres to the side. A phone that waits for the two ends to meet exactly will wait forever.</p>
+<p>My app had to decide how close was close enough. That decision is one of twelve I made about the same screen between ten in the evening on November 20 and nine the next night.</p>
+<p>I make <a href="https://m1zz.github.io/StampCamera/en/?ct=blog-en">Punching</a>, a camera that cuts stickers out of what it sees. Until November 20 you aimed through a small window in the middle of the screen, and whatever was inside it became the sticker. That evening I took the window away. You shoot the whole scene, and afterwards the app shows you what it found and asks which ones you want. This is about that asking screen, and the day it took to settle.</p>
+<h2>Twelve versions in 23 hours</h2>
+<p>Here's every change to the pick screen in those 23 hours, from the commits.</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-draw-a-loop/img/day.png" alt="Twelve changes to the pick screen between the evening of November 20 and the evening of November 21" loading="lazy"><figcaption>The coloured dots are the two things that turned around: what lights up, and how you draw.</figcaption></figure>
+<p>Most of them added something small. A green tick on what you've chosen. A bin to drag suggestions into. A way to pick which sticker book they go into, right next to the Add button. Two things didn't add up like that. They went one way and then back, and those are what this is about.</p>
+<h2>What lights up</h2>
+<p>When the screen opens, the photo is dimmed, and some parts of it are bright. The question is which parts.</p>
+<p>At 23:54 on the first night, only the thing you'd picked was bright. The chosen sticker also appeared large in the middle of the screen, as its real cut-out shape, so you could see exactly what you were about to get.</p>
+<p>Two hours later, at 01:56, both were gone. The commit says the big picture in the middle was covering the photo. With it out of the way, every object the app had found was now bright, and the one you'd chosen had a glowing edge.</p>
+<p>At 20:35 that evening it went back. Everything you haven't ticked is dark again. Only the chosen ones are bright.</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-draw-a-loop/img/light.png" alt="The same scene lit three ways: only the chosen object, everything found, and the chosen object bright with outlines on the rest" loading="lazy"><figcaption>A drawing of the three rules. In the app the dim is a 60% black layer over the photo.</figcaption></figure>
+<p>The commits record what changed and not why. But the order of the commits shows something. Between the second and third versions, at 15:44, I'd added a thin white outline around everything the app had recognised. The commit says it was there to show how far each tappable thing reached. Once the outlines were doing that job, brightness didn't need to. It could go back to meaning one thing: you picked this.</p>
+<p>Before the outlines, a dark photo told you nothing about what you could tap, so everything had to be bright. After the outlines, a bright photo told you nothing about what you'd chosen. The third version gives each of those jobs its own mark.</p>
+<h2>The button I added and took away</h2>
+<p>The app doesn't always find what you want. Maybe it found the dog and you want the dog's ball. So at 22:42 on the first night there was a button called Draw. You pressed it, drew around something with your finger, and that shape became a sticker.</p>
+<p>The cut followed your finger exactly. If you drew a loose circle round a cup, you got a round sticker with a cup in it and a ring of table around the cup.</p>
+<p>Two hours later, at 00:43, I changed what happens to a drawn shape. The app now looks inside your loop for an object, using the same map of objects it used to light things up. What it keeps depends on how much of the object you got.</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-draw-a-loop/img/inside.png" alt="Four loops on the test map and what each one keeps" loading="lazy"><figcaption>These are the four cases from the app's tests, run through the same rules. Orange is the loop, dark green is the sticker.</figcaption></figure>
+<p>If most of an object is inside your loop, more than 60% of it, you get the whole object, even the bit your finger missed. If you drew round a lot of background, the background is dropped. If you only went round part of something, you get that part, cut along the object's own edge where it has one and along your line where it doesn't. And if there's nothing inside at all, it goes back to the old way and cuts the shape you drew.</p>
+<p>That made drawing forgiving enough to stop being a mode. Thirty-five minutes later, at 01:18, the Draw button was gone.</p>
+<h2>When a line is a loop</h2>
+<p>Without a button, the app has to work out what your finger means. On a photo you might tap, you might swipe, or you might draw round something. These all start as a finger touching the glass.</p>
+<p>The rule I settled on is short. A quick touch picks the object under your finger. A line only counts as a loop if it's at least 36 points across and 36 points tall, and its end comes back near its start. "Near" means within 44 points, or within about a third of the loop's shorter side if that's more. Anything else is thrown away.</p>
+<p>While you're drawing, the line shows you which side of that rule you're on.</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-draw-a-loop/img/loop.gif" alt="A finger drawing a circle that turns from dashed white to solid yellow when it closes, then a straight swipe and a half circle being thrown away" loading="lazy"><figcaption>The rule from the app, run on drawn strokes. The line turns solid when the ends are close enough.</figcaption></figure>
+<p>It's dashed and white until the end comes close to where you started. Then it turns solid yellow, which means that if you lift your finger now, this is a shape. On the circle the tests use, 160 points across, that happens with about the last ninth of it still to go. The tests check four cases: a full circle counts, 330 degrees counts, 200 degrees doesn't, and a straight line doesn't. A fifth test says a very small circle isn't a loop at all, because someone who draws that small was trying to tap.</p>
+<h2>Showing it once</h2>
+<p>A rule like that has a problem. Nobody knows it's there. The screen used to have a button with a word on it. Now it had nothing.</p>
+<p>At 15:44 the hint at the top was rewritten to say it plainly: tap something that's lit up, or circle anything with your finger. And if you've never drawn a loop that worked, a small hand appears in the emptiest part of your photo for a few seconds and draws a dotted circle there. The app looks at eight possible spots and picks the one with the fewest found objects under it, so the hand isn't drawing over the thing you came to photograph.</p>
+<p>The first time you close a loop yourself, it stops. It doesn't come back.</p>
+<h2>The card that covered everything</h2>
+<p>One more thing went that day, and it was older than the pick screen. Since June, a card had come up over everything to show you the sticker you'd just made.</p>
+<p>At 15:17 that went too. Now when you press Add, each sticker you ticked pops up and flies into the book, one after another, and nothing covers the screen.</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-draw-a-loop/img/pick.png" alt="The pick screen in the app today, with two stickers chosen" loading="lazy"><figcaption>From the app's store screenshots. The photo is a sample.</figcaption></figure>
+<h2>What I haven't checked</h2>
+<p>The tests went from 100 to 118 to 130 over those two days, and they cover the rules in this post. They don't cover a person in a hurry.</p>
+<p>My to-do list still has open lines from that night. Does drawing pick the right thing when you draw carelessly? Is the brush the right thickness when you rub out an edge? Those are questions for a finger on a real phone, and I haven't ticked them yet. The rules above are what the app does. How it feels is still on the list.</p>
+<p>If you'd like to see the little hand draw its circle, open <a href="https://m1zz.github.io/StampCamera/en/?ct=blog-en">Punching</a>, take a photo with a few things in it, and wait a moment before you touch the screen. It will keep showing up until you draw a loop of your own.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

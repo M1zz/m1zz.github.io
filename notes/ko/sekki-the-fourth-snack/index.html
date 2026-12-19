@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-the-fourth-snack/">
+<title>화면에서 칸을 지웠다. 앱 안에는 칸이 남았다.</title>
+<meta name="description" content="7월에 사진 식단 일기에서 아침 · 점심 · 저녁 칸을 걷어 냈습니다. 그런데 사진은 여전히 칸 하나를 골라 들어가야 했고, 그 때문에 다섯 달 동안 사진이 사라졌습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="화면에서 칸을 지웠다. 앱 안에는 칸이 남았다.">
+<meta property="og:description" content="7월에 사진 식단 일기에서 아침 · 점심 · 저녁 칸을 걷어 냈습니다. 그런데 사진은 여전히 칸 하나를 골라 들어가야 했고, 그 때문에 다섯 달 동안 사진이 사라졌습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "화면에서 칸을 지웠다. 앱 안에는 칸이 남았다.", "description": "7월에 사진 식단 일기에서 아침 · 점심 · 저녁 칸을 걷어 냈습니다. 그런데 사진은 여전히 칸 하나를 골라 들어가야 했고, 그 때문에 다섯 달 동안 사진이 사라졌습니다.", "datePublished": "2027-03-13", "dateModified": "2027-03-13", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-the-fourth-snack/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/sekki-the-fourth-snack/" hreflang="es">Español</a></nav>
+<article>
+<h1>화면에서 칸을 지웠다. 앱 안에는 칸이 남았다.</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-13">2027년 3월 13일</time></p>
+<p>세 시에 과자 하나, 세 시 반에 과일 조금, 조금 뒤에 커피와 단것. 먹을 때마다 사진을 찍습니다. 사진으로 쓰는 식단 일기니까요. 그런데 저녁에 보면 한 장이 없습니다. 오류 메시지도 없습니다. 먹은 것보다 간식이 하나 적은 채로, 일기는 멀쩡해 보입니다.</p>
+<p>저는 <a href="https://m1zz.github.io/RoutineCamera/ko/?ct=blog-ko">세끼</a>를 만듭니다. 먹는 것을 찍으면 그 사진들로 하루가 채워지는 앱입니다. 이 글은 제가 7월에 내린 결정 하나, 그 결정을 끝까지 밀지 않은 부분, 그리고 버그 다섯 개가 사실 한 가지 선택에서 나왔다는 것을 알아차리기까지 걸린 시간에 대한 이야기입니다.</p>
+<h2>칸을 걷어 내다</h2>
+<p>7월까지 세끼의 첫 화면은 격자였습니다. 하루가 한 줄이고, 줄마다 아침 · 점심 · 저녁, 그리고 간식 세 칸이 있었습니다. 칸을 누르고 그 칸의 사진을 찍었습니다.</p>
+<p>7월 26일에 이것을 피드로 바꿨습니다. 그 주에 쓴 설계 문서는 격자 자체가 문제라고 적고 있습니다. 빈 칸을 미리 그려 두니, 아무리 색을 순하게 칠해도 채우지 못한 칸은 실패로 읽힌다고요. 새 첫 화면은 실제로 남긴 것만 시간순으로 보여 줬습니다. 맨 아래에 단추가 하나 있었습니다. 누르고 찍으면 앱이 시계를 보고 어느 끼니인지 정했습니다.</p>
+<p>바꾸지 않은 것은 저장 방식입니다. 하루는 여전히 이름 붙은 여섯 칸이었습니다. 아침, 점심, 저녁, 간식1, 간식2, 간식3. 피드는 같은 여섯 칸을 다르게 보여 주는 화면이었을 뿐입니다. 단추는 여전히 모든 사진을 이 중 한 칸에 넣어야 했고, 칸을 고르는 규칙은 몇 줄이었습니다.</p>
+<ul><li>오전 5시부터 10시대까지는 아침</li><li>11시부터 3시대까지는 점심</li><li>오후 4시부터 9시대까지는 저녁</li><li>나머지는 간식1</li></ul>
+<p>그리고 그 칸에 이미 사진이 있으면 새 사진이 그 자리를 차지했습니다.</p>
+<p>화면에서는 칸을 지웠는데, "이 사진은 어디로 가지?"라는 물음의 답으로는 칸을 그대로 둔 셈입니다. 이 뒤의 이야기는 대부분 그 물음이 다시 돌아온 기록입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/ko/timeline.png" alt="7월부터 12월까지 고친 날짜" loading="lazy"><figcaption>모두 같은 질문입니다. 새 사진은 어느 칸으로 가는가.</figcaption></figure>
+<h2>늘 아침이던 운동</h2>
+<p>세끼에는 운동 앨범도 있습니다. 같은 여섯 칸을 썼고, 한동안은 시각과 상관없이 운동을 모두 아침 칸에 넣었습니다.</p>
+<p>그래서 저녁에 달린 기록이 아침 칸에 들어갔고, 운동은 하루에 한 번만 남길 수 있었습니다. 8월 31일에 운동도 시계 규칙을 따르게 고쳤습니다.</p>
+<p>두 주 뒤에 다음 겹이 나왔습니다. 같은 시간대에 운동을 두 번 하면 같은 칸에 들어가 앞 기록을 바꿨습니다. 9월 16일에 운동 기록 단추가 다음 빈 칸을 찾게 했습니다. 커밋에는 "앞 기록 덮어쓰기 방지"라고 적혀 있습니다.</p>
+<p>식단도 같은 문제가 있는지 물어봤어야 할 때였습니다. 묻지 않았습니다. 고침은 운동 단추에만 들어갔습니다.</p>
+<h2>점심을 바꾼 간식</h2>
+<p>한 달이 더 걸렸습니다. 10월 17일에 식단 피드에서 벌어지던 일을 적었습니다. 점심을 찍고 오후에 간식을 먹으면 간식 사진이 점심 사진을 바꿨습니다.</p>
+<p>규칙을 보면 까닭이 보입니다. 점심은 3시 59분까지였습니다. 2시 반의 간식은 앱이 보기에 점심이었고, 점심에는 이미 사진이 있었고, 새 사진이 그 자리에 들어갔습니다. 5시의 간식은 저녁이었습니다. 밤 10시가 넘으면 간식1이었고, 그 뒤의 늦은 간식도 다 간식1이었습니다.</p>
+<p>고친 방식은 상식적이었습니다. 지금 시간의 끼니가 이미 있으면 간식 칸으로 보낸다. 시간대에 맞는 간식 칸을 먼저 고르고, 차 있으면 나머지 두 칸을 본다.</p>
+<p>간식 세 칸이 다 차 있으면요? 그때 코드에 남긴 주석은 솔직합니다. 시간대에 맞는 간식 칸을 덮어씁니다. 간식 세 번이면 많다고 생각했습니다.</p>
+<p>이틀 뒤에는 모든 화면, 알림, Siri 문구, VoiceOver 이름표에서 '간식1' · '간식2' · '간식3'을 그냥 '간식'으로 바꿨습니다. 고른 적도 없는 번호 붙은 칸을 사용자가 볼 이유가 없으니까요. 저장 키는 그대로였습니다. 칸을 두 번째로 감췄고, 칸은 여전히 모든 사진의 자리를 정했습니다.</p>
+<h2>셋, 아홉, 스물</h2>
+<p>11월 26일에 리뷰가 왔습니다. 간식을 여러 번 먹으면 새로 올린 간식이 예전 간식을 바꾼다는 내용이었습니다. 간식 칸이 셋이라, 그날 넷째 간식은 같은 시간대의 간식을 덮었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/ko/fourth.gif" alt="10월 규칙에서 넷째 간식이 14시 간식 자리에 들어가는 모습" loading="lazy"><figcaption>10월의 칸 고르기 규칙을 여섯 칸에 다시 돌렸습니다. 사진은 앱의 견본 사진입니다.</figcaption></figure>
+<p>간식 칸을 아홉으로 늘렸습니다.</p>
+<p>12월 14일에는 스물로 늘렸습니다. 열째 간식도 앞 간식을 덮었기 때문입니다. 이번에는 더 들어갈 곳이 없을 때 하는 일도 바꿨습니다. 덮일 칸에 이미 사진이 다 차 있으면, 새 사진은 그 기록에 한 장 더 붙고 아무것도 바뀌지 않습니다.</p>
+<p>이 흐름을 한눈에 보고 싶어서, 이 글을 쓰며 칸 고르기 규칙의 네 판을 작은 스크립트로 옮겨 같은 하루에 돌렸습니다. 아침 8시, 점심 12시 반, 저녁 7시, 그리고 간식 횟수를 바꿔 가며.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/ko/kept.png" alt="규칙마다 하루가 끝났을 때 일기에 남은 사진 수" loading="lazy"><figcaption>칸마다 그 날짜의 칸 고르기 규칙입니다. 초록은 사진이 하나도 사라지지 않았다는 뜻입니다.</figcaption></figure>
+<p>맨 왼쪽은 7월의 피드입니다. 간식 세 번에도 사진을 잃습니다. 시계가 오후 간식을 점심으로 보내니까요. 고칠 때마다 주황이 한 줄씩 아래로 내려갑니다. 끝까지 초록인 것은 마지막 열뿐이고, 그것도 덮어쓰기를 아예 그만뒀기 때문입니다.</p>
+<h2>먼저 온 간식</h2>
+<p>같은 규칙이 틀리는 길이 하나 더 있었습니다. 이번에는 개수와 상관이 없었습니다.</p>
+<p>11월 30일에 받은 의견은 이랬습니다. 오후 4시가 첫 끼니이고, 누구나 아홉 시에 출근해 여섯 시에 퇴근하는 건 아니라고. 고정 시간대에서 오후 4시는 저녁입니다. 그분의 첫 끼니는 날마다 저녁 칸에 들어갔고, 그 뒤에 먹은 것은 다른 칸을 찾아야 했고, 일기는 그분이 살지 않은 하루를 그리고 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/ko/hours.png" alt="고정 시간대와 직접 정한 시각 비교" loading="lazy"><figcaption>회색은 간식 시간입니다. 아래 줄은 누군가 정할 수 있는 시각의 한 예입니다.</figcaption></figure>
+<p>이제 설정에서 끼니 시각을 직접 정합니다. 끼니는 정한 시각 두 시간 전부터 시작하고, 앞 끼니와 가까우면 두 시각의 가운데부터 시작합니다. 마지막 끼니는 정한 시각 뒤로 네 시간까지입니다. 그 밖은 간식 시간입니다. 하루를 한 바퀴로 보기 때문에 자정을 넘긴 저녁도 그날 저녁입니다. 시각을 한 번도 고치지 않았다면 예전 고정 시간대를 그대로 씁니다.</p>
+<p>지금 앱이 쓰는 시계 규칙이 이것입니다. 사진이 어느 끼니인지, 먹은 시각을 무엇으로 미리 채울지, 간식을 어느 간식 칸에 넣을지를 이것이 정합니다.</p>
+<h2>칸이 아직 있는 까닭</h2>
+<p>당연히 이런 물음이 나옵니다. 7월에 칸을 없애고 사진 하나하나를 따로 저장했으면 채울 것도 없지 않았을까.</p>
+<p>코드에 구체적인 까닭이 하나 있습니다. 칸은 일기 안에서 사진의 주소입니다. 일기는 iCloud 로 내 기기끼리 맞춰지는데, 올라가는 기록마다 앨범 · 날짜 · 칸으로 이름이 붙고 끝이 snack4 같은 꼴입니다. 기록을 고쳐도 변하지 않는 부분이 칸이라서, 두 기기가 같은 기록이라고 알아보는 기준이 됩니다. snack4 부터 snack9, 나중에 snack10 부터 snack20 을 더할 때 이름을 뒤에 덧붙이기만 했습니다. 예전 이름이 그대로라 이미 저장된 것은 옮길 필요가 없었고, 예전 버전 앱은 모르는 칸을 건너뜁니다.</p>
+<p>없애는 데 드는 실제 값이고, 고칠 때마다 "다시 짜기"가 아니라 "더 늘리기"였던 까닭을 설명해 줍니다. 그런데 이것이 모두 같은 버그라는 것을 알아보는 데 왜 다섯 달이 걸렸는지는 설명하지 못합니다. 저는 리디자인이 그 답이라고 생각합니다. 화면에서 칸이 사라지자 저도 칸을 생각하지 않게 됐고, 버그는 매번 다른 얼굴로 왔습니다. 운동 문제, 점심 문제, 간식 문제, 한 사람의 남다른 하루.</p>
+<h2>남은 것</h2>
+<p>지금 규칙은 세 단계입니다. 지금 시간의 끼니가 비어 있으면 그리로 갑니다. 아니면 빈 간식 칸으로 가는데, 시간대에 맞는 칸부터 봅니다. 스무 칸이 다 차 있으면 있던 기록을 바꾸지 않고 사진을 한 장 더 붙입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/ko/app.png" alt="아래에 간식 기록하기 단추가 있는 세끼 첫 화면" loading="lazy"><figcaption>지금 피드, 견본 식사로. 단추는 다음 사진이 간식이 될 것을 이미 압니다.</figcaption></figure>
+<p>단추는 찍기 전에 다음 사진이 어디로 갈지 알려 줍니다. 아침 · 점심 · 저녁을 남긴 뒤에는 "간식 기록하기"라고 씁니다.</p>
+<p>코드에 남긴 메모에는 틈이 하나 적혀 있습니다. 간식 기록 하나는 처음 사진에 네 장을 더 담을 수 있습니다. 어떻게든 간식 스무 칸을 채우고 같은 칸에 다섯 장을 더 넣으면 마지막 한 장은 무언가를 바꿉니다. 그대로 뒀습니다. 하루에 간식을 스물다섯 번 넘게 먹어야 하니까요.</p>
+<p>이 버그들은 이제 대부분 테스트가 있고, 이름에 무엇을 고쳤는지 적혀 있습니다. 가장 새것은 세 끼를 남긴 뒤 오후 1시부터 1분 간격으로 간식을 스무 번 먹고, 스무 장의 사진이 모두 다른지 봅니다. 통과합니다. <a href="https://m1zz.github.io/RoutineCamera/ko/?ct=blog-ko">세끼</a>에서 누구도 그보다 바쁜 하루를 보내지는 않을 겁니다. 그게 마지막 테스트일지는 잘 모르겠습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

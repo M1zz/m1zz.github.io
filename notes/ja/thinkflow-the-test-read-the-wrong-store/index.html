@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/">
+<title>テストは一度も私のファイルを読んでいなかった</title>
+<meta name="description" content="アプリの年額プランのテストが、ときどき失敗しました。私はシミュレータを、次にファイルの中の設定を、その次にアプリ自身を疑いました。外れていたのはひとつだけ、最初のものでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="テストは一度も私のファイルを読んでいなかった">
+<meta property="og:description" content="アプリの年額プランのテストが、ときどき失敗しました。私はシミュレータを、次にファイルの中の設定を、その次にアプリ自身を疑いました。外れていたのはひとつだけ、最初のものでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ThinkFlow/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "テストは一度も私のファイルを読んでいなかった", "description": "アプリの年額プランのテストが、ときどき失敗しました。私はシミュレータを、次にファイルの中の設定を、その次にアプリ自身を疑いました。外れていたのはひとつだけ、最初のものでした。", "datePublished": "2027-03-18", "dateModified": "2027-03-18", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/thinkflow-the-test-read-the-wrong-store/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ThinkFlow/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ThinkFlow", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779270691"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/thinkflow-the-test-read-the-wrong-store/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/thinkflow-the-test-read-the-wrong-store/" hreflang="es">Español</a></nav>
+<article>
+<h1>テストは一度も私のファイルを読んでいなかった</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-18">2027年3月18日</time></p>
+<p>12月1日、私はアプリのテストのひとつに逃げ道を作りました。3回試しても購入が残らなければ、そこでやめ、その問題を「シミュレータの環境」と呼び、自分をスキップ扱いにします。合格でも不合格でもなく、スキップです。</p>
+<p>スキップしていたものこそ、本当の問題のいちばんはっきりした兆候でした。そのテストは、私がそのために書いた店を、一度も読んでいなかったのです。</p>
+<p>そのアプリが <a href="https://m1zz.github.io/ThinkFlow/en/?ct=blog-ja">ThinkFlow</a> です。一度座っただけでは終わらない考えごとのためのメモアプリです。11月7日からは有料プランがあります。スレッドは5つまで無料で、Proなら好きなだけ持て、ウィジェットと、ロック画面の考えるタイマーがつきます。Proは週額、月額、年額、または買い切りです。</p>
+<p>これは、それを確かめるテストと、失敗したときに私が疑った3つの違うものの話です。</p>
+<h2>ごっこ遊びの店</h2>
+<p>購入画面を確かめるたびに本物のお金を使うわけにはいきません。そこでAppleは、商品を説明する小さなファイルを書けるようにしています。名前、値段、サブスクリプションの期間、割引です。テストがそのファイルを開くと、ごっこ遊びの店が手に入ります。買い物は一瞬で、お金はかからず、テストのあいだにまっさらに戻せます。</p>
+<p>ThinkFlowのファイルは11月7日、有料プランと一緒に、テスト一式とともに入りました。ほとんどは、スレッド5つの上限のように、店がまったくいらない決まりを確かめるものです。いくつかは、ごっこの店を使います。ひとつは、アプリが売る商品がすべてファイルにあること、そして年額プランにファイルで決めた割引、初年度半額がついていることを確かめます。もうひとつは、年額プランを買い、Proが開くことを確かめます。</p>
+<p>3週間のあいだ、それらについて知っていたのはそれだけでした。そこにある、ということだけです。</p>
+<h2>1つ目の診断、シミュレータ</h2>
+<p>12月1日、年額購入のテストがあまりによく失敗するので、腰を据えて向き合いました。</p>
+<p>症状は奇妙でした。テストが年額プランを買い、購入の記録を探すと、記録がないのです。取引の一覧は空でした。エラーは、アカウントがないと言っていました。買ったのに跡が残らないのは、ごっこの店の調子が悪い日のように見えました。</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/diagnoses.png" alt="3枚のカード。12月1日、8日、18日に、何を疑い、何を変えたか" loading="lazy"><figcaption>コミットから。プロジェクトの外にあるものを疑ったのは、最初のカードだけです。</figcaption></figure>
+<p>そこで、テストがうまくやり過ごすように書きました。買ってみる。記録がなければ、3回まで試し直す。それでも何もなければ、判断する購入がないのだからスキップする。そして、記録があるのにProが開かなければ、やはり不合格にする。それはアプリのせいだからです。</p>
+<p>もっともらしい決まりです。「テスト機に足を引っぱられた」と「アプリが壊れている」を分け、後ろのほうだけを知らせます。困るのは、どちらなのかを症状だけで決めていることです。一覧が空なら機械のせいだと、私が決めていたのです。</p>
+<p>3日後、もうひとつ変更をしました。これは正しいものでした。ごっこの店を使うテストは、実物のiPhoneで動くときはスキップします。ファイルは私のMacのプロジェクトの中にあり、テストを動かすスマホからは見えないからです。</p>
+<h2>2つ目の診断、ファイルの中のひとつの値</h2>
+<p>12月8日、本当の理由が見つかりました。初日からそこにありました。</p>
+<p>ごっこの店のファイルには、いちばん下に小さな設定の節があります。ほとんどは雑務です。そのひとつにアプリの内部IDがあり、ThinkFlowのファイルでは「0」になっていました。</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/line.png" alt="StoreKitファイルの設定の行。12月8日の前と後" loading="lazy"><figcaption>そのコミットで変えたのはここだけです。商品も値段も動いていません。</figcaption></figure>
+<p>そこに値があると、Appleのツールは、このファイルが自分で書いたものではなく、App Store Connectにある本物の商品設定とつながった写しだと受け取ります。だからStoreKitは、ファイルの中身を使いませんでした。ごっこの店を通り過ぎて、Apple自身のテスト用の店、サンドボックスへ行き、そこに用意された商品をテストに見せていたのです。</p>
+<p>その商品もそれなりに本物ですが、私のファイルにあるものではありません。</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/paths.png" alt="テストが商品を受け取っていると思っていた場所と、実際に受け取っていた場所" loading="lazy"><figcaption>12月8日のコミットから。ピンクの箱の各行は、どれも私が見ていた症状です。</figcaption></figure>
+<p>サンドボックスの値段はドルでした。年額プランに初年度の割引はなく、半額の確認は失敗しました。そして、テストがそこでサブスクリプションを買うと、返ってくるのは「アカウントがない」です。一週間前にシミュレータのせいにした空の取引一覧は、これでした。</p>
+<p>直し方は、その値を空にしておくことでした。するとファイルは、ありのままの、手元のファイルとして読まれ、テストは自分のために書かれた店を見ます。半額の確認も年額購入のテストも、また正しく動き始めました。</p>
+<p>2つの週を並べると、最初のつぎはぎが違って見えてきます。決まりは、サブスクリプションを買っても記録が残らないときにスキップする、でした。サンドボックスは、毎回まさにそれを返していました。つまり、調子の悪い機械を見分けるために私が作った条件は、テストが違う店と話しているときに現れる条件だったのです。一週間のあいだ、問題のいちばんはっきりした兆候は、スキップとして報告されていました。</p>
+<h2>3つ目の診断、先に着いていたのはアプリ</h2>
+<p>10日後の12月18日、商品の確認がまた失敗しました。毎回ではありません。ときどきで、Macが忙しいときほど多く起きました。</p>
+<p>今度は、ファイルに問題はありませんでした。問題はアプリでした。</p>
+<p>テストは、ひとりでは動きません。まずアプリを起動し、その中で動きます。そしてThinkFlowは、前面に出てくるたびに、Appleに最新の商品をたずね、購入を確かめます。別の端末でProを買ったり、返金を受けたりしているかもしれないからです。人が使うときは、それが正しい動きです。テストがアプリを開くときは、テストがごっこの店を用意しているのと同じ瞬間に、アプリが本物のサンドボックスに商品をたずねているということになります。</p>
+<figure><img src="https://m1zz.github.io/notes/thinkflow-the-test-read-the-wrong-store/img/race.gif" alt="同じテストを、暇な機械と忙しい機械で動かしたもの" loading="lazy"><figcaption>12月18日のコミットの説明をもとに描いたもので、測ったものではありません。大事なのは棒の順番で、長さではありません。</figcaption></figure>
+<p>暇な機械なら、テストはたいてい先に自分の店を手に入れました。忙しい機械では、アプリのリクエストが先に着くことがあり、サンドボックスの年額プランが拾われ、またしても初年度半額がなくなりました。</p>
+<p>修正は小さなものでした。アプリがテストに開かれたときは、前面に出ても商品を取りに行きません。それ以外では、これまでどおりに取りに行きます。</p>
+<h2>同じ症状が、3回</h2>
+<p>カードをもう一度見ると、目につくことがあります。12月8日の症状と18日の症状は同じでした。テストが、初年度割引のない年額プランを見ていたのです。どちらも、原因まで同じでした。私のファイルではない何かが、テストに答えていました。1回目は、テストをサンドボックスへ送る設定でした。2回目は、自分からそこへ行くアプリでした。</p>
+<p>そして12月1日の症状、記録のない購入も、同じところから来ていました。3回とも、テストは自分が見たものについて正直でした。私のほうが、テストは私の指した場所を見ているものと思い込み続けていたのです。</p>
+<p>12月18日、テストは、リリースのたびに動いていなければならないことの短い一覧に加わりました。購入についての項目にはこうあります。無料のスレッドが5つ。チップを払っても何も開放されない。年額プランは初年度の値段を見せ、買うとProが開く。その確認はすべて、ごっこの店を相手に動きます。テストが実際に見ているのがその店だと確かめるのに、3回かかりました。</p>
+<p><a href="https://m1zz.github.io/ThinkFlow/en/?ct=blog-ja">ThinkFlowは無料でダウンロードできます</a>。最初の5つのスレッドにお金はかかりません。プロジェクトのどこかに、店のふりをしている小さなファイルがあって、このごろはテストも本当にそれを読んでいます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/">
+<title>Macという一語で3つのビルドを失った</title>
+<meta name="description" content="iPhoneのリモコンは、Macの上のタイマーを操作します。2日のあいだに、Appleのサーバーはその3つのバージョンを続けて、何も言わずに退けました。理由はSiriのフレーズひとつでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Macという一語で3つのビルドを失った">
+<meta property="og:description" content="iPhoneのリモコンは、Macの上のタイマーを操作します。2日のあいだに、Appleのサーバーはその3つのバージョンを続けて、何も言わずに退けました。理由はSiriのフレーズひとつでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Macという一語で3つのビルドを失った", "description": "iPhoneのリモコンは、Macの上のタイマーを操作します。2日のあいだに、Appleのサーバーはその3つのバージョンを続けて、何も言わずに退けました。理由はSiriのフレーズひとつでした。", "datePublished": "2027-02-12", "dateModified": "2027-02-12", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/stickypresenter-cannot-contain-mac/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/stickypresenter-cannot-contain-mac/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-cannot-contain-mac/" hreflang="es">Español</a></nav>
+<article>
+<h1>Macという一語で3つのビルドを失った</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-12">2027年2月12日</time></p>
+<p>「Start a Mac timer with Remote Controller.」（Remote ControllerでMacのタイマーを開始して）。Siriに言う言葉として、どこも間違っていません。Remote Controllerは私のiPhoneアプリで、Macで動くタイマーのリモコンです。この文でそのタイマーが始まります。</p>
+<p>10月28日の夜までに、この文のせいでアプリのバージョンを3つ失っていました。どれも文句を言われることなくアップロードされ、Appleの処理に入り、そのまま出てきませんでした。1つ目から3つ目までのあいだに私が変えたのは、バージョン番号とリリースノートの見出しだけです。</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-ja">StickyPresenter</a> は、発表をする人のためのMacアプリです。メモとカウントダウンをスライドの上に浮かべておけて、別のiPhoneアプリを使えば、部屋の反対側からタイマーを開始、一時停止、調整できます。これは、アプリ作りの中でも使う人がけっして目にしない部分の話です。ストアが、どの人間よりも先に読む番号と短い文字列。リリースがそこで死んだことが、何度もありました。</p>
+<h2>番号は上がるだけ</h2>
+<p>最初の教訓は番号についてのもので、そのうちひとつは3回学ばなければなりませんでした。</p>
+<p>どのアプリにも番号が2つあります。バージョンは、ストアに見える1.0.5のようなもの。ビルド番号は、アップロードごとの通し番号です。新しいバージョンになれば数え直すのだと、私は思い込んでいました。8月19日、Macアプリの1.0.5をビルド1としてアップロードすると、ストアに断られました。</p>
+<blockquote><p>このバンドルは無効です。Info.plistファイルのキーCFBundleVersionの値 [1] は、以前にアップロードされたバージョン [6] より高いバージョンでなければなりません。</p></blockquote>
+<p>Macアプリでは、ビルド番号はアプリの一生を通じてひとつの通し番号です。バージョンがどう変わっても、戻ることはありません。1.0.4がビルド6だったので、1.0.5は7になりました。同じことをしないよう、この決まりをプロジェクトファイルとやることリストに書きました。</p>
+<p>8月25日、またやりました。今度はもっと手の込んだやり方で。手元のコードから次の番号を割り出したのですが、その手元が古かったのです。前のバージョンの1.0.6はすでにビルド8として上がっていたのに、手元にはそれが反映されておらず、私は8を選びました。ストアの返事は同じ文で、角かっこの中の数字だけが違いました。このときの教訓は、数える前に最新のコードを取ってくること、です。</p>
+<p>そのあと、1.0.8をビルド1としてアップロードしました。同じ返事で、角かっこの中は9でした。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/builds.png" alt="Macアプリのビルド番号と、断られた3回" loading="lazy"><figcaption>オレンジの印は、誰かが目を通す前にストアが追い返したアップロードです。</figcaption></figure>
+<p>何度も足を滑らせた理由のひとつは、iPhoneのリモコンが別の決まりに従うことです。iOSでは、新しいバージョンでまた1から数えはじめることができます。リモコンの1.0.8は本当にビルド1で、それで問題ありませんでした。ひとつのプロジェクトにアプリが2つあり、同じ番号について正反対の決まりがあるわけです。リモコンの番号を持つファイルの冒頭のメモには今、Macアプリの決まりを写さないこと、2つをそろえようとしないこと、とはっきり書いてあります。</p>
+<h2>対応するつもりのなかったデバイス</h2>
+<p>最初に断られた翌日、リモコンが別の種類の理由で断られました。</p>
+<blockquote><p>... iPadのマルチタスクに対応するには、Portrait、PortraitUpsideDown、LandscapeLeft、LandscapeRightの向きをすべて含める必要があります。</p></blockquote>
+<p>iPadアプリを作るつもりはありませんでした。プロジェクトにはリモコンがiPhoneとiPadで動くと書いてあり、iPadアプリはどの向きでも動かなければなりません。片手で持つリモコンは、もともと縦に持つものです。画面の文字も、1行残らずiPhoneのために書いてあります。だからiPhone専用にしました。iPadでも、ほかのiPhoneアプリと同じようにインストールして動かせます。</p>
+<p>どれも面倒でしたが、不可解なものはひとつもありませんでした。ストアは何が気に入らないかを言い、数字を引用し、入り口で止めました。10月は違いました。</p>
+<h2>10月28日</h2>
+<p>記録に残っている、リモコンのその晩がこれです。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/day.png" alt="2日間のリモコンのアップロードとリリースノート" loading="lazy"><figcaption>時刻はコミットのものです。ビルド4、5、6は審査まで届きませんでした。</figcaption></figure>
+<p>10月27日の夕方、バージョン1.0.9をビルド4としてアップロードしました。リモコンにとっては大きな版でした。24の言語と、Macが見つからないときにどうすればいいかの、ずっと良くなった説明です。</p>
+<p>それは誰にも届きませんでした。翌日の夕方、19時16分に、そのリリースノートを新しい見出しの下へ移しました。次に何が出るにせよ、同じ文が一緒に出るようにするためです。4分後、ビルド5が1.0.10として上がりました。20時30分、その番号に合わせて見出しをまた変えました。22時17分にもう一度。1.0.10も誰にも届いていなかったからです。22時30分、ビルド6が1.0.11として上がりました。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/notes.gif" alt="4つの見出しの下にある、同じリリースノート" loading="lazy"><figcaption>本物のファイルです。本文は一度も変わらず、上の番号だけが変わりました。</figcaption></figure>
+<p>その日のいちばんはっきりした記録が、このノートです。どの版の本文も、言語と接続についての同じ4行で、それが届かない番号に約束されつづけていました。</p>
+<h2>たった一語</h2>
+<p>23時32分、フレーズをひとつ、24の言語すべてでアプリから取り除きました。</p>
+<p>コミットは1文だけです。「Start a Mac timer with …」がどの言語でも「cannot contain mac」（macを含めることはできない）という言葉で拒否されたこと、ビルド4、5、6が処理中に失敗したのはそのためだったことが書いてあります。Siriに残ったフレーズは「Start a timer with Remote Controller」（Remote Controllerでタイマーを開始して）だけです。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/lines.png" alt="アップロードを止めた2つの行" loading="lazy"><figcaption>10月28日と11月9日のコミットから。2つ目の行にはMacという語が今も残っています。</figcaption></figure>
+<p>そのフレーズが入ったのは10月17日、リモコンにSiriのショートカットを足したときです。それを中に入れて上げた最初のアップロードが、ビルド4でした。つまり、この文があるかぎりリモコンは出せなかったのです。文はアプリが話すすべての言語に翻訳され、そのすべてで拒否されていました。</p>
+<p>ビルド7は修正の20分後に上がりました。それからは、リリースノートが動き回ることはなくなりました。</p>
+<h2>11日後、もう一度</h2>
+<p>11月5日、リモコンにApple Watchのアプリが加わりました。終わりの5分前と1分前に手首をトンと叩いて知らせ、ウォッチからタイマーの開始と一時停止ができます。そのSiriの操作のひとつには説明が付いていました。「iPhoneのリモコンを通してMacのタイマーを開始または一時停止する」というものです。</p>
+<p>11月9日、リモコンのビルド10が同じエラーコードにぶつかりました。今度の語はiPhoneでした。修正が入ったのは、ビルド10のコミットの8分後です。どこを見ればいいかは、もう覚えていました。</p>
+<p>ここからは、私にもよくわかっていない部分です。新しい説明文には、今も「your Mac」（あなたのMac）とあります。コミットには、Macに触れた説明文がiPhoneの側ですでに通っていたと書いてあり、それでその語はそのままにしました。あとからコードに付けたコメントにも、通ったとあります。自分の記録からわかるかぎりでは、調べられるのはデバイスの名前で、どこに出てくるかが効いてくるようです。声に出して言うフレーズには、操作を説明する文より厳しい決まりが当てられます。これは起きたことの報告であって、どこかに書かれた決まりを見たわけではありません。</p>
+<h2>取られたままの名前</h2>
+<p>なくしたものが、すべてビルドだったわけではありません。</p>
+<p>11月の初め、有料プランを設定しました。プロダクトID、つまり買えるものに対してストアが使う内部の名前を、最初は間違ったアプリの下に、Macアプリではなくリモコンのほうに作ってしまい、それから削除しました。削除したプロダクトIDは二度と使えません。それで11月7日、Macアプリのプランには、末尾に .mac を付けた新しいIDが付きました。Macという語を足して何かが直ったのは、このプロジェクトでそこだけです。</p>
+<h2>残している一覧</h2>
+<p>並べて見ると、ストアのメッセージは実は礼儀正しいものです。どれも、気に入らなかった行を引用してくれています。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-cannot-contain-mac/img/said.png" alt="ストアが断ったときの言葉と、それで変えたこと" loading="lazy"><figcaption>コミットメッセージからの引用で、印のあるところは省略しています。</figcaption></figure>
+<p>共通しているのは、どれもアプリが何をするかについてではなかったことです。私が誤解していた通し番号、考えていなかったデバイス、そして、誰かが調べるとは想像もせずにSiriのために書いたいくつかの言葉についてでした。</p>
+<p>ウォッチの操作の説明文の上には今、次に書き換える人のための警告がコードに書いてあります。iPhoneのようなデバイス名はアップロードを止める、Macは通った、と。</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-ja">StickyPresenterはApp Storeにあります</a>。MacアプリとiPhoneのリモコンは同じページです。Siriにタイマーを始めるよう頼めます。ただ、Macのことは言わないでください。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

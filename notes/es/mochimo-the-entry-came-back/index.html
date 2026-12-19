@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-the-entry-came-back/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-the-entry-came-back/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-the-entry-came-back/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-the-entry-came-back/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-the-entry-came-back/">
+<title>La nota que borré volvió</title>
+<meta name="description" content="Mi app de diario advertía que una nota borrada no se podía recuperar. Y luego la recuperaba. Había dos razones, y yo ya me había topado con las dos.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/mochimo-the-entry-came-back/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La nota que borré volvió">
+<meta property="og:description" content="Mi app de diario advertía que una nota borrada no se podía recuperar. Y luego la recuperaba. Había dos razones, y yo ya me había topado con las dos.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/mochimo-the-entry-came-back/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "La nota que borré volvió", "description": "Mi app de diario advertía que una nota borrada no se podía recuperar. Y luego la recuperaba. Había dos razones, y yo ya me había topado con las dos.", "datePublished": "2027-03-25", "dateModified": "2027-03-25", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/mochimo-the-entry-came-back/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-the-entry-came-back/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/mochimo-the-entry-came-back/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/mochimo-the-entry-came-back/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>La nota que borré volvió</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-25">25 de marzo de 2027</time></p>
+<p>Cuando borras una nota en mi app, primero se detiene y pregunta. "¿Borrar esta nota?" Debajo, en letra más pequeña: "Una vez borrada, no se puede recuperar". Pulsas Borrar y la nota desaparece.</p>
+<p>Hasta el 15 de diciembre, la app podía deshacerlo de todos modos. Cerrabas la app, la abrías de nuevo, y la nota de la que te habías librado podía estar en la lista, donde siempre había estado.</p>
+<p>La app es <a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-es">Mochimo</a>, un diario que llevas conversando con un pequeño personaje. La gente lo usa para anotar lo que no salió bien: la alarma que apagó, el bocado de medianoche. Es el tipo de nota que alguien podría querer que desapareciera, y es el tipo que yo estaba trayendo de vuelta.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-the-entry-came-back/img/notes.png" alt="La pantalla de notas, con un menú de tres puntos en cada nota" loading="lazy"><figcaption>La lista de todo lo que has escrito, llena de notas de ejemplo. Borrar está detrás de los tres puntos.</figcaption></figure>
+<p>Había dos caminos distintos para que pasara. Me había topado antes con cada uno de ellos, en otra parte de la app, y allí lo había arreglado.</p>
+<h2>Una nota vive en dos lugares</h2>
+<p>La nota que ves en la pantalla es una copia en la memoria de trabajo del teléfono. La de verdad está en un archivo. Cuando cambias algo, la pantalla cambia primero y el archivo se pone al día después.</p>
+<p>El sistema de almacenamiento de Apple hace ese segundo paso por ti. No le dices que guarde. Nota que algo cambió y lo escribe un momento después. Mi app dependía de eso en todas partes desde que la rehice.</p>
+<p>Un momento después está bien, salvo que la app deje de existir dentro de ese momento. Puede fallar y cerrarse. El sistema puede cerrarla para liberar memoria. Puedes cerrarla tú deslizando. Lo que estuviera esperando a ser escrito se pierde, y nada te avisa.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-the-entry-came-back/img/comeback.gif" alt="Una nota borrada en pantalla pero todavía en el disco cuando se cierra la app, y los mismos pasos tras el arreglo" loading="lazy"><figcaption>Un esquema de las dos copias, antes y después del arreglo.</figcaption></figure>
+<p>Con una nota que acabas de escribir, eso significa que la próxima vez no está. Con una nota que acabas de borrar, significa lo contrario. El archivo nunca se enteró del borrado, así que el archivo todavía tiene la nota, y el archivo es lo que lee la app al arrancar.</p>
+<h2>Una regla de mayo de 2025</h2>
+<p>El segundo camino es más antiguo, y solo afecta a quienes llevan mucho tiempo con la app.</p>
+<p>La versión 1 guardaba sus notas en un tipo de almacén. En mayo de 2025 pasó a otro más nuevo. Las notas antiguas tenían que venir también, así que un fragmento de código se ejecutaba cada vez que se abría la app. Comparaba los dos almacenes por identificador y copiaba todo lo que el viejo tuviera y el nuevo no. Si lo ejecutas dos veces, nada se copia dos veces. Era una regla sensata para una mudanza.</p>
+<p>También se ejecutaba para siempre. El almacén viejo nunca se vació, y el código nunca dejó de mirarlo. Así que piensa en lo que significa "el almacén nuevo no tiene esta nota" un año después. Podría significar que la nota aún no se ha mudado. También podría significar que la borraste anoche. La regla no sabe distinguirlos, y trata ambos casos como el primero.</p>
+<p>Copié la regla vieja y la nueva a un pequeño script y las ejecuté con las mismas tres notas.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-the-entry-came-back/img/rules.png" alt="Una tabla de tres notas antiguas con la regla vieja y la nueva, una de ellas borrada" loading="lazy"><figcaption>Las dos reglas tal como están en el código, pasadas a un script. Con la vieja, la nota B vuelve en cada arranque, por muchas veces que la borres.</figcaption></figure>
+<p>Una nota escrita en la versión 1 no se podía borrar de ningún modo en la versión 2. Podías quitarla cuantas veces quisieras, y volvía a estar ahí la siguiente vez que abrías la app.</p>
+<h2>En septiembre ya lo sabía</h2>
+<p>Lo curioso es que el 28 de septiembre escribí el problema con palabras claras.</p>
+<p>Ese día añadí en los ajustes un botón que lo borra todo. Pregunta dos veces y te hace escribir una palabra antes de seguir. Al principio del archivo que hace el borrado hay una advertencia que me dejé a mí mismo. Dice que, si no se vacía también el almacén viejo, el código de copia traerá de vuelta las notas antiguas en el siguiente arranque. Y luego dice: que una nota borrada vuelva a la vida es el peor fallo que puede tener esta función.</p>
+<p>Así que borrarlo todo vacía también el almacén viejo. Era el arreglo correcto para eso, y sigue funcionando así.</p>
+<p>El botón de borrar una sola nota estaba ahí desde el 29 de julio. Tiene el mismo problema, a menor escala, por la misma razón. El commit de ese día no lo toca.</p>
+<h2>Y la otra mitad en noviembre</h2>
+<p>El 25 de noviembre pasé un día leyendo la app entera en busca de lugares donde pudiera cerrarse o perder algo. Ese día no podía leer los informes de fallos, así que leí el código.</p>
+<p>Una de las cosas que encontré fue el guardado. La nota de esa mañana en la lista dice que en ningún punto de la app se pide guardar, así que todo lo escrito justo antes de que la app muera se pierde. Añadí una pequeña función que escribe en el archivo de inmediato y la llamé en todos los sitios donde introduces algo: al terminar una conversación, al editar una nota, al añadir una meta, y así.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-the-entry-came-back/img/saves.png" alt="Una lista de ocho acciones y el día en que cada una empezó a guardar de inmediato" loading="lazy"><figcaption>Contado a partir de los tres commits. Siete acciones recibieron el guardado inmediato el 25 de noviembre, y borrar lo recibió tres semanas después.</figcaption></figure>
+<p>Esa mañana incluso abrí la función de borrar. Allí vivía otro error, por el que la app podía cerrarse si otra ventana ya había quitado la nota, y añadí una línea para evitarlo. La línea que guarda fue a otros siete lugares y no a ese.</p>
+<p>El comentario de la nueva función dice "lo que el usuario escribió se escribe en el acto". Todo en las notas de ese día trata de perder palabras. Borrar no es escribir. Pero un borrado es un cambio como cualquier otro, y espera en la misma cola.</p>
+<h2>14 de diciembre</h2>
+<p>Una ronda de pruebas terminó el 14 de diciembre con un veredicto de no apto. Una de las razones era una nota borrada que había vuelto.</p>
+<p>El arreglo entró a las dos de la madrugada del 15, y cerró las dos puertas a la vez. Borrar una nota ahora guarda de inmediato. Y el código de copia se ejecuta una vez. Cuando termina, deja una marca y no vuelve a abrir el almacén viejo.</p>
+<p>Había un caso incómodo. Quien actualice desde la regla vieja todavía no tiene marca, y puede que ya haya borrado notas antiguas. Si el código nuevo simplemente copiara todo una última vez, las traería de vuelta como acto final. Así que razona de esta manera. La copia original se guardó toda de golpe. Si en el almacén nuevo hay aunque sea una nota antigua, la mudanza ya ocurrió, y lo que falte falta porque lo borraste. En ese caso no copia nada y deja la marca.</p>
+<p>La prueba que escribí para eso tiene dos líneas. Con las notas antiguas A y B y un almacén nuevo vacío, copia ambas. Con B presente y A ausente, no copia ninguna.</p>
+<p>Debo ser sincero en una cosa. El commit nombra las dos causas, y no tengo registro de con cuál se topó la prueba en realidad. Las dos eran agujeros de verdad, y las dos producen exactamente este síntoma.</p>
+<h2>Diecinueve meses</h2>
+<figure><img src="https://m1zz.github.io/notes/mochimo-the-entry-came-back/img/dates.png" alt="Seis fechas de mayo de 2025 a diciembre de 2026" loading="lazy"><figcaption>Del registro de commits.</figcaption></figure>
+<p>La regla que causó la mitad de esto se escribió en mayo de 2025 y era razonable para aquella semana. Falló por seguir de guardia cuando la mudanza ya había terminado. En septiembre estuve a una pantalla de dar con ella, y en noviembre, a una línea.</p>
+<p>Las dos veces el arreglo fue al lugar donde había aparecido el problema, y ahí se quedó. En septiembre, la pregunta que lo habría descubierto era quién más borra. En noviembre era qué más, aparte de escribir, cambia el archivo.</p>
+<p>Mientras escribo esto, el arreglo tiene unos pocos días, así que puede que la versión de la tienda aún no lo tenga. <a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-es">Mochimo se puede descargar gratis</a>, con espacio para tres metas antes de necesitar Pro. El cuadro que pregunta antes de borrar sigue diciendo lo que decía, que una nota borrada no se puede recuperar. Desde el 15 de diciembre, la app está de acuerdo.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/">
+<title>予報が届いて初めて起きるクラッシュ</title>
+<meta name="description" content="アプリの天気予報は11日間、起動のたびに失敗し、コードはそのたびに肩をすくめていました。偽の予報をひとつ入れたら、一晩でバグが2つ見つかりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="予報が届いて初めて起きるクラッシュ">
+<meta property="og:description" content="アプリの天気予報は11日間、起動のたびに失敗し、コードはそのたびに肩をすくめていました。偽の予報をひとつ入れたら、一晩でバグが2つ見つかりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SkyDex/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "予報が届いて初めて起きるクラッシュ", "description": "アプリの天気予報は11日間、起動のたびに失敗し、コードはそのたびに肩をすくめていました。偽の予報をひとつ入れたら、一晩でバグが2つ見つかりました。", "datePublished": "2027-03-14", "dateModified": "2027-03-14", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/skydex-eleven-days-of-no-forecast/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SkyDex/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SkyDex", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6802295390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/skydex-eleven-days-of-no-forecast/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/skydex-eleven-days-of-no-forecast/" hreflang="es">Español</a></nav>
+<article>
+<h1>予報が届いて初めて起きるクラッシュ</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-14">2027年3月14日</time></p>
+<p>「言うこともなければ、見せることもない。ボードはもうそれなりのものを描いている。」</p>
+<p>これは8月に私が書いたコメントです。天気予報が届かなかったときに動くコードの中にあります。実に落ち着いた文です。そして、11日間にわたって起動のたびに予報の取得に失敗していたのに、私が気づかなかった理由でもあります。</p>
+<p>私は <a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDex</a> という、空の色を集めるアプリを作っています。最初の数週間は、Appleの天気サービスに今日のことをたずねて、シャッターの上に役立つ一文を出すことにもなっていました。雨が近い、いつごろ晴れる、いちばん晴れるのは何時。その機能の終わりについては、前の記事に書きました。今回は、そこで省いた部分です。目に見えない失敗が、その上に積んだものすべてに何をするのか、という話です。</p>
+<h2>行儀のいい失敗</h2>
+<p>予報は、あればうれしいというものでした。届かなくてもボードは動きます。ボードの色はもともと天気に左右されないからです。だから失敗したときの道は、行儀よく書きました。リクエストは2つ。ひとつは予報、もうひとつはAppleの出典表示です。どちらかが失敗すると、アプリはエラーを受け止め、何も言わずに先へ進みました。</p>
+<p>外から見ると、天気サービスに届かないスマホは、オフラインのスマホとまったく同じに見えます。そしてオフラインは普通のことです。それをバグとして報告する人はいません。</p>
+<p>何かがおかしいという最初の知らせはアプリの審査から来ましたが、失敗についてのものではまったくありませんでした。</p>
+<h2>見えているところを直す</h2>
+<p>Appleの天気の出典がはっきり示されていない、という理由でアプリは却下されました。そのとおりでした。出典は、からっぽのビーズをタップしないと開かないシートの、いちばん下にあるただの一行の文字でした。しかもAppleのマークですらありません。マークは天気サービスが画像で渡してくれるのに、私は法的表示ページへのリンクしか使っていませんでした。</p>
+<p>8月21日の夜、作り直しました。まず出典をAppleのマークとして取りに行き、それが来なければ予報はそもそも頼みません。そのルールは一か所に置いたので、Appleの名前を添えずにAppleのデータを出す画面はありえなくなりました。マークが出るのは予報が出るところだけです。シャッターの上の一文の横と、からっぽのビーズのシートの中です。</p>
+<p>それから、マークが実際にどこに収まったのかを見ようとして、見られませんでした。隣に置くべき予報がなかったのです。調べてみると、開発者用のダッシュボードには、このアプリの天気リクエストの成功はゼロ件と出ていました。これまで一度も、です。</p>
+<h2>存在しない空を借りる</h2>
+<p>そこで、ひとつ偽物を作りました。デバッグ用のビルドに限り、本物のリクエストが空で戻ってきたら、代わりのものを差し込みます。一日じゅう雲量40%です。本物の予報があれば必ずそちらが勝ちます。マークの横には赤い文字で、どちらの半分が作り物かを書きました。コミットの最初の行は、自分への太字の警告です。ストアに出す前に必ず元に戻すこと。ストア用のビルドからは届かないとしても、Appleが予報していない天気にいつかAppleの名前をつけかねないコードを、転がしておきたくはありませんでした。</p>
+<p>同じコミットで、失敗を飲み込んでいた2か所にログを一行ずつ足しました。コミットのメモにははっきり書いてあります。この行がなかったから、ゼロ件は最初から知っていたことではなく、遅れて見つけたことになった、と。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/evening.png" alt="8月21日の夜をコミット時刻で並べたもの" loading="lazy"><figcaption>修正のうち2つは出典について、2つは偽の予報がぶつかったバグ。本当の理由は一行でした。</figcaption></figure>
+<p>偽物でも画面に予報が出ると、アプリは一度も通ったことのない道を通り始めました。その夜、そのうち2つが壊れました。</p>
+<h2>夜の11時</h2>
+<p>シャッターの上の一文は、今日の残り時間を見ていました。「残りの時間」のコードは、次の時刻から23まで数えます。Swiftの閉じた範囲、点が3つのものを使っていました。</p>
+<p>夜11時には、次の時刻は24です。24から23までの範囲は逆向きになります。Swiftではこれは空のリストにならず、クラッシュします。その行の最後には23より先を落とすフィルターがついていましたが、役に立ちません。フィルターが見るべきリストができる前に、クラッシュが起きるからです。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/hours.png" alt="残りの時間を、古い行と新しい行で求めたもの" loading="lazy"><figcaption>両方の版を実際に動かしました。古いほうは、一日の最後の一時間までは問題ありません。</figcaption></figure>
+<p>直したのは2文字です。24の手前まで数えるようにしました。24から24の手前までなら、きちんとした空の範囲になり、次の行はその扱い方をもう知っていました。残りが2時間より少なければ、言うほどのことはない、ということです。</p>
+<p>このクラッシュは、予報が動いている日の夜11時なら、誰にでも起きるものでした。一度も起きなかったのは、予報が一度も動いていなかったからにすぎません。ある何でもない晩にAppleが返事をし始めていたら、最初に壊れていたのはここでした。</p>
+<h2>二度たずねる</h2>
+<p>2つ目のバグは、つけたばかりのログの中にありました。起動のたびに、同じ一秒のうちに二度、別々の2つの場所の予報を頼んでいたのです。</p>
+<p>ボードが開くと、そのとき持っている位置ですぐに頼みます。初回の起動なら仮の位置で、それはたまたまソウルです。少しするとスマホが本当の居場所を割り出し、位置が変わり、それが2つ目のリクエストを呼びます。リクエストは限られた枠から一回ずつ減っていきます。そして最初の一回は、たまたまソウルにいるのでなければ、違う街のものでした。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/requests.png" alt="修正の前と後の、一回の起動" loading="lazy"><figcaption>いまのアプリは待ちます。位置が届くか、本人が断るか。どちらも最終的な答えです。</figcaption></figure>
+<p>直し方は、位置に「まだ待っている」と言わせることでした。本当の答えがまだ来るかもしれず、代わりに使える保存済みの場所もないあいだは、ボードはたずねません。終わり方はどちらも数に入ります。位置が届くのも答えですし、断られるのも同じく最終的で、その時点で仮の位置は仮ではなくなります。</p>
+<p>同じ夜、マークも大きくしました。14ポイントで描いていましたが、Appleのマークは画像の中に余白があるので、文字は8から9ポイントほどになり、不透明度も65%でした。18ポイントに上げ、スマホの文字を大きくすると一緒に大きくなるようにし、不透明度は80%にしました。大きさを固定すると、大きい文字が必要な人にだけ小さくなるのだと気づいたからです。まわりはすべて大きくなるのに、出典だけがそのままなのです。</p>
+<h2>本当の理由</h2>
+<p>その夜10時49分、なぜ何も届かなかったのかを、スマホ自身のログがようやく言いました。Appleの天気サービスから受け取るセキュリティトークンのリクエストが失敗していたのです。出典のリクエストは問題なく通っていたので、ネットワークもフレームワークも生きていました。トークンだけが断られていました。</p>
+<p>確かめられることは確かめました。天気サービスの権限は、署名したアプリにもプロビジョニングプロファイルにも入っていて、そのプロファイルは失敗の7分前に発行されたものでした。手元にあるものはすべてそろっていました。残るのは開発者アカウントの側で、それはコードでは直せません。メモには、疑わしいものを順番に、それぞれ何を試すかと一緒に並べてあります。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-eleven-days-of-no-forecast/img/chain.gif" alt="起動のたびに起きていたことを順に" loading="lazy"><figcaption>ルールは正しいものでした。そしてそのために、審査の人がたずねていたものを見ることは決してできませんでした。</figcaption></figure>
+<p>ここで、その夜の2つの話がつながります。8時23分に書いたルール、出典がなければ予報は出さない、は逆向きにも働いていました。予報がなければ、出典も出ません。審査の人のスマホも同じトークンの失敗に当たり、予報は出ず、だからマークも出ません。どれだけうまく置いて大きさを整えても、誰の目にも触れないのです。</p>
+<h2>取り外す</h2>
+<p>それからアプリは、同じ規則でもう一度却下されました。今度の文面は「出典がない」ではありませんでした。「天気サービスを使っているようですが確認できません。録画を送るか、使っていないと知らせてください」でした。</p>
+<p>一度も出たことのないものの録画は送れません。8月23日、予報を取り外しました。ファイル5つと、権限と、それだけのためにあった配線です。ビルドしたアプリが天気のフレームワークをまったくリンクしていないことも確かめました。今日の予報を説明していたからっぽのビーズのシートは、いまは、その色がその時刻の晴れた空の色だと素直に書いています。</p>
+<p>偽の予報を元に戻すことは、結局ありませんでした。同じ削除で、ほかのすべてと一緒に出ていきました。なくなったと安心していられるのは、それだけが理由です。出典をきちんとした完全な版は、アカウントの側がいつか片づいたときのために、ブランチに置いてあります。</p>
+<h2>いま</h2>
+<p>いまのSkyDexに天気はありません。ボードは決まった48の空の色でできていて、もともと天気は必要ありませんでした。</p>
+<p>あの週から残しておきたいのは、偽の予報のコミットにあるメモです。失敗のあともアプリを続けさせるのは、それでよかったのです。どこにも一言も残さずに続けさせたことが、成功ゼロ件を11日目の驚きに変えました。</p>
+<p><a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDexはApp Storeにあり</a>、ボードは無料です。明日の夕焼けが待つに値するかどうかを知りたければ、見上げてもらうしかありません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

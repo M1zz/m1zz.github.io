@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/restaurantmap-regulars-only/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/restaurantmap-regulars-only/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/restaurantmap-regulars-only/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/restaurantmap-regulars-only/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/restaurantmap-regulars-only/">
+<title>The restaurants that weren&#x27;t there</title>
+<meta name="description" content="For almost a year, my restaurant app&#x27;s Picks tab recommended places that didn&#x27;t exist, with scores drawn at random. This is what replaced it.">
+<link rel="canonical" href="https://m1zz.github.io/notes/restaurantmap-regulars-only/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The restaurants that weren&#x27;t there">
+<meta property="og:description" content="For almost a year, my restaurant app&#x27;s Picks tab recommended places that didn&#x27;t exist, with scores drawn at random. This is what replaced it.">
+<meta property="og:url" content="https://m1zz.github.io/notes/restaurantmap-regulars-only/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RestaurantMap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The restaurants that weren't there", "description": "For almost a year, my restaurant app's Picks tab recommended places that didn't exist, with scores drawn at random. This is what replaced it.", "datePublished": "2027-04-09", "dateModified": "2027-04-09", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/restaurantmap-regulars-only/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RestaurantMap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Insaeng Matjip", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755934548"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/restaurantmap-regulars-only/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/restaurantmap-regulars-only/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/restaurantmap-regulars-only/" hreflang="es">Español</a></nav>
+<article>
+<h1>The restaurants that weren&#x27;t there</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-09">April 9, 2027</time></p>
+<p>Say you've saved two sushi places and given them both five stars. Until November 20, my app had a tab called Picks that would suggest somewhere new for you. Sushi Omakase, in Mapo-gu, Seoul. Predicted rating 4.6. A 90% match. Recommended by 23 users with similar taste.</p>
+<p>There was no Sushi Omakase in Mapo-gu. There were no 23 users. Tap refresh and the same name came back with a different district, a different match and a different crowd of people who agreed with you.</p>
+<p>I make <a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-en">Insaeng Matjip</a>, a map and diary for the restaurants in your life. You save places, log your visits, and over time the app builds up a picture of where you actually eat. This is about the tab that pretended to know more than that, and what I put in its place.</p>
+<h2>What the Picks tab was made of</h2>
+<p>The tab was in the app from the first release, in December 2025. It waited until you had rated five visits and given at least one place four stars or more. Then it took your three favourite kinds of food and produced up to ten suggestions.</p>
+<p>I deleted that code, so I copied it into a short script and ran it three times on the same saved list.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-regulars-only/img/picks.gif" alt="The old Picks tab&#x27;s numbers on three refreshes of the same list" loading="lazy"><figcaption>Re-created from the removed code. The layout is mine, the rules are the app's. Each refresh draws new numbers.</figcaption></figure>
+<p>Every number on that screen came from somewhere, and none of the places were real.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-regulars-only/img/provenance.png" alt="Each item on the Picks screen and where its value came from" loading="lazy"><figcaption>Read off the removed code.</figcaption></figure>
+<p>The names came from a fixed list of five per kind of food, so everyone who liked sushi got the same five. The address was one of five Seoul districts, picked at random. The predicted rating was your own average for that kind of food, nudged up or down by a random amount up to half a star. If your average was five, it could promise you 5.4 out of 5. The match percentage blended three random numbers. "Similar users" was a random number from 8 to 25, and the review count was another, from 15 to 150.</p>
+<p>Before showing any of it, the tab waited for three tenths of a second. The comment above that line says the delay is there to feel like real analysis.</p>
+<p>There was even a button to add a suggestion to your own list. Reading the code now, it would have opened a blank sheet, because the suggestion was cleared a moment before the form that needed it. That may have been the kindest thing the tab did.</p>
+<h2>Found on the way to something else</h2>
+<p>I didn't go looking for this. On November 12 I removed Firebase, a set of Google services the app had been starting up on every launch and never using. Eighteen packages went, along with two more recommendation screens that weren't connected to anything. The Picks tab didn't use Firebase. It didn't use anything.</p>
+<p>On November 20, just after midnight, I took the whole tab out. That commit deletes over a thousand lines from one file.</p>
+<p>Taking it out was easy. The harder question was what the space should be for. The design note I wrote that same night starts with one idea. Count the places a person goes back to, not the places they say they like.</p>
+<h2>Counting days instead of asking</h2>
+<p>Until then, people on the paid plan could pick their own top six restaurants and number them. Nothing stopped two places from both being number one. Ten minutes before the Picks tab went, that was gone too. The app now works it out from the days you've been.</p>
+<ul><li><strong>Went Back</strong>: two different days.</li><li><strong>Regular</strong>: four different days.</li><li><strong>Lifetime Favorite</strong>: a regular you've kept going to for more than six months, and visited in the last 90 days.</li><li><strong>Former Regular</strong>: a regular you haven't been to in over a year.</li></ul>
+<p>Each day counts once. If you log lunch and dinner at the same place, or log the same visit twice, that's still one day.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-regulars-only/img/levels.png" alt="Seven made-up visit histories and the level the app gives each" loading="lazy"><figcaption>Each dot is a logged visit. Grey dots are extra logs on a day that already counted.</figcaption></figure>
+<p>I wrote down where the numbers came from, because there's no industry standard for "regular". Two is where coming back becomes a choice, since fewer than half of first-time guests at a sit-down restaurant ever return. Four comes from a loyalty study that found return visits firm up after the fourth. My note also says the study was a company's own data and that I never saw the sample. Counting a day only once is borrowed from a check-in app that did the same.</p>
+<p>The top six still exists. It's called My Michelin now, and the app fills it. Higher level first, then more days, then a better average, then the most recent visit. Two places can't share a seat.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-regulars-only/img/app.png" alt="A restaurant page showing Lifetime Favorite and My Michelin No. 1" loading="lazy"><figcaption>From the app's sample data. Nobody typed in that crown.</figcaption></figure>
+<h2>Reviews only regulars can write</h2>
+<p>In the tab's old spot I put Regulars' Reviews. You can only post about a place once you're a regular there, four different days. A review shows the place, how many times you've been, for how many months, your average stars, one line, and a nickname. It doesn't show your dates, photos or notes.</p>
+<p>Because strangers would be reading each other, it came with the things a public board needs, most of them on the first night and the rest the next day. You can report a review or block whoever wrote it. Something reported by three different people disappears for everyone. There's also a switch I can flip from outside the app to turn the whole board off without sending an update.</p>
+<p>On paper it was the opposite of the Picks tab. Every review would come from someone who had really been there, at least four times.</p>
+<h2>An empty room</h2>
+<p>The next day I looked at the tab as someone using the app on their own.</p>
+<p>If the board wasn't open yet, the whole screen said reviews were being prepared. If it was open and nobody had posted, the whole screen said there were no reviews yet, and that a place needed four visits first. Either way it was a tab with nothing in it. I'd swapped invented content for honest emptiness, and for someone eating alone, the second wasn't much more use than the first.</p>
+<p>At 1:47 that afternoon the tab got a top half that belongs to you. Your regular spots sit there with a question under each one, "Why do you keep coming back?". Whatever you write stays with you unless you switch on posting. Below that come the places you're close to, two or three visits in, with how many more it takes. Other people's reviews moved into their own section further down, and whatever state they're in, missing or loading or failing, gets said inside that section instead of across the whole screen.</p>
+<p>At 3:12 the same afternoon I went one step further. If the public board isn't open, the section for other people's reviews doesn't appear at all, and neither does the switch to post. A "coming soon" box doesn't help anyone who's eating dinner now.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-regulars-only/img/tab.png" alt="The Reviews tab on November 20, twice on November 21, and with Private Mode on" loading="lazy"><figcaption>Drawn from the code of each day, not screenshots.</figcaption></figure>
+<p>Later that day I rewrote the App Store description in all 24 languages. The old one still promised a hand-picked top six and a radar chart of your taste, which were gone. I also left the public reviews out of it, because they weren't open yet.</p>
+<h2>A diary, not a review site</h2>
+<p>Then a question came in. Could the app be used as a private food diary, instead of a public app like Yelp?</p>
+<p>On November 25 I added a setting called Private Mode. Turn it on and the Reviews tab is gone from the bar, and the switch to post disappears from everything you write. The one line you keep for each regular spot stays where it was. The setting's footnote says the rest plainly: your records are kept on the device anyway.</p>
+<p>The store description now opens on the same point, in every language. It's a diary that stays on your phone, and reviews go public only when you choose.</p>
+<h2>What's there now</h2>
+<p>Your levels, My Michelin and the reviews are all in the free version. I left them unlocked on purpose. My note says that's where the app's point is, and that a review board only has something to read if lots of people can post.</p>
+<p>Whether you see other people's reviews depends on that outside switch, and it can go off without an update if something goes wrong on the board. The part above it doesn't depend on anyone. It's your own regulars, in the order you've earned them, each with a line in your own words.</p>
+<p>Nobody will ever predict you a 5.4. <a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-en">Insaeng Matjip is free</a> for your first 30 restaurants. Go back to one of them three more times and see what it says.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

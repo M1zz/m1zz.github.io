@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<title>Nunca medimos el tiempo que ahorrabas</title>
+<meta name="description" content="Mi app de teclado le decía a la gente cuánto tiempo le había ahorrado. Reescribí la cuenta cinco veces en cuatro días antes de admitir que era una suposición y quitarla de la primera línea.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nunca medimos el tiempo que ahorrabas">
+<meta property="og:description" content="Mi app de teclado le decía a la gente cuánto tiempo le había ahorrado. Reescribí la cuenta cinco veces en cuatro días antes de admitir que era una suposición y quitarla de la primera línea.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Nunca medimos el tiempo que ahorrabas", "description": "Mi app de teclado le decía a la gente cuánto tiempo le había ahorrado. Reescribí la cuenta cinco veces en cuatro días antes de admitir que era una suposición y quitarla de la primera línea.", "datePublished": "2027-04-03", "dateModified": "2027-04-03", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Nunca medimos el tiempo que ahorrabas</h1>
+<p class="meta">Por Leeo · <time datetime="2027-04-03">3 de abril de 2027</time></p>
+<p>Guarda tu número de cuenta en mi app y púlsalo una vez. Hasta el 20 de agosto, la app decía que acababas de ahorrar unos segundos. Guarda un saludo de la misma longitud, púlsalo, y habías ahorrado exactamente lo mismo. Para la app, no tener que recordar dónde está tu número de cuenta y no tener que escribir «muchísimas gracias» eran el mismo favor.</p>
+<p>Hago <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard</a>, un teclado para las cosas que escribes una y otra vez. Guardas una dirección, un correo, un número fiscal, y a partir de ahí cada uno es una tecla. La app lleva la cuenta de cuántas veces las pulsas y, al lado, muestra una segunda cifra: el tiempo que has ahorrado.</p>
+<p>De esa segunda cifra trata este artículo. En cuatro días de agosto rehíce cinco veces la cuenta que hay detrás, y el último cambio fue dejar de tratarla como el titular.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/formulas.png" alt="Seis valores guardados con cinco versiones de la fórmula" loading="lazy"><figcaption>El naranja marca los sitios donde dos cosas distintas recibieron la misma respuesta.</figcaption></figure>
+<h2>Una línea de aritmética</h2>
+<p>La primera fórmula era una línea: el número de caracteres, dividido entre cuatro, menos uno. Cuatro caracteres por segundo era mi suposición prudente de lo rápido que escribe la gente en un teléfono.</p>
+<p>Solo contaba el escribir. Y escribir es la parte más pequeña de lo que esta app te evita. Cuando alguien te pide el número de cuenta, los veinte dígitos llevan unos segundos. Lo que lleva tiempo es abrir la app del banco, pasar su bloqueo, encontrar la cuenta, copiarla y volver. Mi nota del 20 de agosto dice que la fórmula antigua contaba el caso más útil de la app como el más pequeño.</p>
+<p>Así que esa noche dividí una pulsación en tres partes. Está el tiempo de ir a buscar el valor: nada si lo tienes en la cabeza, 8 segundos si está en otra app, 20 si esa app está bloqueada, 30 si está impreso en algo dentro de un cajón. Está el tiempo de escribirlo, más lento para los dígitos que para las palabras. Y están unos segundos de comprobación para los valores en los que un dígito mal es un problema. Del total se descuenta un segundo por abrir el teclado y pulsar la tecla, o un fragmento de una sola letra contaría como ganancia.</p>
+<p>Con eso entraron dos reglas. Todos los números eran supuestos, así que la pantalla tenía que mostrar los supuestos, uno por uno, para que pudieras mirarlos y pensar «eso es generoso». Y allí donde tuviera que equivocarme, me equivocaría por lo bajo.</p>
+<h2>Demasiado poco también está mal</h2>
+<p>Esa segunda regla duró tres días.</p>
+<p>El 22 de agosto me di cuenta de que las partes no cubrían lo que pasa después de encontrar el valor. Mantienes pulsado, arrastras los extremos, copias, vuelves, pegas. Añadí 8 segundos por eso y subí los tiempos de búsqueda, que estaban en el extremo corto de mi rango. Ese mismo día descubrí que la pantalla del desglose, la que tenía que justificar el total, mostraba como «0 min» todas las líneas de menos de un minuto.</p>
+<p>La tarde del 23 fui más lejos. La nota que encabeza ese commit dice que un número inflado no es la única clase de mentira. Un número demasiado bajo esconde lo que hace la app.</p>
+<p>Mi ejemplo era un token de GitHub, la cadena larga y aleatoria que pegan los desarrolladores para demostrar quiénes son. Son 40 caracteres sin nada que la app pudiera reconocer, así que contaba como texto normal: 12 segundos de escritura. Nadie escribe uno. Abren GitHub, rebuscan en los ajustes, crean o encuentran el token, lo copian y vuelven.</p>
+<p>Eso no podía verlo desde dentro de la app. Así que añadí un mínimo: cualquier pulsación ahorra al menos 30 segundos, con el razonamiento de que, si te molestaste en guardar algo, no querías ocuparte de ello cada vez. Una hora después subí el mínimo a dos minutos.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/afternoon.png" alt="La tarde del 23 de agosto, commit a commit" loading="lazy"><figcaption>Seis commits en menos de dos horas. Los grises aparecen más abajo.</figcaption></figure>
+<h2>Lo que hicieron los dos minutos</h2>
+<p>Subir el mínimo destapó cosas que estaban peor que la cuenta.</p>
+<p>La primera tenía que ver con los registros antiguos. La app anotaba los segundos en el momento de cada pulsación, con la fórmula que tuviera ese día. Así que una pulsación de la semana pasada conservaba el precio de la semana pasada. Peor aún, el total histórico siempre se había calculado de nuevo. La misma pulsación podía valer 9 segundos en el recibo de esta semana y 30 en el total histórico. Dos cifras para un solo hecho en una misma pantalla significa que al menos una es falsa.</p>
+<p>La segunda era un agujero. La app clasifica los valores en tipos, y el tipo decide el tiempo de búsqueda. Pero el tipo solo se rellenaba cuando el valor llegaba desde el portapapeles o la hoja de compartir. Si abrías la app y escribías tú el número de cuenta, no tenía ningún tipo, y la fórmula leía «sin tipo» como «un poco de texto que tienes en la cabeza». Los números de cuenta, de tarjeta y de pasaporte escritos a mano se habían contado siempre como saludos. Había dividido el mundo en cinco tipos y había dejado fuera la mayoría de los fragmentos.</p>
+<p>La tercera era algo que me había prometido a mí mismo. Tenía una prueba que decía que un número de cuenta debe ahorrar más del doble que un saludo. Con un mínimo de dos minutos debajo de todo, eso exigiría que la app del banco costara más de cuatro minutos, y ese número no podía defenderlo. Cambié la prueba para que comprobara el orden, no la proporción.</p>
+<p>Y con el nuevo mínimo casi todo salía igual. Un correo son dos minutos. Una dirección son dos minutos. El token también. Solo lo superan los valores que vienen de una app bloqueada o de un documento físico. Puse en la pantalla del desglose una línea que dice que el mínimo no está medido, que es un valor que elegí yo, porque para entonces esa línea era la mayor parte del total.</p>
+<h2>Lo que no ocurrió</h2>
+<p>Veinticinco minutos después del mínimo de dos minutos escribí el commit que da título a este artículo.</p>
+<p>El «tiempo ahorrado» es cuánto habría durado algo que nunca ocurrió. El mundo en el que lo hacías a mano no existió, así que nunca lo cronometré. Lo único que había contado de verdad era el número de pulsaciones. Y la pantalla mostraba mi suposición en la letra más grande y el único hecho como nota al pie.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/receipt.png" alt="El total del recibo antes y después" loading="lazy"><figcaption>La cuenta pasó arriba. El tiempo se quedó, con la palabra estimación al lado.</figcaption></figure>
+<p>Así que el total del recibo cambió de «27 minutos» a «32 veces». El tiempo sigue impreso, más pequeño, descrito como lo que habrías tardado a mano, con «(estimate)» (estimación) detrás. No lo quité. Una persona siente con «27 minutos» algo que no siente con «32 veces». Pero ahora los tamaños dicen por cuál pondría yo la mano en el fuego, y una línea al final lo deja claro: la cuenta es una cuenta de verdad, el tiempo es una estimación.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/press.gif" alt="Cinco fórmulas, una cuenta" loading="lazy"><figcaption>Las estimaciones de cada versión de la fórmula para las mismas cinco pulsaciones. La cuenta no cambió nunca.</figcaption></figure>
+<p>Resultó que había un sitio donde la suposición se podía sustituir por una medida. Cuando creas un fragmento, escribes su valor en mi editor. Eres tú, escribiendo ese tipo de texto, en ese teléfono. Así que ahora la app lo cronometra, en silencio y solo en el dispositivo. Descarta lo que se haya pegado, ignora las pausas en que te paraste a pensar y, cuando ha visto lo suficiente, usa tu propia velocidad en lugar de mis cuatro caracteres por segundo.</p>
+<h2>Presumir de ello</h2>
+<p>Si este número me importaba tanto es porque quería que la gente se lo enseñara a sus amigos.</p>
+<p>El 20 de agosto, la misma noche que la fórmula de tres partes, añadí un vídeo vertical corto para las historias: el número subiendo desde cero y deteniéndose al final. El 23, en mitad de aquella tarde, añadí un botón que lo enviaba directo a Instagram. Desapareció 85 minutos después. Necesitaba un identificador de Facebook que yo no tenía y ataba mi código a las reglas de otra empresa por un solo botón.</p>
+<p>El vídeo se quedó y, después de las 6:10, cambió su texto. «Tiempo ahorrado por no volver a escribir» pasó a ser «Si lo hubieras hecho a mano», con la cuenta real al lado y del mismo tamaño. Una imagen que viaja hasta desconocidos es el peor sitio para vestir de hecho una suposición.</p>
+<p>Cuatro días después intenté que el tiempo fuera más fácil de imaginar convirtiéndolo en cosas: kilómetros corridos, canciones, tazas de café. La primera versión tenía límites por abajo y ninguno por arriba.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/ramen.png" alt="Las mismas 141 horas en ramen, y después en maratones" loading="lazy"><figcaption>Antes y después de que cada comparación tuviera un límite superior.</figcaption></figure>
+<p>A alguien que llevaba mucho tiempo usando la app le ofrecía 1.218 paquetes de fideos instantáneos. Eso se lee como un chiste, y hace que cueste más creer también la pequeña línea honesta de debajo. Ahora cada comparación tiene un techo, con unidades más grandes por encima que toman el relevo.</p>
+<h2>Lo que sostienen las pruebas</h2>
+<p>El mínimo sigue siendo hoy de dos minutos, y el recibo sigue empezando por la cuenta. Supongo que los dos minutos volverán a moverse.</p>
+<p>Lo que yo señalaría son las pruebas. La mayoría no menciona ningún número de segundos. Comprueban que un valor que tienes que ir a buscar vale más que un texto normal de la misma longitud, que las líneas del desglose suman el total y que teclear dígitos nunca se cuenta como más rápido que teclear palabras. De eso sí puedo responder. Los segundos son mi mejor suposición, y ahora la app lo dice.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard está en el App Store</a>. En el recibo que imprime, el número más grande es el que contó.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

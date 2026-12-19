@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<title>We never measured the time you saved</title>
+<meta name="description" content="My keyboard app told people how much time it had saved them. I rewrote the sum five times in four days before admitting it was a guess, and moved it off the top line.">
+<link rel="canonical" href="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="We never measured the time you saved">
+<meta property="og:description" content="My keyboard app told people how much time it had saved them. I rewrote the sum five times in four days before admitting it was a guess, and moved it off the top line.">
+<meta property="og:url" content="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "We never measured the time you saved", "description": "My keyboard app told people how much time it had saved them. I rewrote the sum five times in four days before admitting it was a guess, and moved it off the top line.", "datePublished": "2027-04-03", "dateModified": "2027-04-03", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-time-we-never-measured/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-time-we-never-measured/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-time-we-never-measured/" hreflang="es">Español</a></nav>
+<article>
+<h1>We never measured the time you saved</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-03">April 3, 2027</time></p>
+<p>Save your bank account number in my app and press it once. Until August 20, the app said you had just saved a few seconds. Save a greeting of the same length, press that, and you'd saved exactly as many. As far as the app could tell, not having to remember where your account number is and not having to type "thanks so much" were the same favour.</p>
+<p>I make <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard</a>, a keyboard for the things you type over and over. You save an address, an email, a tax number, and from then on each one is a key. The app keeps a record of how often you press them, and next to that it shows a second figure: the time you saved.</p>
+<p>That second figure is what this is about. In four days in August I rebuilt the sum behind it five times, and the last change was to stop treating it as the headline.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/formulas.png" alt="Six saved values under five versions of the formula" loading="lazy"><figcaption>Orange marks the places where two different things got the same answer.</figcaption></figure>
+<h2>One line of arithmetic</h2>
+<p>The first formula was one line: the number of characters, divided by four, minus one. Four characters a second was my careful guess at how fast people type on a phone.</p>
+<p>It only counted typing. And typing is the smallest part of what this app spares you. When somebody asks for your account number, the twenty digits take a few seconds. What takes the time is opening the banking app, getting past its lock, finding the account, copying it and coming back. My note from August 20 says the old formula counted the app's most useful case as its smallest.</p>
+<p>So that evening I split one press into three parts. There's the time to go and get the value: nothing if it's in your head, 8 seconds if it's in another app, 20 if that app is locked, 30 if it's printed on something in a drawer. There's the time to type it, slower for digits than for words. And there's a few seconds of checking for values where one wrong digit is a problem. One second comes off the total for opening the keyboard and pressing the key, or a one-letter snippet would count as a gain.</p>
+<p>Two rules went in with it. Every number was an assumption, so the screen had to show the assumptions, piece by piece, so you could look and think "that's generous". And where I had to be wrong, I'd be wrong on the low side.</p>
+<h2>Too low is also wrong</h2>
+<p>That second rule lasted three days.</p>
+<p>On August 22 I noticed the pieces didn't cover what happens after you've found the value. You press and hold, drag the handles, copy, switch back, paste. I added 8 seconds for that and moved the fetching times up from the short end of my range. The same day I found that the breakdown screen, the one meant to justify the total, printed every line under a minute as "0 min".</p>
+<p>On the afternoon of the 23rd I went further. The note at the top of that commit says an inflated number isn't the only kind of lie. A number that's far too low hides what the app does.</p>
+<p>My example was a GitHub token, the long random string developers paste in to prove who they are. It's 40 characters with nothing in it the app could recognise, so it was counted as plain text: 12 seconds of typing. Nobody types one. They open GitHub, dig through settings, make or find the token, copy it and come back.</p>
+<p>I couldn't see that from inside the app. So I added a floor: any press saves at least 30 seconds, on the reasoning that if you bothered to save something, you didn't want to deal with it each time. An hour later I raised the floor to two minutes.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/afternoon.png" alt="The afternoon of August 23, commit by commit" loading="lazy"><figcaption>Six commits in under two hours. The grey ones come up further down.</figcaption></figure>
+<h2>What two minutes did</h2>
+<p>Raising the floor exposed things that were more wrong than the sum.</p>
+<p>The first was about old records. The app wrote down the seconds at the moment of each press, using whatever formula it had that day. So a press from last week kept last week's price. Worse, the all-time total had always been worked out fresh. The same single press could be 9 seconds on this week's receipt and 30 on the all-time one. Two figures for one event on one screen means at least one of them is false.</p>
+<p>The second was a hole. The app sorts values into kinds, and the kind decides the fetching time. But the kind was only filled in when a value arrived from the clipboard or the share sheet. If you opened the app and typed your account number in yourself, it had no kind at all, and the formula read "no kind" as "a bit of text from your head". Hand-typed account numbers, card numbers and passport numbers had been counted as greetings all along. I had split the world into five kinds and left most snippets outside them.</p>
+<p>The third was something I'd promised myself. I had a test that said an account number must save more than twice what a greeting does. With a two-minute floor under everything, that would need the bank app to cost over four minutes, and I couldn't defend that number. I changed the test to check the order, not the ratio.</p>
+<p>And under the new floor, almost everything came out the same. An email is two minutes. An address is two minutes. So is the token. Only values from a locked app or a physical document rise above it. I put a line on the breakdown screen saying the floor isn't measured, it's a minimum I chose, because by then that line was most of the total.</p>
+<h2>The thing that didn't happen</h2>
+<p>Twenty-five minutes after the two-minute floor, I wrote the commit this article is named after.</p>
+<p>"Time saved" is how long something would have taken that never took place. The world in which you did it by hand didn't exist, so I never timed it. All I had ever really counted was the number of presses. And the screen showed my guess in the biggest type and the one fact as a footnote.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/receipt.png" alt="The receipt&#x27;s total before and after" loading="lazy"><figcaption>The count moved to the top. The time stayed, with the word estimate next to it.</figcaption></figure>
+<p>So the receipt's total changed from "27 minutes" to "32 times". The time is still printed, smaller, labelled as what it would have taken by hand, with "(estimate)" after it. I didn't remove it. A person feels something at "27 minutes" that they don't at "32 times". But the sizes now say which one I'd swear to, and a line at the bottom spells it out: the count is a real count, the time is an estimate.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/press.gif" alt="Five formulas, one count" loading="lazy"><figcaption>The estimates from each version of the formula for the same five presses. The count never changed.</figcaption></figure>
+<p>There turned out to be one place where the guess could be replaced with a measurement. When you create a snippet, you type its value into my editor. That's you, typing that kind of text, on that phone. So the app now times it, quietly and only on the device. It throws out anything pasted, ignores the pauses where you stopped to think, and uses your own speed in place of my four characters a second once it has seen enough.</p>
+<h2>Showing it off</h2>
+<p>The reason I cared so much about this number is that I wanted people to show it to their friends.</p>
+<p>On August 20, the same night as the three-part formula, I added a short vertical video for stories: the number rolling up from zero and holding at the end. On the 23rd, in the middle of that afternoon, I added a button that sent it straight to Instagram. It was gone 85 minutes later. It needed an ID from Facebook I didn't have, and it tied my code to another company's rules for the sake of one button.</p>
+<p>The video stayed, and after 6:10 its caption changed. "Time saved by not retyping" became "If you'd done this by hand", with the real count beside it at the same size. A picture that travels to strangers is the worst place to dress a guess up as a fact.</p>
+<p>Four days later I tried to make the time easier to picture, by turning it into things: kilometres run, songs, cups of coffee. The first version had lower limits and no upper ones.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-time-we-never-measured/img/ramen.png" alt="The same 141 hours as ramen, and then as marathons" loading="lazy"><figcaption>Before and after each kind of comparison got an upper limit.</figcaption></figure>
+<p>For someone who'd used the app for a long time it offered 1,218 packs of instant noodles. That reads as a joke, and it makes the small honest line underneath harder to believe too. Now each comparison has a ceiling, with larger units above it to take over.</p>
+<h2>What the tests hold</h2>
+<p>The floor is still two minutes today, and the receipt still leads with the count. I'd guess the two minutes will move again.</p>
+<p>What I'd point to is the tests. Most of them don't mention a number of seconds at all. They check that a value you have to go and fetch is worth more than plain text of the same length, that the lines of the breakdown add up to the total, and that typing digits is never counted as faster than typing words. Those I can stand behind. The seconds are my best guess, and the app says so now.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard is on the App Store</a>. On the receipt it prints, the biggest number is the one it counted.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

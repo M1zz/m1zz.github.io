@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-the-fourth-snack/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-the-fourth-snack/">
+<title>画面からは枠を消した。枠はアプリの中に残っていた</title>
+<meta name="description" content="写真の食事日記は、7月に朝・昼・夜の枠を見せるのをやめました。その下では、どの写真もまだ枠をひとつ選ばなければならず、5か月のあいだそれが写真をなくし続けていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="画面からは枠を消した。枠はアプリの中に残っていた">
+<meta property="og:description" content="写真の食事日記は、7月に朝・昼・夜の枠を見せるのをやめました。その下では、どの写真もまだ枠をひとつ選ばなければならず、5か月のあいだそれが写真をなくし続けていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "画面からは枠を消した。枠はアプリの中に残っていた", "description": "写真の食事日記は、7月に朝・昼・夜の枠を見せるのをやめました。その下では、どの写真もまだ枠をひとつ選ばなければならず、5か月のあいだそれが写真をなくし続けていました。", "datePublished": "2027-03-13", "dateModified": "2027-03-13", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/sekki-the-fourth-snack/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-the-fourth-snack/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/sekki-the-fourth-snack/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/sekki-the-fourth-snack/" hreflang="es">Español</a></nav>
+<article>
+<h1>画面からは枠を消した。枠はアプリの中に残っていた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-13">2027年3月13日</time></p>
+<p>3時にビスケットを1枚、3時半に果物、少しあとにコーヒーと甘いもの。そのたびに写真を撮ります。写真でできた食事日記とは、そういうものだからです。その晩、写真が1枚ありません。エラーは出ていません。食べた数よりおやつがひとつ少ないだけの日記が、すっかり揃っているように見えます。</p>
+<p>私は<a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-ja">Sekki</a>を作っています。名前は韓国語で一日の三食のことです。食べるものを撮ると、その写真から一日が組み上がっていきます。これは、7月に下したひとつの決断と、そのうちやりきらなかった部分と、5つの別々のバグの裏にあるのが同じひとつの選択だと気づくまでに、どれだけかかったかという話です。</p>
+<h2>枠を片づける</h2>
+<p>7月まで、Sekkiはマス目の画面で開いていました。一日が、一列に並んだ枠でした。朝食、昼食、夕食、それにおやつが3つ。枠をタップして、そこに入れる写真を撮ります。</p>
+<p>7月26日、それをフィードに替えました。その週に書いたデザインのメモには、問題はマス目そのものだとあります。空の枠を先に描いてしまうので、どんなにやわらかい色にしても、埋めていない枠は失敗に読めてしまうのです。新しいホーム画面には、実際に記録したものだけを時刻順に出しました。下にはボタンがひとつ。押して写真を撮れば、どの食事かはアプリが時計を見て決めます。</p>
+<p>変えなかったのは、日記のしまい方でした。一日はあいかわらず、名前のついた6つの枠です。breakfast、lunch、dinner、snack1、snack2、snack3。フィードは、同じ6つの箱の新しい見方にすぎませんでした。ボタンはやはり、どの写真もそのどれかに入れなければならず、選び方の決まりは数行でした。</p>
+<ul><li>朝5時から10時は朝食</li><li>11時から3時は昼食</li><li>夕方4時から9時は夕食</li><li>それ以外はすべて snack1</li></ul>
+<p>そして、その枠にもう写真があれば、新しい写真が置き換えます。</p>
+<p>画面からは枠を外したのに、「これはどこに入る？」という問いへの答えとしては、枠を残していたのです。このあとのほとんどは、その問いが戻ってきた話です。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/timeline.png" alt="7月から12月までの、それぞれの修正の日付" loading="lazy"><figcaption>どれも同じ問いです。新しい写真は、どの枠に入るのか。</figcaption></figure>
+<h2>いつでも朝食だった運動</h2>
+<p>Sekkiには、運動のための2つめのアルバムがあります。同じ6つの枠を使っていて、しばらくのあいだ、何時であろうと運動をすべて朝食に入れていました。</p>
+<p>つまり夜のランニングは朝食の枠に入り、運動は一日に1回しか記録できませんでした。8月31日に、運動にも時計の決まりを使うようにして直しました。</p>
+<p>2週間後、次の層にぶつかりました。一日の同じ時間帯にした2回目の運動が同じ枠に入り、1回目を置き換えてしまうのです。9月16日、運動のボタンは次の空いた枠を探すことを覚えました。コミットには「前の記録を上書きしないように」とあります。</p>
+<p>食事にも同じ問題がないか、尋ねるべきだったのはこのときです。尋ねませんでした。修正が入ったのは、運動のボタンだけでした。</p>
+<h2>昼ごはんを置き換えたおやつ</h2>
+<p>さらに1か月かかりました。10月17日、食事のフィードで起きていることを書き留めました。昼ごはんを撮ったあとで午後におやつを食べると、おやつの写真が昼ごはんを置き換えていたのです。</p>
+<p>決まりを見れば理由がわかります。昼食は3時59分まで続きます。2時半のおやつは、アプリにしてみれば昼食で、昼食にはもう写真があり、新しい写真がその場所を取ります。5時のおやつは夕食でした。夜10時を過ぎたものは snack1 で、そのあとの夜食もすべて同じでした。</p>
+<p>修正は、もっともなことをしました。その時間の食事がすでに記録されていれば、代わりにおやつの枠へ入れる。時間帯に合うものを選び、埋まっていれば残りの2つを試します。</p>
+<p>では、3つとも埋まっていたら？コードに残したコメントは正直です。新しい写真は、その時間帯のおやつの枠を置き換えます。おやつが3回といえば、多いように思えたのです。</p>
+<p>2日後、すべての画面、通知、Siriの言葉、VoiceOverの読み上げを見直して、「Snack 1」「Snack 2」「Snack 3」をただの「Snack」に変えました。選んだ覚えのない番号つきの箱を、使う人が見る必要はありません。保存に使うキーはそのままです。こうして私は枠をもう一度隠し、それでも枠は、どの写真がどこへ行くかを決め続けていました。</p>
+<h2>3つ、それから9つ、それから20</h2>
+<p>11月26日、レビューが届きました。一日に何度もおやつを食べると、新しいおやつが前のものを変えてしまう、という内容です。おやつの枠が3つなら、その日の4つめのおやつは、同じ時間帯のおやつを置き換えることになります。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/fourth.gif" alt="10月の決まりでは、4つめのおやつが14時のおやつの上に落ちる" loading="lazy"><figcaption>枠を選ぶ10月の決まりを、6つの枠で再生したものです。写真はアプリのサンプルです。</figcaption></figure>
+<p>おやつの枠を9つに増やしました。</p>
+<p>12月14日には20に増やしました。10個めのおやつが、やはりひとつ置き換えていたからです。このときは、行き場がなくなったときの動きも変えました。上書きされるはずの枠にもう写真があれば、新しい写真はその記録に1枚として加わり、何も置き換えません。</p>
+<p>経緯をひとつの場所で見たくなったので、この記事のために、枠の決まりのそれぞれのバージョンを小さなスクリプトに写し、同じ一日を4つすべてに通してみました。朝食は8時、昼食は12時半、夕食は7時、そしておやつの数を変えていきます。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/kept.png" alt="それぞれの決まりで、一日の終わりに日記に残っている写真の数" loading="lazy"><figcaption>それぞれの列は、その日付の枠の決まりです。緑は、写真がすべて残ったことを表します。</figcaption></figure>
+<p>いちばん左の列が7月のフィードです。おやつ3つで写真をなくします。午後のおやつを、時計が昼食へ送ってしまうからです。あとの修正は、オレンジの部分を下へ下へと押しやっています。最後まで緑なのはいちばん右の列だけで、それも、何かを置き換えることをすっかりやめたからです。</p>
+<h2>最初に来たおやつ</h2>
+<p>同じ決まりには、もうひとつ間違える道がありました。それは数の話ではありません。</p>
+<p>11月30日、ある人が、自分の最初の食事は午後4時で、誰もが9時から6時までの生活で食べているわけではない、と書いてくれました。決まった時間割では、午後4時は夕食です。ですからその人の最初の食事は毎日夕食に入り、次に食べるものは別の箱を探さなければならず、日記はその人が送っていない一日を描いていました。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/hours.png" alt="決まった時間割と、使う人が決めた時間割の比較" loading="lazy"><figcaption>灰色はおやつの時間です。2段目は、誰かが設定しそうな時間の一例です。</figcaption></figure>
+<p>いまは、設定で自分の食事の時間を決められます。どの食事も、指定した時刻の2時間前から始まります。前の食事と近いときは、そのまんなかからです。最後の食事は、時刻のあと4時間続きます。これらの時間帯から外れた時間は、すべておやつです。一日は輪のようにつながっていて、深夜0時を過ぎた夕食も、その日の夕食に数えられます。時間を一度も変えていなければ、これまでの決まった時間のままです。</p>
+<p>アプリがいま使っている時計の決まりは、これです。写真がどの食事のものか、何時に食べたとアプリが提案するか、おやつがどのおやつの枠に入るかを決めています。</p>
+<h2>枠がまだある理由</h2>
+<p>当然、疑問が湧きます。なぜ7月に枠をなくし、写真をそれぞれ独立した記録として、埋めるもののない形でしまわなかったのか。</p>
+<p>コードには、具体的な理由がひとつあります。枠は、日記の中での写真の住所なのです。日記はiCloudを通して自分の端末どうしで同期し、同期される記録の名前は、アルバムと日付と枠でできていて、snack4のような言葉で終わります。記録を直しても動かないのが枠で、だから2台のスマホが一致できるのも枠です。snack4からsnack9まで、あとからsnack10からsnack20までを足したとき、私がしたのは名前を末尾に足すことだけでした。前からある名前は変わらないので、保存済みのものを移す必要はなく、古いバージョンのアプリを使っているスマホは、知らない枠をただ飛ばします。</p>
+<p>枠をなくすには、それだけの代償がかかります。修正がどれも「増やす」で、「やり直す」ではなかった理由もそこにあります。けれども、どれも同じバグだと気づくのに5か月もかかった理由にはなりません。その答えはデザインの変更にあると思います。画面が枠を見せなくなると、私も枠のことを考えなくなり、バグはどれも別のものの顔をしてやってきました。運動の問題、昼食の問題、おやつの問題、誰かの変わった一日。</p>
+<h2>残っているもの</h2>
+<p>いまの決まりは3段です。その時間の食事が空いていれば、写真はそこへ。空いていなければ、時間帯に合うものから順に、空いているおやつの枠へ。20がすべて埋まっていれば、置き換えずに、いまある記録に加えます。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-the-fourth-snack/img/app.png" alt="下にLog Snackのボタンがある、Sekkiのホームのフィード" loading="lazy"><figcaption>サンプルの食事を入れた、いまのフィードです。ボタンは、次の写真がおやつになることをもう知っています。</figcaption></figure>
+<p>次の写真がどこへ行くかは、撮る前にボタンが教えてくれます。朝食、昼食、夕食が記録済みなら、Log Snack（おやつを記録）と出ます。</p>
+<p>コード自身のメモには、まだひとつすき間が書かれています。おやつの記録には、もとの写真のほかに4枚まで入ります。もし20のおやつの枠を埋めたうえで、同じところに5枚足せば、最後の1枚が何かを置き換えます。そこは手を付けませんでした。一日に25を超えるおやつが必要だからです。</p>
+<p>ここに書いたバグのほとんどには、いまは直した内容を名前に入れたテストがあります。いちばん新しいものは、三食を記録し、午後1時から1分おきにおやつを20回食べ、20枚の写真がすべて別々のままかを確かめます。通ります。<a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-ja">Sekki</a>で、これより忙しい一日を過ごす人はいないはずです。それでも、これが最後のテストになるかどうか、私には自信がありません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

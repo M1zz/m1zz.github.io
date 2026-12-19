@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rainbow-syncing-the-fact-of-deletion/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rainbow-syncing-the-fact-of-deletion/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rainbow-syncing-the-fact-of-deletion/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/">
+<title>作った安全網は、どれも削除したものを連れ戻してきました</title>
+<meta name="description" content="何ひとつ失わないようにバックアップを作りました。端末が4台になると、それは削除した ToDo が戻ってくる道になりました。直し方は、削除そのものを同期することでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/rainbow-syncing-the-fact-of-deletion/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="作った安全網は、どれも削除したものを連れ戻してきました">
+<meta property="og:description" content="何ひとつ失わないようにバックアップを作りました。端末が4台になると、それは削除した ToDo が戻ってくる道になりました。直し方は、削除そのものを同期することでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/rainbow-syncing-the-fact-of-deletion/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ScheduleDensity/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "作った安全網は、どれも削除したものを連れ戻してきました", "description": "何ひとつ失わないようにバックアップを作りました。端末が4台になると、それは削除した ToDo が戻ってくる道になりました。直し方は、削除そのものを同期することでした。", "datePublished": "2027-04-14", "dateModified": "2027-04-14", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/rainbow-syncing-the-fact-of-deletion/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ScheduleDensity/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rainbow of Desire", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755280882"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/rainbow-syncing-the-fact-of-deletion/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/rainbow-syncing-the-fact-of-deletion/" hreflang="es">Español</a></nav>
+<article>
+<h1>作った安全網は、どれも削除したものを連れ戻してきました</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-14">2027年4月14日</time></p>
+<p>iPhone で ToDo を一つ削除します。少しすると iMac でウィンドウが開きます。前回からいくつか消えているものがあります、元に戻しますか。「はい」を押すと、いま削除したばかりの ToDo が4台すべてに戻ってきます。2台で「はい」を押せば、二つになります。</p>
+<p>そのウィンドウを作ったのは私です。10月12日の午後5時59分、アプリが何ひとつ失わないようにと作りました。同じ日の夜11時30分には、それが4台の端末で引き起こしたことへの修正をコミットしていました。</p>
+<p>私は<a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-ja">Rainbow of Desire</a>を作っています。1週間がどれだけ埋まっているかを描き、その横に ToDo リストを置いた iPhone アプリです。Mac 版もあって、二つは iCloud を通して一つのリストを共有しています。これは、同期がようやく動くようになり、問題がひっくり返った秋の話です。</p>
+<h2>最初は届かず、次は消えてくれない</h2>
+<p>9月の大半、同期の悩みは「届かない」ことでした。届き始めると、苦情の向きが変わりました。削除したものが戻ってくる。一つだったものが二つになる。</p>
+<p>初めのうち、9月3日の「削除したのにまだ出てくる」には、iPhone だけの単純な原因がありました。ToDo を削除できる場所が四つあり、それぞれ違うことをしていたのです。長押しメニューは ToDo を消しても、そのステップと、虹に描いた線を残していました。その線は iPhone にしかないので、そこにだけ見えて、ほかの端末には見えません。四つの場所がすべて同じ関数を通るようにしました。まず虹の線を消し、次に ToDo を消します。</p>
+<p>同じ日、予定の削除が三つの場合に黙って iCloud を飛ばしていることにも気づきました。同期がオフのとき、iCloud につながらないとき、レコード名がないときです。それでも電話は自分の分を削除していました。iCloud に残った分は、次の同期で戻ってきます。今は、まず iCloud から削除し、それから電話から削除します。iCloud につながらなければ、そもそも削除させません。</p>
+<p>ここまでは、1台の端末が自分のした削除を見失う話でした。もっと難しいほうは、端末が何台もあって初めて起こります。</p>
+<h2>三つの網</h2>
+<p>それからの数週間、データが消えるのを防ぐことだけが役目のものを、いくつも加えていきました。</p>
+<p>9月2日、同期が壊れていた夜の翌日に、ToDo の安全網を加えました。アプリを開くとリストの写しをファイルに保存します。もしリストがまったく空の状態で開いたら、その写しを戻します。</p>
+<p>もっと古いものもありました。予定を手動で iCloud にバックアップし、復元する機能です。</p>
+<p>そして10月12日、いちばん大きなものを Mac に加えました。金庫と名づけました。アップデートの前には必ず、そして1日に1回、ストアファイルを丸ごとコピーします。保存するたびにすべてをバックアップに書き出し、iCloud Drive にも置きます。アプリを開いたときや iCloud が何かを変えたときには、今あるものを直前のバックアップと比べます。なくなっているものがあれば、戻したいかどうかを尋ねます。</p>
+<p>どれも、端末が1台なら理にかなっています。そしてどれにも同じ死角がありました。「人がこれを削除した」と「これが消えてしまった」を見分けられなかったのです。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/img/paths.png" alt="それぞれの網と、ほかの端末で起こしたこと" loading="lazy"><figcaption>三つとも、リストを守るために作りました。失われたことと削除されたことの違いは、どれも知りませんでした。</figcaption></figure>
+<p>端末が1台なら、たいてい問題になりません。自分で削除したのだから、戻すボタンを押すこともないでしょう。4台だと大きな問題になります。iPhone で ToDo を削除すると、その削除はほかの3台に同期されます。3台のどれから見ても、ToDo が消えています。金庫は、まさに作られたとおりの仕事をします。気づいて、戻しましょうかと言うのです。古い予定の復元機能も、削除した予定を4台すべてに戻すことができました。</p>
+<h2>同じではなかった二つのリスト</h2>
+<p>同じ晩、端末どうしの食い違いを生んでいるものがもう一つ見つかりました。</p>
+<p>9月2日、2台を一緒に使うことにどう課金するかを考えていたとき、ある決まりを加えていました。支払っていない端末で書いた ToDo は、もう片方には表示しない。送るのを止めるのではなく隠すことにしたのは、同期エンジンが片方向だけに送ることができないからです。</p>
+<p>10月には、同期は無料になっていました。決まりだけが残っていました。そのため10月12日の午後6時11分、Mac と iPhone は、どちらも両方に共通するものだけを表示していました。一つのアカウントに2台の端末があり、それぞれ違うリストを見せていて、理由を教えてくれるものは何もありません。両側の決まりを、2秒と空けずに取り除きました。</p>
+<h2>削除を書き留める</h2>
+<p>その夜の11時30分、修正が9秒違いで両方のアプリに入りました。新しい種類のレコードで、削除の印と呼ぶことにしました。</p>
+<p>ある端末で何かを削除すると、アプリは小さなメモを書きます。何を、いつ、どの端末で削除したか。メモはほかのものと同じように iCloud を通っていきます。どの網も、何かを戻す前にメモがあるかどうかを確かめます。あれば、尋ねません。人が削除したものだからです。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/img/marks.gif" alt="4台のうち1台で ToDo を削除したとき、印がない場合とある場合" loading="lazy"><figcaption>印がなければ、ほかの3台には何かがなくなったように見えます。印があれば、削除されたとわかります。</figcaption></figure>
+<p>考える時間のほとんどは、二つの細かい点に使いました。</p>
+<p>印は、その端末のメインのリストから削除されたものすべてに自動で書かれます。削除ボタンごとに手で呼び出すのではありません。削除できる場所はすでにいくつもあって、一つでも漏らせば、その一か所だけが黙ってものを連れ戻すことになるからです。</p>
+<p>そして、アプリが重複を削除するときには印を書きません。同じものの写しが二つあって一つにまとめるとき、片方は消えても、もの自体はまだあります。その削除が印を残すと、印は残ったほうの写しまで覆ってしまい、その写しが本当に失われたときに、金庫が気づけなくなります。</p>
+<p>ほかの網にも同じ確認を入れました。空のリストの復元は、印のあるものを飛ばし、戻す直前にもう一度確かめます。金庫は、なくなっているものを見つけると60秒待ち、もう一度比べてから尋ねます。復元を押すとさらにもう一度比べ、画面に見せたものだけを戻します。古い手動の予定復元は隠し、アップロードも止めました。</p>
+<h2>逆向き：一つが二つになる</h2>
+<p>重複は、よみがえりと同じところから生まれていました。2台の端末がそれぞれ同じものの写しを持っていて、両方の写しが別々のレコードとして下りてくるのです。</p>
+<p>それを片づける処理は、9月2日からアプリにあります。同じ週の同じ曜日にある、同じ題名の予定ブロックを探し、一つだけを残します。（今は、片方に振り返りが書いてあれば、そちらを残します。人の手が触れたものだからです。）</p>
+<p>10月12日、この決まりが本物の予定を削除していることに気づきました。同じ月曜日に会議が二つ、一つは10時、もう一つは午後3時で、どちらも題名は「会議」です。同じ題名、同じ日、同じ週。片づけの処理は、アプリを開くたびに一つを残してもう一つを削除していました。しかも本物の削除なので、すべての端末に広がります。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/img/dedupe.png" alt="9月と10月の片づけの決まりを、同じ四つのブロックで動かしたもの" loading="lazy"><figcaption>決まりはアプリのコードから写しました。9月の決まりは、誰かがちゃんと入れた会議を削除します。</figcaption></figure>
+<p>直し方は、開始時刻を分単位まで条件に加えることでした。2台の端末が同じ予定をアップロードしたのなら、時刻は一致します。人が会議を二つ作ったのなら、一致しません。</p>
+<h2>18秒</h2>
+<p>残っていた思い込みが一つあって、12月まで気づきませんでした。片づけは、アプリを開いたときに1回だけ動いていたのです。</p>
+<p>12月10日、Mac が開き、片づけを済ませました。その18秒後、別の端末が持っていたすべての写しが届きました。ToDo が53件、ブロックが71件、それにカテゴリとプロジェクトです。片づけはもう終わっていました。そのため ToDo のボードには同じプロジェクトと同じ ToDo が二つずつ並び、次に起動するまでそのままでした。</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-syncing-the-fact-of-deletion/img/late.png" alt="12月10日：片づけが終わったあとに届いたもの" loading="lazy"><figcaption>以前は起動時に1回だけ片づけ。今は iCloud からひとまとまり届くたびに、20秒待ってからもう一度片づけます。</figcaption></figure>
+<p>12月10日以降、Mac のコードは iCloud から変更が入ったあとにも片づけをします。その前に、20秒間静かになるのを待ちます。まだ届いている途中で重複を整理すると、半分しか見ていない状態でどの写しを残すか選ぶことになるからです。</p>
+<p>この二つの日付のあいだに、同じバグの親戚で、もっとひどいものがありました。11月28日、Mac アプリが開いた途端に落ちていました。1日を描く画面が、同じ ID のものは二つとないという前提で索引の表を作っていたのです。同じ ID のものが二つ現れると前提が崩れ、アプリは止まりました。最初の一つを残して先へ進むように変えました。重複を見つける役目を、画面が負うべきではありません。</p>
+<h2>削除とは何か</h2>
+<p>始めた頃、削除とは何かが「ない」ことでした。あったものが、今はない。端末が1台ならそれで足ります。削除した端末が覚えているからです。</p>
+<p>端末が4台あると、そのうちの1台で何かがないことは、何を意味していてもおかしくありません。ここで削除した、別のところで削除した、まだ届いていない、失われた。私が作った網は、どの「ない」も「失われた」と読んでいました。データを失うことを、私が恐れていたからです。実際に問題を起こしていたのは、一度も保存していなかった事実でした。誰かがそれを消すつもりだった、という事実です。</p>
+<p>だから今は、その事実が自分で旅をします。キーと時刻と、どの端末から来たかを持って、ToDo と同じように iCloud を通っていきます。</p>
+<p><a href="https://m1zz.github.io/ScheduleDensity/en/?ct=blog-ja">Rainbow of Desire は App Store にあります</a>。金庫は今もあって、今も尋ねてきます。ただ、あなたが捨てたものについては尋ねません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

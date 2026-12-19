@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/">
+<title>食事日記は保存のたびに、これまでの昼ごはんを全部書き直していた</title>
+<meta name="description" content="食べ終わったお皿を撮っているあいだに、アプリが落ちていました。怪しく見えたのはカメラです。本当の重さは、食事を1回保存するたびにまるごと書き直されていた370 MBのファイルでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="食事日記は保存のたびに、これまでの昼ごはんを全部書き直していた">
+<meta property="og:description" content="食べ終わったお皿を撮っているあいだに、アプリが落ちていました。怪しく見えたのはカメラです。本当の重さは、食事を1回保存するたびにまるごと書き直されていた370 MBのファイルでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "食事日記は保存のたびに、これまでの昼ごはんを全部書き直していた", "description": "食べ終わったお皿を撮っているあいだに、アプリが落ちていました。怪しく見えたのはカメラです。本当の重さは、食事を1回保存するたびにまるごと書き直されていた370 MBのファイルでした。", "datePublished": "2027-02-09", "dateModified": "2027-02-09", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/sekki-photos-inside-the-json/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-photos-inside-the-json/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/sekki-photos-inside-the-json/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/sekki-photos-inside-the-json/" hreflang="es">Español</a></nav>
+<article>
+<h1>食事日記は保存のたびに、これまでの昼ごはんを全部書き直していた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-09">2027年2月9日</time></p>
+<p>9月11日の深夜0時過ぎに残したコミットは、1台のiPhone 16から取った3つの数字で始まります。370.8 MBのファイル。もうひとつ、313.8 MBのファイル。そして1.89 GBのメモリ。私のアプリが最悪の瞬間に使っていた量です。</p>
+<p>そのアプリは<a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-ja">Sekki</a>、写真でできた食事日記です。食べる前に1枚撮り、よければ食べたあとにもう1枚撮ると、並んだ2枚で実際にどれだけ食べたかがわかります。私が追いかけていたのは、その2枚目にまつわる問題でした。空になったお皿を撮っているあいだに、アプリが終了してしまうのです。</p>
+<p>そう聞けばカメラが疑わしく、実際カメラにも問題はありました。けれども上の3つの数字は、別のことを語っています。新しい写真を1枚足すたびに、これまで撮った写真を最初から全部保存し直していた日記のことです。</p>
+<h2>引き出しひとつの日記</h2>
+<p>iPhoneはどのアプリにも、設定をしまっておくための小さくて便利な場所をくれます。値と名前を渡せば、代わりにファイルへ保存してくれます。「ダークモード：オン」のようなもののために作られた場所です。</p>
+<p>Sekkiは、日記をまるごとそこに入れていました。すべての食事の記録がひとつのリストに入り、そのリストを文字に変えて、ひとつの名前で保存します。食事の記録には写真も含まれていました。写真へのリンクではありません。写真そのものを、記録の中に文字として書き出していたのです。画像を文字で書くと、およそ3分の1大きくなります。</p>
+<p>初日はこれで動きます。初日のリストには、記録が3つしかありません。</p>
+<p>食事を保存するたびに、アプリは写真も含めてリスト全体をもう一度文字に変え、スマホはファイル全体を書き直していました。4か月目に昼ごはんを保存すると、1か月目の朝ごはんまで書き直すことになります。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/numbers.png" alt="1台のスマホから取った3つの数字" loading="lazy"><figcaption>これを直したコミットから取りました。古いコピーについては、この下で説明します。</figcaption></figure>
+<p>370.8 MBが、そのファイルです。313.8 MBは、その古いバージョンのコピーでした。以前、ホーム画面のウィジェットから読めるように、日記を共有の場所へ移したことがあります。移すコードは古いデータを向こうへ写したあと、元のほうを消していませんでした。そのコピーを読むものは何もなく、本物の日記に迫る大きさのまま、スマホの中に居座っていたのです。</p>
+<p>1.89 GBは、保存の代金でした。370 MBの文字を書くには、記録と、その中の写真と、組み立てている途中の文字を、すべて同時にメモリに載せておかなければなりません。</p>
+<h2>写真はもう小さくしたはずだった</h2>
+<p>おかしなことに、写真の大きさにはもう手を付けていました。7月14日、友だちへアップロードする前に写真を縮めるようにしたのです。長いほうの辺を1024ピクセルにし、圧縮も強くしました。そのコミットのメモには、送る量が10分の1から20分の1になったとあります。</p>
+<p>それは、ネットワークを通るほうのコピーでした。アプリが自分用に取っておくほうは元の大きさのままで、しかもカメラは、そのスマホで撮れるいちばん大きいサイズに設定してありました。直しているときに書いたコードのコメントによれば、4800万画素のカメラを積んだスマホでは、1枚が10 MB近くになることもありました。</p>
+<p>つまり私は、旅の荷物だけを軽くして、家に置いてある荷物はそのままにしていたわけです。</p>
+<h2>落ちる瞬間</h2>
+<p>ファイルのことと並べてみると、落ちた理由が見えてきます。食べ終わったお皿を撮る。アプリが食事を保存する。保存とは何百MBも書き直すことで、そのあいだメモリは2 GBへ向かって上がっていく。どこかでiOSが、使いすぎだと判断してアプリを止めます。</p>
+<p>その証拠も、スマホの中にありました。日記のファイルの横に、書きかけの一時ファイルがいくつもあったのです。スマホは新しい内容をまず別の場所に書き、最後に入れ替えます。残っていたのは、始まったのに終わらなかった保存でした。入れ替える前に、アプリがいなくなっていたからです。</p>
+<p>同じコミットでは、本物のカメラのバグも直しました。つながっていないカメラ出力から写真を撮ろうとすること、シャッターの処理中にもう一度押されること、設定が同時に複数の場所から変えられること。どれがどの終了の原因だったかは、記録からはわかりません。ただ、アプリを使うたびに日ごとに悪くなっていったのは保存のほうで、私がここに書いているのもそのことです。</p>
+<h2>写真を外に出す</h2>
+<p>直し方は、写真を記録の一部として扱うのをやめることでした。いまは写真1枚ごとに自分のファイルがあり、名前は日付と食事、それに食べる前か後かから作ります。2026-09-10_lunch_before.jpg のような名前です。記録が持つのはその名前だけです。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/per-save.png" alt="1回の保存で書く量の、前といま" loading="lazy"><figcaption>大きさは、アプリ自身の記録の形から出しました。9月より前はカメラが最大サイズで撮っていたので、本物の写真はふつう、この見本よりずっと大きいものでした。</figcaption></figure>
+<p>前の費用は、これまでに撮ったすべての写真とともに増えていきます。新しい費用は、写真1枚と名前のリストひとつ分で、リストは小さいままです。アップデート後の最初の起動で、すでにある写真はすべて、圧縮し直すことなくそれぞれのファイルに出され、忘れられていたコピーは消されました。</p>
+<p>新しい写真は一辺2048ピクセルで保存します。カメラも、4800万画素ではなく、それを作れるいちばん小さいサイズで撮るようになりました。</p>
+<h2>3つの手順を、この順番で</h2>
+<p>写真をファイルに出すと、新しい問題が生まれます。それまでの保存はひとつの出来事でした。起きたか、起きなかったかです。いまは写真のファイルと、それを指すリストがあり、アプリはそのあいだで止まるかもしれません。</p>
+<p>そこで、保存は決まった順番で行います。まず新しい写真のファイルを書く。次にリストを新しいものに入れ替える。そのあとで初めて、もう何にも指されていないファイルを消します。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/steps.gif" alt="保存の3つの手順と、それぞれの途中でアプリが落ちたときに残るもの" loading="lazy"><figcaption>いまの保存の順番です。日記を書くコードから描きました。</figcaption></figure>
+<p>1つめの途中で止まれば、古いリストは手つかずで、古い写真を指したままです。新しい写真は誰も参照しない迷子のファイルになり、次のときに片づけられます。2つめの途中で止まれば、古いリストか新しいリストのどちらかが、完全な形で残ります。入れ替えは1回の置き換えだからです。どちらのリストに出てくる写真も、まだ何も消していないので、すべて手元にあります。3つめの途中で止まれば、新しい日記と、いくらかの残りものがあります。</p>
+<p>リストが、存在しない写真の名前を挙げている瞬間はありません。写真のファイルをどうしても書けないときは、昔のやり方で記録の中に写真が残り、失敗はログに書かれます。食事の記録が、何もないものを指したまま残ることはありません。</p>
+<h2>大きな修正が直さなかったもの</h2>
+<p>これで終わりだったと言いたいところです。実際には、3か月続く小さな作業の始まりで、その多くは同じ重さが別の場所に顔を出したものでした。</p>
+<p>最初のものは、元のバグと同じくらい危ないものでした。11月3日、保存した日記の読み込みに失敗すると、アプリが空の日記で始まることに気づきました。すると次の保存が、その空の日記を本物の上に書いてしまいます。それがまさにいつ起きるかを、コミットは指摘しています。日記の保存のしかたを変えるアップデートの直後です。私は9月に、ちょうどそれをしたばかりでした。いまは、読めない日記は上書きせず、別の名前を付けて新しいファイルの横に残しておきます。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-photos-inside-the-json/img/after.png" alt="9月から11月までの、そのあとに続いた修正" loading="lazy"><figcaption>ほとんどは、重い作業を、画面を描く部分から外へ移すものです。</figcaption></figure>
+<p>残りは、失うことではなく固まることについてでした。アプリには、画面を描いて指に反応する作業の列がひとつあります。遅いものをその列に置くと、アプリ全体が止まります。Sekkiは、そこに遅いものをたくさん置いていました。11月6日には、アプリのロック、写真ライブラリへの保存、食事の分析をそこから外し、マス目を描き直すたびに元の大きさの写真を開いてサムネイルを作るのもやめました。11月7日には日記の保存を専用の列に移し、アプリはいま、待っている保存を終えてからバックグラウンドに入ります。11月20日には、何も言わずに失敗していた保存や同期の処理を見つけ、それぞれが記録を残すようにしました。習慣の記録が読めないと、空の状態から始まって、その空をiCloudに同期してしまうこともありえたのです。</p>
+<p>11月28日に移したのは、最後に残った大きな仕事、あなたが自分で始める写真の処理です。撮ったばかりの2048ピクセルの写真に日付のスタンプを焼き込むこと、アルバムから選んだ4800万画素の写真を縮めること、できあがりの画像を圧縮すること。どれも、食事を1回記録するたびに、あの同じ列で動いていました。</p>
+<p>12月6日には、前のバージョンから届いていたクラッシュの報告を読みました。どれも、そのころにはもう変えてあったコードで起きたものでした。写真ライブラリへの保存、アプリのロック、食事の分析です。</p>
+<h2>いま、食事1回にかかるもの</h2>
+<p>いまは食事を保存すると、写真1枚と短い名前のリストを、画面とは離れたところで、どこで止まっても大丈夫な順番で書きます。写真は、数えられるファイルです。日記は、読めるリストです。</p>
+<p>忘れられていたコピーはもうありません。日記の横にたまっていた一時ファイルは、保存が途中で切れたことをスマホなりに知らせるものでした。新しい順番では、困るような残りものは出ません。1年分の昼ごはんがたまったあとに<a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-ja">Sekki</a>を開いても、今日の分を保存する手間は、最初の1回とほぼ同じです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

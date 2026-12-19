@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/">
+<title>眠っているあいだに終わらされたアプリ</title>
+<meta name="description" content="7月、アプリのデータについて「このリスクは取らない」と書き残しました。ところが既定値がとっくにそのリスクを取っていて、誰も使っていないときにアプリを終わらせていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="眠っているあいだに終わらされたアプリ">
+<meta property="og:description" content="7月、アプリのデータについて「このリスクは取らない」と書き残しました。ところが既定値がとっくにそのリスクを取っていて、誰も使っていないときにアプリを終わらせていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "眠っているあいだに終わらされたアプリ", "description": "7月、アプリのデータについて「このリスクは取らない」と書き残しました。ところが既定値がとっくにそのリスクを取っていて、誰も使っていないときにアプリを終わらせていました。", "datePublished": "2027-02-28", "dateModified": "2027-02-28", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/mochimo-killed-in-its-sleep/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/" hreflang="es">Español</a></nav>
+<article>
+<h1>眠っているあいだに終わらされたアプリ</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-28">2027年2月28日</time></p>
+<p>たいていのクラッシュには目撃者がいます。何かをタップしたら画面が固まり、アプリが消える。そのとき何をしていたかは本人がわかっています。今回の話のクラッシュは、スマホがポケットの中にあるときに起きます。アプリは画面に出ていません。その日は一度も開かれていないかもしれません。システムが静かに起動し、眠らせ、そして終わらせます。</p>
+<p>あとに残るレポートには、0xdead10ccというコードが入っています。文字と数字を声に出して読むと「dead lock」になります。ファイルのロックを握ったまま眠りに入ったためにアプリが終了させられたとき、Appleが使うコードです。</p>
+<p>私のアプリは<a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-ja">Mochimo</a>といいます。小さなキャラクターとおしゃべりしながらつける日記です。11月のあいだに、このレポートが3つ、3つの違うバージョンから届きました。原因は、日記のデータを危ない場所へは移さないという、7月に自分で下して書き残した決定にありました。データはそれでも移っていたのです。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/asleep.gif" alt="アプリが共有フォルダで日記を開き、眠らされ、終わらされる様子" loading="lazy"><figcaption>レポートに書かれていることを4段階で描いた図です。</figcaption></figure>
+<h2>断ったはずのリスク</h2>
+<p>7月29日、アプリにホーム画面とロック画面用のウィジェットがつきました。キャラクターと、そのせりふをひとつ表示するだけのものです。</p>
+<p>そのせりふをウィジェットがどう受け取るかには気をつけました。コミットには、ウィジェットは何も判断しないと書いてあります。文はすべてアプリが書き、ウィジェットが取れる場所に置いておき、ウィジェットは描くだけです。キャラクターが何を言うかを2か所で決めていると、遅かれ早かれ違うことを言い出し、ひとりのキャラクターではなくなってしまいます。</p>
+<p>ウィジェットが何かを受け取るには、アプリとウィジェットの両方が手を伸ばせる場所が必要です。iPhoneではそれが共有フォルダで、両方に同じ権限を与えると手に入ります。私はそうして、小さな設定ファイルをひとつ置きました。</p>
+<p>日記そのものには手をつけず、その理由を書き残しました。ウィジェットに日記を読ませるには、データベースを共有フォルダに移さなければなりません。それは、すでにアプリを使っている人たちのデータを動かすということです。コミットはこう結んでいます。ウィジェットを足すために取るほどのリスクではない、と。</p>
+<h2>権限がしたこと</h2>
+<p>日記を動かすコードは書いていません。そして、日記をどこに置くかを指定するコードも書いていませんでした。</p>
+<p>アプリが使っている保存の仕組みには、それを決める設定があり、私は既定値のままにしていました。この既定値についてのAppleの説明は一文だけです。アプリの第一のグループコンテナを保存場所のルートとして使うようシステムに伝える、とあります。グループコンテナとは共有フォルダのことです。7月29日より前、このアプリにそれはありませんでした。その日からはあったので、日記はそこに作られました。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/where.png" alt="3つの図。7月の計画、日記が実際にあった場所、いまの場所" loading="lazy"><figcaption>真ん中の列は11月27日の診断です。コードの上で左の列と違うのは、既定値ひとつだけです。</figcaption></figure>
+<p>つまり、ウィジェットは計画どおり日記を一度も読まず、日記は共有フォルダの中で、ウィジェットが読む小さなファイルの隣に置かれていました。機能はないのに、リスクだけを引き受けていたわけです。</p>
+<h2>3つのレポート</h2>
+<p>目に見えておかしくなったところはありませんでした。アプリはいつもどおりに開き、いつもどおりに保存していました。</p>
+<p>共有フォルダには、アプリ自身のフォルダにはない決まりがひとつあります。ほかのプログラムも手を伸ばせる場所なので、眠っているアプリがそこのデータベースのロックを握り続けることを、システムは許しません。握ったまま眠ったアプリがあれば、ほかの誰かがそのファイルを必要としているかどうかを待って確かめたりはしません。アプリを終わらせます。</p>
+<p>ふつう、眠りに入るときのアプリはロックを握っていません。データベースを開くのは起動したときで、一秒もかからず、誰かがスマホを置くよりずっと前に済んでいます。ただしiPhoneは、タップしたときに速く開くよう、前もって裏でアプリを起動しておくことがあります。そうやって起動されたアプリは、どの時点で眠らされてもおかしくありません。</p>
+<p>3つのレポートのうちひとつは、まさにその瞬間を捉えていました。メインスレッドはアプリのいちばん最初の関数の中にいて、保存の仕組みを通り、データベースのコードに入り、日記を開いているところでした。そこから戻ってくることはありませんでした。アプリは裏で起動され、自分のデータを開いている途中で眠らされ、そのために終わらされたのです。</p>
+<h2>コードを読んでも見つからなかった</h2>
+<p>診断の2日前、11月25日に、アプリが落ちそうな場所を探して、丸一日かけて全体を読みました。その日はクラッシュレポートを見られなかったので、代わりにソースを読み、見つけたものを4回に分けて直しました。マイク、キャラクターの声、写真、取り込みです。</p>
+<p>今回のものは、読んで見つかるところにはありませんでした。あの日直したクラッシュは、どれも私が書いたものの中にありました。これは私が書かなかったもの、誰も選んでいない保存場所の中にありました。アプリの全行を読んでも、既定値は目に入りません。既定値には行がないからです。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/dates.png" alt="2026年7月から11月までの5つの日付" loading="lazy"><figcaption>コミットの記録から。青い点がコードを読んだ日で、レポートを読む2日前です。</figcaption></figure>
+<p>11月27日にはレポートが手元にあり、クラッシュそのものの修正は引数ひとつでした。保存の準備をする場所で、グループコンテナは「なし」だと書くようにしたのです。日記はアプリ自身のフォルダで開かれます。ほかのプログラムは手を伸ばせず、眠りについての決まりも当てはまりません。</p>
+<p>残ったのは、7月に断ったはずのことでした。いまや共有フォルダの中に日記があり、それを移さなければなりません。</p>
+<h2>データベースは4つでひとつ</h2>
+<p>日記はひとつのファイルだと思いたくなります。実際はひとそろいです。本体のファイル、動いているあいだデータベースが使うお供のファイルが2つ、そして大きな値をしまう隠しフォルダがひとつ。このアプリではそこに写真が入ります。4つのうち3つを移したところで何かに止められたら、移した先にあるのは少し小さな日記ではありません。壊れた日記です。</p>
+<p>だから、移すなら全部か、何も移さないかのどちらかです。ひとそろいに属するものをすべて集め、ひとつずつ移します。どれかひとつでも失敗したら、すでに移したものを元に戻し、その回はこれまでの場所で日記を開きます。記録はいつもどおり見えます。次に起動したとき、また試します。</p>
+<p>起動のたびに動くので、二度目に動いたときのことも考えておく必要があります。アプリ自身のフォルダにもう日記があれば、何にも触れません。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/move.png" alt="3つの場合の、移す前と後のフォルダの中身" loading="lazy"><figcaption>移すときのルールをスクリプトに写し、中身のない代わりのファイルで動かしました。初回の起動、2回目の起動、ひとつだけ妨げられた起動です。</figcaption></figure>
+<p>コミットには、出す前に一時フォルダで試したと書いてあります。ひとそろいは移り、共有フォルダのほかのファイルは残り、二度目は何も変わらない、と。上の表は、その確認をこの記事のためにもう一度行い、妨げられた場合を加えたものです。</p>
+<h2>まだ見ていないこと</h2>
+<p>そのコミットの最後には、ここでも繰り返しておくべき一文があります。更新したあとの実際のスマホで、これまでの記録がちゃんと見えるかどうかは、人が確かめなければならない。確かめたという記録は手元にありませんし、0xdead10ccのレポートが止まったという記録もありません。修正はバージョン2.3.2に入りました。そのリリースノートには、アプリが突然閉じることがあり、もう起きないはずだとだけ書いてあります。</p>
+<p>言えることはもっと狭い範囲です。保存の準備は、もう場所を既定値に任せていません。名指ししています。そしてウィジェットは、最初に意図したとおり、いまも小さなファイルをひとつ読むだけです。</p>
+<p><a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-ja">Mochimoは無料でダウンロードできます</a>。目標3つまではProなしで使えます。7月の私は、リスクとは人のデータを動かすことだと思っていました。データは初めから危ない場所にあり、動かすことが抜け出す道でした。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

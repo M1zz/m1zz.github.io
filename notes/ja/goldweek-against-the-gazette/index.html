@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-against-the-gazette/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-against-the-gazette/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-against-the-gazette/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-against-the-gazette/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-against-the-gazette/">
+<title>45か国の祝日を官報と突き合わせた</title>
+<meta name="description" content="祝日はルールで計算するものだと思っていました。シンガポールの1日のずれをきっかけにアプリの全部の国を見直すと、間違いの多くは、私が読んでいなかった発表でした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/goldweek-against-the-gazette/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="45か国の祝日を官報と突き合わせた">
+<meta property="og:description" content="祝日はルールで計算するものだと思っていました。シンガポールの1日のずれをきっかけにアプリの全部の国を見直すと、間違いの多くは、私が読んでいなかった発表でした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/goldweek-against-the-gazette/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "45か国の祝日を官報と突き合わせた", "description": "祝日はルールで計算するものだと思っていました。シンガポールの1日のずれをきっかけにアプリの全部の国を見直すと、間違いの多くは、私が読んでいなかった発表でした。", "datePublished": "2027-02-25", "dateModified": "2027-02-25", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/goldweek-against-the-gazette/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/goldweek-against-the-gazette/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/goldweek-against-the-gazette/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/goldweek-against-the-gazette/" hreflang="es">Español</a></nav>
+<article>
+<h1>45か国の祝日を官報と突き合わせた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-25">2027年2月25日</time></p>
+<p>シンガポールでは、2027年のディーパバリは10月28日の木曜日です。11月8日まで、私のアプリでは金曜日になっていました。</p>
+<p>1日くらい、と聞こえるかもしれません。でもこのアプリは、祝日と週末をつなぐ休暇1日を見つけるためのもので、ここではその1日のずれが答えを消してしまいます。祝日が金曜なら、提案することは何もありません。連休はもうできているからです。祝日が木曜なら、金曜こそ、このアプリが指さすためにある日です。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-against-the-gazette/img/week.gif" alt="2027年10月の最後の週。祝日が金曜の場合と、木曜で金曜に休暇を取る場合" loading="lazy"><figcaption>同じ週です。私のアプリに入っていた形と、発表された形。</figcaption></figure>
+<p>私は <a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek</a> を作っています。休暇の残りを数え、1日休むと祝日がどこでいちばん長く伸びるかを見せる iPhone アプリです。アプリの正しさは、祝日の一覧の正しさを超えられません。そして今年の大半、私はその一覧がどこから来るのかを勘違いしていました。</p>
+<h2>祝日は算数に見えた</h2>
+<p>祝日の多くは、本当に計算で出せます。クリスマスは12月25日。イースターには公式があり、聖金曜日はその2日前です。旧正月は中国の暦に従っていて、その暦は iPhone がもう知っています。祝日が日曜に当たると休みを月曜へ移す国も多く、それも書き表せるルールです。</p>
+<p>だからそのとおりに作りました。どの国もルールのひとまとまりで、日付が違っていれば、どのルールを間違えたのかを探しました。</p>
+<p>しばらくは、それでうまくいきました。9月29日には4か国分をまとめて直しています。韓国は2023年に法令を変え、クリスマスが土曜に当たったときも振替休日が出るようになりました。韓国では祝日が二つ同じ日に重なることもあり、そのときも振替があります。日本の振替休日は、祝日でない日に行き当たるまで先へ進みます。どれも私が単純に書きすぎていたルールで、直すとはルールを良くすることでした。</p>
+<p>同じコミットに、ひとつだけ毛色の違うものが混じっていましたが、私はあまり気に留めませんでした。中国の休日は毎年、国務院が発表するもので、どんな公式からも出てきません。私は2024年から2026年までの通知を打ち込み、それより先の年については、日付がまだ確定していないとカレンダーに表示させました。</p>
+<p>その5日後、中国がその理由を見せてくれました。長い連休を作るために、政府は特定の土曜と日曜を出勤日に定めます。私のアプリはそれを普通の週末として扱っていました。人が席に着いていなければならない日を、提案でも休暇の計算でも休みと見なしていたのです。</p>
+<p>そのとき、アプリがそういう扱いをする国は中国だけでした。私はそこで止まりました。</p>
+<h2>シンガポールからのメッセージ</h2>
+<p>11月に、シンガポールの2027年の日付について連絡をくれた人がいました。</p>
+<p>シンガポールも、一覧を発表する国です。人材開発省は2027年の日付を6月18日に出していました。私の表は2026年で終わっていたので、2027年については計算に頼ります。イスラム暦やヒンドゥー暦に従う祝日では、計算は推定にすぎません。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-against-the-gazette/img/singapore.png" alt="2027年のシンガポールの祝日三つ。計算した日付と発表された日付が並ぶ" loading="lazy"><figcaption>どれも1日ずつずれています。</figcaption></figure>
+<p>ハリラヤ・プアサは1日早く、ディーパバリは1日遅くなっていました。ハリラヤ・ハジも1日早く出ていました。害がいちばん少なかったのはこれです。計算上の日付が日曜で、アプリは日曜の代わりに月曜を休みにするからです。</p>
+<p>その日付は5か月近く前から公開されていました。ルールを間違えたのではありません。一覧を読みに行かなかっただけです。</p>
+<p>そうなると、問いが変わります。シンガポールの一覧が出ていたのに見落としていたのなら、もう発表されているのに私がまだ当て推量をしているものは、ほかに何があるのでしょう。</p>
+<h2>その夜、すべての国を</h2>
+<figure><img src="https://m1zz.github.io/notes/goldweek-against-the-gazette/img/audit.png" alt="11月8日の夜11時47分から翌日の夜11時5分までのコミット5件" loading="lazy"><figcaption>時刻はコミットのものです。</figcaption></figure>
+<p>シンガポールの修正が入ったのは夜11時47分です。14分後に、残り全部についてのコミットが続きます。45か国すべての2026年と2027年を、公開されている祝日データ二つと比べ、私のアプリと食い違うところは、その国の政府の発表まで行って、どちらが正しいのかを確かめました。</p>
+<p>出てきたものに、出どころ以外の共通点はほとんどありません。中国は2027年分を、出勤する週末も含めて発表していました。韓国は2026年から労働節を祝日にし、週末に当たれば振替があります。台湾は、翌年の1月1日が土曜なら12月31日が休みになります。チリとコロンビアには、週末の隣に休みを足したり動かしたりする法律がそれぞれありました。南アフリカは11月4日を地方選挙のための祝日と定めていました。</p>
+<p>どれも計算では出せません。ひとつひとつが誰かの下した決定で、私が見つけられたはずの通知や法律に書かれていました。</p>
+<p>いちばんよく思い出すのは、逆向きの間違いです。アイルランドで祝日が週末に当たったとき、私のアプリは、多くの国がするように休みを次の平日へ移していました。アイルランドの法律はそうなっていません。その日の分として、有給の休み1日や割増賃金などを受け取る権利があるとし、どれにするかは雇い主に任せています。私は、整ったルールを、それを持たない国に当てはめていたのです。アプリは、雇い主に与える義務のない月曜の休みを、人に渡していました。</p>
+<h2>19のうち11</h2>
+<p>次の晩は、地域68か所について同じことをしました。痛かったのはスペインです。</p>
+<p>スペインでは、自治州がそれぞれ祝日の一部を自分で選び、全体の一覧が毎年10月に官報に載ります。知ってはいました。9月にスペインを加えたときのコミットには、2026年の表は官報のものだと書いてあります。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-against-the-gazette/img/spain.png" alt="スペインの19の地域。それぞれについて、私の2026年の表に足した日と消した日" loading="lazy"><figcaption>緑は私の表になかった祝日、オレンジは私が作り出していた祝日です。</figcaption></figure>
+<p>19地域のうち11が、官報と合っていませんでした。15日分が抜け、あってはならない日が2日入っていました。マドリードには11月2日も12月7日もありませんでしたが、2026年はどちらも月曜です。首都の三連休を二つ、アプリは知らなかったことになります。バレンシアには、その年は祝日ではない聖木曜日が入っていて、祝日である3月19日がありませんでした。</p>
+<p>最初の表がどこから来たのか、私には言えません。コミットは官報だと言い、表はそうではないと言っています。言えるのは、二度めは官報の本文をコードの横に開いて作業し、2027年の表も同じ日に入ったということです。</p>
+<p>オーストラリア、スコットランド、アメリカの二つの州にも、もっと小さな抜けがありました。スコットランドには、2026年6月にワールドカップのための祝日がありました。</p>
+<h2>カレンダーを読むテスト</h2>
+<p>表を直すのは一日仕事でした。私が欲しかったのは、一覧から5か月遅れているのにそれに気づかない、ということが二度と起きないようにすることです。</p>
+<p>そこで、一覧がいつ出るのかを知っているテストができました。</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-against-the-gazette/img/seasons.png" alt="五つの国の発表時期と、表がなければテストが失敗しはじめる月" loading="lazy"><figcaption>オレンジの線が、テストが最初に文句を言う月です。</figcaption></figure>
+<p>アプリが毎年の発表に頼っている五つの国と地域が対象です。それぞれについて、発表の時期が終わる月を書き留めました。その月からは、翌年の表がまだ空ならテストが失敗し、どの国のどの年なのかを言います。</p>
+<p>テストは普通、今日の日付を見てはいけないことになっています。誰もコードに触っていないのに、ある日は通り、次の日は落ちるようになるからです。このテストはわざとそうしています。確かめたいのがまさに、私が何もしないあいだに時間が過ぎていくことだからです。</p>
+<h2>誰も早くは発表できない日</h2>
+<p>決まった時期のない祝日もあります。韓国の2026年の地方選挙の日は一度きりのもので、5月の私のコミットのひとつが、それを6月4日から6月3日に直しています。政府は、数週間前になって休日を定めることもあります。</p>
+<p>アプリの新しいバージョンが人に届くまでには何日もかかります。そこで11月2日からは、新しいバージョンなしでも訂正を送れるようにしました。国や地域ごとに、日を足すことも、消すことも、名前を変えることもできます。iPhone はアプリを開いたときにそれを受け取ります。確認は多くても12時間に1回で、オフラインなら最後に受け取ったものを使い続けます。</p>
+<p>それに、私を待つ必要もありません。5月からは、自分の祝日を足すことも、私の入れた祝日をどれでも隠すこともできます。</p>
+<h2>いまの一覧</h2>
+<p>計算できるものは、いまも計算しています。イースターはもう長いこと発表を必要としていません。ただ、政府が日付を発表するところでは、アプリは発表された表を載せ、その横のコードには、どの通知から取ったのかが書いてあります。まだ発表されていない年は、カレンダーがそう伝えます。</p>
+<p>点検で見つかった間違いは、両方向にありました。私の表になかった日もあれば、私がこしらえた日もありました。こしらえたほうが悪いと思います。自分のものではない月曜の休みを当てにして、予定を立てる人がいるかもしれないからです。</p>
+<p><a href="https://m1zz.github.io/Goldweek/en/?ct=blog-ja">Goldweek は無料でダウンロードできます</a>。休暇の記録にお金はかかりません。シンガポールはたいてい6月に翌年の一覧を発表します。来年の8月までに私が2028年を打ち込んでいなければ、シンガポールの名前が付いたテストがひとつ、赤くなります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

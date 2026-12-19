@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/">
+<title>バックアップを消しかねなかったバックアップ</title>
+<meta name="description" content="グルメ日記アプリの安全策には、どれにもひとつずつ、守るはずのものを壊してしまう道がありました。11月、私はその道を探しに行きました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="バックアップを消しかねなかったバックアップ">
+<meta property="og:description" content="グルメ日記アプリの安全策には、どれにもひとつずつ、守るはずのものを壊してしまう道がありました。11月、私はその道を探しに行きました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RestaurantMap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "バックアップを消しかねなかったバックアップ", "description": "グルメ日記アプリの安全策には、どれにもひとつずつ、守るはずのものを壊してしまう道がありました。11月、私はその道を探しに行きました。", "datePublished": "2027-02-21", "dateModified": "2027-02-21", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/restaurantmap-do-not-delete-what-you-cannot-read/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RestaurantMap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Insaeng Matjip", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755934548"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/restaurantmap-do-not-delete-what-you-cannot-read/" hreflang="es">Español</a></nav>
+<article>
+<h1>バックアップを消しかねなかったバックアップ</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-21">2027年2月21日</time></p>
+<p>11月2日まで、私のアプリは、起動時に自分のデータベースを開けないと、それを削除していました。ファイルをひとつ残らず。それから空の新しいものを作り、何事もなかったように続けていました。痕跡は、アプリのログの一行だけです。先頭に警告マークが付いていて、この操作は取り消せない、と書いてありました。</p>
+<p>そのコードは、一年近くそこにありました。上のコメントに理由が書いてあります。アップデートで保存データの形が変わり、古いファイルが読み込めなくなったら、まったく起動しないよりは、まっさらから始めるほうがいい。内側から見れば、修正に見えます。外側から見れば、グルメ日記を開いたら空っぽだった、ということです。</p>
+<p>私は <a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-ja">Insaeng Matjip</a> を作っています。食べに行った店の地図であり、日記です。訪問も評価も写真もメモも、すべてスマートフォンの中にあり、有料プランなら iCloud にまとめてバックアップできます。これは11月に、記録が失われうる道をひとつ残らず探してコードを読んでいったときの話です。見つけてみると、そのほとんどが、記録を守るために作ったものの中を通っていました。</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/paths.png" alt="記録が失われうる八つの道と、それぞれをふさいだ日" loading="lazy"><figcaption>どの行も、穴をふさいだときのコミットメッセージかコードのコメントから取ったものです。</figcaption></figure>
+<h2>読めないものを消さない</h2>
+<p>最初の修正がいちばん単純でした。11月2日、開けないデータベースを削除するのをやめ、脇へ移すようにしました。ファイルは時刻を名前にした別のフォルダに入り、アプリはその隣に新しい保存場所を作ります。</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/quarantine.png" alt="開けないデータベースをアプリがどう扱ったか。11月2日の前と後" loading="lazy"><figcaption>11月2日のコミットをはさんだ、前後の起動コードからです。</figcaption></figure>
+<p>新しい保存場所すら作れないとき、アプリはその起動のあいだだけ、メモリ上の一時的な保存場所で動きます。これも以前は黙って行われていました。いまは、開いたときに一度だけ伝えます。「保存した記録は削除されていません。いま追加する内容は保存されないので、アプリを閉じて、もう一度開いてください。」</p>
+<p>日付が変わってすぐ、同じ間違いをもっと小さな場所で見つけました。このアプリでは料理の種類を自分で足すことができ、その一覧は別に保存されています。一覧を読めないと、アプリは空の一覧から始め、次に保存するとき、その空の一覧が読めなかったほうを置き換えていました。一覧の保存形式を変えるアップデートが一度あれば、それで十分だったのです。いまは、読めなかったものを別の名前で脇に取っておくので、次の保存で消えることはありません。</p>
+<p>この二つのコミットには、きっかけが書かれていません。3週間後の次の作業には、書いてあります。</p>
+<h2>消えてしまう道を探して読む</h2>
+<p>11月25日の朝、それをアプリ全体にわたって、きちんとやりました。そこから生まれたコミットの一行めが、そのまま語っています。実際のクラッシュレポートは読めなかったので、これはコードを読んで見つけたものだ、と。アプリがクラッシュしうる場所が並び、その後に、別の一覧があります。見出しは「記録が消える場所」です。</p>
+<p>いちばんひどかったのは、バックアップからの復元でした。復元は三つのことをし、そのたびに保存していました。まず、スマートフォンにあるものを全部削除して保存。次に、バックアップの記録を追加して保存。それから、写真を付けて保存。二つめが失敗したら、つまりバックアップのファイルが壊れていたり、空き容量がなくなったりしたら、一つめはもう保存されたあとです。「復元」をタップした結果、手元には何ひとつ残らないことになります。</p>
+<p>直し方は、削除と追加をひとつの変更にまとめ、保存を一度にすることでした。どこかで何かがうまくいかなければ、全体が取り消され、スマートフォンはタップする前とまったく同じ状態に戻ります。</p>
+<p>同じ一覧には、ほかにもありました。写真を古い保管場所から記録の中へ移す処理は、先に古いファイルを削除し、保存は最後に一度だけでした。いまは訪問ひとつごとに保存し、そのあとで初めて古いファイルを消します。それから、接続が切れて写真をダウンロードできなかったとき、復元はその写真を飛ばして先へ進んでいました。いまは、スマートフォンの中身に手を付ける前に止まります。</p>
+<h2>修正に穴があった</h2>
+<p>1時間15分後、その朝の修正をもう一度読み直すと、見落としが見つかりました。</p>
+<p>削除と追加は、一度の保存になりました。写真を付けるところは、まだ別の保存でした。そこで、空き容量が足りなくなりかけたスマートフォンを思い浮かべてください。大きな写真が真っ先に失敗するのは、まさにそういうときです。記録はバックアップから戻り、写真は戻らず、復元はそこで止まります。</p>
+<p>それだけでも困りますが、次のバックアップでもっと悪くなります。iCloud をきれいに保つため、バックアップは、どの訪問からも参照されなくなった写真を取り除きます。途中で終わった復元のあとでは、どの訪問も、どの写真も参照していません。だから、同じスマートフォンから次にバックアップをすると、iCloud の写真まで削除してしまいます。新しいスマートフォンなら、それが最後の一枚だったかもしれません。</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/restore.gif" alt="写真を付ける途中で容量が足りなくなる復元。以前のやり方と新しいやり方" loading="lazy"><figcaption>架空の例です。バックアップには店40軒と写真120枚、スマートフォンには店32軒と写真96枚があります。</figcaption></figure>
+<p>12時28分、写真も同じ一度の保存の中に入れました。記録と写真が一緒に全部入るか、何も入らないか。復元はそのどちらかです。</p>
+<h2>その日の午後</h2>
+<p>午後3時55分に三度めの作業があり、今度はバックアップのほうでした。</p>
+<p>一時的な保存場所を思い出してください。本物を開けないときに、アプリが代わりに使うものです。その状態では、スマートフォンは空に見えます。そこで「バックアップ」をタップすると、アプリは平気でその空っぽを iCloud の本物のバックアップの上にアップロードし、どこにも属さなくなった写真をすべて片づけてしまうところでした。復元は逆の形で壊れていました。完了したと言っておきながら、次にアプリを開くと全部消えています。一時的な保存場所に入れたものは、何ひとつ残らないからです。いまはどちらのボタンも、その状態では動くのを断り、先にアプリを起動し直すよう伝えます。</p>
+<p>同じことは、買ったばかりのスマートフォンでも起こりえました。アプリを入れ、設定を開き、「iCloud から復元」より先に「バックアップ」を押したときです。スマートフォンには何もないので、バックアップも何もないものになります。いまは、アプリがまず確かめます。スマートフォンに店がひとつもないか、バックアップにある数の半分に届かなければ、止まって尋ねます。</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-do-not-delete-what-you-cannot-read/img/ask.png" alt="バックアップを小さくする前にアプリが尋ねる言葉と、尋ねる条件" loading="lazy"><figcaption>警告の文はアプリの英語版そのままです。表は、バックアップのコードから写したルールです。</figcaption></figure>
+<p>道はもうひとつありました。アプリはバックアップを上書きする前に、古いバックアップを読みます。比べるためと、アップロード済みの写真を飛ばすためです。オフラインでその読み込みに失敗すると、アプリは「まだバックアップがない」と受け取り、そのまま進んでいました。いまは、読み込みに失敗すればバックアップを止め、置き換えてよいのは、本当に壊れているバックアップファイルだけです。古い写真を消すのも、新しいバックアップが全部保存されてからになりました。</p>
+<h2>つながったままの Mac で撮るスクリーンショット</h2>
+<p>一週間後の12月1日、私は Mac 版の App Store 用スクリーンショットを作っていました。スクリーンショット用のモードは、アプリのデータを消してサンプルの店で埋めます。どの言語でも同じ絵になるようにするためです。ところが Mac のテスト用ビルドでは、アプリが私自身の iCloud アカウントにつながっています。そこで消すと、消えるのは Mac の中身だけではありません。そのアカウントでサインインしているすべての機器から消えてしまいます。</p>
+<p>そこでサンプルの場面は、iCloud に決してつながらない一時的な保存場所で開くようにしました。スクリーンショットを撮ることが、誰かの本物の記録に触れることはもうありません。</p>
+<h2>いまの動き</h2>
+<p>データベースが開けなければ、削除せずに脇へ移し、そのことを伝えます。一覧が読めなければ、読めなかったものを取っておきます。復元はひとつの変更で、最後まで終わるか、スマートフォンを元のままにしておくかのどちらかです。バックアップは、一時的な保存場所からは動かず、尋ねずにバックアップを小さくすることもなく、切れた接続を空のアカウントと取り違えることもありません。</p>
+<p>この一覧に、働いているところを誰かが目にする機能はひとつもありません。全部うまくいけば、あったことにさえ気づかないでしょう。ちなみに、あの最初の削除に付いていた警告は正確でした。本当に取り消せなかったのです。だから、もうそこにはありません。</p>
+<p><a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-ja">Insaeng Matjip は最初の30店まで無料です</a>。iCloud バックアップは Pro に含まれます。新しいスマートフォンでバックアップに頼る前に、まず Restore(復元)をタップしてください。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

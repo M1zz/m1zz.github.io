@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-send-key/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-send-key/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-send-key/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-send-key/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-send-key/">
+<title>送信キーを足して、消して、戻すまでの9日間</title>
+<meta name="description" content="私のキーボードにできるのは、改行を打つことだけです。それで送信されるかどうかは、使っているアプリしだいです。その事実の上にある小さなキーは、12回も並びを変えました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-send-key/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="送信キーを足して、消して、戻すまでの9日間">
+<meta property="og:description" content="私のキーボードにできるのは、改行を打つことだけです。それで送信されるかどうかは、使っているアプリしだいです。その事実の上にある小さなキーは、12回も並びを変えました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-the-send-key/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "送信キーを足して、消して、戻すまでの9日間", "description": "私のキーボードにできるのは、改行を打つことだけです。それで送信されるかどうかは、使っているアプリしだいです。その事実の上にある小さなキーは、12回も並びを変えました。", "datePublished": "2027-03-03", "dateModified": "2027-03-03", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-the-send-key/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-send-key/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-the-send-key/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-send-key/" hreflang="es">Español</a></nav>
+<article>
+<h1>送信キーを足して、消して、戻すまでの9日間</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-03">2027年3月3日</time></p>
+<p>「送信ボタンがまたなくなりました。」</p>
+<p>この報告が届いたのは9月17日です。そのとおりでした。前の晩の10時59分に、私がそのキーを消していたのです。まさにそのコミットから作られた版が5.1.3でした。そのキーは9月8日に生まれたばかりでした。誰かが頼み、私が作り、一晩かけてより正直なものにして、それから、自分でもかなり気に入った1つのコミットで消しました。</p>
+<p>アプリは<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>といいます。キーが自分の言葉になるキーボードです。「Away」(不在)や「Tax ID」(税番号)をタップすると、保存した文章が今書いているところに入ります。普通のキーボードと並べて使い、地球儀のキーで切り替えます。</p>
+<p>これは、いちばん上の列にある1つのキーの話です。それが今までに12通りの並びに立つことになった理由の話です。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-send-key/img/row.gif" alt="いちばん上の列の右端、12通り" loading="lazy"><figcaption>9月8日から10月22日までの12通りの並びです。</figcaption></figure>
+<h2>私のキーにできること</h2>
+<p>最初の要望は短いものでした。文章はすぐ入れられたのに、そのあと送信ボタンが見つからない、という内容です。</p>
+<p>見つかるはずがありませんでした。私のキーボードには文章のキーがあって、改行キーがありませんでした。返信を入れたあと、地球儀を押して標準キーボードを待ち、そこで送信を押さなければなりません。文章のキーで節約した時間は、出ていくために使われていました。</p>
+<p>そこで9月8日、キーを足しました。ここに、キーボードを作るまで私が知らなかったことがあります。キーボードには、何かを送ることができません。アプリに「使っている人が改行キーを押しました」と伝える方法がないのです。私にできるのは、改行を1つ入れることだけです。メモで入るのと同じ文字です。ほとんどのチャットアプリは、その文字が届くと送信とみなします。そうでないアプリもあり、そこではただ行が変わります。</p>
+<p>アプリがキーボードに教えてくれることが1つだけあります。そのキーをどう呼んでほしいかです。送信、検索、開く、完了、次へ、あるいは特になし。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-send-key/img/names.png" alt="1つの改行に、4つの名前" loading="lazy"><figcaption>キーの名前はアプリから来ます。私のキーボードが入れるのは、いつも同じ文字です。</figcaption></figure>
+<p>そこで初日にルールを決めました。今もコードにコメントとして残っています。キーに名前をつけるのは私たちではない。アプリが送信と言えば、キーは送信になります。アプリが何も言わなければ、ただの矢印です。自分で「送信」と書いてしまえば、改行で送信されないアプリでは、その言葉が嘘になります。</p>
+<h2>正直にするための一晩</h2>
+<p>9月16日の夜、またそこに戻りました。設定のプレビューのキーボードと、ほかのアプリの中のキーボードが違って見えたからです。ほかのアプリでは、送信と削除と全消去のキーは、何かを打ってはじめて現れました。プレビューでは、いつも立っていました。コードの中の1つの条件が、それを分けていたのです。</p>
+<p>10時10分、いつも立っているようにしました。文字が出たときにキーが飛び出すと、列が跳ねます。しかも、送信できるということを前もって知ることができません。</p>
+<p>それで、すぐに新しい問題ができました。Safariの空の検索欄に、明るい色の「検索」キーがあって、押しても何も起きないのです。名前のあるキーは、名前のとおりに動きそうに見えます。そこで10時38分、空の欄では薄いグレーにしました。いつそうするかのルールは、自分で考えなくて済みました。欄が空のあいだ改行キーを使えなくするかどうかは、アプリがキーボードに伝えてきます。標準キーボードも、同じ合図で自分のキーを薄くしています。</p>
+<p>それから、なぜ私のアプリの中では矢印なのに、外では「検索」なのかと聞かれました。アプリの中には、キーボードを試す練習用の欄があります。本物のキーボードは、相手のアプリが言うとおりに描きます。そして私の練習用の欄は、何も言っていませんでした。10時50分、送信だと名乗らせました。そのキーで実際に送れるようにもしました。送信と書いてあるのに改行するだけのキーでは、自分のルールを自分の画面で破ることになるからです。</p>
+<p>40分で3つのコミットです。どれも、ひとつ前より慎重なものでした。</p>
+<h2>きれいな削除</h2>
+<p>10時59分、キーを消しました。</p>
+<p>そのコミットのメモは、短い2つの文で始まります。要望と、「何と呼んでも、いらない」。そのあとの理屈は、よくできています。このキーは最初から説明しにくいものでした。アプリによって、送信かもしれず、検索かもしれず、ただの改行かもしれません。だから相手に名前を聞き、名前があれば色をつけ、空の欄では押せないようにし、使えるアプリと使えないアプリがあるという注意書きを設定に足しました。そのすべてがあったのは、1つのキーが自分の仕事を確実にできなかったからです。</p>
+<p>「これを外せば、全部がまとめてなくなる」と書き、6つを並べました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-send-key/img/six.png" alt="取り除いた6つのこと、1日後に元に戻ったもの" loading="lazy"><figcaption>キーを消したコミットにあった一覧です。翌日のコミットが、そのすべての行を戻しました。</figcaption></figure>
+<p>入れるキーと直すキーだけになって列がすっきりした、それに送信は標準キーボードにある、とも書き足しました。</p>
+<p>最後のその一文は、最初の人の不満とそっくり同じで、それを理由として書いていました。8日でぐるりと一周して、気づいていませんでした。コードがとても簡単になったからです。</p>
+<p>報告は翌日に来ました。9月17日の午後11時55分、そのコミットを丸ごと元に戻し、最初に書くべきだった一文を書きました。ある人にはいらず、ある人にはなくてはならないキーだった、と。設定にスイッチをつけ、最初からオンにして戻しました。バージョン5.1.4に入りました。</p>
+<h2>では、どこに置くか</h2>
+<p>戻しても、何も決まりませんでした。問いが、置くかどうかから、どこに置くかに変わっただけです。</p>
+<p>いちばん上の列は、左にカテゴリのタブ、右に操作のキーがあり、右側は混み合ってきていました。9月22日、操作のキーを1つのXの中に畳みました。最初のタップで開くので、うっかり消すことはなくなります。2日後、Xを3つの点に変えました。Xは「閉じる」に見えるのに、これは逆にキーを増やすものだからです。</p>
+<p>これで送信は、1タップ遠くなりました。9月27日、外に出して、右端にいつも見える形で1つだけ立たせました。91分後、戻しました。畳んだ列から1つだけはみ出したキーは、まちがいに見えたからです。</p>
+<p>10月には、削除のキーで同じことが起きました。いつも見えるようにしてほしいという声があり、16日に外に出し、20日に戻しました。同じキーが列に2か所あることになったからです。コードには両方の行き来を記したコメントを残しました。次の要望を、前回と見比べて判断できるように。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-send-key/img/twelve.png" alt="12通りの並びを1つの表に" loading="lazy"><figcaption>各行がコミットです。最後の行の枠で囲んだSend(送信)は任意です。</figcaption></figure>
+<p>そして10月22日、中国語でメッセージが届きました。送信ボタンを二段目のメニューに入れないでほしい、と。文章を入れてすぐ送る人にとって、3つの点は毎回1タップ余分です。</p>
+<p>その人は正しく、1つだけ立つキーは変に見えると思ったときの私も正しかったのです。今度は選びませんでした。初期設定は畳んだままです。2つ目のスイッチ「Always show Send key」(送信キーを常に表示)ができて、そこに置きたい人のために、キーを引き出しの外に立たせます。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-send-key/img/drawer.png" alt="今のいちばん上の列" loading="lazy"><figcaption>今の初期設定です。外に残すように切り替えないかぎり、送信は3つの点の中にあります。</figcaption></figure>
+<h2>2つのスイッチ</h2>
+<p>こうして、1つのキーに2つのスイッチがあります。普段の私なら、これを失敗に数えます。設定というのは多くの場合、自分が決めなかったことを、使う人に渡したものだからです。</p>
+<p>今回は失敗だと思っていません。理由は、最初のあの限界です。もし私のキーに送信ができるなら、全員の列に置いて、その場所を守ったでしょう。でも、できません。その場所に見合うかどうかは、どのアプリで書くか、入れてすぐに送るかどうかで決まります。私にはそれがわかりません。スマホを持っている人にはわかります。</p>
+<p>取り消したいのは、消したときの自信です。あのコミットの理屈はよくできていて、そして私のコードについてのものでした。一覧の6つはどれも、私が世話をするものでした。送信ボタンを見つけられなかった人は、一覧のどこにもいませんでした。</p>
+<p>自分にとってこのキーがどこに立つといいかを見てみたければ、<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardは無料で試せます</a>。スイッチは設定の「Keyboard layout」(キーボードのレイアウト)にあります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

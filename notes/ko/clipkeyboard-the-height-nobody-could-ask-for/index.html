@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<title>시스템 키보드와 높이를 똑같이 맞췄더니 내 키보드가 나빠졌다</title>
+<meta name="description" content="아이폰의 키보드는 기본 키보드가 몇 pt 인지 물어볼 수 없습니다. 재는 길을 찾아 1pt 까지 맞췄고, 그 결과 제 키를 제가 눌러 놓았습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="시스템 키보드와 높이를 똑같이 맞췄더니 내 키보드가 나빠졌다">
+<meta property="og:description" content="아이폰의 키보드는 기본 키보드가 몇 pt 인지 물어볼 수 없습니다. 재는 길을 찾아 1pt 까지 맞췄고, 그 결과 제 키를 제가 눌러 놓았습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "시스템 키보드와 높이를 똑같이 맞췄더니 내 키보드가 나빠졌다", "description": "아이폰의 키보드는 기본 키보드가 몇 pt 인지 물어볼 수 없습니다. 재는 길을 찾아 1pt 까지 맞췄고, 그 결과 제 키를 제가 눌러 놓았습니다.", "datePublished": "2027-02-23", "dateModified": "2027-02-23", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="es">Español</a></nav>
+<article>
+<h1>시스템 키보드와 높이를 똑같이 맞췄더니 내 키보드가 나빠졌다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-02-23">2027년 2월 23일</time></p>
+<p>아이폰 15에서 기본 키보드는 세로 852pt 화면 중 336pt 를 차지합니다. 어느 앱이든 이 숫자를 알 수 있습니다. 키보드가 올라올 때마다 iOS 가 알려 주니까요. 이것을 알 수 없는 프로그램이 딱 한 종류 있는데, 다른 키보드입니다.</p>
+<p>저는 <a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드</a>를 만듭니다. 바로 그 다른 키보드입니다. 자주 치는 것을 저장해 두면 어느 앱에서나 누를 수 있는 키가 됩니다. 기본 키보드에서 이 키보드로 넘어올 때 둘은 같은 폰의 것처럼 느껴져야 합니다. 오랫동안 그렇지 못했습니다. 높이가 달랐고, 뜰 때 눈에 보이게 튀었습니다.</p>
+<p>얼마나 높아야 하는지를 정하는 데 8월 말부터 11월 중순까지 걸렸습니다. 그중 가장 덜 자랑스러운 대목은 답을 정확히 맞혔던 열 시간입니다.</p>
+<h2>없어진 바에서 온 숫자</h2>
+<p>높이는 상수 254였습니다. 옆의 주석이 셈을 설명합니다. 본문 영역 200, 거기에 아래쪽 바 54. 그 바는 한참 전에 없앴습니다. 바로 다음 함수의 주석에 그렇게 적혀 있었습니다. 바의 54pt 만 숫자 안에 남아 있었습니다.</p>
+<p>튀는 데에는 또 다른 까닭이 있었습니다. 저는 254를 iOS 가 나중에 적용해도 되는 우선순위로 얌전히 부탁하고 있었습니다. 그래서 iOS 는 먼저 자기가 고른 높이로 키보드를 세우고, 그다음에 제 부탁을 알아채고, 한 높이에서 다른 높이로 움직임을 넣었습니다. 키보드가 뜰 때마다 더 나은 높이가 잠깐 보였다가 제 숫자로 미끄러져 내려왔습니다.</p>
+<p>코드에는 이 현상을 막는다고 적힌 줄이 이미 있었습니다. 증상은 알고 있었고 원인은 못 찾은 상태였습니다.</p>
+<p>뒤쪽 절반은 쉽게 고쳤습니다. 단단히 요구하면 첫 배치가 곧 마지막 배치입니다. 앞쪽 절반에는 진짜 숫자가 필요했는데, 키보드에게는 물어볼 데가 없습니다.</p>
+<h2>장부</h2>
+<p>키보드는 기본 키보드를 잴 수 없습니다. 함께 오는 앱은 잴 수 있습니다. 앱은 보통 앱이라서, 앱 안의 입력칸을 누르면 기본 키보드가 올라오고 iOS 가 그 크기를 알려 줍니다.</p>
+<p>그래서 8월 30일에 앱이 그 크기를 앱과 키보드가 함께 읽는 작은 저장소에 적게 했습니다. 저는 이것을 장부라고 부릅니다. 화면 크기와 방향마다 한 줄씩 적습니다. 같은 폰도 눕히면 키보드가 전혀 다르기 때문입니다.</p>
+<p>장부는 믿을 수 없는 숫자를 받지 않습니다. 외장 키보드를 붙였을 때 뜨는 얇은 줄, 아이패드의 떠 있는 키보드, 화면의 5분의 1에 못 미치거나 5분의 3을 넘는 값. 그 검사 위에 이유를 적어 뒀습니다. 틀린 값을 적는 것은 안 적는 것보다 나쁩니다. 한번 들어가면 아무것도 그 값을 바꿔 주지 않으니까요.</p>
+<p>앱을 아직 열지 않은 사람은 장부가 비어 있으니, 키보드가 화면 높이로 어림합니다.</p>
+<p>이 가운데 어느 것도 제 눈으로 확인하지 못했습니다. 그날 시뮬레이터에서는 소프트웨어 키보드가 뜨지 않았고, 커밋 맨 끝에 그렇게 적혀 있습니다. 실기기 확인이 남았다고.</p>
+<h2>보이지 않던 85pt</h2>
+<p>그날 밤, iOS 26 의 아이폰 17 Pro 에서 제 키보드는 기본 키보드보다 89pt 높게 섰습니다. 손대기 전보다 더 틀려 있었습니다.</p>
+<p>원인은 iOS 26 이 하는 일이었습니다. 예전에는 남이 만든 키보드가 키보드를 바꾸는 지구본 키를 직접 그렸습니다. 이제는 시스템이 지구본과 마이크가 있는 줄을 직접 그립니다. 키보드의 뷰 아래, 뷰 바깥에요. 그 줄이 몇 pt 인지 키보드에게는 알려 주지 않습니다. 이런 여백을 묻는 보통의 방법은 사방 모두 0을 돌려줍니다.</p>
+<p>그래서 바깥에서 쟀습니다. 사파리 주소창이 어디에 서는지를 봤습니다. 314.6pt 를 요구하면 키보드 전체가 399.7이 됐습니다. 아무것도 요구하지 않으면 iOS 가 제 뷰에 268을 주고 전체는 353.0이 됐습니다. 차이는 두 번 다 85였습니다. 제가 무엇을 요구하든 그 위에 얹히는 상수입니다.</p>
+<p>장부에는 기본 키보드 전체의 높이가 적혀 있었고, 저는 그 전부를 제 몫으로 요구하고 있었습니다. 8월 31일 새벽 1시 31분에 85를 뺐습니다. 다시 재 보니 89pt 차이가 4pt 로 줄어 있었습니다.</p>
+<h2>정확히 맞았던 열 시간</h2>
+<p>다음 커밋은 같은 날 오전 11시 25분입니다. 인용 한 줄로 시작합니다. 키보드 높이가 너무 낮아졌다, 짜부라졌다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ko/rules.png" alt="8월 이틀 동안의 세 규칙을 세 기기에 돌린 표" loading="lazy"><figcaption>세 판의 규칙을 스크립트로 옮겨 돌렸습니다. 가운데와 오른쪽 칸은 그날 아침 적어 둔 표와 같습니다.</figcaption></figure>
+<p>그 아래 줄이 이 이야기 전체에서 제가 기억하는 문장입니다. 계산은 맞았는데 전제가 틀렸다.</p>
+<p>기본 키보드는 높이 전부를 키에 씁니다. 제 키보드는 그렇지 않습니다. 맨 위에 카테고리 줄을 먼저 얹고, 남은 자리를 단축어가 받습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ko/rows.png" alt="클립키보드의 카테고리 줄과 키" loading="lazy"><figcaption>앱 안의 키보드 미리보기에서.</figcaption></figure>
+<p>두 키보드에 같은 합계를 주면 제 쪽만 키 한 줄을 잃습니다. 폰을 든 사람에게는 한 줄보다 더 컸습니다. 전날까지 키보드가 89pt 나 높았으니, 그 전부가 사라지는 것을 방금 본 것입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ko/spend.png" alt="같은 폰에서 네 키보드가 높이를 쓰는 법" loading="lazy"><figcaption>852pt 화면. 가로선이 기본 키보드의 윗변입니다.</figcaption></figure>
+<p>그래서 규칙의 뜻을 바꿨습니다. 장부가 주는 값은 이제 제 키보드의 높이가 아닙니다. 기본 키보드가 키에게 주는 자리이고, 제 키도 같은 만큼을 받습니다. 카테고리 줄은 그 위에 얹습니다. 제 키보드는 딱 그 한 줄만큼 시스템보다 높아지고, 저는 그게 맞다고 정했습니다. 시스템 키보드에 없는 것을 그리고 있으니까요.</p>
+<p>울타리를 둘 둘렀습니다. 작은 폰에서도 단축어 여섯 개는 늘 보이게 하는 바닥, 그리고 입력하는 곳을 키보드가 덮지 않도록 화면의 55%에 둔 천장입니다.</p>
+<p>어림값도 같은 쪽으로 틀려 있었습니다. 장부가 빈 사람에게 화면의 36%로 어림했는데, 아이폰 네 기종의 실제 값을 나란히 놓으니 37.1%에서 41.3% 사이였습니다. 제 어림은 그 어느 것보다 낮았고, 그 사람들은 첫 순간부터 짜부라진 키보드를 보고 있었습니다. 지금은 39%입니다.</p>
+<h2>높이 세 칸과 죽어 있던 슬라이더</h2>
+<p>2주 뒤, 모두에게 맞는 높이 하나를 고르려는 일을 그만뒀습니다. 설정에 세 칸이 생겼습니다. '시스템과 같게'는 카테고리 줄을 키의 몫에서 덜어내 합계가 기본 키보드와 1pt 까지 같아지고, 그래서 키보드를 오갈 때 움직일 차이 자체가 없습니다. '표준'은 8월 31일의 규칙입니다. '넉넉하게'는 키 한 줄을 더 얹습니다.</p>
+<p>모두를 짜부라뜨렸던 정확한 일치가, 고르는 것이 되어 돌아왔습니다. 그동안 받은 리뷰 둘, 키보드가 너무 크다는 것과 크기가 갑자기 바뀐다는 것은 같은 것을 바라고 있었습니다.</p>
+<p>이것을 붙이다가 그 자리에 있던 옛 설정이 한 번도 제 일을 한 적이 없다는 것을 알았습니다. '버튼 높이'라는 슬라이더였습니다. 그 값은 바닥 계산에만 들어갔는데, 요즘 아이폰에서는 바닥이 쓰일 일이 없습니다. 한쪽 끝에서 다른 쪽 끝까지 끌어도 키보드는 1pt 도 움직이지 않았습니다.</p>
+<h2>자기를 잰 키보드</h2>
+<p>8월에 장부를 채우는 코드 위에 경고를 하나 남겨 뒀습니다. 이것을 키보드 안에서 돌리지 말 것. 자기를 재서 시스템 높이로 적고, 그 답 위에 또 쌓게 된다.</p>
+<p>10월 말에 바로 그 일이 일어나고 있었습니다. 제가 생각하지 못한 길로요. 재는 일은 앱에서 합니다. 그런데 다른 키보드를 하나도 켜 두지 않은 사람이 있습니다. 그 사람이 제 앱의 입력칸을 누르면 올라오는 키보드는 제 키보드입니다. 앱은 그것을 충실히 재서 장부에 시스템 키보드라고 적었습니다. 다음번에 제 키보드는 그 숫자를 받아 카테고리 줄을 그 위에 얹었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ko/ledger.gif" alt="고치기 전과 후, 뜰 때마다 높아지는 키보드" loading="lazy"><figcaption>10월 29일 전과 후의 장부 규칙을 852pt 화면에서 여섯 번 돌렸습니다.</figcaption></figure>
+<p>뜰 때마다 한 줄씩 높아지다가 천장에서 멈췄습니다. 다른 키보드가 없는 사람의 키보드가 있는 사람보다 높았던 까닭입니다. 8월의 60% 검사는 이것을 못 잡았습니다. 화면의 55%인 키보드는 얼마든지 있을 법한 숫자이기 때문입니다.</p>
+<p>이제 앱은 제 키보드가 설 높이와 같은 키보드를 적지 않습니다. 그리고 장부를 읽을 때 세로 화면의 45%를 넘는 값은 무시합니다. 이미 틀리게 적힌 장부도 그렇게 고쳐집니다.</p>
+<h2>41, 46, 43</h2>
+<p>같은 날 반대쪽으로 지나쳤습니다. 천장에 신경이 쓰여서 55%를 41%로 내렸습니다. 기본 키보드가 가장 높을 때의 값입니다. 그런데 아이폰에서 기본 키보드는 이미 39~41%입니다. 제 키보드는 늘 천장에 붙어 있게 됐고, 세 칸은 고를 것이 거의 남지 않았습니다.</p>
+<p>아침 8시 48분부터 밤 11시 21분까지 그랬습니다. 키가 너무 낮았습니다. 천장을 55로 되돌리고 46%에 바닥을 뒀습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ko/steps.png" alt="날짜별로 본, 키보드가 차지할 수 있는 화면 몫의 바닥과 천장" loading="lazy"><figcaption>열 주 동안 다섯 판의 울타리.</figcaption></figure>
+<p>11월 1일에 바닥을 언어별로 나눴습니다. 그 무렵에는 이 키보드로 글자도 칠 수 있었는데, 46%에서는 Pro Max 의 영어 자판이 글자 네 줄로 다 쓰지 못할 만큼 높았습니다. 네 줄짜리 자판은 43%, 다섯 줄짜리 자판과 작은 폰은 46%입니다. 11월 11일에는 '시스템과 같게'에 바닥을 대지 않게 했습니다. 그 변경의 메모는 한 줄입니다. 가장 낮은 것을 골라도 높다.</p>
+<p>그래서 그 칸은 다시 이름대로 움직입니다. 8월 어느 새벽 1시 31분에 갖고 있던 높이로 돌아오는 데 가을이 다 갔고, 이번에는 달라고 한 사람에게만 줍니다.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/ko/?ct=blog-ko">클립키보드는 App Store 에 있습니다</a>. 높이 설정은 '표준'에서 시작합니다. 지금 쓰는 키보드보다 한 줄 높습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

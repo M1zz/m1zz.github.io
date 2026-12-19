@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/">
+<title>Igualar la altura del teclado del sistema empeoró el mío</title>
+<meta name="description" content="En un iPhone, un teclado no puede preguntar cuánto mide el que viene de serie. Encontré la manera de medirlo, lo igualé al punto y aplasté mis propias teclas.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Igualar la altura del teclado del sistema empeoró el mío">
+<meta property="og:description" content="En un iPhone, un teclado no puede preguntar cuánto mide el que viene de serie. Encontré la manera de medirlo, lo igualé al punto y aplasté mis propias teclas.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Igualar la altura del teclado del sistema empeoró el mío", "description": "En un iPhone, un teclado no puede preguntar cuánto mide el que viene de serie. Encontré la manera de medirlo, lo igualé al punto y aplasté mis propias teclas.", "datePublished": "2027-02-23", "dateModified": "2027-02-23", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/clipkeyboard-the-height-nobody-could-ask-for/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-the-height-nobody-could-ask-for/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Igualar la altura del teclado del sistema empeoró el mío</h1>
+<p class="meta">Por Leeo · <time datetime="2027-02-23">23 de febrero de 2027</time></p>
+<p>En un iPhone 15, el teclado que viene de serie ocupa 336 puntos de una pantalla que mide 852 de alto. Cualquier app puede averiguarlo. Se lo dicen cada vez que aparece el teclado. El único tipo de programa que no puede averiguarlo es otro teclado.</p>
+<p>Yo hago <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard</a>, que es uno de esos. Guardas lo que escribes una y otra vez y se convierte en teclas que puedes pulsar dentro de cualquier app. Cuando cambias a él desde el teclado de serie, los dos deberían parecer del mismo teléfono. Durante mucho tiempo no fue así. El mío tenía otra altura, y al aparecer daba un salto visible.</p>
+<p>Tardé desde finales de agosto hasta mediados de noviembre en decidir cuánto debía medir. La parte de la que menos orgulloso estoy son las diez horas en que tuve la respuesta exacta.</p>
+<h2>Un número de una barra que ya no estaba</h2>
+<p>La altura era una constante, 254. El comentario de al lado explicaba la suma: 200 para la zona principal, más 54 para una barra en la parte de abajo. La barra se había quitado un tiempo antes. Lo decía el comentario de la función siguiente. Sus 54 puntos se habían quedado dentro del número.</p>
+<p>El salto tenía su propia causa. Yo había pedido los 254 con educación, con una prioridad que iOS puede aplicar más tarde. Así que iOS levantaba primero el teclado a la altura que él elegía, luego se fijaba en mi petición y animaba el paso de una a otra. Cada vez que aparecía, el teclado mostraba por un momento una altura mejor y después se deslizaba hasta la mía.</p>
+<p>En el código ya había una línea marcada como la que evitaba esto. Conocía el síntoma. No había encontrado el motivo.</p>
+<p>La segunda mitad fue fácil de arreglar: pedirlo con firmeza, y el primer diseño ya es el definitivo. La primera mitad necesitaba el número real, y un teclado no tiene a quién preguntar.</p>
+<h2>El libro de cuentas</h2>
+<p>Un teclado no puede medir el teclado de serie. La app con la que viene, sí. La app es una app corriente y, cuando tocas un campo de texto en ella, aparece el teclado de serie e iOS informa de su tamaño.</p>
+<p>Así que el 30 de agosto hice que la app anotara ese tamaño en un pequeño almacén que leen tanto la app como el teclado. Yo lo llamo el libro de cuentas. Guarda una línea por tamaño de pantalla y orientación, porque el mismo teléfono tiene un teclado muy distinto cuando está tumbado.</p>
+<p>Rechaza los números en los que no puede confiar: la tira fina que sale cuando hay un teclado físico conectado, el teclado flotante de un iPad, cualquier cosa por debajo de un quinto o por encima de tres quintos de la pantalla. Escribí el motivo encima de esa comprobación. Un valor equivocado en el libro es peor que ningún valor, porque, una vez dentro, nada lo reemplaza.</p>
+<p>Para quien todavía no ha abierto la app no hay nada en el libro, así que el teclado lo estima a partir de la altura de la pantalla.</p>
+<p>No pude ver funcionar nada de esto. Ese día el simulador no quería sacar un teclado en pantalla, y la nota al final del commit lo dice: todavía sin comprobar en un teléfono real.</p>
+<h2>Ochenta y cinco puntos que no podía ver</h2>
+<p>Esa noche, en un iPhone 17 Pro con iOS 26, mi teclado medía 89 puntos más que el de serie. Estaba más equivocado que antes de empezar.</p>
+<p>La causa era algo que hace iOS 26. Antes, los teclados de terceros dibujaban su propia tecla del globo, la que cambia de teclado. Ahora es el sistema quien dibuja una fila con el globo y el micrófono, debajo de la vista del teclado y fuera de ella. A un teclado no se le dice cuánto mide esa fila. La forma habitual de preguntar por esos márgenes devuelve cero en todos los lados.</p>
+<p>Así que lo medí desde fuera, fijándome en dónde quedaba la barra de direcciones de Safari. Cuando pedía 314,6 puntos, el teclado entero llegaba a 399,7. Sin pedir nada, iOS le daba a mi vista 268 y el total llegaba a 353,0. La diferencia era 85 las dos veces. Es una constante que se suma a lo que yo pida.</p>
+<p>El libro guardaba la altura del teclado de serie entero, y yo la había estado pidiendo toda como parte mía. A la 1:31 de la madrugada del 31 de agosto resté los 85. Volví a medir, y la diferencia había bajado de 89 puntos a 4.</p>
+<h2>Diez horas de tener toda la razón</h2>
+<p>El siguiente commit es de las 11:25 de esa misma mañana. Empieza con una frase entre comillas: el teclado ha quedado demasiado bajo, está aplastado.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/rules.png" alt="Las tres reglas de dos días de agosto, en tres teléfonos" loading="lazy"><figcaption>Las tres versiones de la regla, copiadas en un script. Las columnas central y derecha coinciden con la tabla que escribí esa mañana.</figcaption></figure>
+<p>La línea de debajo es la que recuerdo de toda esta historia. La cuenta estaba bien y la premisa estaba mal.</p>
+<p>El teclado de serie gasta toda su altura en teclas. El mío no. Pone arriba una fila de pestañas de categorías, y los fragmentos se quedan con lo que sobra.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/rows.png" alt="La fila de categorías y las teclas de ClipKeyboard" loading="lazy"><figcaption>De la vista previa del teclado en la app.</figcaption></figure>
+<p>Dales a los dos teclados el mismo total, y solo el mío pierde una fila de teclas. Y para quien tenía el teléfono en la mano era peor que una fila, porque el día anterior el teclado medía 89 puntos de más. Acababa de ver desaparecer todo eso.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/spend.png" alt="En qué gastan su altura cuatro teclados en el mismo teléfono" loading="lazy"><figcaption>Una pantalla de 852 puntos. La línea marca el borde superior del teclado de serie.</figcaption></figure>
+<p>Así que la regla cambió de significado. Lo que me da el libro ya no es la altura de mi teclado. Es el espacio que el teclado de serie les da a sus teclas, y las mías reciben lo mismo. La fila de categorías va encima. Mi teclado acaba siendo más alto que el del sistema exactamente en esa fila, y decidí que así está bien, porque dibuja algo que el teclado del sistema no tiene.</p>
+<p>Alrededor puse dos vallas: un mínimo, para que en un teléfono pequeño se vean siempre seis fragmentos, y un máximo del 55 por ciento de la pantalla, para que el teclado nunca tape donde estás escribiendo.</p>
+<p>La estimación se equivocaba en la misma dirección. Para quien tenía el libro vacío yo había supuesto el 36 por ciento de la pantalla. Cuando puse en fila medidas reales de cuatro iPhone, iban del 37,1 al 41,3 por ciento. Mi cifra era más baja que todas ellas, así que esas personas habían tenido un teclado aplastado desde el primer segundo. Ahora es el 39 por ciento.</p>
+<h2>Tres alturas y un control muerto</h2>
+<p>Dos semanas después dejé de intentar elegir una sola altura para todos. En los ajustes aparecieron tres opciones. Same as system (igual que el sistema) saca la fila de categorías de la parte de las teclas, así que el total coincide al punto con el teclado de serie y no hay nada que animar al cambiar. Standard (estándar) es la regla del 31 de agosto. Roomy (amplio) añade una fila más de teclas.</p>
+<p>La coincidencia exacta que había aplastado a todo el mundo volvió como algo que eliges tú. Dos reseñas que había recibido, una que decía que el teclado era demasiado grande y otra sobre un cambio brusco de tamaño, pedían lo mismo.</p>
+<p>Mientras lo conectaba descubrí que el ajuste antiguo que había en ese sitio nunca había hecho su trabajo. Era un control deslizante llamado altura de los botones. Su valor solo alimentaba el mínimo, y en cualquier iPhone reciente el mínimo no llega a entrar en juego. Podías arrastrarlo de un extremo a otro y el teclado no se movía ni un punto.</p>
+<h2>El teclado que se medía a sí mismo</h2>
+<p>En agosto, encima del código que rellena el libro, había dejado una advertencia. Nunca ejecutes esto desde dentro del teclado. Se mediría a sí mismo, lo anotaría como la altura del sistema y luego construiría sobre su propia respuesta.</p>
+<p>A finales de octubre estaba pasando eso, por un camino en el que no había pensado. La medición se hace en la app. Pero hay gente que no tiene activado ningún otro teclado. Cuando toca un campo de texto en mi app, el teclado que aparece es el mío. La app lo medía fielmente y lo apuntaba en el libro como el teclado del sistema. La vez siguiente, mi teclado tomaba esa cifra y le ponía encima su fila de categorías.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/ledger.gif" alt="El teclado creciendo cada vez que aparece, antes y después del arreglo" loading="lazy"><figcaption>La regla del libro de antes y después del 29 de octubre, ejecutada seis veces en una pantalla de 852 puntos.</figcaption></figure>
+<p>Crecía una fila cada vez que aparecía, hasta topar con el máximo. Por eso el teclado era más alto para quien no tenía un segundo teclado que para quien sí lo tenía. La comprobación del 60 por ciento de agosto no lo detectó, porque un teclado que ocupa el 55 por ciento de la pantalla es una cifra perfectamente creíble.</p>
+<p>Ahora la app no anota un teclado que mida lo que mediría el mío. Y cuando lee el libro, ignora todo lo que pase del 45 por ciento de una pantalla en vertical, lo que además repara los libros que ya estaban mal.</p>
+<h2>Cuarenta y uno, cuarenta y seis, cuarenta y tres</h2>
+<p>Ese mismo día me pasé corrigiendo. Con el máximo en la cabeza, lo bajé del 55 por ciento al 41, lo más alto que llega el teclado de serie. Pero en un iPhone el teclado de serie ya está entre el 39 y el 41 por ciento, así que mi teclado quedó pegado a su techo todo el tiempo y las tres opciones ya casi no tenían entre qué elegir.</p>
+<p>Eso duró desde las 8:48 de la mañana hasta las 11:21 de la noche. Las teclas eran demasiado bajas. Devolví el máximo al 55 y añadí un mínimo del 46 por ciento.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-height-nobody-could-ask-for/img/steps.png" alt="Mínimo y máximo de la parte de pantalla que ocupa el teclado, por fecha" loading="lazy"><figcaption>Cinco versiones de la valla en diez semanas.</figcaption></figure>
+<p>El 1 de noviembre el mínimo se dividió por idioma, porque para entonces el teclado también servía para escribir letra a letra y, con el 46 por ciento, una distribución inglesa en un Pro Max tenía más altura de la que podían usar sus cuatro filas de letras. Es el 43 por ciento para las distribuciones de cuatro filas, y el 46 para las de cinco y para los teléfonos pequeños. El 11 de noviembre el mínimo dejó de aplicarse a Same as system. La nota de ese cambio es una línea: hasta el ajuste más bajo seguía siendo alto.</p>
+<p>Así que esa opción vuelve a hacer lo que dice su nombre. Me llevó todo el otoño regresar a la altura que tenía a la 1:31 de una madrugada de agosto, y esta vez es solo para quien la pide.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-es">ClipKeyboard está en el App Store</a>. El ajuste de altura empieza en Standard, una fila más alto que el teclado que ya tienes.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

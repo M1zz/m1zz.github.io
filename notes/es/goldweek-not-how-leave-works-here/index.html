@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-not-how-leave-works-here/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-not-how-leave-works-here/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-not-how-leave-works-here/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/">
+<title>Dos semanas de «aquí las vacaciones no funcionan así»</title>
+<meta name="description" content="Mi app de vacaciones sabía lo que era un día libre. Entonces empezó a escribir gente de otros países, y cada mensaje se llevó algo que la app daba por hecho.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/goldweek-not-how-leave-works-here/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dos semanas de «aquí las vacaciones no funcionan así»">
+<meta property="og:description" content="Mi app de vacaciones sabía lo que era un día libre. Entonces empezó a escribir gente de otros países, y cada mensaje se llevó algo que la app daba por hecho.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/goldweek-not-how-leave-works-here/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dos semanas de «aquí las vacaciones no funcionan así»", "description": "Mi app de vacaciones sabía lo que era un día libre. Entonces empezó a escribir gente de otros países, y cada mensaje se llevó algo que la app daba por hecho.", "datePublished": "2027-03-23", "dateModified": "2027-03-23", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/goldweek-not-how-leave-works-here/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/goldweek-not-how-leave-works-here/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/goldweek-not-how-leave-works-here/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Dos semanas de «aquí las vacaciones no funcionan así»</h1>
+<p class="meta">Por Leeo · <time datetime="2027-03-23">23 de marzo de 2027</time></p>
+<p>El 29 de septiembre, todo lo que mi app sabía sobre los fines de semana era una línea de código. Si el día es sábado o domingo, no trabajas.</p>
+<p>La línea era nueva de ese mismo día y corregía un fallo de verdad. Trece días después ya no existía. En su lugar había una pregunta mucho más larga, y la pantalla de ajustes tenía su propia primera pregunta nueva: ¿cómo trabajas?</p>
+<p>Hago <a href="https://m1zz.github.io/Goldweek/en/?ct=blog-es">Goldweek</a>, una app para iPhone que lleva la cuenta de tus días libres y muestra dónde un día libre une un festivo con un fin de semana. Para eso tiene que responder a una cosa sobre cada fecha del calendario. ¿Te habría tocado trabajar?</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/img/week.gif" alt="Una semana libre contada para seis vidas laborales distintas, que van apareciendo fila a fila" loading="lazy"><figcaption>Seis personas se toman libre la misma semana. Las cuentas salen de la regla de la app, ejecutada en un pequeño script.</figcaption></figure>
+<h2>La línea que acababa de escribir</h2>
+<p>Hasta finales de septiembre, Goldweek contaba casillas. Si reservabas de viernes a lunes, te quitaba cuatro días, fin de semana incluido.</p>
+<p>El arreglo fue dejar de contar casillas y contar días laborables. Le di a la app un único lugar que decide si una fecha es un día libre, e hice que todas las pantallas le preguntaran. La respuesta entera eran tres comprobaciones: si es sábado o domingo, si es un día que añadiste tú o que forma parte de las vacaciones de tu propio centro de estudios, si es festivo en tu país.</p>
+<p>Parecía terminado. Una regla tan corta suele parecerlo.</p>
+<h2>Una semana de mensajes</h2>
+<p>El primero que aparece en mi registro de commits es del 6 de octubre, de alguien de Sudáfrica. Su país no estaba en la app, y quería escribir sus propios festivos. A las tres y cuarto de esa tarde había una entrada al final de la lista de países para cualquier otro lugar. No tiene festivos hasta que los añades tú, y trae un interruptor para que uno se repita cada año.</p>
+<p>Es una función pequeña. Lo que hizo fue quitar lo primero que la app daba por sentado, que es saber dónde estás.</p>
+<p>El segundo llegó de Oriente Medio, y hablaba de mi línea. En Arabia Saudí y en Catar, el fin de semana es viernes y sábado. Mi regla le habría cobrado a alguien de allí un día de vacaciones por descansar un viernes y le habría regalado el domingo. Poco más de dos horas después del primer cambio, la app tenía tres países del Golfo, cada uno con su fin de semana, y quien había introducido su propio país podía elegir el suyo.</p>
+<p>Entonces alguien preguntó si podía elegir si trabaja los fines de semana.</p>
+<p>No se me había ocurrido que eso fuera un ajuste. Pero el selector ya existía para los países que se introducen a mano, así que 75 minutos después estaba abierto para todos: el fin de semana habitual de tu país, sábado y domingo, viernes y sábado, jueves y viernes, un solo día o ninguno. El código todavía guarda esa elección con un nombre que dice que es para países personalizados. Lo fue, durante una hora y cuarto.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/img/assumptions.png" alt="Una tabla de nueve suposiciones con la hora en que se quitó cada una y de dónde venía el mensaje" loading="lazy"><figcaption>Nueve cosas que la app creía, en el orden en que dejó de creerlas.</figcaption></figure>
+<h2>¿De quién es el festivo?</h2>
+<p>El mensaje de la mañana siguiente era de España, e iba a por la tercera comprobación, la de los festivos.</p>
+<p>Las comunidades autónomas de España fijan algunos de los suyos. Si vives en Cataluña y trabajas en Madrid, un día puede ser festivo en tu calle y un miércoles normal en la oficina. Yo tenía una casilla para «tu región». Hacían falta dos, y hacía falta que yo decidiera a cuál de ellas siguen tus vacaciones.</p>
+<p>Siguen al trabajo. Los festivos de donde vives salen en el calendario como un anillo vacío, algo que conviene saber sin que sea un día libre. Hay un interruptor para decir que esos también los descansas, y empieza apagado, porque yo no podía adivinarlo.</p>
+<p>Esa noche la misma idea volvió más grande. La sede de la empresa de alguien estaba en otro país, y sus festivos influían en su semana. Así que la segunda casilla admite ahora un país entero.</p>
+<p>Entre esos dos mensajes, una persona que trabaja en la administración pública escribió sobre algo que yo nunca habría encontrado por mi cuenta. En su trabajo no se pueden pedir días libres en las fechas que rodean a un festivo. Para una app cuyo gran truco es encontrar el día de al lado de un festivo, es duro de oír. El ajuste que salió de ahí bloquea uno, dos, tres o cinco días laborables a cada lado, y la app deja de sugerirlos. Si reservas uno de todos modos, te avisa y te deja.</p>
+<h2>Un día que no es un día</h2>
+<p>A las 20:36 de esa noche se fue la palabra «día».</p>
+<p>En Italia hay un tipo de permiso que se toma por horas. Te vas dos horas antes y salen de un saldo. Goldweek tenía días enteros y medios días.</p>
+<p>Así que ahora una ausencia puede ser de horas y minutos, y la app pregunta cuánto dura tu jornada. Empieza en ocho horas. Dos horas son un cuarto de día mientras no le digas otra cosa. Cinco días después, otro mensaje de Italia señaló que la jornada no dura lo mismo toda la semana, así que puedes fijarla por día de la semana. Una hora en un viernes de siete horas es un séptimo de día.</p>
+<p>Diecisiete minutos después de las horas, los Países Bajos. Esta persona trabaja a tiempo parcial y libra los viernes. Un viernes no es su fin de semana ni es un festivo, y desde luego no debería costarle vacaciones. Algunas semanas lo cambia por otro día.</p>
+<p>Añadí días de la semana en los que nunca trabajas, y una forma de mover uno durante una sola semana. En el lugar que responde a la pregunta, eso supuso cambiar dos líneas. Los días libres del tiempo parcial simplemente se suman al fin de semana. Esa es la ventaja de haber preguntado en un solo sitio. La persona de los viernes y el país del viernes y sábado llegan a la misma respuesta por puertas distintas.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/img/rule.png" alt="Las tres comprobaciones del 29 de septiembre encima de las nueve que hace hoy el mismo código" loading="lazy"><figcaption>La lista de arriba es la regla que yo creía completa.</figcaption></figure>
+<h2>Treinta horas de síes</h2>
+<p>Mira las horas de esa tabla. Del primer cambio al octavo hay menos de treinta horas. Dije que sí a todos los mensajes. Cada uno era de una persona con la que la app se había estado equivocando en silencio.</p>
+<p>Pero yo había estado contestando cartas, y no había mirado el resultado desde la silla de alguien que trabaja de lunes a viernes en una oficina. Para esa persona, a Ajustes acababan de salirle una segunda región, una regla sobre festivos de la que nunca había oído hablar, una duración de la jornada y una fila de días de la semana que preguntaba cuáles no trabaja. La compilación del 9 de octubre le muestra esa fila a todo el mundo. Cada una de esas cosas era la respuesta al mensaje de una persona, y para todos los demás era una pregunta sobre una vida que no tienen.</p>
+<p>También había un enredo más pequeño dentro de la cuenta. Goldweek guarda instantáneas de tus registros para que puedas volver atrás, y al restaurar una, los medios días se convertían en días enteros. La instantánea nunca había guardado cuánto duraba una ausencia. El commit que añadió las horas lo corrigió, porque para entonces la duración era algo que toda ausencia tenía que llevar.</p>
+<h2>Primero, preguntar cómo trabajan</h2>
+<p>El 12 de octubre la app recibió una pregunta que va antes que las demás. ¿Cómo trabajas? Días fijos, tiempo parcial o turnos.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/img/pattern.png" alt="Tres tarjetas para los patrones fijo, a tiempo parcial y por turnos, y lo que abre cada una" loading="lazy"><figcaption>La tercera llegó con la pregunta, después de un mensaje de alguien que trabaja por turnos.</figcaption></figure>
+<p>Elige fijo y no ves nada más. Tiempo parcial abre los días de la semana. Turnos era nuevo de ese día, para quienes tienen días libres que cambian cada semana: marcas las fechas como trabajo o descanso, semana a semana, y esas marcas mandan sobre todo lo demás, así que librar un festivo en el que te toca trabajar cuesta un día de vacaciones como cualquier otro. Las ausencias por horas tuvieron su propio interruptor en el mismo cambio. Apagado, desaparecen los botones de horas y el ajuste de la jornada.</p>
+<p>El patrón que eliges también decide lo que se cuenta. Si pones los viernes libres a tiempo parcial y más adelante pasas a fijo, la app conserva tus viernes pero deja de usarlos.</p>
+<p>La nota que dejé junto a ese código da el motivo en una línea: cada persona registra sus días libres de una manera. Más que añadir un montón de funciones, lo que hice esa semana fue descubrir que «un día libre» era un montón de preguntas, y que se las había puesto todas en una pantalla a todo el mundo. Preguntar primero por el patrón hace que la mayoría conteste una y no vea nunca las demás.</p>
+<h2>Sigue siendo un solo sitio</h2>
+<p>Los mensajes no pararon. En noviembre alguien me contó que su año de vacaciones empieza el día en que lo contrataron, el 21, y alguien de Estados Unidos me explicó los días libres que se acumulan un poco con cada nómina. Las dos cosas están dentro.</p>
+<p>Lo que sobrevivió de septiembre es la forma, un lugar que responde y todas las pantallas preguntándole. La línea en sí desapareció en una semana. Yo había adivinado cómo trabaja la gente a partir de un solo caso, y el sitio donde puse la suposición resultó valer más que la suposición.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-not-how-leave-works-here/img/app.png" alt="El calendario de Goldweek hoy, con los fines de semana y los festivos coloreados según el país elegido" loading="lazy"><figcaption>La app de hoy.</figcaption></figure>
+<p><a href="https://m1zz.github.io/Goldweek/en/?ct=blog-es">Goldweek se descarga gratis</a>, y llevar la cuenta de tus días libres no cuesta nada. Si la semana que dibuja no es la semana que trabajas, ese es un mensaje que me gustaría recibir. El formulario está en Ajustes, en Ayuda.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/malmun-a-lesson-for-the-drive-home/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/malmun-a-lesson-for-the-drive-home/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/malmun-a-lesson-for-the-drive-home/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/">
+<title>Una lección de idiomas que puedes tomar con las dos manos en el volante</title>
+<meta name="description" content="Construí un modo para practicar un idioma mientras conduces. La pantalla del auto desapareció en 41 minutos. El micrófono, el silencio y la elección de las frases llevaron mucho más tiempo.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/malmun-a-lesson-for-the-drive-home/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Una lección de idiomas que puedes tomar con las dos manos en el volante">
+<meta property="og:description" content="Construí un modo para practicar un idioma mientras conduces. La pantalla del auto desapareció en 41 minutos. El micrófono, el silencio y la elección de las frases llevaron mucho más tiempo.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/malmun-a-lesson-for-the-drive-home/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/IndonesianSmallTalk/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Una lección de idiomas que puedes tomar con las dos manos en el volante", "description": "Construí un modo para practicar un idioma mientras conduces. La pantalla del auto desapareció en 41 minutos. El micrófono, el silencio y la elección de las frases llevaron mucho más tiempo.", "datePublished": "2027-02-20", "dateModified": "2027-02-20", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/malmun-a-lesson-for-the-drive-home/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/IndonesianSmallTalk/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Malmun", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6764088776"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/malmun-a-lesson-for-the-drive-home/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/malmun-a-lesson-for-the-drive-home/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Una lección de idiomas que puedes tomar con las dos manos en el volante</h1>
+<p class="meta">Por Leeo · <time datetime="2027-02-20">20 de febrero de 2027</time></p>
+<p>Una app de idiomas suele necesitar tus ojos. Lees la frase, tocas la respuesta, miras la puntuación. En un auto no puedes hacer nada de eso, y una voz que te lee frases durante cuarenta minutos tampoco es practicar. Practicar significa que tienes que contestar algo, y alguien tiene que saber cuándo dejar de hablar y darte el turno.</p>
+<p><a href="https://m1zz.github.io/IndonesianSmallTalk/en/?ct=blog-es">Malmun</a> es una app para iPhone con la que se practican conversaciones triviales en seis idiomas. La mayor parte ocurre en la pantalla: eliges una escena, alguien habla, tú respondes. El 18 de octubre añadí una parte sin pantalla alguna. Se llama Commute Mode (modo trayecto), y así es como se construyó, sobre todo quitando cosas.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/img/turn.gif" alt="El orden de una frase en Commute Mode y lo que muestra la pantalla del auto en cada paso" loading="lazy"><figcaption>Una frase de la app, «Di mana toilet?». Las pausas tienen la duración real que la app te da para esta frase.</figcaption></figure>
+<h2>La pantalla del auto duró 41 minutos</h2>
+<p>El primer commit entró a las 22:19 de esa noche. Reproducía una escena en voz alta, seguía con la pantalla bloqueada y respondía a los botones del volante: siguiente frase, una vez más, pausa. Siri podía iniciarlo y detenerlo, así que una automatización de Atajos podía arrancarlo cuando el teléfono se conectara al auto.</p>
+<p>También tenía una pantalla propia para CarPlay, una lista de escenas que podías tocar en la pantalla del auto. A las 22:43 escribí una nota sobre lo que hacía falta. Una app solo puede poner su propia pantalla en CarPlay después de que Apple le conceda un permiso especial, y la nota enumeraba los pasos para pedirlo.</p>
+<p>A las 23:00 borré la pantalla, los ajustes que la acompañaban y la nota. El commit dice por qué en una línea: reproducir desde el teléfono, conectado al auto por Bluetooth o CarPlay, es suficiente.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/img/evening.png" alt="Commits de la noche del 18 de octubre" loading="lazy"><figcaption>Horas del registro de commits. La pantalla del auto entró a las 22:19 y salió a las 23:00.</figcaption></figure>
+<p>Lo que quedó fue todo lo que funciona sin pedirle nada a nadie. Un auto ya muestra lo que esté reproduciendo tu teléfono, y sus botones ya envían siguiente y anterior. Así que la frase en la que estás se convierte en el «título de la canción» en la pantalla del auto, y el volante controla la lección. No necesitaba una pantalla en el auto. El auto ya tenía una, y ya sabía qué hacer con el audio.</p>
+<p>En esos 41 minutos pasó algo más. La nueva pantalla de Commute Mode en el teléfono se congeló. Cada vez que se redibujaba, construía desde el disco copias nuevas de tus frases guardadas y tus listas de palabras, y volvía a contar todas las escenas. Eso quedó arreglado a las 22:42, antes de que desapareciera la pantalla del auto.</p>
+<h2>Cuándo quedarse callado</h2>
+<p>Lo difícil de una lección sin pantalla es el silencio. Mira la animación de arriba. Cada frase que te toca decir va así. Oyes lo que significa en tu propio idioma. Luego un breve tintineo de dos notas. Luego nada, mientras lo intentas. Después la respuesta, despacio. Después otra pausa para repetirla. Y la respuesta una vez más a velocidad normal.</p>
+<p>¿Cuánto debería durar esa «nada»? Si es muy corta, te cortan a media palabra. Si es muy larga, el auto se queda en silencio y te preguntas si la app se ha cerrado. La app lo calcula a partir de la longitud de la frase. Empieza en 1.5 segundos y añade 0.09 segundos por carácter, o 0.35 en los idiomas que se escriben sin espacios, como el japonés y el chino. Nunca baja de 2.5 segundos ni pasa de 8. «Di mana toilet?» recibe 2.85. Hay un ajuste por si te resulta demasiado rápido.</p>
+<p>El silencio causó un problema propio. A una app de iPhone que deja de sonar en segundo plano la pueden poner a dormir. Por eso, todo el tiempo que el modo está en marcha, la app reproduce en bucle un segundo de silencio por debajo de todo. Nunca lo oyes. Está ahí para que llegue la siguiente frase.</p>
+<p>La pantalla del auto también tiene que guardar un secreto. Mientras es tu turno, muestra el significado y las palabras «Say it» (dilo). La respuesta solo aparece después de que lo hayas intentado.</p>
+<h2>El micrófono en el auto</h2>
+<p>A las 23:29 de esa misma noche, Commute Mode empezó a escuchar. Dices la frase y te dice si la acertaste. También puedes hablarle: siguiente, otra vez, más despacio, más rápido, siguiente escena, para.</p>
+<p>El micrófono obvio es el del auto. El auto tiene uno para las llamadas, y está más cerca de tu boca. Pero cuando una app abre el micrófono de un auto conectado por Bluetooth, la conexión pasa a modo de llamada telefónica en los dos sentidos. La voz de la que estás aprendiendo sale por los altavoces como una mala línea de teléfono, y la gracia de todo era oírla con claridad.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/img/route.png" alt="Dos maneras de conectar un teléfono y un auto para practicar la voz" loading="lazy"><figcaption>A la izquierda, lo que pasa con el micrófono del auto. A la derecha, lo que hace la app.</figcaption></figure>
+<p>Así que la app los separa. El sonido va al auto igual que la música, con toda la calidad. Para escuchar se usa el micrófono del propio teléfono, esté donde esté. Queda más lejos, pero solo tiene que captar frases cortas y palabras sueltas.</p>
+<p>Escucha con dos oídos a la vez. Uno escucha en el idioma que estás aprendiendo, para comprobar tu frase. El otro escucha en tu propio idioma, por si hay órdenes. Una orden solo cuenta si es corta, de tres palabras como mucho, así que una frase de práctica que casualmente contenga «siguiente» no se salta nada. Cuando el teléfono puede hacer el reconocimiento por sí mismo, lo hace, y no se envía nada a ninguna parte.</p>
+<p>Justo pasada la medianoche hubo un arreglo más. Decirle al teléfono «ahora quiero reproducir y grabar» lleva un momento, y yo lo hacía en el hilo principal, el que dibuja la pantalla. El sistema avisó de los tirones. Ahora cada uno de esos cambios pasa por una cola aparte, y la app se lo salta si las cosas ya están como deben.</p>
+<h2>Lo que se rompió después</h2>
+<p>La mayoría de lo que se rompió después tenía que ver con el micrófono.</p>
+<p>El 29 de octubre repasé los informes de fallos de la versión 1.0.4. Uno era de la pantalla normal de práctica de voz, no de Commute Mode. Si el teléfono no podía abrir el micrófono en ese momento, la entrada informaba de un formato de cero hercios y cero canales. Pedirle que escuche eso lanza un error que tumba la app entera. Commute Mode ya lo comprobaba. Desde el primer día se había negado a escuchar un micrófono de cero hercios, así que el arreglo fue copiar esa comprobación.</p>
+<p>Ese mismo día apareció un error propio de Commute Mode. Si alguna vez se encontraba sin nada que reproducir, su bucle daba vueltas y vueltas sin esperar nunca, y mientras tanto ocupaba el hilo principal.</p>
+<p>Luego, el 15 de noviembre, arreglé un tercero. Justo después de que cambien los ajustes de audio, el formato del micrófono puede estar todavía poniéndose al día. Si lo preguntas en ese momento y escuchas en ese formato, los dos pueden no coincidir, y la app se cierra. El mismo error había hecho caer otra de mis apps, una de solfeo a primera vista. Commute Mode también lo tenía. Ahora comprueba el formato real del hardware y deja que el sistema elija el formato en que escucha.</p>
+<h2>No frases nuevas, sino las que fallaste</h2>
+<p>Durante las primeras seis semanas el modo predeterminado se llamaba «mezclarlo todo». Tomaba una conversación, luego una situación, luego un grupo de tus propias frases, luego un grupo de palabras, y vuelta a empezar. Suena justo, y significaba que buena parte del viaje se iba en cosas que nunca habías visto.</p>
+<p>Piensa en cómo es eso sin pantalla. Oyes el significado de una frase que no conoces, tienes dos segundos y medio, y no puedes mirarla.</p>
+<p>El 30 de noviembre cambié el predeterminado a repaso. Encima de ese código hay un comentario: el trayecto no es un lugar para aprender cosas nuevas. Es donde se asienta lo que has aprendido.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/img/order.png" alt="Las primeras ocho escenas para la misma persona, con la regla antigua y con la nueva" loading="lazy"><figcaption>Las dos listas son el resultado de las dos reglas de la app, ejecutadas con la misma persona inventada.</figcaption></figure>
+<p>El repaso empieza por las frases que intentaste en el auto y no te salieron. La app ahora las recuerda, hasta 60 por idioma. Cuando dices una bien, sale de la lista. Después vienen las conversaciones que ya practicaste, primero las más antiguas, y luego tus frases guardadas y tus listas de palabras. Si todavía no hay nada que repasar, porque acabas de instalar la app, empieza por las conversaciones básicas.</p>
+<h2>Cómo es ahora</h2>
+<figure><img src="https://m1zz.github.io/notes/malmun-a-lesson-for-the-drive-home/img/screen.png" alt="La pantalla de Commute Mode en el teléfono" loading="lazy"><figcaption>La pantalla del teléfono mientras es tu turno. En el auto no necesitas mirarla.</figcaption></figure>
+<p>Puedes decirle a Siri «Start commute practice in Malmun» (empieza la práctica de trayecto en Malmun), o configurar el teléfono para que arranque cuando se conecte a tu auto. A partir de ahí, el volante y tu voz lo hacen todo. Commute Mode es gratis para tres escenas al día, y Malmun Pro lo hace ilimitado.</p>
+<p>Sigue sin haber un icono de Malmun en la pantalla del auto. Nada en el auto lo ha necesitado.</p>
+<p><a href="https://m1zz.github.io/IndonesianSmallTalk/en/?ct=blog-es">Malmun está en el App Store</a>. Elige el idioma que quieres aprender, prueba primero un par de escenas en el sofá, y el auto tendrá algo que repasar de camino a casa.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

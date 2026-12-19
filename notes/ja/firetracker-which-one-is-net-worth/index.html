@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/firetracker-which-one-is-net-worth/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/firetracker-which-one-is-net-worth/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/firetracker-which-one-is-net-worth/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/">
+<title>純資産はどっち？言葉を3回入れ替えました</title>
+<meta name="description" content="総資産と純資産。二つの言葉を、アプリは間違え続けました。4か月のあいだに表示が入れ替わり、ヘルプページはアプリと食い違い、予測は黙って借金を数えていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/firetracker-which-one-is-net-worth/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="純資産はどっち？言葉を3回入れ替えました">
+<meta property="og:description" content="総資産と純資産。二つの言葉を、アプリは間違え続けました。4か月のあいだに表示が入れ替わり、ヘルプページはアプリと食い違い、予測は黙って借金を数えていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/firetracker-which-one-is-net-worth/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FireTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "純資産はどっち？言葉を3回入れ替えました", "description": "総資産と純資産。二つの言葉を、アプリは間違え続けました。4か月のあいだに表示が入れ替わり、ヘルプページはアプリと食い違い、予測は黙って借金を数えていました。", "datePublished": "2027-04-28", "dateModified": "2027-04-28", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/firetracker-which-one-is-net-worth/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FireTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Toesagak", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779654854"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/firetracker-which-one-is-net-worth/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/firetracker-which-one-is-net-worth/" hreflang="es">Español</a></nav>
+<article>
+<h1>純資産はどっち？言葉を3回入れ替えました</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-28">2027年4月28日</time></p>
+<p>3億ウォン分のものを持っているとします。家、いくらかの貯金、少しの株。そして1億ウォンの借金があります。銀行で誰に聞いても、二つの名前で二つの数字を教えてくれるでしょう。総資産（Total assets）は3億ウォン。純資産（Net worth）は2億ウォン、借金を返したあとに残るものです。</p>
+<p>この夏の5週間あまり、私のアプリではその名前が逆になっていました。Web サイトのヘルプページは4か月半も逆のままで、そのうちの一時期は、アプリとページが互いに違うことを言っていました。</p>
+<p>私は<a href="https://m1zz.github.io/FireTracker/en/?ct=blog-ja">Toesagak</a>を作っています。いつになったら働くのをやめられるかを計算するアプリです。名前は韓国語で、おおよそ「そろそろ辞めどきらしい」という意味です。持っているものと借りているものを書き出すと、日付を教えてくれます。アプリの中のほとんどすべての数字は、この二つの言葉のどちらかから始まります。これは、それを私がどうやって一度ならず間違えたか、そしてそれぞれの間違いが、人の見ていた数字に何をしたかの話です。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/labels.png" alt="同じ家計に付いた五つの違う呼び名" loading="lazy"><figcaption>アプリとサポートページが、同じ二つの金額を時期ごとにどう呼んでいたか。日付はコミットの履歴から取りました。</figcaption></figure>
+<h2>最初のバージョンは正しかった</h2>
+<p>アプリができて最初の週の6月4日、資産の画面に、総資産と純資産という二つの面を持つスイッチが付きました。借金を入力したときにだけ現れます。借金がなければ二つの数字は同じだからです。そこは正しく、今もスイッチはそのとおりに動いています。</p>
+<p>面倒が始まったのはダッシュボードでした。もっと小さな質問に答えるためのカードです。前に見たときから何が変わったか。</p>
+<h2>資産として数えられた借金</h2>
+<p>6月8日の午前1時、そのカードを書き直し、決まりを一つ書き込みました。コミットが1行で言っています。借金も資産である。総資産＝資産＋借金。純資産＝資産−借金。借金が1,100万ウォン増えれば、総資産は1,100万ウォン増え、純資産は1,100万ウォン減る。</p>
+<p>カードの説明文が理由を述べていました。借金もリストの一部なので、借金が増えれば、動かせるお金の量も増える、と。</p>
+<p>冒頭の家計で、この決まりが何をするか見てみます。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/debt.gif" alt="借金が1,100万ウォン増えたとき、二つの決まりが違う変化を伝える" loading="lazy"><figcaption>同じ変化を、6月8日の決まりと今の決まりに入れたものです。家計は架空のものです。決まりはアプリのコードから写しました。</figcaption></figure>
+<p>何も買っていません。何も売っていません。借金が膨らんだだけなのに、6月8日のカードは総資産が増えたと言いました。普通の意味なら、総資産はまったく動いていません。</p>
+<p>逆の場合はもっとひどくなります。1,100万ウォンを借りて株を買うと、その株はもう持ちもののリストに載っています。決まりはその上に借金をさらに足すので、カードは総資産が2,200万ウォン増えたと言います。同じお金を、一度は株として、もう一度はその株を買った借金として数えているのです。</p>
+<p>同じコミットで、資産の画面の大きな数字の表示は Total assets（総資産）から Sum of assets（資産の合計）に変わりました。つまり6月8日には、「総資産」という言葉はダッシュボードで一つのことを意味し、資産の画面では、それまで名づけていた数字から外されていたのです。</p>
+<h2>正しかった17分間</h2>
+<p>3日後の6月11日午前1時、変化のカードを、ゼロから左右に伸びる棒に作り直しました。このときの決まりは普通のものでした。資産は右へ、借金は左へ、あいだに残るのが純資産です。説明文には正しい例まで書いてありました。1,100万ウォンを借りて株を買えば、資産が1,100万ウォン、借金が1,100万ウォン増え、純資産は変わらない。</p>
+<p>午前1時17分、「用語を統一」という別のコミットをしました。その正しいカードを取り上げ、行の名前を変えたのです。持っているものの棒は純資産になりました。借金を引いた残りの棒は総資産になりました。そしてその名前を、推移のタブ、資産の画面、内訳のページ、スイッチと、アプリ全体に行き渡らせました。</p>
+<p>コードに残したコメントには「ユーザーの用語」に合わせるとあります。それが誰の用語で、なぜそちらが勝ったのか、コミットには書かれていません。私にわかるのは結果です。その夜から7月19日まで、アプリはほとんどあらゆる場所で、入れ替わった名前を使っていました。一貫していて、しかも逆でした。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/rules.png" alt="二つの出来事を、アプリの歴史にある三組の決まりに通した結果" loading="lazy"><figcaption>それぞれの日付のコードにあった、変化の決まりで計算しました。</figcaption></figure>
+<p>私が見つけた中で、これをいちばんはっきり見られるのが上の表です。6月8日の決まりは合計を間違えます。6月11日の名前は両方の行を間違えますが、きれいに間違えるので、かえって気づきにくくなりました。どの行も、それだけ見ればもっともらしいのです。ほかと並べて初めて、アプリが同じ質問に三つの違う答えを出していたとわかります。</p>
+<h2>いちばん悪い夜に書かれたヘルプページ</h2>
+<p>次の日の夜、6月12日に、アプリに名前を付け、短い FAQ のあるサポートページを公開しました。質問の一つが、二つの言葉の意味でした。答えは、アプリがいちばん一貫して間違っていたときに書かれたので、アプリと一致していました。純資産は持っているものの合計、総資産はそこから借金を引いたもの、と。</p>
+<p>7月19日、名前を元に戻しました。その日のコミットには、総資産が常に純資産以上になるように用語を標準に合わせた、とあります。同じ夜に書いたバージョン1.0.1のリリースノートは、以前、一部の画面で逆に表示されていたことを認めています。</p>
+<p>FAQ には誰も触りませんでした。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/timeline.png" alt="言葉がどこで間違っていたかを示す年表" loading="lazy"><figcaption>赤い区間は、どれもコミットで始まり、コミットで終わります。</figcaption></figure>
+<p>こうして7月19日から、アプリは一つのことを言い、アプリ自身のヘルプページはその逆を言っていました。10月24日までそのままでした。直したのは、アプリと Web サイトを24の言語に翻訳した長いコミットの中の1行で、言語ごとのページと、短くしたプロモーション文のあいだに並んでいます。その答えは、6月12日からずっとページにあったのです。</p>
+<h2>去ったあとも働き続けたスイッチ</h2>
+<p>年表のいちばん下の線は、種類の違う間違いです。入れ替わったのは言葉ではありません。数字が変わりました。</p>
+<p>9月、ダッシュボードのカードを12枚から8枚に減らしました。なくしたカードの一つが資産の構成で、資産タブが同じグラフを同じ言葉で見せているからでした。妥当な削り方です。ただ、そのカードには総資産と純資産のスイッチが載っていて、カードがなくなると、スイッチもなくなりました。</p>
+<p>ダッシュボードの年末の予測は、まだそのスイッチを読んでいました。スイッチが指しているほうの数字から計算を始めるのですが、もう誰にも触れないので、初期値のまま止まっていました。初期値は総資産でした。</p>
+<p>そのため9月11日から、借金のある人の年末の予測は、借金を中に含んだままの、持っているものすべてから始まっていました。この記事の家計なら、1億ウォン高いところから始まります。横の小さな表示には、確かに総資産を基準にしていると書いてありました。ただ、それを変える手段も、変えるべきだと気づくきっかけも、もうありませんでした。</p>
+<p>直したのは10月16日、新しい最初の画面と同じコミットです。コードの修正は1行です。今、予測は常に純資産から始まります。その横に残したコメントには、ダッシュボードにはスイッチがないので、予測は借金を引いた数字から始めなければならず、それまでは借金の分だけぴったり膨らんでいた、とあります。</p>
+<p>同じコミットは、測っているものからずれてしまった名前をほかに二つ直しました。「先月から」というカードは、実は先週と比べていました。「最近の貯蓄率」は、実際の率ではなく計画した率でした。毎回同じ種類のことです。表示が言うことと、計算がすることが違っていました。</p>
+<h2>5日間で6枚のカード</h2>
+<p>6月のコミットについて、もう一つ書き残しておきたいことがあります。残りを説明していると思うからです。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/cards.png" alt="同じダッシュボードのカードの、六つのデザイン" loading="lazy"></figure>
+<p>6月7日の夜から6月12日の夜までのあいだに、変化のカードには六つのデザインがありました。棒グラフ。数字だけ。積み上げた1本の棒。ゼロから伸びる棒。合計がくるくる変わるスイッチ。スイッチを切り替えると互いに滑り込む棒。どのコミットもカードをどう見せるかについてのもので、履歴を見ると、定義が絵と一緒に動いています。借金を資産に数える決まりは、数字だけのデザインと一緒に来ました。積み上げた棒は「総資産＝純資産＋借金」と一緒に。ゼロから伸びる棒は、借金をマイナス側に置いて現れ、名前の変更はその17分後に来ました。</p>
+<p>その六つの最後のコミットは、本物の問題も一つ直しています。棒の合計が、下に並ぶ項目のリストと必ず一致するようにしました。どの資産や借金が変化を起こしたのかがわかります。これは正しい感覚です。数字は、何かと照らし合わせられなければなりません。言葉のほうは、前の晩にどういう意味だったかという私の記憶のほかに、照らし合わせるものがありませんでした。</p>
+<h2>今、アプリが言うこと</h2>
+<figure><img src="https://m1zz.github.io/notes/firetracker-which-one-is-net-worth/img/app.png" alt="総資産と純資産のスイッチがある資産の画面" loading="lazy"><figcaption>今の資産の画面。アプリのサンプルデータを使っています。</figcaption></figure>
+<p>資産の画面のスイッチは Total assets、次に Net worth と並んでいます。総資産は、持っているもののすべて。純資産は、そこから借金を引いたもの。だから、純資産のほうが大きくなることはありません。内訳のページは、自分の数字を入れて「総資産−借金」という計算を書き出すので、下のリストと照らし合わせられます。年末の予測は毎回純資産から始まり、ヘルプページもアプリと同じことを言います。</p>
+<p>気の利いたところは何もありません。二つの言葉を銀行と同じ使い方で使い、一度書き留めて、あとは触らないでおくだけです。</p>
+<p>借金があるなら、<a href="https://m1zz.github.io/FireTracker/en/?ct=blog-ja">Toesagak</a>を開いて、そのスイッチを切り替えてみてください。二つの数字の差があなたの借金で、確かめることはそれだけです。6月の終わりに見ていたら、差はまったく同じで、名前だけが反対側に付いていたはずです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<title>Three wrong diagnoses, and why every crash looked the same</title>
+<meta name="description" content="For almost a year, the crash reports my app sent me all stopped at the same place, the start. Here&#x27;s how I misread three problems before I noticed that.">
+<link rel="canonical" href="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Three wrong diagnoses, and why every crash looked the same">
+<meta property="og:description" content="For almost a year, the crash reports my app sent me all stopped at the same place, the start. Here&#x27;s how I misread three problems before I noticed that.">
+<meta property="og:url" content="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Three wrong diagnoses, and why every crash looked the same", "description": "For almost a year, the crash reports my app sent me all stopped at the same place, the start. Here's how I misread three problems before I noticed that.", "datePublished": "2027-03-30", "dateModified": "2027-03-30", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-three-wrong-diagnoses/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/clipkeyboard-three-wrong-diagnoses/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-three-wrong-diagnoses/" hreflang="es">Español</a></nav>
+<article>
+<h1>Three wrong diagnoses, and why every crash looked the same</h1>
+<p class="meta">By Leeo · <time datetime="2027-03-30">March 30, 2027</time></p>
+<p>For almost a year, every crash report my app sent home was exactly 4,000 characters long. Not about 4,000. Exactly. And every one of them ended in the same place, which was the very beginning of the app, the part that's identical whether it crashes or not.</p>
+<p>I make <a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard</a>. You save the things you're tired of typing, like an address, a greeting or an account number, and they become keys on a keyboard that works inside every other app. This is about five weeks at the end of the summer when the app froze a few times on people's phones, and I got the cause wrong three times in a row. Each time I was sure of something I hadn't actually checked.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/days.png" alt="The five weeks, from the commit log" loading="lazy"></figure>
+<h2>A freeze I closed too early</h2>
+<p>On August 23 at 6:58 in the evening, a report came in from version 5.0.1. The app had frozen for 1.28 seconds.</p>
+<p>A freeze report is a list of samples. While the app is stuck, the phone looks at what it's doing about a hundred times a second and writes it down. This one went down a single path the whole time. That usually means one call sitting in one place and waiting, not lots of things each being a bit slow.</p>
+<p>To read it properly you need the app's symbols, the file that turns addresses into the names of functions. I looked through my saved builds, saw that the latest was 4.4.8, and concluded I didn't have the ones for 5.0.1. The report also stopped short before its deepest part. So the next morning I wrote: cause not confirmed.</p>
+<p>Then I removed the thing that fit the shape anyway. When the app comes to the front, it checks what you've just copied so it can offer to save it. That check ran on the main thread, the one that also draws the screen. Reading the clipboard looks like reading a value, but it's really a conversation with another process. If Universal Clipboard is on and you've just copied something on your Mac, it waits for the Mac. On August 24 at 11:38 every automatic clipboard read moved off the main thread.</p>
+<p>The next evening I found the 5.0.1 build. It had been in the archive folder all along, made 21 minutes before the freeze. I'd looked for the newest build in the wrong place and stopped. With the symbols attached, the freeze sat exactly where the code that runs as a screen appears gets drained from the main queue. That's where the clipboard check was. The guess I'd written off as unconfirmed was right.</p>
+<p>So the first wrong diagnosis wasn't about the cause. It was "this can't be known", written by someone who hadn't finished looking. The document now has a line for whoever comes next: search every archive folder, by date.</p>
+<h2>The obvious suspect</h2>
+<p>On August 29 a different kind of report started coming in from 5.0.4. iOS had force-quit the app. When an app doesn't finish drawing a screen in time, or doesn't leave when it's asked to, iOS stops waiting and ends it.</p>
+<p>These reports also say how much processor time the app used before it was ended. Here it was nearly all of the time it had been given, 9.7 seconds out of 10 in one report. The app wasn't stuck waiting. It was working flat out.</p>
+<p>What in 5.0.4 could work that hard? There was exactly one candidate. That version had added a short video you could share, showing the time the app had saved you. It was 102 frames of 1080 by 1920, and every frame was drawn on the main thread, as soon as the share sheet opened.</p>
+<p>I fixed that. The drawing moved off the main thread, and closing the sheet now cancels it. In the simulator, the longest the main thread stood still went from 484 milliseconds to 60. I also wrote, in the same commit, that this wasn't confirmed. Even before the fix, the simulator never came anywhere near ten seconds. My guess was that a real phone's faster video encoder removed the little pauses that saved the simulator. I couldn't test that guess.</p>
+<p>I'd been careful to say so. I still wrote the document as if it were the cause.</p>
+<h2>The one report that matched</h2>
+<p>Two hours later, I had a report from a phone running an iOS version whose symbols happened to be on my Mac, and they matched exactly. For the first time I could read the system's side of the stack by name.</p>
+<p>It didn't say video. It said focus.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/loop.gif" alt="The focus loop before and after the fix" loading="lazy"><figcaption>What the stack showed, in plain words. Before, each step was called from inside the one above it.</figcaption></figure>
+<p>There's a text field in the app that I built myself, with highlighting for the blanks in a template. When SwiftUI redrew it, my code checked whether the field should have the cursor, and if so, it put the cursor there right away. Putting the cursor in a field sounds like setting a value. It's not. It sends a notice up through the views, and the field answers by saying editing has started. My code answered that by setting "focused" to true, which is a change of state, in the middle of a redraw. SwiftUI responds to a change of state by redrawing. Which brings you back to the top.</p>
+<p>The fix was to wait one beat. The cursor moves after the redraw has finished, and if "focused" already has the value it's about to be given, nothing writes it again. The tests for it don't check the value. They check when it changes. I put the old code back and ran them, and two of the four failed.</p>
+<p>Then I went back to the video document and added a note at the very top: this diagnosis missed. I didn't delete it. It stays as a record of what happens when you treat circumstances as a cause. The video fix was still a good fix. It just wasn't the fix for this.</p>
+<h2>Why I couldn't see my own code</h2>
+<p>That left a question I should have asked at the start. Why did I need a lucky iOS version to see anything? Why did none of these reports show my own code?</p>
+<p>The app collects its own crash and freeze reports, using Apple's framework for it, and sends them to storage I can read. Before sending, the code packed each stack into text and cut it at 4,000 characters.</p>
+<p>The trouble was the shape of the text. The stack came as nested data with indentation, so every frame sat inside the one before it and was indented further. Each frame cost more characters than the last. And the name of the library each frame belonged to was written after its nested frames. Once the text went into the first frame's children, it never came back out to write a name.</p>
+<p>I rebuilt the cut to see it for myself, with a made-up 39-frame stack in the same format.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/cut.png" alt="What was left of a stack after the cut" loading="lazy"><figcaption>A re-creation with a made-up stack. The real reports came out the same: 13 frames and no library names.</figcaption></figure>
+<p>Thirteen frames survive, and not one library name. The thirteen are the loader, main and the run loop, the bit every app has in common. The deep end, where the app actually stopped, was always what got cut. Grouping crashes by what was left made almost every crash its own group. I couldn't ask which crash happened most, because none of them looked related.</p>
+<p>On August 30 the app started sending one short line per frame, numbered from the place it died. If the text gets too long, it drops frames from the root end, not the end that matters. The tests type their sample data out by hand, because building it from a dictionary would shuffle the order of the keys, and the order of the keys was the whole accident.</p>
+<p>The reports already collected couldn't be repaired. They had to be thrown away.</p>
+<h2>Upside down</h2>
+<p>A month later, on September 29, every freeze report the app had sent since that fix had the same title. All of them named the app's main function as the culprit.</p>
+<p>The new code had made a belief about which end of the stack was the root. It thought the root was on the outside and flipped the list to put the deepest frame first. In fact the deepest frame was already on the outside. The code had flipped a correct list upside down. Then whatever picked the culprit took the first frame of mine from the top, and that was always main.</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-three-wrong-diagnoses/img/order.png" alt="The same stack, as sent before and after September 29" loading="lazy"></figure>
+<p>The tests had passed the whole time. I'd written their sample data with the same belief as the code, so they agreed with each other and both were wrong.</p>
+<p>The fix stopped believing anything about it. It looks at the frames. If the system loader is at the front, the list is upside down, so it flips it. The tests now include both shapes.</p>
+<h2>Three ways of being sure</h2>
+<p>Looking back, none of the three was a hard bug. Each was me being sure of something in the wrong direction. "This can't be known", when it could. "This is the cause", when it was only the most likely thing in the room. "This end is the root", in code and tests that agreed because I wrote both.</p>
+<p>What changed is mostly how I write things down. The write-up of the focus loop has two separate parts, one for what's confirmed and one for what's only circumstantial. The checklist at the bottom has a question that would have saved me a month: do any of the frames show up in reports from different iOS versions? If they do, those are the app. If none do, the app's frames were never in the report. And the stack-reading code no longer trusts my idea of the format at all. It looks at what's in front of it every time.</p>
+<p>In November a readable stack pointed somewhere I'd never have looked: the app and the keyboard both waiting on a shared settings file, because a trial timer was being written to it every time a screen was drawn. It's written once an hour now.</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-en">ClipKeyboard is on the App Store</a>. If it ever freezes on you, the report it sends now ends where it stopped, not where it started.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/geusaie-say-next/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/geusaie-say-next/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/geusaie-say-next/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/geusaie-say-next/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/geusaie-say-next/">
+<title>濡れた手のまま「次へ」と言う</title>
+<meta name="description" content="私の料理タイマーは、ひと言で次の手順へ進めました。App Reviewは、はっきりした印なしに聞いているとして却下し、私が最初に書いた答えは、このアプリにマイクはない、というものでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/geusaie-say-next/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="濡れた手のまま「次へ」と言う">
+<meta property="og:description" content="私の料理タイマーは、ひと言で次の手順へ進めました。App Reviewは、はっきりした印なしに聞いているとして却下し、私が最初に書いた答えは、このアプリにマイクはない、というものでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/geusaie-say-next/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/geusaie/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "濡れた手のまま「次へ」と言う", "description": "私の料理タイマーは、ひと言で次の手順へ進めました。App Reviewは、はっきりした印なしに聞いているとして却下し、私が最初に書いた答えは、このアプリにマイクはない、というものでした。", "datePublished": "2027-03-05", "dateModified": "2027-03-05", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/geusaie-say-next/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/geusaie/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Geusaie", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793473149"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/geusaie-say-next/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/geusaie-say-next/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/geusaie-say-next/" hreflang="es">Español</a></nav>
+<article>
+<h1>濡れた手のまま「次へ」と言う</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-05">2027年3月5日</time></p>
+<p>App Reviewに料理アプリを却下されたあと、最初に書いたメモには、直すものは何もない、とあります。却下の理由は、はっきりした印なしに人を録音していること。メモによれば、私はコードも、できあがったアプリも確かめ、マイクや録音の機能はどこにもなかったことになっています。リストの次の項目は、返事を書いて説明することでした。</p>
+<p>2分後、そのメモは書き換えられました。マイクはありました。6日前に、自分で付けたものです。</p>
+<p>私は <a href="https://m1zz.github.io/geusaie/en/?ct=blog-ja">Geusaie</a> を作っています。二つの鍋が同時に自分を必要とする料理のためのタイマーです。一度に一つのことだけを伝え、どれなら待たせてもいいかを知っています。これは、その中でただ一つ、あなたの声を聞く機能の話です。そして、誰に話しかけているのかを、三度それぞれ違うかたちで間違えた話でもあります。</p>
+<h2>使えない手</h2>
+<p>9月24日、料理の画面を作り直しました。レシピの途中では、手が濡れていたり、指に油が付いていたりして、大きなNext(次へ)のボタンには、できれば触りたくありません。そこで同じコミットで、声の合図を足しました。「次へ」にあたる言葉を言うと、ボタンを押したのと同じように、アプリが先へ進みます。</p>
+<p>聞くのはAppleの音声認識で、スマホがこなせる場合はスマホの中だけで処理します。アプリが待っているのはひと言だけで、ほかの言葉には何もしません。コミットは二つのルールを決めていました。聞きはじめるのは、料理の画面でStart(始める)を押したとき。レシピを選んでいるあいだにマイクを付けておく理由はないからです。そして、その画面を離れたら止めます。</p>
+<p>それだけでした。左下に、消すための小さなマイクのボタンがあり、付いているあいだは色が変わりました。</p>
+<h2>「このアプリは何も録音しません」</h2>
+<p>却下に挙げられていたのは、ガイドライン2.5.14です。人のしていることを記録するときは、はっきりした同意を取り、はっきりした印を出すよう求めています。審査されていたのは、最初のバージョンのビルド3でした。</p>
+<p>9月30日の12時20分にコミットした調査のメモには、コードにもできあがったアプリにもマイクや録音の機能はなく、音声のフレームワークも入っておらず、マイクの許可を求める文もない、とありました。手元のビルド番号が1なのに審査中のものが3だということも、調べるべきこととして書き留めてありました。</p>
+<p>どちらも、間違ったほうを指していました。許可を求める文は、声の合図と同じコミットで足していました。アプリは確かに聞いていました。マイクの許可も確かに求めていました。ただ、それをあまり見せていなかったのです。しかもStartを押すとマイクがひとりでに付くので、マイクのボタンに触ったこともない人が、色の付いた丸ひとつだけを頼りに、マイクが付いたまま料理していることもありえました。</p>
+<p>12時22分、メモは書き直されました。原因は声の合図です。マイクを使っているのに、それが付いている印は、小さなボタンの色だけでした。</p>
+<h2>コンロの前から読める印</h2>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/banner.gif" alt="前の印と新しい印の付いた、料理の画面" loading="lazy"><figcaption>コードから描きました。左側で変わるのは、丸いボタンの色だけです。</figcaption></figure>
+<p>修正は、その同じ1分のうちに入りました。マイクが付いているあいだ、料理の画面のボタンの上に赤い帯が出ます。点滅する赤い点、「Mic on, listening」(マイクが付いています、聞いています)という言葉、聞いているのはそのひと言だけで音声は保存しないという1行、そしてOff(オフ)のボタンがあります。マイクのボタン自体も赤くなり、付いているかどうかをVoiceOverに伝えます。</p>
+<p>いつ付くかのルールも、同時に厳しくしました。付くのは、いまもStartからです。いまはそれに加えて、一時停止したとき、料理が終わったとき、別のアプリに切り替えたときに止まり、再開したり戻ってきたりすると、また付きます。ひとつの例外が、ほかのどれよりも大事です。自分で消したら、消えたままです。一時停止して再開しても付きませんし、アプリに戻ってきても付きません。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/mic-rules.png" alt="一回の料理のあいだで、マイクが付いている時間" loading="lazy"><figcaption>列はそれぞれ、あなたがすることです。灰色の列は、あなたがそう決めたから消えています。</figcaption></figure>
+<p>その日の作業リストには、まだチェックの付いていない行がひとつあります。本物のiPadで帯とオレンジの点を確かめてから、もう一度提出する、という行です。オレンジの点は、マイクが使われていることを示すiOS自身の印です。帯は、アプリが自分の言葉で、調理台の向こうからでも読める場所で、同じことを言うためのものです。</p>
+<p>最初のバージョンは、10月2日、ビルド5としてもう一度送りました。</p>
+<h2>23の言語、ひとつの韓国語</h2>
+<p>10月22日、アプリに23の言語が加わりました。ところが声の合図は、韓国語で、「次へ」にあたる韓国語を聞くように設定したままでした。そのためどの翻訳も、韓国語の言葉を言うように伝えるしかありません。英語の帯にはこうありました。「次へ」にあたる韓国語だけを聞いています。その言葉そのものが、ハングルで印刷されていました。</p>
+<p>翻訳は、それに忠実でした。本文の文が7つ、ほかのところに2つ、それが23の言語で、207か所。ドイツ語やタイ語やトルコ語の画面が、フライパンを前に韓国語を発音するよう頼んでいたわけです。</p>
+<p>2日後、声の合図は、画面の言語で、その言語のNextのボタンに書いてある言葉を聞くようになりました。ドイツ語なら weiter。フランス語なら suivant。日本語なら「次へ」と、いくつかの言い方。207の文はすべて、それに合わせて書き直しました。同じ日に出たバージョンが、ほかの言語での最初のバージョンです。韓国語を言うようにという案内は、誰にも届いていません。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/words.png" alt="10月22日と24日のドイツ語の説明文と、それぞれの言語で聞く言葉" loading="lazy"><figcaption>10月24日の前と後の、アプリの翻訳ファイルから。</figcaption></figure>
+<p>アラビア語は11月22日に来て、التالي を聞いています。</p>
+<h2>文の終わりを聞く</h2>
+<p>その言葉を言ったと判断するルールは短く、そのほとんどは、二度反応しないためのものです。</p>
+<p>アプリが見るのは、それまでに聞いたものの最後の2語だけです。音声認識は、伸びていくひとつの文を直しつづけるので、アプリが全体を見ていたら、前に言った「next」にずっと当たりつづけてしまいます。大文字か小文字か、アクセント記号、全角の文字は無視するので、「Next」も「next」も「NEXT」も同じです。一度反応すると、次に反応できるまで1秒半待ち、聞いたものを捨てて、同じ言葉を二度拾わないようにします。音がまったく入ってこないときは、回りつづけずに、8回やり直したところであきらめます。</p>
+<p>10月、このルールに、言語ごとの言葉にひとつずつテストが付きました。ドイツ語を見ているあいだに、リストの変更で日本語を黙って壊すことは、もうできません。</p>
+<h2>中身のないマイク</h2>
+<p>12月6日、アプリが落ちうるところを探して見て回り、聞くコードの中にひとつ見つけました。アプリがマイクの音声をシステムに求めると、形式が空で、0ヘルツ、0チャンネルで返ってくることがあります。あるいは、機械が実際に渡しているものと違うこともあります。使えるマイクがないときや、音声の通り道が変わった直後に起こりえます。それを音声エンジンに渡すと、行儀よく失敗してはくれません。アプリが止まります。</p>
+<p>そこでいまは、先に形式を確かめます。おかしければ聞くのをやめ、マイクのボタンは薄くなって反応しなくなります。Nextを押すのは、いつでもできます。</p>
+<p>私の側のスイッチもあります。10月に足したもので、アップデートなしに、声の機能を全員についてまるごと止められます。マイクのボタンと声の合図は消え、普通のボタンは残ります。止まるのはその機能だけで、ほかは何も変わりません。</p>
+<h2>お伝えできないこと</h2>
+<figure><img src="https://m1zz.github.io/notes/geusaie-say-next/img/cook.png" alt="ストアに出ている料理の画面。左下にマイクのボタンがある" loading="lazy"><figcaption>ストアのスクリーンショットから。マイクは付いていません。</figcaption></figure>
+<p>言っていないのに「次へ」と聞き取ることがどれだけあるか、私は知りません。どちらとも、記録には何もありません。少なくとも帯があれば、いつ聞いているかは見えますし、1回タップすれば、その料理が終わるまでは消えたままです。</p>
+<p><a href="https://m1zz.github.io/geusaie/en/?ct=blog-ja">Geusaie は App Store にあります</a>。手がきれいなときは、ボタンでも同じように進めます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

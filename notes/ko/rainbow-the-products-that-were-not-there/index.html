@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/rainbow-the-products-that-were-not-there/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/rainbow-the-products-that-were-not-there/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/rainbow-the-products-that-were-not-there/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/">
+<title>심사자는 결제 오류를 만났고, 나는 엉뚱한 것을 고쳤다</title>
+<meta name="description" content="앱 심사가 아이패드에서 업그레이드를 사지 못했다. 먼저 코드를 고쳤다. 그 결제가 사려던 상품은 스토어에 아예 없었다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/rainbow-the-products-that-were-not-there/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="심사자는 결제 오류를 만났고, 나는 엉뚱한 것을 고쳤다">
+<meta property="og:description" content="앱 심사가 아이패드에서 업그레이드를 사지 못했다. 먼저 코드를 고쳤다. 그 결제가 사려던 상품은 스토어에 아예 없었다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/rainbow-the-products-that-were-not-there/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ScheduleDensity/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "심사자는 결제 오류를 만났고, 나는 엉뚱한 것을 고쳤다", "description": "앱 심사가 아이패드에서 업그레이드를 사지 못했다. 먼저 코드를 고쳤다. 그 결제가 사려던 상품은 스토어에 아예 없었다.", "datePublished": "2027-04-25", "dateModified": "2027-04-25", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/rainbow-the-products-that-were-not-there/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ScheduleDensity/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Rainbow of Desire", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755280882"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/rainbow-the-products-that-were-not-there/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/rainbow-the-products-that-were-not-there/" hreflang="es">Español</a></nav>
+<article>
+<h1>심사자는 결제 오류를 만났고, 나는 엉뚱한 것을 고쳤다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-04-25">2027년 4월 25일</time></p>
+<p>9월 29일, 애플의 누군가가 아이패드 에어를 들고 제 앱을 열어 업그레이드를 눌렀고 오류를 만났습니다. 그 빌드는 돌아왔습니다. 제 맥에서는 같은 단추가 매번 빠짐없이 결제 창을 띄웠습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/ScheduleDensity/ko/?ct=blog-ko">욕망의 무지개</a>를 만듭니다. 한 주가 얼마나 찼는지 무지개로 그리고, 옆에 할 일 목록을 두는 아이폰 앱입니다. 9월에 값을 받는 방식을 한 번 사는 것에서 연간 · 월간 · 평생 세 가지로 바꿨습니다. 이 글은 그 뒤 3주 동안의 앱 심사, 그리고 문제가 아닌 진짜 약점을 고쳤던 거절 한 건에 대한 이야기입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/img/ko/rejections.png" alt="9월 10일부터 10월 17일까지 스토어가 안 된다고 한 일곱 번" loading="lazy"><figcaption>한 줄이 거절이나 멈춤 하나이고, 어느 앱이었는지도 적었습니다. 앱 안에 있던 문제는 맨 위 하나뿐이었습니다.</figcaption></figure>
+<h2>남의 아이패드에서 난 오류</h2>
+<p>거절 사유는 2.1(b)였습니다. 심사자가 iPadOS 27을 쓰는 아이패드 에어에서 Rainbow Pro를 사려 했고 결제가 실패했다는 것입니다.</p>
+<p>저는 그것을 코드 문제로 읽었습니다. 보고 있던 것이 코드였으니까요. 앱이 무언가를 사겠다고 하면 시스템은 결제 창을 어느 창 위에 띄울지 정해야 합니다. 제 결제 코드는 그 선택을 시스템에 맡기고 있었습니다. 아이폰에는 창이 하나지만 아이패드에는 여럿일 수 있고, 그러면 짐작이 빗나갑니다. 엉뚱한 자리에 뜬 결제 창은 실패처럼 보입니다.</p>
+<p>진짜 약점이었고, 고치는 방법도 깔끔했습니다. 페이월은 자기가 어느 창에 떠 있는지 이미 압니다. 결제를 시작할 때 그것을 넘기게 했습니다. 그러려고 제 앱들이 함께 쓰는 결제 코드까지 고쳤습니다. 커밋은 그날 오전 10시 58분입니다. 20번 빌드가 이 고침을 싣고 심사에 들어갔습니다.</p>
+<h2>같은 거절</h2>
+<p>다음 날 20번 빌드가 같은 사유로 돌아왔습니다.</p>
+<p>어떤 의미에서는 쓸모 있는 거절이었습니다. 창 고침이 실린 빌드였으니 창은 원인이 아니었습니다. 실패하는 무언가는 제가 안 본 곳에 있어야 했습니다. 그날 할 일 파일에 적은 한 줄이 그 말입니다. 이제 App Store Connect 쪽을 의심한다.</p>
+<p>App Store Connect는 개발자가 앱이 무엇을 파는지 스토어에 알리는 웹사이트입니다. 상품마다 ID와 값과 심사 상태가 있습니다. 앱은 ID로 스토어에 상품을 묻고, 스토어는 가진 것을 답합니다.</p>
+<p>그래서 무엇을 가졌는지 들어가 봤습니다. 페이월은 연간, 월간, 평생 세 ID를 묻고 있었습니다. App Store Connect에는 그중 하나도 없었습니다. 있는 것은 8월 말부터 팔던 옛 한 번 사기 상품 하나뿐이었고, 승인된 채 기다리고 있었습니다. 페이월은 셋을 물었고, 빈손으로 돌아왔고, 오류를 띄웠습니다.</p>
+<h2>내 맥은 왜 못 봤나</h2>
+<p>제 손에서 단추가 늘 됐던 이유는 파일 하나였습니다.</p>
+<p>Xcode에는 진짜 스토어를 건드리지 않고 결제 흐름을 시험하도록 프로젝트 안에 시험용 상품 목록을 두는 기능이 있습니다. 책상에서 앱을 돌리면 그 파일이 대답했습니다. 제가 직접 적었으니 세 상품이 이름과 값까지 다 있었습니다. 페이월이 묻고, 파일이 있다고 답하고, 결제 창이 떴습니다. 매번.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/img/ko/two-paths.png" alt="페이월의 질문이 간 길" loading="lazy"><figcaption>제 책상에서는 로컬 파일이 답했습니다. 심사자의 아이패드에서는 진짜 스토어가 답했고, 셋 중 하나도 없었습니다.</figcaption></figure>
+<p>심사자의 아이패드에는 그런 파일이 없었습니다. 진짜 스토어에 물었고, 진짜 스토어는 그 ID들을 들어 본 적이 없었습니다. 한쪽에서 지어 놓고 다른 쪽에는 만든 적이 없었던 겁니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/img/ko/paywall.gif" alt="페이월이 세 상품을 묻는 모습, 고치기 전과 뒤" loading="lazy"><figcaption>같은 세 질문을 로컬 파일에, 9월 30일의 스토어에, 고친 뒤의 스토어에 물은 결과.</figcaption></figure>
+<p>제가 돌린 어떤 것에도 드러나지 않았습니다. 코드는 빌드됐고 시험 결제는 통과했습니다. 알려 줄 수 있는 기계는 심사실에 있는 그 한 대뿐이었습니다.</p>
+<h2>실제로 고친 것</h2>
+<p>9월 30일, 페이월이 스토어에 정말 있는 상품을 묻게 했습니다.</p>
+<p>상품을 만드는 데도 놀랄 일이 있었습니다. 쓰던 연간 ID, <code>.pro.yearly</code>로 끝나는 것을 쓸 수 없었습니다. App Store Connect가 이미 다른 구독에서 쓰고 있다고 했습니다. 새 ID는 <code>.pro.annual</code>로 끝나고, 위에 단 주석이 <code>.yearly</code>가 아니라고 말해 줍니다. 다시 시도하지 않게요.</p>
+<p>평생은 새로 만들지 않았습니다. 옛 한 번 사기 상품을 그대로 썼습니다. 이미 승인된 상품이라 더 받을 심사가 없었고, 전에 산 분들은 제가 따로 챙기지 않아도 평생 Pro가 됐습니다.</p>
+<p>페이월도 잘 안 깨지게 했습니다. 요금제를 못 불러오면 주황 경고 대신 다시 불러오는 단추를 둡니다. 첫 요청이 비어 오면 1.5초 뒤 한 번 더 묻습니다. 고른 요금제가 없으면 있는 것 중 하나를 골라 둬서, 결제 단추가 죽은 단추가 되지 않습니다.</p>
+<p>그날 요금제를 켜는 스위치 위에 이 메모도 달았습니다.</p>
+<blockquote><p>이 빌드를 제출하기 전에 App Store Connect에 연간 · 월간 · 평생 셋이 '제출 준비 완료'로 서 있어야 한다. 없으면 1.1.8처럼 페이월이 빈손으로 오류를 낸다.</p></blockquote>
+<h2>구독의 값</h2>
+<p>구독으로 바꾸자 스토어가 원하는 것이 줄줄이 따라왔습니다. 하나도 제 코드 안에 있지 않았습니다.</p>
+<p>10월 3일 아이폰 앱이 3.1.2로 거절됐습니다. 자동 갱신 구독이 있는 앱은 스토어 설명에 이용약관과 개인정보 처리방침 링크를 걸고, 갱신이 어떻게 되는지 적어야 합니다. 그때 스토어 페이지가 있던 세 언어의 설명에 짧은 절을 더했습니다. 영어 설명은 이미 4,000자 한도에 가까워서 몇 문장을 줄여 맞췄습니다.</p>
+<p>10월 15일 맥 앱의 심사가 같은 이유로 멈췄습니다. 아이폰 설명은 열이틀 전에 고쳤는데 맥은 안 고쳤던 겁니다. 이번에는 23개 언어 모두에 넣었습니다.</p>
+<p>그 사이 10월 13일, 맥의 인앱 결제에 심사용 스크린샷이 필요했습니다. 640 × 920으로 만들었습니다. 1분 반 뒤 다음 커밋은 그것이 거절됐다고 말합니다. 640 × 920은 아이폰 크기였습니다. 2880 × 1800으로 바꿨습니다.</p>
+<h2>스크린샷 속 낱말 하나</h2>
+<p>10월 17일 아이폰 앱이 2.3.7로 거절됐고, 이번에는 낱말에 대해 하나 배웠습니다.</p>
+<p>스토어 페이지의 여섯째 스크린샷은 값 이야기였습니다. 본체는 값을 받지 않는다고 말하고 곁다리를 늘어놓았습니다. 맨 아래 작은 회색 글씨로 "연간(1주 무료 체험) · 월간 · 평생"이라고 적혀 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/img/ko/screenshots.png" alt="스토어 스크린샷 여섯 장, 그리고 빠진 한 장" loading="lazy"><figcaption>다섯 장은 남았습니다. 여섯째는 23개 언어, 세 가지 크기로 만들어져 있었습니다.</figcaption></figure>
+<p>저는 값을 숫자로만 생각했습니다. 스토어에게는 '무료', '무료 체험', '평생'이 모두 값에 관한 말이고, 값은 시간이 지나면 틀릴 수 있어서 스크린샷에 두면 안 되는 것이었습니다. 여섯째 장을 틀에서 빼서 아예 만들어지지 않게 했습니다. 23개 언어에 세 크기씩 69장, 올리려고 기다리던 24장이 함께 지워졌습니다. 값 이야기는 이제 설명글에만 있습니다.</p>
+<h2>막을 수 있었던 하나</h2>
+<p>자꾸 생각나는 더 오래된 거절이 있습니다. 반대쪽으로 흘러간 일이라서요.</p>
+<p>9월 10일 맥 앱이 5.1.1(iv)로 거절됐습니다. 설정에 "캘린더 접근 허용"이라는 단추가 있었고, 누르면 곧바로 시스템 권한 창이 떴습니다. 이 조항이 말하는 것은 이렇습니다. 앱의 단추가 이미 '허용'이라고 말하면, 사람은 진짜 질문이 나오기 전에 반쯤 허락한 셈이 된다.</p>
+<figure><img src="https://m1zz.github.io/notes/rainbow-the-products-that-were-not-there/img/ko/allow.png" alt="캘린더 단추, 고치기 전과 뒤" loading="lazy"><figcaption>왼쪽이 거절된 단추, 오른쪽이 바꾼 것, 아래는 이제 빌드를 멈추는 낱말들.</figcaption></figure>
+<p>설명을 먼저 두고 단추를 "계속"으로 바꿨습니다. 이미 거절한 사람은 다시 눌러도 창이 뜨지 않으니, 그때는 단추가 시스템 설정의 알맞은 화면으로 데려갑니다.</p>
+<p>이 거절은 제 코드 속 낱말의 문제였으니 지킴이를 세울 수 있었습니다. 이제 맥 앱을 빌드할 때마다 작은 스크립트가 돕니다. 앱의 글자에 "Allow", "Grant", "Authorize", '허용', '허락'이 보이면 빌드가 멈춥니다. 지금도 돕니다.</p>
+<p>아이패드 거절에는 그런 스크립트를 쓸 수 없었습니다. 잘못은 빌드가 읽을 수 있는 어디에도 없었습니다. 제 책상 위 파일과 제가 열어 보지 않은 웹사이트 사이의 틈에 있었습니다. 스위치 위의 메모가 거기 세울 수 있는 지킴이에 가장 가깝고, 그것도 제가 읽어야만 일합니다.</p>
+<p><a href="https://m1zz.github.io/ScheduleDensity/ko/?ct=blog-ko">욕망의 무지개는 App Store에 있습니다</a>. 지금 아이패드에서 업그레이드를 누르면 결제 창은 보고 있는 창 위에 뜹니다. 첫 고침은 그 거절의 답이 아니었지만, 남겨 둘 만한 것이었습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

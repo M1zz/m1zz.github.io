@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/lectureq-the-wrong-cloud/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/">
+<title>엉뚱한 클라우드로 갈 뻔한 공책</title>
+<meta name="description" content="익명 사용 통계를 보내려고 앱에 iCloud 권한 하나를 넣었습니다. 앱의 저장소가 그 권한을 자기 것으로 받아들였고, 다음 실행은 켜자마자 멈췄습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="엉뚱한 클라우드로 갈 뻔한 공책">
+<meta property="og:description" content="익명 사용 통계를 보내려고 앱에 iCloud 권한 하나를 넣었습니다. 앱의 저장소가 그 권한을 자기 것으로 받아들였고, 다음 실행은 켜자마자 멈췄습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/LectureQ/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "엉뚱한 클라우드로 갈 뻔한 공책", "description": "익명 사용 통계를 보내려고 앱에 iCloud 권한 하나를 넣었습니다. 앱의 저장소가 그 권한을 자기 것으로 받아들였고, 다음 실행은 켜자마자 멈췄습니다.", "datePublished": "2027-03-08", "dateModified": "2027-03-08", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/lectureq-the-wrong-cloud/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/LectureQ/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "LectureQ", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6794597095"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/lectureq-the-wrong-cloud/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/lectureq-the-wrong-cloud/" hreflang="es">Español</a></nav>
+<article>
+<h1>엉뚱한 클라우드로 갈 뻔한 공책</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-08">2027년 3월 8일</time></p>
+<p>10월 16일, 앱의 개인정보처리방침을 고쳐 썼습니다. 예전 판에는 어떤 정보도 수집하거나 보내지 않고, 서버와 통신하지도 않는다고 적혀 있었습니다. 새 판에는 이제 익명 사용 통계 몇 가지를 보낸다고 적고, 보내지 않는 것을 늘어놓았습니다. 이름, 연락처, 위치, 그리고 직접 적은 모든 것. 강의, 질문, 답, 메모는 있던 자리에 그대로 있다고요.</p>
+<p>제가 쓰려던 코드에 대해서는 맞는 문장이었습니다. 아홉 시간 반쯤 뒤, 실제로 쓴 코드에 대해서는 꼭 맞지는 않았다는 것을 알았습니다. 누구의 Mac 에서도 나간 것은 없었습니다. 하지만 다음 커밋은 한 가지만 달랐어도 공책 전체가 통계용 컨테이너로 올라갔을 거라고 적고 있습니다.</p>
+<p><a href="https://m1zz.github.io/LectureQ/ko/?ct=blog-ko">질문노트</a>는 강의 중에 생기는 질문을 적는 공책입니다. 질문이 떠오르면 바로 적고, 앱은 그게 언제였는지 기억하고, 나중에 그 옆에 답을 적습니다. 7월에 Mac 앱으로 시작했고 11월부터는 iPhone 과 iPad 에서도 돕니다. 안에 든 것은 전부 쓰는 사람이 직접 적은 글이라, 그것이 어디에 저장되는지가 중요합니다.</p>
+<h2>권한 목록의 한 줄</h2>
+<p>애플 기기의 앱은 할 수 있는 일을 권한 목록으로 받아 함께 내보냅니다. iCloud 로 사용 통계를 보내려면 질문노트에는 새 항목 하나가 필요했습니다. iCloud 컨테이너, 이름이 붙은 저장 공간을 쓸 권한입니다. 받은 컨테이너는 익명 통계를 모으는 곳이었습니다. 10월 16일 17시 14분, 네트워크를 쓸 권한과 함께 넣었습니다.</p>
+<p>앱의 한 귀퉁이만 바뀌는 일로 보였습니다. 통계 코드가 그 컨테이너를 쓰고, 다른 곳은 그런 게 있는 줄도 모를 거라고요.</p>
+<p>알아챈 곳이 있었습니다. 공책은 SwiftData 로 만든 저장소에 들어 있습니다. 앱의 자료를 저장하는 애플의 틀입니다. SwiftData 저장소를 만들 때 iCloud 로 동기화할지 말지 정할 수 있는데, 아무 말도 안 하면 기본값은 "자동"입니다. 자동이란, 앱의 권한 목록에 iCloud 컨테이너가 있으면 그 첫 번째를 골라 동기화를 시작한다는 뜻입니다.</p>
+<p>그날 오후까지 목록은 비어 있었으니 자동은 아무 뜻도 없었습니다. 17시 14분부터 목록에는 항목이 딱 하나 있었고, 그게 통계용 컨테이너였습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/ko/path.gif" alt="권한 하나가 공책을 엉뚱한 컨테이너 쪽으로 보낸 길과, 그 뒤 두 번의 고침" loading="lazy"><figcaption>같은 설정의 세 시기. 10월 16일, 10월 17일, 11월 14일 커밋으로 다시 그렸습니다.</figcaption></figure>
+<h2>대신 멈춘 까닭</h2>
+<p>공책을 지킨 것은 저장소가 아예 열리지 않았다는 점입니다.</p>
+<p>iCloud 동기화에는 자료 모양에 대한 규칙이 있습니다. 저장하는 값마다 기본값이 있어야 합니다. 다른 기기에서 반쯤 채워진 채 넘어온 기록도 뜻이 통하게 하려는 규칙입니다. 질문노트의 공책은 이 규칙을 따르지 않았습니다. 동기화할 생각으로 만든 적이 없었으니까요. 그래서 저장소가 동기화를 시작하려 하자 열리기를 거부했습니다. 오류 번호는 134060 이었습니다.</p>
+<p>그다음 일은 이보다 훨씬 오래된 결정이었습니다. 7월, 맨 처음 판에서 저는 저장소가 열리지 않을 때 앱이 할 일을 정해 두었습니다. 그때 메모에는 이렇게 적혀 있습니다. 파일을 지우지 않고, 앱을 멈춰서, 데이터 유실을 막는다. 코드는 일부러 프로그램을 끝내는 한 줄이었고, 메시지는 개발자 기록에 남았습니다. 빈 공책으로 조용히 새로 시작해서 원래 공책을 덮어쓰는 앱보다는 멈추는 앱이 낫다는 생각이었습니다.</p>
+<p>그래서 앱은 켜자마자 멈췄습니다. 고친 커밋은 다음 날 새벽 2시 39분에 들어갔고, 그 메시지에 이 문장이 있습니다. 열렸더라도 공책 내용이 통계용 컨테이너로 올라갈 뻔했다.</p>
+<h2>아홉 시간 반</h2>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/ko/hours.png" alt="10월 16일 17:14 부터 10월 17일 02:39 까지의 시간 띠" loading="lazy"><figcaption>레포의 커밋 시각입니다. 이 뒤의 첫 빌드는 10월 23일에 만들어졌습니다.</figcaption></figure>
+<p>짧은 틈이었습니다. 두 커밋 사이에 만든 빌드는 없습니다. 다음 빌드는 고친 지 거의 일주일 뒤인 10월 23일, 1.0.1 이었고, 그래서 망가진 판은 스토어에 간 적이 없습니다.</p>
+<p>운이 컸습니다. 공책이 마침 동기화 규칙을 따르고 있었다면 저장소는 열렸을 것이고, 멈추는 일도 없었을 것이고, 문제의 첫 신호는 누군가의 강의 메모가 실행 횟수를 세는 컨테이너에 들어앉아 있는 모습이었을 겁니다. 멈춘 것이 다행인 결과였습니다.</p>
+<h2>안 한다고 소리 내어 말하기</h2>
+<p>고침은 낱말 하나였습니다. 저장소 설정이 이제 동기화하지 않는다고 분명히 말합니다. 자동 대신 없음. 스크린샷용 예시 공책의 설정에도 똑같이 넣었습니다. 커밋은 데이터가 이 Mac 에만 있다고, 개인정보처리방침과 같다고 적습니다.</p>
+<p>18초 뒤 다른 커밋이 앱의 첫 단위 시험을 들였습니다. 열세 개였고, 대부분은 가져온 메모 읽기나 시각 계산 같은 다른 일에 관한 것이었습니다. 하나가 이 일에 관한 것이었습니다. 앱이 실제로 쓰는 저장소 설정을 그대로 만들고 두 가지를 봅니다. iCloud 컨테이너 이름이 없는지, 그리고 강의 하나를 오류 없이 저장할 수 있는지. 시험은 앱 안에서, 앱과 같은 권한으로 돕니다. 저장소가 보는 목록을 시험도 똑같이 봅니다. 누가 컨테이너를 더하고 설정을 잊으면 빌드가 나가기 전에 실패합니다.</p>
+<h2>그러다 동기화가 필요해졌다</h2>
+<p>한 달 뒤 규칙을 뒤집어야 했습니다. 11월 14일 질문노트는 Mac, iPhone, iPad 한 앱이 됐습니다. 강의 중 Mac 에 적은 질문이 집에 가는 길에 폰에 있어야 한다는 게 핵심이었습니다. 그건 iCloud 동기화, 방금 끄고 시험까지 붙여 둔 바로 그 일입니다.</p>
+<p>이번에는 일부러 했습니다. 공책의 모든 값에 기본값을 주고, 기록 사이의 연결은 없어도 되게 바꿨습니다. 10월에 저장소가 열리기를 거부한 그 규칙들입니다. 앱은 앱 이름을 딴 자기 컨테이너를 얻었고, 권한 목록에는 이제 항목이 둘 있습니다. 첫 번째가 공책의 컨테이너입니다.</p>
+<p>그러니 지금은 자동으로 둬도 아마 맞는 쪽을 고를 겁니다. 저는 거기에 기대지 않습니다. 설정은 공책의 컨테이너를 이름으로 직접 적고, 그 위의 주석이 까닭을 말합니다. 다른 컨테이너는 익명 통계와 의견용이라 공책이 그리 가면 안 된다고요.</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/ko/tests.png" alt="11월 14일 전후의 같은 시험" loading="lazy"><figcaption>시험의 몸통은 그대로이고, 기대하는 답만 바뀌었습니다.</figcaption></figure>
+<p>시험도 같은 밤에 바뀌었습니다. 예전에는 저장소에 컨테이너가 없는지 봤습니다. 이제는 컨테이너가 정확히 앱 자신의 것인지, 그리고 통계용 컨테이너가 아닌지를 봅니다. 두 번째 확인은 10월 때문에 있습니다. 목록의 순서가 바뀌거나 누가 설정에서 이름을 빼면 시험이 알려 줍니다.</p>
+<h2>열리지 않을 때 하는 일</h2>
+<p>멈추는 일 자체가 아직 남아 있었습니다. 10월에 그것은 맞는 일을 엉뚱한 자리에서 했습니다. 아무도 망가뜨리지 않은 파일을 지키려고, 쓰는 사람 눈앞에서 앱을 닫았고, 메시지는 저만 읽을 수 있었습니다.</p>
+<p>11월 2일 그것도 바뀌었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/lectureq-the-wrong-cloud/img/ko/fail.png" alt="공책을 열지 못했을 때 앱이 하는 일, 11월 2일 전과 후" loading="lazy"><figcaption>알림 창은 화면 캡처가 아니라 앱의 문구로 다시 그린 것입니다.</figcaption></figure>
+<p>이제 공책을 열 수 없으면 앱은 여전히 파일을 건드리지 않습니다. 이번 실행에만 메모리에서 빈 공책을 열고, 그렇다고 알립니다. 저장된 기록은 지워지지 않았다고, 다만 지금 적는 내용은 저장되지 않으니 앱을 껐다 켜 보라고. 앱이 쓰는 모든 언어로 나옵니다.</p>
+<p>멈추는 것보다 덜 극적이고, 더 정직합니다. 파일은 전과 똑같이 안전합니다. 다른 점은 무슨 일인지 알 수 있다는 것, 그리고 열자마자 사라지는 앱 앞에 남겨지지 않는다는 것입니다.</p>
+<h2>기본값을 적어 두기</h2>
+<p>권한은 제 통계 코드를 위해 넣은 것이었는데, 그것이 손도 대지 않은 다른 코드의 동작을 바꿨습니다. 저장소에는 iCloud 를 부르는 제 코드가 한 줄도 없었습니다. 저장소가 권한 목록을 읽고 스스로 움직였습니다.</p>
+<p>그래서 지금은 중요한 설정을 기본값이 원하는 값이어도 끝까지 적어 둡니다. 공책은 자기 컨테이너를 이름으로 부릅니다. 예시 공책은 동기화하지 않는다고 말합니다. 그리고 시험이 그 답을 확인하니, 다음에 그 목록에 한 줄을 더할 때 이 일을 기억하는 데 기댈 필요가 없습니다.</p>
+<p><a href="https://m1zz.github.io/LectureQ/ko/?ct=blog-ko">질문노트는 앱스토어에 있습니다</a>. Mac, iPhone, iPad 모두에서 돌고, 강의 열 개까지는 무료입니다. 기기 사이에 이어지는 것도 무료이고, 그 길은 내 iCloud 의 앱 자기 컨테이너를 지납니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

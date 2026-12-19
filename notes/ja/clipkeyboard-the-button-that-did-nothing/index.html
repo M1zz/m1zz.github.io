@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/">
+<title>何も起きないコントロールセンターのボタンと、4回の修正</title>
+<meta name="description" content="iPhoneのコントロールセンターにクイックメモのボタンを足しました。押しても何も起きず、エラーも出ません。3回の修正はどれも本物の弱点を直しましたが、どれも原因ではありませんでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="何も起きないコントロールセンターのボタンと、4回の修正">
+<meta property="og:description" content="iPhoneのコントロールセンターにクイックメモのボタンを足しました。押しても何も起きず、エラーも出ません。3回の修正はどれも本物の弱点を直しましたが、どれも原因ではありませんでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "何も起きないコントロールセンターのボタンと、4回の修正", "description": "iPhoneのコントロールセンターにクイックメモのボタンを足しました。押しても何も起きず、エラーも出ません。3回の修正はどれも本物の弱点を直しましたが、どれも原因ではありませんでした。", "datePublished": "2027-02-08", "dateModified": "2027-02-08", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-the-button-that-did-nothing/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-the-button-that-did-nothing/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-the-button-that-did-nothing/" hreflang="es">Español</a></nav>
+<article>
+<h1>何も起きないコントロールセンターのボタンと、4回の修正</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-08">2027年2月8日</time></p>
+<p>iPhoneの画面の隅から下にスワイプすると、コントロールセンターが出ます。ライト、タイマー、音量が並ぶところです。iOS 18からは、アプリも自分のボタンをそこに置けるようになりました。6月18日、私も1つ足しました。「Quick Note」(クイックメモ)と書かれ、小さなメモ帳の絵がついたボタンです。追加はできました。押すこともできました。</p>
+<p>押しても、何も起きませんでした。エラーも、メッセージもなく、アプリも開きません。押したことが、ただ消えました。</p>
+<p>私は<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>という、何度も打つもののためのキーボードを作っています。このボタンが動くまでに、19日と4つのコミットがかかりました。最初の3つはどれも、別の問題に対するよい修正でした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/tap.gif" alt="修正の前と後でボタンを押したときの図" loading="lazy"><figcaption>図であって、画面の録画ではありません。左では押しても何も起きません。右ではアプリがメモの画面を開きます。</figcaption></figure>
+<h2>何のためのボタンだったか</h2>
+<p>きっかけは、その日の午後に足したクイックメモという機能です。予約番号や、誰かがたった今読み上げた住所のように、取っておきたいものを見かけたら、さっと書き留めます。それはアプリの中の受信箱に入ります。キーボードに自分のキーを持つスニペットにするか、捨てるかは、あとで決めます。</p>
+<p>こういうものは、アプリを開いて目当ての画面を探すより速くなければ意味がありません。そこで同じコミットで、アプリのホーム画面を通らない入り口を3つ足しました。共有メニュー、Siriとショートカット(アクションボタンもこれで使えます)、そしてコントロールセンターのボタンです。</p>
+<p>ボタンの仕事はただ一つ、ClipKeyboardを開いて、空のメモの前に連れていくことでした。</p>
+<h2>修正1: アプリは開くが、どこにも行かない</h2>
+<p>翌日の午前2時38分、最初の修正をコミットしました。コミットには「アプリが開いたあと受信箱に移動、反応なし」と書いてあります。つまり私は、アプリは開いていて、後半の、目当ての画面への移動が失敗していると考えていました。</p>
+<p>そこでボタンは、何かを移動させようとするのをやめました。代わりに、ボタンとアプリが共有する保存領域に小さな旗を残します。アプリが前面に来ると旗を確かめ、あればメモの画面を出します。ボタンの名前も「ClipKeyboard Inbox」(受信箱)から「Quick Note」に変え、アイコンはトレイから、プラスのついたメモ帳に替えました。</p>
+<p>旗という考え自体はまともで、今もアプリの中にあります。ただ、ボタンは動きませんでした。</p>
+<h2>修正2、18分後: アプリが開かない</h2>
+<p>午前2時56分に次のコミットがあり、診断がひっくり返っていました。今度の症状は「コントロールをタップしてもアプリがまったく開かない」です。「これが実行されたらアプリを開く」という昔からのスイッチが、コントロールセンターからは効いていなかったのです。</p>
+<p>そこで、それをリンクに替えました。アプリにはもともと、ウェブのような形の自分の住所がありました。ホーム画面のウィジェットがアプリを開くのに使っていたもので、その道が動くことはわかっていました。ボタンはiOSにclipkeyboard://quicknoteというリンクを渡し、アプリは「quicknote」という言葉を見てメモの画面を開く、という形です。</p>
+<p>コミットの最後には、シミュレータで経路を確かめ、システムがアプリに正しくリンクを渡した、と書いてあります。それは本当で、そして意味がありませんでした。18日後、本当の修正のあとに書いたメモの一つに、シミュレータのコントロールセンターは信用できない、コントロールは実機で確かめること、とはっきりあります。実機では、この版は新しくておかしな動きをしました。アプリが一瞬現れて、また閉じたのです。</p>
+<h2>修正3、7月5日: 合図が早すぎる</h2>
+<p>2週間後、3つ目の説明を持って戻ってきました。アプリがまったく動いていないとき、リンクがアプリを起こし、アプリは自分の中に「メモの画面を出して」という合図を送ります。ところが、その合図を聞く一覧の画面はまだ用意ができていません。合図は、誰もいないところへ出ていきます。</p>
+<p>これは実際に起こる順番の問題で、両方を同時にやることで直しました。ボタンは修正1の旗を立て、アプリは合図も送ります。アプリがどちらの始まり方をしても、画面の用意ができたときには何かが待っています。同じコミットで、受信箱を開くSiriとショートカットの動作にも同じ問題を見つけ、そちらも直しました。</p>
+<p>それでも、ボタンが何もしない理由ではありませんでした。</p>
+<h2>本当の理由は2つ、7月7日</h2>
+<p>7月7日の午前2時1分、コミットメッセージは「根本原因は2つ」で始まります。どちらも、アプリの中の経路を直しているかぎり、たどり着けないものでした。どちらも、アプリの経路が動くところまで行かせてくれなかったからです。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/tries.png" alt="実機のiPhoneで試した方法と、それぞれの結果" loading="lazy"><figcaption>その夜に書いた問題解決の表から。太字の行が動くものです。</figcaption></figure>
+<p>突破口になったのは、何も開かないテスト用のボタンでした。単純なオンとオフの切り替えを作って、コントロールセンターに置きました。切り替えはバックグラウンドで静かに動きます。これは動きました。つまり、ボタンの動作は実行できるのです。失敗していたのは、アプリを前面に出そうとする版のすべてでした。</p>
+<p>1つ目の理由は、iOSの変化です。「これが実行されたらアプリを開く」という昔のスイッチは、iOS 26の開発ツールで古いものとされ、代わりに新しい設定を使うようにという注意がついていました。新しいツールで作り、昔のスイッチしか使っていないボタンは、実際には、何かを開くはずだと知らないバックグラウンドのボタンだったのです。</p>
+<p>2つ目の理由は、私には絶対に思いつけなかったものです。アプリを前面に出す動作は、ウィジェットやコントロールセンターのボタンを描く、別の小さなプログラムでは実行されません。アプリ自身の中で実行されます。私の動作は、ウィジェットのプログラムの中にしかありませんでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/process.png" alt="タップがiOSを通って、動作を持っていないアプリに届くまでの図" loading="lazy"><figcaption>簡略化した図です。7月7日より前、アプリにはこの動作がなかったので、iOSには実行する場所がありませんでした。</figcaption></figure>
+<p>受付が2つある建物を思い浮かべてください。ボタンは片方の受付にいました。iOSは依頼を、「アプリを開く」を担当するもう片方の受付に持っていきました。その受付は、そんな話を聞いたことがありませんでした。文句も言いません。ただ何もしませんでした。その夜のメモにも、そのとおり書いてあります。動作がウィジェットにしかないと、システムは実行する場所を見つけられず、タップは黙って無視される、と。</p>
+<p>そこで今は、同じ動作が同じ名前で両方にあります。それぞれのファイルの先頭には、片方を直す人はもう片方も直すように、というコメントがあります。</p>
+<p>もう一つ、原因ではないけれど邪魔をした罠がありました。iOSはコントロールセンターのボタンを、ID文字列で覚えています。私がその下の動作を変えているあいだ、すでに追加されていたボタンは古い版を指したまま、静かに死んでいきました。直し方は、ボタンに新しいIDをつけることです。コードの中の名前がv4で終わっているのは、そのためです。コミットの履歴では、最初の名前からいきなりv4に飛んでいます。あいだの2つは、コミットには残らなかった試行でした。古いボタンを持っていた人は、一度外して追加し直す必要がありました。</p>
+<p>同じ夜、コントロールセンターにまったく頼らない入り口も2つ足しました。ロック画面用とホーム画面用の、クイックメモのウィジェットです。ウィジェットをタップすると普通のリンクでアプリが開きます。その夜の表では、この道は「いつも動く」とされています。</p>
+<h2>3つの修正に共通していたこと</h2>
+<p>4つのコミットを並べて見ると、初めのほうのどれも、いいかげんなものではありません。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-the-button-that-did-nothing/img/fixes.png" alt="19日間の4つの修正と、それぞれの仮定と結果" loading="lazy"><figcaption>結果は、7月7日のテスト表にある同じ方法と照らし合わせたものです。</figcaption></figure>
+<p>それぞれが、外から開かれたときのアプリの本物の弱点を見つけていました。確実ではなかった画面の移動。スイッチより安全なリンク。誰も聞いていないうちに届きうる合図。3つの修正はすべて今もコードに残っています。アプリがちゃんと開かれるようになった今、メモの画面が確実に出るのは、そのおかげです。</p>
+<p>共通していたのは、見ていた場所です。どれも、アプリまでは届いていると思い込み、そのあとに何が起きるかを考えていました。タップは、そこまで届いていませんでした。1歩目で失敗している道のりの後半を、私は直していたのです。しかもどこにもエラーが出ないので、自分がどちらの半分にいるのかを教えてくれるものは何もありませんでした。</p>
+<h2>残ったルール</h2>
+<p>次に作ったコントロールセンターのボタンは8月のもので、アプリをまったく開かずに、保存した値をクリップボードにコピーします。そのファイルは、これを「アプリを前面に出す」動作にするな、という注意で始まります。アプリを開いた瞬間、このボタンのある理由がなくなるからです。そして、アプリにコピーを置くな、ともあります。クイックメモと違って、アプリの中で実行されることはないからです。</p>
+<p>このIDはv1で終わっています。上のコメントには、動作を変えたら必ずこの番号を上げること、とあります。死んだ登録が、このアプリで一度「押しても何も起きない」事故を起こしているからです。その理由としてクイックメモのボタンを挙げています。10月に足した、今コピーしたものをキーボードの「Recent」(最近)の列に入れるボタンにも、同じv1と、同じメモがあります。</p>
+<p>クイックメモは今も<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>にあり、コントロールセンターとロック画面から使えます。7月より前にボタンを追加して、今も何も起きないなら、一度外して追加し直してください。それだけは、私が代わりにやることができません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

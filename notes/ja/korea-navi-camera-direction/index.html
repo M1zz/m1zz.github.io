@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-camera-direction/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-camera-direction/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-camera-direction/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-camera-direction/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-camera-direction/">
+<title>緑は「あなたの駅の先まで行く列車」</title>
+<meta name="description" content="私の地下鉄案内アプリは、カメラで列車の表示を読み、乗るか乗らないかを教えます。緑の正しい意味を見つけるのに1日、4文字の名前にひそんだバグに気づくのに3か月かかりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/korea-navi-camera-direction/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="緑は「あなたの駅の先まで行く列車」">
+<meta property="og:description" content="私の地下鉄案内アプリは、カメラで列車の表示を読み、乗るか乗らないかを教えます。緑の正しい意味を見つけるのに1日、4文字の名前にひそんだバグに気づくのに3か月かかりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/korea-navi-camera-direction/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "緑は「あなたの駅の先まで行く列車」", "description": "私の地下鉄案内アプリは、カメラで列車の表示を読み、乗るか乗らないかを教えます。緑の正しい意味を見つけるのに1日、4文字の名前にひそんだバグに気づくのに3か月かかりました。", "datePublished": "2027-02-03", "dateModified": "2027-02-03", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/korea-navi-camera-direction/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-camera-direction/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-camera-direction/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-camera-direction/" hreflang="es">Español</a></nav>
+<article>
+<h1>緑は「あなたの駅の先まで行く列車」</h1>
+<p class="meta">文 Leeo · <time datetime="2027-02-03">2027年2月3日</time></p>
+<p>ソウルの4号線で、先頭に「サダン」と出ている列車は南へ向かいます。ソウル駅にいて競馬場へ行きたいなら、南で合っています。ホームも合っているし、向きも合っています。ただ、その列車は目的地の3駅手前で運転を終えてしまいます。</p>
+<p>韓国の人はその表示を考えずに読みます。旅行者の目に入るのは、ホームの両側に止まる2本の列車と、それぞれに書かれた読めない文字だけで、迷っていられるのは1分ほどです。</p>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>は、韓国を訪れる人のために作っている地下鉄案内アプリです。この記事は、その1分を引き受ける部分の話です。スマートフォンを表示にかざすと、画面が緑か赤になります。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-camera-direction/img/camera.gif" alt="カメラの枠に、まだ判定のない状態、オイド行きで緑、サダン行きで赤が順に出る" loading="lazy"><figcaption>アプリの文言と色から描いたものです。移動はソウル駅からソウル競馬公園までです。</figcaption></figure>
+<p>緑が何を意味するべきかを見つけるのに、1日かかりました。駅名の読み方にあったバグには、気づくまで3か月かかりました。</p>
+<h2>名前ひとつでは足りなかった</h2>
+<p>カメラを付ける前、アプリはごく普通のことをしていました。路線の終点の駅名を大きな文字で出し、この列車を探してください、と伝えていたのです。4号線の南行きなら、オイドです。</p>
+<p>困るのは、南へ行く列車がすべてオイド行きとは限らないことです。クムジョンやアンサンのように手前で終わる列車もあり、たいていの移動ならそれで間に合います。そこで、列車が途中で折り返す駅を路線ごとに手で書き出しました。アプリはそのうち降りる駅より先にあるものを選び、メインの駅名の下に追加で見せます。ごちゃごちゃしてきたので、名前は2つだけにして、残りは数で示すようにしました。</p>
+<p>その一覧に載せられるのは、私が知っている折り返し駅だけです。しかも、答えている問いがずれていました。一覧が並べるのは乗ってよい列車です。でも乗る人が知りたいのは目の前の1本のことで、それはどの一覧にもないかもしれません。</p>
+<h2>スマートフォンに読ませる</h2>
+<p>6月19日の午前3時、カメラを加えました。スマートフォンが端末の中だけで韓国語の文字を読み、通信なしで、見えたものを経路と照らし合わせます。</p>
+<p>最初の決まりは、誰でも思いつくものでした。これから列車が通る駅ならよい表示。進む方向の終点もよい表示。後ろにある駅なら悪い表示です。</p>
+<p>10時間半後には、それがなぜ間違いなのかを書き留めていました。例に挙げたのが、サダン行きの列車です。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-camera-direction/img/line4.png" alt="最初の決まりと2つめの決まりで、それぞれ色分けした4号線の駅" loading="lazy"><figcaption>どちらの決まりもその日のコードから写し、同じ移動で動かしたものです。</figcaption></figure>
+<p>サダンは、競馬場へ向かう列車が途中で通る駅です。ですから最初の決まりでは、サダンと書かれた表示は緑になります。けれど列車の先頭の表示は、どこを通るかを伝えているのではありません。その列車が走り終える場所の名前です。</p>
+<p>2つめの決まりが、いまもアプリが使っているものです。緑は、降りる駅とその先すべて。赤は、降りる駅より手前すべて。これで、逆方向の列車も、途中で終わる列車もまとめて赤になります。その日の午後、路線のまんなかがそっくり色を変えました。</p>
+<p>同じ変更で、大きく出していた終点の名前を画面から外しました。メモには、名前をひとつだけ出すと誤解を招く、とあります。正解になる名前はいくつもあり、正しい方向でも手前で終わる列車があり、そのすべてを書き出すことはできないからです。3日後、見比べる手がかりとして、小さくした名前を戻しました。それでも、いま判定をするのはカメラです。</p>
+<h2>小さな枠ひとつに41分</h2>
+<p>次の日の夜、カメラを全画面のシートから出して、メイン画面の中の小窓に移しました。そして41分のあいだに5回保存しました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-camera-direction/img/pane.png" alt="6月20日の夜に作った、判定の枠の5つのバージョン" loading="lazy"></figure>
+<p>最初のバージョンは、色のついた枠線と、何を読んだかを書いた小さなメモでした。コミットの言葉を借りれば、緑と赤が謎にならないようにするためのメモです。2分後、名前が大きくなりました。その6分後には、色を敷いた上に72ポイントの名前が枠いっぱいに広がり、判定はその下の小さな1行になりました。スマートフォンが読み取った名前こそが、その色になった理由です。理由を枠の中でいちばん大きくしようと決めたのです。</p>
+<p>そのあと、一部を元に戻しました。日付が変わった0時24分、日本語で使う人が思いがけず韓国語に出会わないようにアプリを見直していて、この名前もほかと一緒に訳してしまいました。5分後、韓国語をまた上に置きました。韓国語の文字にカメラを向けたばかりの人に、ローマ字の「Sadang」だけを見せたら、私の言うことを信じてもらうしかありません。同じハングルの形が見えていれば、目の前の表示と自分で見比べられます。訳した名前は、その下に小さく入れました。</p>
+<p>この続けざまの保存の途中に、もうひとつ直しがあります。スマートフォンを下ろしても、枠に色が残っていました。乗ってよい列車を読み取り、反対側のホームへ向き直っても、画面は緑のままです。いまは、読めるものが何もないコマが3つ続くと、判定が消えます。</p>
+<h2>壁の駅名標</h2>
+<p>2つめの決まりは、列車の行き先表示のために書いたものでした。けれどホームにはほかの表示もあり、人は文字が書いてあるものなら何にでもカメラを向けます。</p>
+<p>どの駅でもいちばんよく見かけるのは、まんなかに駅名、その横に次の駅への矢印がある壁の駅名標です。9月19日、アプリがそれをどう扱っていたかを書き留めました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-camera-direction/img/sign.png" alt="9月19日の前と後で、ホームの壁の駅名標にアプリが何と答えたか" loading="lazy"><figcaption>例はコミットにあったものです。判定の文言はアプリのものです。</figcaption></figure>
+<p>あなたは高速ターミナル駅にいて、オグムへ行くところです。壁にはキョデと矢印があります。キョデはすぐ次の駅で、まさに列車に行ってほしい方向です。ところが目的地より手前でもあり、私の決まりでは目的地より手前はすべて赤でした。正しいホームにいるという証拠を見ながら、アプリは乗るなと言っていたのです。</p>
+<p>いま立っている駅も、3か月のあいだ赤の一覧に入っていました。</p>
+<p>そこで決まりに例外を作りました。いまいる駅は、もう何の判断材料にもしません。次の駅は控えめな緑です。両隣の駅が左右にひとつずつ書かれているときは、判定を出しません。その駅名標は、どちらのホームから見ても同じだからです。</p>
+<h2>ヨクサムがサムになった</h2>
+<p>同じ日に、もっと悪いものを見つけました。しかもそれは最初の夜からありました。</p>
+<p>韓国の表示では、駅名のうしろに短い言葉が付きます。オグムヘン(Ogeum-haeng)はオグム行き。ヤンジェバンミョン(Yangjae-bangmyeon)はヤンジェ方面。ソウルヨク(Seoul-yeok)はソウル駅です。名前をきれいに比べるために、こうした語尾を取る小さな関数を書いていました。取るのは haeng、bangmyeon、bang、yeok の4つです。</p>
+<p>その関数は、名前のどこにあってもそれを消していました。本当は、末尾だけから取るはずだったのです。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-camera-direction/img/names.png" alt="4つの駅名と、前の処理をかけたあとに残ったもの" loading="lazy"><figcaption>その日の時点でアプリにあったすべての駅名に、前の関数と新しい関数をかけてみました。</figcaption></figure>
+<p>ヨクサム(Yeoksam)は、yeok と sam の2つの音節で書きます。関数が1つめを取ってしまい、アプリは「sam」を探しに行っていました。ほかの14の駅名にも出てくる、たった1音節です。テバン(Daebang)は後ろ半分を失って「dae」になりました。大学の名前が付いた駅すべてに出てくる音です。移動の途中でテバンが赤の一覧に入っていると、100もの駅のどの表示でも画面が赤くなりかねませんでした。</p>
+<p>こうして壊れていた名前は21。そのうち14は1音節しか残っていませんでした。直すのは小さな作業でした。カメラが読んだ文字は、空白を除いてそのままにします。「Ogeum-haeng」には、もう「Ogeum」が含まれているからです。駅名から取るのは、末尾の yeok だけにしました。</p>
+<h2>降りる駅を通り過ぎる列車</h2>
+<p>10月、この決まりは別の種類の違う列車に出会いました。9号線には、16駅だけに止まってほかは通過する急行があります。正しい終点へ向かう急行は、ここまでのどの決まりでも緑です。それでも、降りる駅をそのまま通り過ぎることがあります。</p>
+<p>そこで、アプリは行をまるごと読むようにしました。よい行き先の書かれた行に韓国語の「急行」もあり、その急行が乗る駅か降りる駅に止まらないときは、3つめの判定を出します。この列車はあなたの駅に止まらないので、各駅停車に乗ってください、というものです。英語の「Express」には反応しないようにする必要もありました。高速ターミナル駅は英語で Express Bus Terminal といい、その言葉が駅のあちこちに書かれているからです。</p>
+<p>12月にはさらに2つ変えました。それまでカメラが確かめるのは、これから乗る列車だけでした。いまは移動のすべての区間と照らし合わせるので、乗り換えのときも、いまどこにいるかをアプリに教えずに使えます。それから、ホームのずっと先に下がった案内板のために、対応する機種では2倍と5倍に拡大できます。</p>
+<p>わかっている限界もあります。急行の一覧があるのは9号線だけで、ほかの路線はまだです。シミュレータにはカメラがないので、判定は文字の行を流し込んで試しています。12月の変更は、まだ実際のホームで私と一緒に使ったことがありません。</p>
+<p>カメラでの確認は、移動のどの区間でも<a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>で無料です。合っていそうな列車なのに画面が赤くなったら、まんなかの名前を読んでみてください。表示にあるのと同じ韓国語で、それが赤になった理由です。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

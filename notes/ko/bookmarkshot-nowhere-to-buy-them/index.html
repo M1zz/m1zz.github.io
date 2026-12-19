@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bookmarkshot-nowhere-to-buy-them/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bookmarkshot-nowhere-to-buy-them/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bookmarkshot-nowhere-to-buy-them/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/">
+<title>살 것은 열 개, 사는 단추는 없었다</title>
+<meta name="description" content="인앱 상품 열 개를 붙여 심사에 낸 빌드에 사는 화면이 없었습니다. 그 실수로 생긴 보름 동안 요금제 자체가 어떻게 바뀌었는지 적습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/bookmarkshot-nowhere-to-buy-them/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="살 것은 열 개, 사는 단추는 없었다">
+<meta property="og:description" content="인앱 상품 열 개를 붙여 심사에 낸 빌드에 사는 화면이 없었습니다. 그 실수로 생긴 보름 동안 요금제 자체가 어떻게 바뀌었는지 적습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/bookmarkshot-nowhere-to-buy-them/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BookmarkShot/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "살 것은 열 개, 사는 단추는 없었다", "description": "인앱 상품 열 개를 붙여 심사에 낸 빌드에 사는 화면이 없었습니다. 그 실수로 생긴 보름 동안 요금제 자체가 어떻게 바뀌었는지 적습니다.", "datePublished": "2027-03-01", "dateModified": "2027-03-01", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/bookmarkshot-nowhere-to-buy-them/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BookmarkShot/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bookmark Shot", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6792787106"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/bookmarkshot-nowhere-to-buy-them/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/bookmarkshot-nowhere-to-buy-them/" hreflang="es">Español</a></nav>
+<article>
+<h1>살 것은 열 개, 사는 단추는 없었다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-03-01">2027년 3월 1일</time></p>
+<p>11월 10일, 심사에서 앱이 돌아왔습니다. 파는 상품 열 개 가운데 하나도 찾을 수 없다는 이유였습니다. 제대로 찾아봤을 겁니다. 찾을 것이 없었으니까요. 심사원 앞에 놓인 빌드에는 돈을 낼 수 있는 화면이 한 장도 없었습니다.</p>
+<p>앱 이름은 <a href="https://m1zz.github.io/BookmarkShot/ko/?ct=blog-ko">밑줄</a>입니다. 책 한 쪽을 찍고 마음에 든 문장을 손가락으로 그으면, 그 문장을 책 이름과 쪽수와 함께 모아 둡니다. 11월 전까지는 광고 없는 무료 앱이었고, 스토어 설명도 모든 언어로 그렇게 말하고 있었습니다.</p>
+<p>이 글은 그 앱에 값을 매긴 밤, 몇 시간 일찍 나간 빌드, 그리고 그 실수가 벌어 준 두 주에 대한 이야기입니다. 그 두 주 동안 고친 것 중에는 그대로 나갔으면 안 됐을 것도 있었습니다.</p>
+<h2>계획</h2>
+<p>계획은 11월 6일 밤 커밋 하나에 다 적혀 있습니다. 책 10권과 문장 100개까지는 계속 무료. Plus 는 그 한도를 없애고, Pro 는 여기에 iCloud 동기화와 홈 화면 위젯을 더합니다. Plus 와 Pro 마다 주 · 월 · 연 구독과 평생이 있고, 올라가는 사람을 위한 상품이 둘 더 있습니다. Plus 평생에서 Pro 평생으로 올리는 것, 그리고 구독을 평생으로 바꾸는 것. 모두 열 개입니다.</p>
+<p>같은 커밋은 누가 이것을 영영 보지 않을지도 정했습니다. 사는 화면이 생기기 전에 앱을 처음 받은 사람은 Pro 를 가진 것처럼 그대로 씁니다. 앱은 App Store 에서 처음 받은 빌드 번호를 읽어 이것을 가립니다.</p>
+<h2>17시간 50분</h2>
+<p>그날 일이 일어난 순서는 이렇습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/img/ko/nov6.gif" alt="11월 6일 하루, 새벽의 빌드 5 와 밤의 사는 화면" loading="lazy"><figcaption>두 커밋의 시각입니다. 심사에 간 빌드는 주황색 점입니다.</figcaption></figure>
+<p>새벽 4시 47분, 1.0.4 의 빌드 5 가 올라갔습니다. 1.0.4 릴리즈 노트는 들어 있었고 요금제는 하나도 없었습니다. 밤 10시 37분, 사는 화면이 코드에 들어왔습니다. 그날 그 코드로 만든 빌드는 없습니다.</p>
+<p>상품 열 개는 빌드 5 와 함께 같은 제출에 붙었습니다. 그래서 심사원은 찾아야 할 상품 목록 열 줄과, 그중 어느 것도 보여 줄 수 없는 앱을 함께 받았습니다.</p>
+<p>가장 이상한 점은 답을 제가 이미 적어 두었다는 것입니다. 그날 밤 커밋에는 사는 화면이 생기기 전 마지막 빌드가 몇 번인지 적은 줄이 있습니다. 5 입니다. 열일곱 시간 전에 그 빌드 5 가, 사는 화면이 팔아야 할 상품을 모두 달고 심사에 갔습니다. 코드는 그 빌드가 비어 있다는 것을 알았고, 제출은 코드에게 묻지 않았습니다.</p>
+<h2>반대쪽 사고를 막는 그물</h2>
+<p>이튿날 새벽, 반려가 오기 전에 눈에 보이던 위험 하나를 막는 규칙을 넣었습니다.</p>
+<p>새 인앱 상품은 따로 승인을 받아야 합니다. 빌드는 나갔는데 상품이 아직 서지 않았다면 사는 화면에 보여 줄 것이 없습니다. 11번째 책을 꽂으려던 사람은 올리라는 말만 듣고 올릴 길은 없게 됩니다. 그래서 앱이 물러서게 했습니다. 유료 상품을 한 번도 불러오지 못한 기기는 어떤 한도도 걸지 않습니다. 책 한도도, 문장 한도도, 동기화 잠금도, 위젯 잠금도 없습니다. 한 번이라도 불러온 기기는 그 사실을 기억해 두어서, 그 뒤로 잠깐 오프라인이 되었다고 한도가 풀리지는 않습니다.</p>
+<p>이 규칙들을 앱에서 작은 스크립트로 그대로 옮겨, 기기 네 가지에 돌려 봤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/img/ko/rules.png" alt="기기 넷이 11번째 책, iCloud 동기화, 위젯을 쓸 수 있는지 나타낸 표" loading="lazy"><figcaption>앱의 규칙을 스크립트로 옮겨 돌린 결과입니다. 붉은 칸은 먼저 값을 내라는 뜻입니다.</figcaption></figure>
+<p>둘째 줄이 그날 아침 넣은 규칙이고, 지금도 앱에 있습니다. 상품이 늦게 오는 경우를 위해 만들었는데, 실제로는 거꾸로였습니다. 상품은 있었고 단추가 없었습니다. 빌드 안의 어떤 규칙도 자신이 잘못 나간 빌드라는 것은 알아챌 수 없습니다.</p>
+<p>같은 아침 스토어 설명도 고쳤습니다. 24개 언어가 광고 없는 무료 앱이라고 말하고 있었는데, 무엇이 무료이고 무엇이 아닌지를 말하도록 바꿨습니다. 값이 언제 나가든 그때 맞는 말이 되도록요.</p>
+<h2>1.0.5 로 보낸 열하루</h2>
+<p>반려는 10일에 왔습니다. 저는 곧장 1.0.4 로 돌아가지 않았습니다. 사흘 뒤 다음 일, 아이패드 판이 1.0.5 라는 새 번호로 들어갔고 24개 언어 릴리즈 노트도 따로 생겼습니다. 그 뒤로도 새 기능은 같은 자리에 쌓였습니다.</p>
+<p>그러니 기다리는 판이 둘이었습니다. 하나는 거절당했고 하나는 아직 내지도 않았습니다. 그동안 앱을 받는 사람은 여전히 1.0.3 을 받았습니다. 값도 없고, 아이패드 화면도 없고, 새 기능도 없는 판입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/img/ko/timeline.png" alt="11월 6일부터 21일까지 보름 동안의 일" loading="lazy"><figcaption>커밋과 심사 메모 파일에서 옮겼습니다. 분홍 점이 반려입니다.</figcaption></figure>
+<p>11월 21일 새벽 1시 15분쯤, 무엇이 잘못됐는지 적었습니다. 심사용으로 두는 파일에 넣었습니다. 빌드는 사는 화면 전 것이었고, 상품은 그래도 붙었고, 다시 그러지 않으려면 이렇게 한다는 내용입니다. 일곱 시간 뒤 1.0.5 로 만든 것을 모두 1.0.4 빌드 6 으로 번호를 바꾸고, 릴리즈 노트 두 벌을 하나로 합쳤습니다. 그날 오후 실제로 심사에 간 것은 빌드 7 입니다.</p>
+<h2>잠긴 채로 나간 적 없는 위젯</h2>
+<p>두 빌드 사이, 그날 아침 8시 31분에 위젯의 잠금을 뺐습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/img/ko/widget.png" alt="11월 6일 무료, 21일까지 코드에서 Pro 로 잠김, 다시 무료가 된 위젯" loading="lazy"><figcaption>첫째와 셋째 칸의 문장은 그림일 뿐 실제 위젯이 아닙니다. 가운데 말은 잠긴 위젯이 띄우던 그대로입니다.</figcaption></figure>
+<p>보름 동안 코드에서 위젯은 Pro 기능이었습니다. Pro 가 아니면 문장이 떠야 할 자리에 "Pro에서 열려요"가 뜨고, 누르면 사는 화면이 열렸습니다. 심사에 낸 빌드에는 이것이 한 번도 들어가지 않았습니다. 빌드 5 는 잠금보다 먼저였고, 빌드 7 은 잠금을 뺀 뒤에 만들었습니다.</p>
+<p>이유는 누가 무엇을 쓰는지 정하는 파일 맨 위에 주석으로 적혀 있습니다. 위젯은 사람들이 자기 문장을 다시 만나는 길이니 모두에게 열어 둔다. 이 앱의 핵심이 그것입니다. 문장에 밑줄을 긋는 건 한 번 보고 말려고가 아닙니다. 앱을 열어야만 돌아갈 수 있다면 모은 문장 대부분은 다시 오지 않습니다. 위젯은 문장이 먼저 찾아오게 하는 부분입니다.</p>
+<p>Pro 에는 iCloud 동기화가 남았습니다. 위젯은 1.0.5 의 다른 일들과 함께 모두에게 돌아갔습니다. 사진첩에서 여러 쪽을 한꺼번에 꺼내기, 하루 세 문장 다시 만나기, 모음, 올해의 문장 카드가 그것입니다.</p>
+<p>첫 빌드가 맞는 빌드였다면 잠금은 첫 값과 함께 나갔을 것입니다. 먼저 받은 사람들은 Pro 로 대우받으니 괜찮았겠지요. 그다음 주에 처음 받은 사람은 자기를 다시 불러 줄 바로 그 자리에서 "Pro에서 열려요"를 만났을 것입니다.</p>
+<h2>물어볼 수 없는 사람을 위한 길 안내</h2>
+<p>이제 심사에 보내는 메모에는 길 안내가 붙습니다. 상품 열 개가 어디 있는지 차례대로 적었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-nowhere-to-buy-them/img/ko/steps.png" alt="톱니 단추에서 상품 열 개까지 가는 여섯 걸음" loading="lazy"><figcaption>빌드 7 과 함께 보낸 메모에서 옮겼습니다. 5 · 6 단계는 무언가를 산 뒤에만 보여서 메모에 그렇다고 적었습니다.</figcaption></figure>
+<p>적다 보니 상품 둘이 얼마나 숨어 있는지 보였습니다. Plus 에서 Pro 로 올리는 상품은 Plus 평생을 산 뒤에야 보입니다. 구독을 평생으로 바꾸는 상품은 구독이 살아 있을 때만 보입니다. 새 기기로 시작하는 심사원은 이리저리 눌러 봐서는 둘 다 만날 수 없습니다. 알려 줘야 합니다.</p>
+<p>같은 파일에는 다음에 상품을 제출에 붙일 때 볼 짧은 목록도 있습니다. 빌드는 5 보다 새것이어야 한다. 상품마다 준비가 끝나 이번 제출에 붙어 있어야 한다. 유료 앱 계약이 살아 있어야 한다. 그리고 메모를 붙인다. 네 줄이고, 11월 6일의 일은 첫 줄에서 걸렸을 것입니다.</p>
+<h2>지금은</h2>
+<p>지금의 요금제는 11월 6일에 적은 것보다 조금 작습니다. 책 10권과 문장 100개는 값을 내지 않고 모을 수 있습니다. Plus 는 한도를 없애고, Pro 는 iCloud 동기화를 더합니다. 위젯은 모두에게 무료입니다. 빌드 6 전에 처음 받은 사람은 갖고 있던 것을 지금도 다 갖고 있습니다.</p>
+<p>상품을 불러오지 못한 기기를 위한 규칙도 그대로입니다. 다음에 무언가가 순서를 거꾸로 해서 나간다면 그때는 단추보다 상품 쪽이 늦을 가능성이 크고, 살 수 없는 것을 사라는 말을 듣는 사람은 없어야 하니까요.</p>
+<p><a href="https://m1zz.github.io/BookmarkShot/ko/?ct=blog-ko">밑줄은 App Store 에 있습니다</a>. 문장이 몇 개 모이면 홈 화면에 위젯을 올려 두세요. 그때부터는 문장이 먼저 찾아옵니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

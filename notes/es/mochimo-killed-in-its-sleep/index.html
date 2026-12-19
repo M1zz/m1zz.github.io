@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/">
+<title>Cerrada mientras dormía</title>
+<meta name="description" content="En julio dejé escrito un riesgo que no iba a correr con los datos de mi app. Un valor predeterminado ya lo había corrido por mí, y cerraba la app cuando nadie la estaba usando.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cerrada mientras dormía">
+<meta property="og:description" content="En julio dejé escrito un riesgo que no iba a correr con los datos de mi app. Un valor predeterminado ya lo había corrido por mí, y cerraba la app cuando nadie la estaba usando.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cerrada mientras dormía", "description": "En julio dejé escrito un riesgo que no iba a correr con los datos de mi app. Un valor predeterminado ya lo había corrido por mí, y cerraba la app cuando nadie la estaba usando.", "datePublished": "2027-02-28", "dateModified": "2027-02-28", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/mochimo-killed-in-its-sleep/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/mochimo-killed-in-its-sleep/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/mochimo-killed-in-its-sleep/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Cerrada mientras dormía</h1>
+<p class="meta">Por Leeo · <time datetime="2027-02-28">28 de febrero de 2027</time></p>
+<p>La mayoría de los cierres inesperados tienen un testigo. Tocas algo, la pantalla se congela, la app desaparece y sabes qué estabas haciendo cuando pasó. El de esta historia ocurre con el teléfono en un bolsillo. La app no está en la pantalla. Puede que nadie la haya abierto ese día. El sistema la arranca en silencio, la pone a dormir y luego la cierra.</p>
+<p>El informe que deja lleva un código, 0xdead10cc. Si lees en voz alta las letras y los números en inglés, sale "dead lock". Apple lo usa cuando una app se cerró porque se durmió mientras mantenía bloqueado un archivo.</p>
+<p>Mi app es <a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-es">Mochimo</a>, un diario que llevas conversando con un pequeño personaje. En noviembre llegaron tres de estos informes, de tres versiones distintas. Detrás estaba una decisión que había tomado en julio, y que había dejado por escrito: no mover los datos del diario a un lugar arriesgado. Los datos se habían mudado allí de todos modos.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/asleep.gif" alt="Una app abre su diario en una carpeta compartida, la ponen a dormir y la cierran" loading="lazy"><figcaption>Un esquema de lo que describen los informes, en cuatro pasos.</figcaption></figure>
+<h2>El riesgo al que dije que no</h2>
+<p>El 29 de julio la app estrenó un widget para la pantalla de inicio y la de bloqueo. Muestra al personaje y una frase suya, y nada más.</p>
+<p>Tuve cuidado con cómo le llega esa frase al widget. El commit dice que el widget no juzga nada. Cada frase la escribe la app y la deja donde el widget pueda recogerla, y el widget solo dibuja. Si dos lugares deciden lo que dice el personaje, tarde o temprano dirán cosas distintas, y entonces deja de ser un solo personaje.</p>
+<p>Para que el widget pueda recoger algo, la app y el widget necesitan un sitio al que ambos lleguen. En un iPhone eso es una carpeta compartida, y la consigues dando a los dos el mismo permiso. Lo hice, y puse allí un pequeño archivo de ajustes.</p>
+<p>El diario en sí no lo toqué, y dejé escrito por qué. Para que el widget pudiera leer el diario habría tenido que mover la base de datos a la carpeta compartida, lo que significa mover los datos de personas que ya usaban la app. El commit termina esa idea así: no es un riesgo que valga la pena correr para añadir un widget.</p>
+<h2>Lo que hizo el permiso</h2>
+<p>No escribí ningún código que moviera el diario. Tampoco escribí ningún código que dijera dónde debía estar.</p>
+<p>El sistema de almacenamiento que usa la app tiene un ajuste para eso, y yo lo había dejado en su valor predeterminado. La documentación de Apple sobre ese valor tiene una sola frase: le dice al sistema que use el contenedor de grupo principal de la app como ubicación raíz del almacenamiento. Un contenedor de grupo es la carpeta compartida. Antes del 29 de julio la app no tenía ninguno. Desde ese día lo tuvo, así que allí se creó el diario.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/where.png" alt="Tres esquemas: el plan de julio, dónde estaba realmente el diario y dónde está ahora" loading="lazy"><figcaption>La columna del medio es el diagnóstico del 27 de noviembre. En el código, lo único que la separa de la izquierda es un valor predeterminado.</figcaption></figure>
+<p>Así que el widget nunca leyó el diario, tal como estaba previsto, y el diario estaba en la carpeta compartida, al lado del único archivo pequeño que el widget sí leía. Tenía el riesgo sin tener la función.</p>
+<h2>Tres informes</h2>
+<p>No falló nada que alguien pudiera ver. La app se abría y guardaba como siempre.</p>
+<p>Una carpeta compartida tiene una regla que la carpeta propia de una app no tiene. Otros programas pueden llegar a ella, así que el sistema no deja que una app dormida mantenga bloqueada una base de datos allí. Si la app se ha dormido con un bloqueo en la mano, el sistema no espera a averiguar si alguien más necesita el archivo. Cierra la app.</p>
+<p>Casi siempre, una app no tiene ningún bloqueo cuando se duerme. Abre la base de datos al arrancar, en una fracción de segundo, mucho antes de que nadie suelte el teléfono. Pero los iPhone también arrancan apps en segundo plano, por adelantado, para que se abran más rápido cuando por fin las tocas. A una app arrancada así la pueden poner a dormir en cualquier momento.</p>
+<p>Uno de los tres informes lo pilló en el acto. El hilo principal estaba dentro de la primera función de la app, atravesando el sistema de almacenamiento y entrando en el código de la base de datos, abriendo el diario. De ahí nunca volvió. La app se había arrancado en segundo plano, la pusieron a dormir a medio abrir sus propios datos y por eso la cerraron.</p>
+<h2>Leyendo el código no se podía encontrar</h2>
+<p>Dos días antes del diagnóstico, el 25 de noviembre, había pasado un día leyendo la app entera en busca de lugares donde pudiera cerrarse. Ese día no podía acceder a los informes de fallos, así que leí el código fuente y arreglé lo que encontré en cuatro tandas: el micrófono, la voz del personaje, las fotos, las importaciones.</p>
+<p>Este no estaba ahí para que lo encontrara. Todos los fallos que arreglé ese día estaban en algo que yo había escrito. Este estaba en algo que no había escrito, una ubicación que nadie eligió. Puedes leer cada línea de una app y no ver un valor predeterminado, porque un valor predeterminado no tiene línea.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/dates.png" alt="Cinco fechas de julio a noviembre de 2026" loading="lazy"><figcaption>Del registro de commits. El punto azul es el día de la lectura, dos días antes de leer los informes.</figcaption></figure>
+<p>El 27 de noviembre tenía los informes, y el arreglo del cierre en sí fue un argumento. Donde la app prepara su almacenamiento, ahora dice que el contenedor de grupo es ninguno. El diario se abre en la carpeta propia de la app, donde ningún otro programa puede llegar y la regla sobre dormir no se aplica.</p>
+<p>Quedaba lo que me había negado a hacer en julio. Ahora había diarios en la carpeta compartida, y había que moverlos.</p>
+<h2>Una base de datos son cuatro cosas</h2>
+<p>Es tentador pensar en el diario como un archivo. Es un conjunto. Está el archivo principal, dos acompañantes que la base de datos usa mientras trabaja y una carpeta oculta para los valores grandes, que aquí son las fotos. Si mueves tres de los cuatro y algo te detiene, lo que tienes en el sitio nuevo no es un diario más pequeño. Es uno roto.</p>
+<p>Así que la mudanza es todo o nada. Reúne cada pieza del conjunto y las mueve una por una. Si falla una sola, devuelve a su sitio las que ya había movido, y en ese arranque la app abre el diario donde siempre ha estado. Sigues viendo tus notas. La próxima vez lo intentará de nuevo.</p>
+<p>También tiene que soportar que la ejecuten otra vez, porque se ejecuta en cada arranque. Si ya hay un diario en la carpeta propia de la app, no toca nada.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-killed-in-its-sleep/img/move.png" alt="Contenido de las carpetas antes y después de la mudanza en tres casos" loading="lazy"><figcaption>La regla de la mudanza, copiada a un script y ejecutada con archivos vacíos de reemplazo: un primer arranque, un segundo arranque y un arranque en el que una pieza está bloqueada.</figcaption></figure>
+<p>El commit dice que lo probé en una carpeta temporal antes de publicarlo: el conjunto se mueve, los demás archivos de la carpeta compartida se quedan y una segunda ejecución no cambia nada. La tabla de arriba es esa prueba repetida para este artículo, con el caso bloqueado añadido.</p>
+<h2>Lo que no he visto</h2>
+<p>Ese commit termina con una frase que debo repetir aquí. Si las notas existentes siguen apareciendo en un teléfono real después de actualizar es algo que tiene que comprobar una persona. No tengo ningún registro que diga que se comprobó, ni ninguno que diga que los informes 0xdead10cc cesaron. El arreglo salió en la versión 2.3.2, cuyas notas de versión solo dicen que la app podía cerrarse de repente y que ya no debería.</p>
+<p>Lo que puedo decir es más limitado. La preparación del almacenamiento ya no deja la ubicación en manos de un valor predeterminado. La nombra. Y el widget sigue leyendo un archivo pequeño y nada más, como se pretendía desde el principio.</p>
+<p><a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-es">Mochimo se puede descargar gratis</a>, con espacio para tres metas antes de necesitar Pro. En julio pensaba que el riesgo era mover los datos de la gente. Los datos llevaban todo ese tiempo en el lugar arriesgado, y moverlos era la salida.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

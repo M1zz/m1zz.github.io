@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/">
+<title>私のアプリは遅かったのではなく、待っていました</title>
+<meta name="description" content="キーボードアプリの4つの版が、続けてApp Storeに届きませんでした。最後の版を止めたクラッシュは、プロセッサの時間をほとんど使っていませんでした。その数字1つで、探すものが変わりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="私のアプリは遅かったのではなく、待っていました">
+<meta property="og:description" content="キーボードアプリの4つの版が、続けてApp Storeに届きませんでした。最後の版を止めたクラッシュは、プロセッサの時間をほとんど使っていませんでした。その数字1つで、探すものが変わりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/ClipKeyboard/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "私のアプリは遅かったのではなく、待っていました", "description": "キーボードアプリの4つの版が、続けてApp Storeに届きませんでした。最後の版を止めたクラッシュは、プロセッサの時間をほとんど使っていませんでした。その数字1つで、探すものが変わりました。", "datePublished": "2027-04-21", "dateModified": "2027-04-21", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/clipkeyboard-waiting-not-working/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/ClipKeyboard/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "ClipKeyboard", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1543660502"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/clipkeyboard-waiting-not-working/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/clipkeyboard-waiting-not-working/" hreflang="es">Español</a></nav>
+<article>
+<h1>私のアプリは遅かったのではなく、待っていました</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-21">2027年4月21日</time></p>
+<p>クラッシュの報告には、時間についての行が2つありました。iOSが私のアプリをあきらめるまでのあいだに、スマホのプロセッサは22.46秒分の仕事をしていました。そのうち私のアプリの分は、0.135秒でした。</p>
+<p>私は<a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboard</a>という、住所や口座番号など、何度も打つもののためのキーボードを作っています。アプリに保存すると、それがキーになります。この記事は、App Storeの審査の人のところでアプリが開かなかった、ある8月の話です。理由がわかる前に何をしたか。そしてクラッシュの報告にあったたった1つの数字が、私の推測のすべてより大事だったことの話です。</p>
+<h2>出なかった4つの版</h2>
+<p>みんなの手元にあった最後の版は4.4.3でした。そのあと4.4.4、4.4.5、4.4.6、4.4.7がそれぞれビルドされ、番号がつき、説明も書かれましたが、1つもApp Storeに届きませんでした。4.4.6のメモのコミットが、はっきりそう言っています。アップデートする人は、4.4.3からその次に出るものへ一気に飛ぶことになります。</p>
+<p>4.4.7には、少なくとも記録に残る理由がありました。App Reviewが、起動時にクラッシュするからと止めたのです。私は、Macの上で動く代わりのiPhone、つまりシミュレータで開きました。ちゃんと開きます。毎回です。</p>
+<p>それは、聞こえるほどおかしなことではありません。アプリが起動時にすることの多くは、実機でしか起きないからです。私のアプリは、いちばん始まりにそうしたことを並べていました。iCloudの準備、バックグラウンド作業の登録、スマホ自身の性能の報告を受け取る登録、iCloudのキー値の保存場所を読むこと。シミュレータは、その多くをわざと飛ばします。つまり起動のいちばん大事なところは、アプリを作っているあいだ、私が一度も動かしていないコードだったのです。</p>
+<h2>防ぐ代わりに、覚えておく</h2>
+<p>8月16日の時点では、そのどれなのかわかっていませんでした。だから、わからなくてもいいものを書きました。</p>
+<p>コミットは、その考えを1行にまとめています。受け止められないクラッシュもある。だから止めようとする代わりに、覚えておく。起動は名前のついた手順の並びになりました。それぞれの前に、アプリは今どこにいるかを書き、すぐにディスクへ保存します。アプリが落ちても、次のときにその名前が残っています。</p>
+<p>そこから、次の起動が動けます。前の起動が終わっていなければ、アプリは必須でない手順を飛ばすセーフモードで開きます。同じ必須でない手順が2回起動を止めたら、次の版まで切っておきます。データと購入を守る手順は、決して切りません。それを飛ばすほうが、クラッシュより大きな害になるからです。失敗した手順の名前は、一度だけ私にも届きます。私の机の上では決して起きないクラッシュを知る、ただ一つの方法でした。</p>
+<p>最初の画面に必要のないものは、すべて最初の画面のあとに移しました。iOSは、何かを出すまでの時間をアプリに限って与えます。かかりすぎると、システムが閉じて、クラッシュとして記録します。だから最初の画面の前に起きることは、少ないほどいいのです。</p>
+<p>どれも筋は通っていました。でも、診断ではありません。どこで落ちるのかが見えないので、張っておいた網でした。</p>
+<h2>何もしない22秒</h2>
+<p>翌日、4.4.6を動かしている実機のクラッシュの報告がありました。8月18日、保存しておいたビルドと照らし合わせて、生のアドレスを自分のコードの関数の名前に変えました。コミットには、1行に絞れたとあります。</p>
+<p>でも、探すものを変えた数字は、その前にありました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/cpu.png" alt="固まっているあいだの、スマホ全体と私のアプリのCPU時間" loading="lazy"><figcaption>クラッシュの報告にある2つの数字です。私のアプリの棒も、ちゃんとあります。とても短いだけです。</figcaption></figure>
+<p>アプリが仕事のしすぎで遅いのなら、アプリ自身のプロセッサの時間は大きくなります。忙しくて、時間が足りなくなるのです。私のは、ほぼゼロでした。スマホは別のことで忙しく、私のアプリはただそこに座っていました。</p>
+<p>つまり、探すものの種類がまちがっていたのです。遅い起動のコード、重いファイル、最初の画面の前の多すぎる仕事。本当に探すべきだったのは、立ち止まって、答えないものを待っている1行でした。</p>
+<p>名前に直した報告には、こうありました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/stack.png" alt="最初の画面を描くところから、待っているところまでの呼び出しの連なり" loading="lazy"><figcaption>報告から、上から下へ。それぞれの箱が、下の箱を呼んでいます。</figcaption></figure>
+<p>最初の画面を描くあいだに、アプリはバックアップサービスに初めて触れました。そのサービスを作るには、アプリのiCloudのコンテナを求めることになります。コードの上では、普通の値を作っているように見えます。その下では、iCloudを扱う別のシステムのプロセスにメッセージを送り、返事を待ちます。そのプロセスが返事をしないと、尋ねたコードはただ立ち止まります。受け止めるエラーはありません。待つだけです。</p>
+<p>場所も、ほとんど最悪でした。画面を描くスレッドの上だったので、何も現れません。一度しか動かない準備の中にあったので、バックアップサービスを必要とするほかのものも、その後ろに並びました。そして、シミュレータが丸ごと飛ばすコードの中でした。</p>
+<p>その行には、そこにあるだけの理由がありました。6月、自動バックアップは、バックアップの画面を一度でも開いたことがないと始まらない、と気づいていました。開かなかった人は、一度もバックアップされていませんでした。だからアプリが起動時にバックアップサービスを始めるようにしたのです。考えは正しいものでした。最初の画面を描きながらそれをするのが、まちがいでした。</p>
+<h2>まちがいではなく、できないようにする</h2>
+<p>8月18日の修正は「コンテナをメインスレッドで作らない」というルールではありません。そういうルールは忘れられます。代わりに、コンテナを作る場所をコードの中に1つだけ置き、ほかからは作れないようにしました。</p>
+<p>その場所は、作業がいつも画面から離れたところで行われるようにできています。画面を描くコードも含めて、どのコードもコンテナを頼めます。頼んだコードは脇によけ、流れを止めずに待ち、画面は描き続けます。バックアップサービス自身も、始まるときにiCloudに触れなくなりました。実際に何かをバックアップするときに、初めて触れます。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/watchdog.gif" alt="変更前と変更後の最初の起動" loading="lazy"><figcaption>2つの順番を描いた図で、録画ではありません。前は、画面がiCloudを待ちます。あとは、誰もiCloudを待ちません。</figcaption></figure>
+<p>アプリの中の6か所が、それぞれ自分でコンテナを作っていました。今は6か所ともその1か所を通ります。その1つは同期のしくみで、アプリに戻ってくるたびにも始まります。つまり起動以外でも、同じ固まりを起こしえたのです。今は小さなスクリプトが、ほかの場所でコンテナを作るコミットをすべて拒みます。</p>
+<p>コミットは、自分への警告で終わっています。この道はシミュレータでは飛ばされるので、731のテストが通っても、ここについては何の証明にもならない。本物のiPhoneでアプリを完全に閉じた状態から開いてみるまで、出すな。</p>
+<h2>網の穴</h2>
+<p>報告を読んでいるうちに、2日前の網について、もっと悪いことが見つかりました。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/markers.png" alt="最初の画面に印があるときとないときの、起動の手順" loading="lazy"><figcaption>名前は、コードにある本当の手順の名前です。</figcaption></figure>
+<p>備えは、各手順の前に名前を書いていました。ところが、最初の画面の前の最後の手順と、そのあとの最初の手順のあいだには、名前がまったくありませんでした。このクラッシュが起きたのは、まさにそこです。</p>
+<p>もし備えのある状態で4.4.6のクラッシュが起きていたら、次の起動は、最後に書かれた名前として「tips」を見つけたでしょう。アプリが見せる小さなヒントを用意する手順です。そしてtipsを疑います。それが2回続けば、その版のあいだずっとtipsを切っていたでしょう。本当の原因はアプリを固め続け、私自身の報告は、ただ一つ潔白な部分を指し続けたはずです。</p>
+<p>そこで、その隙間に「first-frame」(最初の画面)という名前をつけました。決して切れない手順の一つです。備えがまちがえたのは、これで最後ではありませんでした。あとで、画面のないままバックグラウンドで起きたアプリを、止まった起動として数えました。それは別の記事に書いています。</p>
+<h2>386行</h2>
+<p>同じ日の午後、次の版4.4.8の説明を書きました。</p>
+<p>このプロジェクトには、一つの習慣がありました。出なかった版は次の版に吸収され、その説明には前の版の分もすべて載せるのです。1つの版が飛んだだけなら、もっともなやり方です。飛んだのは4つでした。</p>
+<figure><img src="https://m1zz.github.io/notes/clipkeyboard-waiting-not-working/img/notes.png" alt="4.4.3から4.4.8までのリリースノートの行数" loading="lazy"><figcaption>8月18日の時点のファイルから数えました。</figcaption></figure>
+<p>4.4.8の最初の下書きは386行ありました。コミットして3分後、この版で変わったことだけを残して84行に縮めました。開くときに固まったこと、失敗した起動から立ち直ること、同期の修正の1つです。</p>
+<p>縮めたコミットは、その代償を正直に書いています。この説明だけが出れば、4つの版で作ったすべてが、一度も紹介されないまま届きます。最初の画面のキーボード、画像のスニペット、写真から文字を読み取ること、共有の拡張機能、コントロールセンターからのコピー、整理した設定。使う人は、そこにあると知らされないまま、全部を受け取ることになります。</p>
+<p>縮めなかったものも書いてあります。出荷前の確認は、長いまま残しました。そのコードをすべて持って建物の外へ出るのは、この版が初めてだからです。2つの新しい商品はストアに登録しなければならず、iCloudのデータの形は、アプリより先に公開しなければなりませんでした。説明が短くなっても、うまくいかないかもしれないことの一覧は短くなりません。</p>
+<h2>今、最初に見るもの</h2>
+<p>このクラッシュのための文書は、次に備えた3つの手順で終わっています。</p>
+<ul><li>アプリ自身のプロセッサの時間を、まず見る。ほぼゼロなら待っていた。全体に近ければ、本当に働いていた。探し方はまったく別になる。</li><li>推測する前に、報告を保存したビルドと照らし合わせて、名前に直す。今回は、その1手で足りた。</li><li>名前に直した呼び出しの連なりは、下から上に読む。最後の行が、ほかを呼んだものだ。</li></ul>
+<p>いちばん私を助けてくれたはずなのは、1つ目です。8月16日の網は、無駄ではありませんでした。起動が終わらなかったときは、今も最後の手順の名前を私に送ってきます。でもあれを作ったのは、見えなかったからです。そして報告は、いちばん上の数字を先に読んでいれば、見せてくれたはずでした。</p>
+<p><a href="https://m1zz.github.io/ClipKeyboard/en/?ct=blog-ja">ClipKeyboardはApp Storeにあります</a>。もし開く途中で止まってしまうことがあっても、止まった手順の名前だけは、私に届きます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/">
+<title>売る画面より11時間近く早く、商品を送り出していた</title>
+<meta name="description" content="アプリ内課金が見つからないという審査の却下を、コミットの時刻をたどって11月のある木曜日まで突き止めました。そして、アプリに残った2つの小さな決まりの話です。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="売る画面より11時間近く早く、商品を送り出していた">
+<meta property="og:description" content="アプリ内課金が見つからないという審査の却下を、コミットの時刻をたどって11月のある木曜日まで突き止めました。そして、アプリに残った2つの小さな決まりの話です。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "売る画面より11時間近く早く、商品を送り出していた", "description": "アプリ内課金が見つからないという審査の却下を、コミットの時刻をたどって11月のある木曜日まで突き止めました。そして、アプリに残った2つの小さな決まりの話です。", "datePublished": "2027-04-12", "dateModified": "2027-04-12", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/cooltime-eleven-hours-early/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/cooltime-eleven-hours-early/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/cooltime-eleven-hours-early/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/cooltime-eleven-hours-early/" hreflang="es">Español</a></nav>
+<article>
+<h1>売る画面より11時間近く早く、商品を送り出していた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-04-12">2027年4月12日</time></p>
+<p>11月10日、App Reviewが私のアプリを差し戻しました。審査の人は、アプリの中で買えるものを9つ渡されていました。Plusの週額、Plusの月額、Plusの年額、ほかに6つ。そのどれも見つけられませんでした。</p>
+<p>見つけるものがなかったのです。手元にあったビルドは、11月6日の午前11時55分に作ったものでした。その9つを売る画面がコードに入ったのは、その日の夜10時38分です。</p>
+<p>私が作っている<a href="https://m1zz.github.io/CoolTime/en/?ct=blog-ja">CoolTime</a>は、お金を使うことにゲームのようなクールタイムをかけるアプリです。出前と次の出前、新しいスニーカーと次の一足のあいだをどれだけ空けるかを決めておくと、使ったときにダイヤルが暗くなり、ゆっくりとまた満ちていきます。これは、アプリにペイウォールがついた一週間のことと、そのペイウォールが、一緒に審査へ出したビルドに入っていなかったと知るまでの話です。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/day.gif" alt="11月6日から7日にかけてを、コミットの時刻で" loading="lazy"><figcaption>履歴にあるコミットの時刻です。審査用のビルドは、プランができる前に作られていました。</figcaption></figure>
+<h2>ある木曜日</h2>
+<p>その日の順番は、すべて履歴に残っています。</p>
+<p>11時55分、バージョン1.0.4のビルド4を作りました。夜8時54分に、そのリリースノートを書きました。アイテムがもう使えるかどうかをSiriが答えられるようになったこと、iPhoneの検索からアイテムを探せること、毎日のバックアップとVoiceOverのことです。値段については何もありません。そのビルドに値段はなかったからです。</p>
+<p>夜10時38分、プランがひとつの大きなコミットで入りました。無料プランではクールタイムを5つまで持てて、破る前の警告、メモ、金額、クールタイムが終わったときの通知、全体の統計、CSVの書き出しがついています。Plusは5つという上限をなくし、半分まで来たところで応援を送ります。Proは、ホーム画面とロック画面のウィジェットと、クールタイムごとにどれだけ守れているかの内訳を足します。それぞれ週、月、年の単位で買え、Plusには買い切りもあり、買い切りのProに上がるためのものがさらに2つありました。全部で9つの商品です。</p>
+<p>同じコミットで、コードに数字をひとつ足しました。ペイウォールより前の、最後のビルドです。最初にダウンロードしたのがそのビルドかそれ以前の人は、すでに持っていたウィジェットと統計を、Proとしてそのまま使えます。その数字は4です。</p>
+<p>つまり、コード自身が「ペイウォールより前」と説明しているビルドこそが、9つのアプリ内課金をつけて審査へ出たビルドでした。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/together.png" alt="9つの商品と、ビルド4が自分について言っていたこと" loading="lazy"><figcaption>コメントは、ビルド4自身のコードからの引用です。</figcaption></figure>
+<p>ビルド4には、いまとなっては笑い話のような一行があります。アプリの構成を説明するファイルに、支払いについてのコメントがあるのです。支払いはなく、StoreKitやペイウォールのコードはアプリのどこにもない、とあります。本当のことでした。そして、商品をつけたのもそのビルドでした。</p>
+<h2>朝5時に書いた決まり</h2>
+<p>それが戻ってくる前に、もうひとつ心配していたことがあり、翌朝の5時13分に入れました。</p>
+<p>ペイウォールは、アプリの外にあるものに左右されます。商品がApp Store Connectになければならず、承認されていなければならず、スマホがそれを読み込めなければなりません。商品が出回る前にビルドが人の手に届くと、アプリは5つという上限を知っているのに、買うものがありません。買うことのできない購入に、行く手をふさがれることになります。</p>
+<p>そこで、こう決めました。このスマホがPlusとProの商品を一度も読み込めたことがなければ、何も制限しない。クールタイムの数も、統計も、ウィジェットも。商品が初めて読み込めたら、アプリはそれを、ウィジェットからも読める場所に書き留めます。そこからは、しばらくオフラインになっても制限がかかります。</p>
+<p>ウィジェットにも、同じ用心の自分なりの版があります。どのプランなのかをアプリがまだ書き留めていなければ、ウィジェットは開いたままです。理由はコメントに書いてあります。値が空だというのは、アプリがまだレシートを読んでいないという意味で、無料プランだという意味ではない。お金を払った人が、更新してまだアプリを開いていないというだけで、鍵のかかったウィジェットを見ることがあってはならない、と。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/guard.png" alt="この決まりに通した5つの状況" loading="lazy"><figcaption>アプリの条件を小さな表に写したものです。3列目はウィジェットで、アプリが書いたものだけを読みます。</figcaption></figure>
+<p>その2分後、5時15分に、ウェブサイトを直しました。こうしたことの前からずっと「すべての機能が無料」と書いてあったのです。いまは、5つまで無料だと書き、PlusとProで何が増えるかを並べています。</p>
+<p>どれも、審査の人の助けにはなりませんでした。この決まりは、買えない人のためのものです。審査の人は、画面さえあれば買えたのです。</p>
+<h2>11日間</h2>
+<p>却下が届いたのは11月10日です。ガイドラインは2.1(b)で、要点は、審査の人がアプリ内課金を見つけられなかったということでした。</p>
+<p>それについての私の次のコミットは、11月21日です。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-eleven-hours-early/img/weeks.png" alt="ビルド4からビルド5までの16日間" loading="lazy"><figcaption>そのあいだのコミットが何についてだったかを、日付順に。</figcaption></figure>
+<p>そのあいだの履歴は、ほかのことで忙しくしています。アプリの記録が、自分のiCloudを通して同期されるようになりました。Vision Pro版と、Apple Watchのアプリができました。App Storeのキーワードも何度か変えました。返事がなぜ待たされたのか、コミットには何も書かれていませんし、推測もしないでおきます。</p>
+<p>戻ってきたときには、ほかの何かに触る前に、短い文書を書きました。最初の節は原因で、この記事にあるコミットの時刻が2つ書いてあります。次は太字の警告です。新しいビルドをつける前に返信しないこと。画面のないビルドに、返信で画面を足すことはできないので、ビルド4のままではまた同じ却下になります。</p>
+<p>それから手順です。却下されたバージョンの名前を1.0.4から1.0.5に変える。リリースノートにはもう1.0.5と書いてあるからです。新しいビルド番号が4より大きいことを確かめる。「ペイウォールより前」の線のあとに来るようにするためです。テスト機で購入の手順を一度通してみる。9つの商品がすべて、まだ提出につながっているかを見る。それから返信する。</p>
+<p>その文書にある返信は短いものです。お詫びをして、審査されたビルドは購入画面を足す前にアップロードしたものだと説明し、道順を書きます。ホーム画面、左上の歯車のアイコン、設定、最初の行。どのカードにどの商品が出るかも並べました。9つのうち2つは、ある状況でしか出てきません。Plusの買い切りをすでに持っている人へのアップグレードと、有効なサブスクリプションがある人への買い切りの案内です。だから返信では、それぞれをどうすれば出せるかも説明しています。</p>
+<h2>メモがビルドと一緒に旅をするように</h2>
+<p>最後の部分が、いちばんよく考えるところです。</p>
+<p>ホーム画面から歯車、設定、最初の行というその道順は、一度の返信のために書いたものでした。次に新しい商品ができたり、設定画面が動いたりすれば、審査する人は同じ疑問を持ち、私はまた答えることを思い出さなければなりません。</p>
+<p>そこで11月22日の夜10時1分、それを移しました。道順はいま、アプリのストア用の文章を収めたファイルの中、説明文とキーワードの隣、審査メモという見出しの下にあります。アプリを提出するたびに、その節が審査の人へのメモ欄に入ります。もう手で打ち込むものではありません。アプリの書類の一部で、それが説明しているコードと同じ場所に入っています。</p>
+<p>6分後の夜10時7分、ビルド5を作りました。</p>
+<p>文書は、次のときのための2つの文で終わっています。アプリ内課金を提出するときは、それを売る画面の入ったビルドをつけ、そのビルドの元になったコミットがペイウォールのコミットよりあとであることを確かめる。そして、ある条件でしか出ない商品については、どうすれば出てくるのかを審査メモに書いておく。</p>
+<p>1つ目の文が、この話のすべてを一行にしたものです。正しい商品も、正しい画面もありました。ただ、出ていく順番が違っていました。10時間43分の差で。</p>
+<h2>いまの状態</h2>
+<p><a href="https://m1zz.github.io/CoolTime/en/?ct=blog-ja">CoolTime</a>では、5つのものまで無料でクールタイムをつけられます。破る前の警告、クールタイムが終わったときの通知、全体の統計、CSVの書き出しも入っています。Plusは上限をなくします。Proはウィジェットとアイテムごとの内訳を足します。最初にダウンロードしたのがビルド4までなら、ウィジェットと統計は開いたままです。そして、App Storeの商品に届かないスマホで開いたとしても、アプリは何ひとつ鍵をかけません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

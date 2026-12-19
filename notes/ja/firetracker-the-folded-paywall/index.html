@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/">
+<title>作って、たたんで、作り直したペイウォール</title>
+<meta name="description" content="10月、すでにお金を払ってもらっていたアプリに有料プランを作りました。6日後、1行でそれを止めました。11月に戻したとき、作業のほとんどは、買ってくれた人を守ることに費やされました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="作って、たたんで、作り直したペイウォール">
+<meta property="og:description" content="10月、すでにお金を払ってもらっていたアプリに有料プランを作りました。6日後、1行でそれを止めました。11月に戻したとき、作業のほとんどは、買ってくれた人を守ることに費やされました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FireTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "作って、たたんで、作り直したペイウォール", "description": "10月、すでにお金を払ってもらっていたアプリに有料プランを作りました。6日後、1行でそれを止めました。11月に戻したとき、作業のほとんどは、買ってくれた人を守ることに費やされました。", "datePublished": "2027-03-28", "dateModified": "2027-03-28", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/firetracker-the-folded-paywall/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FireTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Toesagak", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779654854"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/firetracker-the-folded-paywall/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/firetracker-the-folded-paywall/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/es/firetracker-the-folded-paywall/" hreflang="es">Español</a></nav>
+<article>
+<h1>作って、たたんで、作り直したペイウォール</h1>
+<p class="meta">文 Leeo · <time datetime="2027-03-28">2027年3月28日</time></p>
+<p>10月にあるアプリを買ったと想像してください。1週間後に更新が届き、前にも使ったことのある計算機を開くと、鍵のマークと値段が表示されます。</p>
+<p>私のアプリで、もう少しでそうなるところでした。そのためのコードは書き上がり、マージされて、約22時間メインブランチに置かれていました。それから1行で止めました。コミットにある理由は短いものです。今は有料アプリなので、Pro の機能をすべて開く。</p>
+<p>私は<a href="https://m1zz.github.io/FireTracker/en/?ct=blog-ja">Toesagak</a>を作っています。いつになったら働くのをやめられるかを計算するアプリです。名前は韓国語で、おおよそ「そろそろ辞めどきらしい」という意味です。持っているものと借りているものを書き出すと、日付を教えてくれます。これは、そのペイウォールの話です。作って、同じ週にたたみ、1か月後にもう一度作りました。2回目は、コードのほとんどが何かを売るためのものではありませんでした。すでに払ってくれた人を見分けるためのものでした。</p>
+<h2>午後のうちに三つの機能</h2>
+<p>10月13日、別のブランチで、アプリを無料と有料に分けました。コミットは、新しいファイルの冒頭に原則を掲げています。アプリのただ一つの問い、「いつ辞められるか」に答えるために必要なものは、すべて無料のままにする。資産の記録、ダッシュボード、Journey タブ、生涯の計算機、バックアップ、アプリのロックには、決して鍵をかけない。追加できる資産の数にも上限はない。全部を入れられなければ、答えが間違うからです。</p>
+<p>有料の部分は Toesagak Pro という名前の一度きりの購入でした。四つの計算機、計算結果の無制限の保存、取引の帳簿、スクリーンショットからの保有銘柄の追加が含まれていました。それから50分のうちに、さらに二つのコミットが四つを加えました。辞める日のプレビュー、3か月ごとのレポート、ホーム画面のウィジェット、iCloud 同期です。</p>
+<p>すでにアプリを持っていた人のための決まりもありました。最初にダウンロードしたのがビルド5以前の人は、すべてをそのまま使えます。鍵ができる前からその機能を使っていたからです。アプリは App Store のレシートを読んでこれを確かめます。レシートには、最初にダウンロードしたビルドが記録されています。</p>
+<h2>そのころ、メインブランチでは</h2>
+<p>そのブランチが待っているあいだも、メインブランチは出し続けていました。10月16日、バージョン1.2.0に向けて、新しい最初の画面、毎月のお知らせ、そして独自のウィジェットが入りました。そのウィジェットには何の鍵もありません。アプリに付いてくるものでした。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/branches.png" alt="それぞれウィジェットを作った二つのブランチが、10月19日に一つになる" loading="lazy"><figcaption>コミットの時刻は履歴から取りました。オレンジのブランチがペイウォールのあるほうです。</figcaption></figure>
+<p>10月19日の午前1時6分、二つをマージしました。マージコミットは「二つのブランチが同じ場所を別々に直していた」で始まり、それぞれから何を残したかを並べています。ウィジェットは二つになっていました。一つは無料、一つは Pro の一部として売るもの。無料のほうは、すでに1.2.0で世に出ていました。そこでマージではメインブランチのウィジェットを残し、もう一方を捨て、その理由から「ホーム画面のウィジェット」を Pro の機能一覧から外しました。</p>
+<p>誰がすべてを使い続けられるかの線も動かしました。マージコミットによると、ビルド6と7は、ウィジェット、スクリーンショットからの取り込み、計算機を含んだ状態で出ていました。そこで、最初にダウンロードしたのがビルド7以前の人は、それらをそのまま使えることにしました。境目は5から7になりました。</p>
+<p>この決まりを実際の人に当てはめてみると、そこで間違いが見えてきます。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/who.png" alt="5人を、決まりの三つのバージョンに通した結果" loading="lazy"><figcaption>1列がその日付のコードにあった判定です。同じ架空の5人に対して動かしました。</figcaption></figure>
+<p>2行目を見てください。ビルド8でアプリを買った人は、それまでの人たちと同じように App Store の代金を払っています。マージ後の決まりでは境目を過ぎているので、お金を払った計算機に鍵が表示されます。それよりあとに買った人も同じです。数字を5から7へ動かしたことで、ビルド二つ分の購入者は守られましたが、その次の購入者には何の役にも立ちませんでした。</p>
+<p>10月の決まりにはもう一つ穴があり、それが3行目です。レシートを読む必要があって、読めなければ「いいえ」と答えていました。飛行機の中で更新すると、電波が戻るまで締め出されることになります。</p>
+<h2>1行</h2>
+<p>その日の夜11時15分、「ペイウォール有効」という設定を一つ加え、false にしました。コミットメッセージは、冒頭で引いたあの1行です。これがオフなら何にも鍵はかからず、ペイウォールは決して現れず、設定からは Pro の欄が消えます。</p>
+<p>スイッチの横に残したコメントには、再びオンにするときにすべきことが書いてあります。ペイウォールのある最初のビルドは、境目より新しくなければならない。そうすれば、それより前に買った人は買ったものを持ち続けられる。9分後、ストアに送る1.2.0のビルドが、スイッチをオフにした状態で作られました。履歴には、マージからたたむまでのあいだにビルドは見当たりません。ですから、わかるかぎりでは、鍵のかかったバージョンは私の手元から一度も出ていません。</p>
+<p>たたんだことには代償もあり、次の機能でそれが表に出ました。10月29日、Pro をほかの人のために買えるギフト機能を作りました。その設定の行は、ペイウォールがオンのときにしか出ません。理由はコミットにあります。ペイウォールがオフなら全員がすでに Pro を持っているので、ギフトで開けるものがない。完成した機能は、することもないまま隠れていました。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/tiers.gif" alt="三つの時点で、どの機能が開いていて、鍵がかかり、Plus や Pro だったか" loading="lazy"><figcaption>機能の一覧は、それぞれの時点のコードから取りました。無料の中心部分、つまり持っているものの記録と日付の表示は、一度も変わっていないので載せていません。</figcaption></figure>
+<h2>戻ってきたとき</h2>
+<p>11月7日、ペイウォールは別の形で戻ってきました。アプリは無料でダウンロードできるようになり、無料プラン、Plus、Pro に分かれ、有料の二つはそれぞれサブスクリプションか買い切りで売られます。コミットには、なぜモデルが変わったのかは書かれていません。書かれているのは、私が付けた条件で、題名にあります。アプリにお金を払った人は、Pro をずっと使える。</p>
+<p>作業のほとんどは、この条件のためのものになりました。「アプリにお金を払った」は、言うのは簡単で、確かめるのは厄介です。新しい決まりは順番に進みます。</p>
+<figure><img src="https://m1zz.github.io/notes/firetracker-the-folded-paywall/img/flow.png" alt="すでに支払ったかどうかを、アプリが決める順番" loading="lazy"><figcaption>現在のコードから描きました。どの「はい」も、ずっと使える Pro に行き着きます。</figcaption></figure>
+<p>第一に、キーチェーンに印はあるか。キーチェーンは、アプリがパスワードを保管しておく電話の中の場所で、普通のアプリのデータと違って、アプリを削除して入れ直しても残ります。印があれば Pro で、ほかには何も確かめません。</p>
+<p>第二に、アプリはレシートを読めるか。読めて、最初にダウンロードしたビルドが12以下なら、支払い済みです。ビルド12が、有料ダウンロードとして売られた最後のビルドでした。その数字の上のコメントは、無料版はそれよりあとのビルドでなければならず、価格がゼロになるのと同じ日に出さなければならない、と注意しています。</p>
+<p>第三に、レシートが読めないとき、たいていはオフラインのときですが、アプリは別の質問をします。このバージョンをこの電話で初めて開いたとき、中にすでに資産や記録があったか。無料アプリをダウンロードしたばかりの人のアプリは空です。何か月も使ってきた人のアプリは空ではありません。答えは最初の起動のときに書き留められ、その後は変わらないので、あとから資産を加えても数には入りません。</p>
+<p>どれか一つでも「はい」になれば、印がキーチェーンに入ります。だから、この質問に答えるのは一度きりです。</p>
+<p>同じ5人を通してみると、購入した人は全員、すべてが開いた状態で出てきます。飛行機の中で更新した人も、アプリを消して入れ直した人もです。</p>
+<h2>ウィジェットは Pro に戻った</h2>
+<p>11月のプランには、10月の間違いのように見えるものが一つあります。配ってしまったからという理由でマージのときに Pro の一覧から外したウィジェットが、また Pro に入っているのです。</p>
+<p>違うのは、誰に影響するかです。あのウィジェットを追加料金なしで使っていた人は全員、お金を払ったバージョンでそれを手にしていて、その全員が、上の決まりによって今は Pro をずっと使えます。鍵に出会うのは、新しく無料でダウンロードした、ウィジェットを持ったことのない人たちです。持っていたものを失う人はいません。</p>
+<p>同じコミットは、店の反対側に向けた守りをもう一つ加えました。ある端末で、アプリが App Store から Plus と Pro の商品を一度も読み込めていないなら、そこでは何にも鍵をかけません。商品が用意される前にビルドが人の手に届いた場合のためのもので、買いようのない購入に誰かが阻まれることはありません。一度商品が見えた端末では、オフラインでも鍵は普段どおりに働きます。</p>
+<p>10月29日から隠れていたギフトも、ようやく表に出ました。開けるものが、やっとできたのです。</p>
+<h2>今の値段</h2>
+<p>持っているものを記録すること、どの資産もどの借金もです。そして辞められる日付を見ること。これは<a href="https://m1zz.github.io/FireTracker/en/?ct=blog-ja">Toesagak</a>では無料で、10月13日と変わりません。計算機と取引の帳簿は Plus にあります。辞める日のプレビュー、四半期レポート、iCloud 同期、保有銘柄の取り込み、ウィジェットは Pro にあります。無料になる前にアプリを買った人は、何もする必要がありません。開けば、すでに払ってくれたことをアプリが自分で確かめます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

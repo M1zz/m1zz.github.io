@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dontgomart-who-already-paid/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dontgomart-who-already-paid/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dontgomart-who-already-paid/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dontgomart-who-already-paid/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dontgomart-who-already-paid/">
+<title>Who already paid?</title>
+<meta name="description" content="My app changed its price four times in three years. When I put paid plans back in, the hard part wasn&#x27;t what to charge. It was working out who had already given me something.">
+<link rel="canonical" href="https://m1zz.github.io/notes/dontgomart-who-already-paid/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Who already paid?">
+<meta property="og:description" content="My app changed its price four times in three years. When I put paid plans back in, the hard part wasn&#x27;t what to charge. It was working out who had already given me something.">
+<meta property="og:url" content="https://m1zz.github.io/notes/dontgomart-who-already-paid/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/DontGoMart/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Who already paid?", "description": "My app changed its price four times in three years. When I put paid plans back in, the hard part wasn't what to charge. It was working out who had already given me something.", "datePublished": "2027-04-06", "dateModified": "2027-04-06", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/dontgomart-who-already-paid/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/DontGoMart/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "DontGoMart", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450387984"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/dontgomart-who-already-paid/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/dontgomart-who-already-paid/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/dontgomart-who-already-paid/" hreflang="es">Español</a></nav>
+<article>
+<h1>Who already paid?</h1>
+<p class="meta">By Leeo · <time datetime="2027-04-06">April 6, 2027</time></p>
+<p>One product in my app has had three jobs. In 2023 it was a cup of coffee you could buy me. In February this year the same product, with the same ID, was the one-time purchase that unlocked everything. Today it's sold as lifetime Pro. Anyone who bought it at any point owns lifetime Pro now, without doing anything.</p>
+<p>That last part wasn't luck. It was one of the first things I sorted out on the night of November 6, when DontGoMart got paid plans again.</p>
+<p>I make <a href="https://m1zz.github.io/DontGoMart/en/?ct=blog-en">DontGoMart</a>. Most big supermarkets in Korea close on set days each month, and the app tells you whether your store is open today. Between February and November it went from locked, to entirely free, to three plans. I'll keep the reasons out of this, because my records say what I changed and not why. This is about the question the change forced on me: who has already paid?</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-who-already-paid/img/timeline.png" alt="What the app charged for, from 2023 to now" loading="lazy"><figcaption>From the app's commits. The years before 2026 are squeezed.</figcaption></figure>
+<h2>Four prices</h2>
+<p>The coffee came first, in June 2023. You could buy it once.</p>
+<p>On February 26 this year I put locks in. A free user could follow one store and had no reminders, and the coffee product became the purchase that opened it all. That lasted four months.</p>
+<p>On June 25 I opened every lock. People who had bought the coffee got a supporter badge in settings, and the note in that commit says the badge, once given, is never taken back. In July I deleted the old locking code and added tips, which you could buy again and again and which unlocked nothing.</p>
+<p>On October 31 I moved the tips to a new screen. One line in that commit matters for everything after it. It says the supporter mark stays switched on, so that people who tip now can be treated as Pro later. There were no paid plans then. It was a promise made in advance.</p>
+<p>Then on November 6 came three plans: free, Plus and Pro, each with weekly, monthly, yearly and lifetime options.</p>
+<h2>Drawing the line</h2>
+<p>Free keeps the whole reason the app exists. The closing days, today's answer, the calendar, reminders, the widget for the next closed day and the card you can share. You can also add two stores of your own with your own pattern of days, and three restaurants. Plus is for people who keep track of lots of places, so it removes those counts and adds the taller story-sized share card and video. Pro is for people who want to know without opening the app. It adds three more home screen widgets, lock screen widgets, and filling in a restaurant's days off from a map link or a screenshot.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-who-already-paid/img/scope.png" alt="What the free version could do in February and in November" loading="lazy"><figcaption>Reminders, the part that actually stops a wasted trip, went from locked to free.</figcaption></figure>
+<p>Compare that with February. Back then reminders were locked, and a reminder is the one thing that can stop you getting in the car. In November they're free, and the locks moved to things you'd only want once the app is part of your week.</p>
+<h2>Who has already paid?</h2>
+<p>With plans in place, someone opening the update would see a free plan with limits. For some people that would be plainly unfair. So before anything was locked, the app had to recognise three kinds of people and make each of them Pro.</p>
+<p>The first is anyone who bought the coffee. That's the easiest, because Apple keeps a receipt for a one-off purchase forever, on every device you sign in to. I didn't make a new lifetime Pro product. I made the coffee into it. Owning it means owning Pro, whether you bought it in 2023 or last week.</p>
+<p>The second is anyone who had the app while everything was free. Apple tells an app which build you first downloaded. The last build before the paid plans was build 8, and build numbers have never been higher than that before it. So if your first download was build 8 or lower, you're Pro. That includes people who arrived while the locks were on. They were here before the plans, and the line I drew was "before" and "after".</p>
+<p>The third is anyone who tipped while it was free. Tips leave no lasting receipt, so the app had been keeping its own record on the phone and in iCloud since July. That's the mark the October commit promised to keep. If it's set, you're Pro.</p>
+<p>A tip made after November 6 doesn't count. It still unlocks nothing, by design, and the old supporter mark doesn't grow any more.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-who-already-paid/img/who.gif" alt="The app&#x27;s rule, run on five people" loading="lazy"><figcaption>The order is the app's. A receipt settles it. Without one, it checks for an old tip, then the first build.</figcaption></figure>
+<h2>Not knowing yet</h2>
+<p>There's a gap in all this that's easy to miss. Right after an update, before you open the app, nothing has checked your receipts yet. Your widgets still draw, though. If they read "no plan on record" as "free", someone who bought lifetime Pro would update overnight and wake up to a locked widget on their home screen.</p>
+<p>So the app keeps two different kinds of nothing apart. A plan written down as free means free. No plan written down means the app hasn't looked yet, and the Pro widgets stay open until it has. The note in that file says it plainly: lose that difference and people who already paid get locked out.</p>
+<h2>The next morning</h2>
+<p>Two things went wrong in the first hours, and both were about the same question from the other side.</p>
+<p>At 00:52 I had to change a product ID. The ID I'd written into the code for lifetime Plus had been deleted in App Store Connect, and once an ID is deleted there, it can't be used again. The code moved to a new ID that night.</p>
+<p>At 05:14 I dealt with the opposite case. Paid products go through review on their own schedule. If the app went out before they were approved, or if a phone simply couldn't load them, a free user would hit the limit on their third store and see nothing they could buy. They'd be blocked from paying. So now a phone that has never once loaded the paid plans isn't limited at all. Once it has loaded them, it remembers, so being briefly offline later doesn't remove the limits.</p>
+<p>Less than a minute later I fixed the words. The app's web pages in 23 languages still said every feature was free. They now say what's free and what isn't, and they also say that a tip doesn't unlock anything.</p>
+<h2>What it adds up to</h2>
+<p>When I write it down, the rule turns out to be short. If you gave the app something while it was asking for nothing, money or simply your time, you keep everything. If the app can't tell yet, it acts as if you're one of those people.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-who-already-paid/img/app.png" alt="DontGoMart today: the answer, still free, and choosing stores" loading="lazy"><figcaption>Today's app.</figcaption></figure>
+<p>I think it's the right way round. An app that tells you when a shop is shut runs on being trusted, and a person who opens it after an update to find their reminders gone, or their widget locked, has learned that it can't be.</p>
+<p><a href="https://m1zz.github.io/DontGoMart/en/?ct=blog-en">DontGoMart is free to download</a>. The closing days and the reminders stay free, and so does everything you already had.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>
