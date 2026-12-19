@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<title>教一颗鹅卵石说话</title>
+<meta name="description" content="我给一款日记应用加了一个会先开口的角色。可是有一天半的时间，大多数人根本听不到它的声音。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="教一颗鹅卵石说话">
+<meta property="og:description" content="我给一款日记应用加了一个会先开口的角色。可是有一天半的时间，大多数人根本听不到它的声音。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "教一颗鹅卵石说话", "description": "我给一款日记应用加了一个会先开口的角色。可是有一天半的时间，大多数人根本听不到它的声音。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/" hreflang="es">Español</a></nav>
+<article>
+<h1>教一颗鹅卵石说话</h1>
+<p class="meta">作者 Leeo · <time datetime="2026-12-24">2026年12月24日</time></p>
+<p>一部调成静音的手机放在桌上，屏幕里有一颗圆圆的小石头。石头正在给你打字，每出现一个字，本该伴着一点含含糊糊的咕哝声，像是在嘟囔着把话说出来。字一个个出现了，咕哝声却没有。</p>
+<p>我电脑上的日志说声音在播放。每秒二十六次，没有报错。</p>
+<p>这款应用叫 <a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-zh">Mochimo</a>，是一本和小角色聊着天写下来的日记。7 月底，我正在围绕一条规则重做一款旧应用：不是你向它汇报一天，而是它先开口跟你说话。这就意味着角色得有自己的说话方式，我在这上面花了三天。这篇记下的，是声音、触感，最后还有话本身，分别出了什么问题。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/three-days.png" alt="打磨鹅卵石的声音和台词的三天" loading="lazy"><figcaption>7 月 27 日到 29 日，按提交时间画的。只列了这篇里提到的那些。</figcaption></figure>
+<h2>为什么让它先开口</h2>
+<p>旧应用要你记录成功和失败，甚至还发提醒，叫你别拖着不写。重做时我把这些都拿掉了。没有必要让人打开一个应用，宣布自己失败了。应用可以看看你写过的东西，发现哪一项没了动静，再轻轻提一句。</p>
+<p>于是 7 月 27 日上午的第一版里，有了一颗带着脸的鹅卵石。下午，它的台词搬进了对话气泡。回复要是瞬间弹出来，读着就像电话答录机，所以鹅卵石会先等一下，再一个字一个字地打出来。</p>
+<p>不过，它不该把台词念出来。接近真人的合成语音让人不舒服，没有意义的声音反倒不会。设计笔记里举的例子是《动物森友会》里的小动物，它们跟着文字飞快地发出一串没有意思的碎音。话是用眼睛读的，声音只是告诉你有谁正在说。</p>
+<h2>光放慢还不够</h2>
+<p>到 16:50，每个字都配上了一点声音和一下轻微的震动。打字、声音和触感绑在了一起，不可能各走各的。</p>
+<p>速度是每秒 26 个字。这是打印机。</p>
+<p>我把它降到一个人从容打字的速度，可光这样没有用。字与字的间隔要是均匀，不管多慢听起来都是机器。于是现在间隔会变，在基本间隔的 0.7 倍到 1.35 倍之间，鹅卵石遇到逗号会停下来换口气，遇到句号停得更久。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/talk.gif" alt="同一句话按三种规则打出来" loading="lazy"><figcaption>鹅卵石的问候语，用的是我在 21 分钟里试过的三种规则。每道蓝色标记是一个会出声的字。那时应用只有韩语，所以这句是译文。</figcaption></figure>
+<p>11 分钟后我又把它调快，到每秒 12 到 13 个字，停顿也跟着缩短。只让字变快的话，句子会一路猛冲，然后在每个句号上卡住。这几个数字现在还在应用里。</p>
+<h2>只响了一句的震动</h2>
+<p>震动更难判断，因为 Mac 上的 iPhone 模拟器根本不会震。得把真机拿在手里。</p>
+<p>最初的震动又软又弱，一不留神就错过了。我换成了更底层的一套机制，除了强度还能设定震动有多干脆，把它调得短促利落，更接近敲下键盘上的一个键。</p>
+<p>结果它刚好只管用一句。鹅卵石的第一句话在手心里嗒嗒作响，从第二句起就什么都没有了。</p>
+<p>震动系统里有一个引擎，还有一份加载进引擎的模式。只要手机的声音换了主人，引擎就会停下，而在这款应用里这种事一直在发生，因为鹅卵石会出声，你也可以用语音回答。我的代码发现引擎停了，就把它重新启动。可那份模式已经跟着引擎一起被丢掉了，我却没有再加载一份。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/silent-taps.png" alt="第一句之后，哪些在运行，哪些不见了" loading="lazy"><figcaption>引擎回来了。它本该播放的东西没有回来。</figcaption></figure>
+<p>从那以后，每个字都在叫一份不存在的模式去播放，而叫一个不存在的东西播放并不算错误。引擎在运行，代码也跑到了最后。17:36，我改成每次引擎重启时都重新加载模式，问题才解决。</p>
+<p>顺手还发现，你自己的气泡出现时一点震动都没有。一场对话，只有一方是摸得到的。现在它们也会震一下，稍微重一点。</p>
+<h2>没人听得见的声音</h2>
+<p>声音也有同一类问题，我一直到 7 月 29 日 00:46 才修好。</p>
+<p>鹅卵石像是没有声音，原因有两个。第一个很简单。我选了那种守规矩的声音设置，也就是听静音开关话的那种。很多人的手机常年静音。他们永远听不到鹅卵石，也不会知道有东西可听。</p>
+<p>第二个原因是，就算有声音，那也不是嗓音。我一直是生成一个音，再混进几个泛音，旁边的注释还声称泛音会让它听起来像人声。实际听起来就是“哔”的一声。</p>
+<p>设计笔记从一开始就写了该怎么做：拿真正的合成语音来，切碎，改变音高，再快速播放。我在代码里写了一条注释说自己遵循的就是这个方法，注释下面的代码却不是。</p>
+<p>所以现在应用一打开，就让系统的韩语语音念七个短音节，“da”“ri”“mu”等等。然后从每个音节的开头切下一小片，千分之五十五秒。再长一点就能听出音节来，那鹅卵石就真的在说“da”了。屏幕上的每个字会挑其中一片，如果是韩语就按它的首辅音来挑，再用更高的音调、更快的速度播出来。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/grain.png" alt="一个字发出的声音，三个版本" loading="lazy"><figcaption>第一个是应用里的公式生成的音。另外两个是 Mac 的韩语语音念的音节 da，按应用的规则切出来的。</figcaption></figure>
+<p>就连这个，做的过程中也哑了两次。一次是我刚让语音合成器开口，它就被从内存里清掉了，于是回应一直没来。另一次是转换器在收到第一段之后就被告知“到此结束”，把剩下的都扔了，每个音节只剩下 4 到 9 毫秒。两次都没有报告任何问题。</p>
+<p>到 01:27，我把声音磨得更圆润了：音调低一些，速度慢一点，削掉高频，每一片都是淡入淡出，而不是一刀切断。</p>
+<p>我还把声音换成了手机静音时也会播放的设置。它不会打断你正在听的音乐，应用的设置里也有它的开关。不过，要是你希望开会时它保持安静，该用的就是那个开关。</p>
+<h2>它到底说了些什么</h2>
+<p>有了声音，人也会去听它说的话，而其中有些话是不对的。</p>
+<p>28 日傍晚，我发现鹅卵石在重复自己。它先说你达成了目标，接着提问时，开头又告诉你一遍你达成了目标。放在两个不同的页面里没问题。放在一前一后两个气泡里，听起来就像一个心不在焉的人。</p>
+<p>当晚更晚的时候，情况正好相反。“昨天你说‘就是很难’。那件事后来怎么样了？”哪件事怎么样了？它引用了你的话，却忘了说你当时讲的是哪个目标。</p>
+<p>一个每天都用同一句话开场的角色，会变成墙上的一块告示牌，所以第二天上午我给每句台词都准备了几种说法。它们不是随机变的。用哪一种由日期和目标决定，所以你关掉应用再回来，鹅卵石并不会换一种说法。</p>
+<p>最后一件事是语气。韩语有敬语，也有对亲近的人用的平语。对一款会问起糟糕的一天的应用来说，这点距离很重要。有的人被礼貌保护着，对另一些人它却是一堵墙。</p>
+<p>看起来这是可以自动处理的，因为敬语的句子往往只是句尾多了一个音节。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/manner.png" alt="三句敬语、套用规则后的结果，以及朋友会怎么说" loading="lazy"><figcaption>我留在代码里当作警告的三个例子。</figcaption></figure>
+<p>这条规则能把大多数句子改对，少数几句会改错，而这些句子是你在最低落的时候读的。所以每句台词的两个版本我都是手写的。鹅卵石一开始用敬语，因为你们才刚认识，它也绝不会自己改口。你可以在设置里更改，你自己的回复也会跟着变。这个选项只在韩语下出现。</p>
+<h2>它已经不是鹅卵石了</h2>
+<p>11 月，有位用户反馈说，一块会说话的石头很奇怪，希望换成宠物。</p>
+<p>于是它长出了耳朵。身体还是那个软软的形状，你可以选兔子、仓鼠、水豚，或者另外六种里的一种。表情、呼吸和声音都原样保留了下来。应用也换了一个相称的新名字。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/app.png" alt="现在的 Mochimo：朋友提问，你来回答，由你选择谁来问" loading="lazy"><figcaption>现在的 Mochimo，记录是示例。朋友可以免费选。额外的颜色属于 Pro。</figcaption></figure>
+<p>从 7 月留下来的，主要是节奏、震动和咕哝声，还有震动文件开头的一条备注，写着检查必须在真机上做。这条备注，声音那边本来也用得上。</p>
+<p><a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-zh">Mochimo 可以免费下载</a>，三个目标以内不需要 Pro。它会先打招呼，所以打开之前，最好看看屋里有谁。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

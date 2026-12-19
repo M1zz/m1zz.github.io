@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/">
+<title>닫아도 놓아주지 않던 지도</title>
+<meta name="description" content="맛집 지도를 닫은 뒤에도 앱은 뒤에서 일을 계속하다 iOS 손에 꺼졌습니다. 붙들고 있던 핀은 이미 지도에 그려진 식당이었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/insaengmatjip-map-that-would-not-let-go/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="닫아도 놓아주지 않던 지도">
+<meta property="og:description" content="맛집 지도를 닫은 뒤에도 앱은 뒤에서 일을 계속하다 iOS 손에 꺼졌습니다. 붙들고 있던 핀은 이미 지도에 그려진 식당이었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/insaengmatjip-map-that-would-not-let-go/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RestaurantMap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "닫아도 놓아주지 않던 지도", "description": "맛집 지도를 닫은 뒤에도 앱은 뒤에서 일을 계속하다 iOS 손에 꺼졌습니다. 붙들고 있던 핀은 이미 지도에 그려진 식당이었습니다.", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/insaengmatjip-map-that-would-not-let-go/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RestaurantMap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Insaeng Matjip", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755934548"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/insaengmatjip-map-that-would-not-let-go/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/insaengmatjip-map-that-would-not-let-go/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/insaengmatjip-map-that-would-not-let-go/" hreflang="es">Español</a></nav>
+<article>
+<h1>닫아도 놓아주지 않던 지도</h1>
+<p class="meta">글 Leeo · <time datetime="2026-12-25">2026년 12월 25일</time></p>
+<p>앱을 닫으면 iOS는 정리할 시간을 5초쯤 줍니다. 대부분의 앱은 그중 아주 조금만 씁니다. 시간이 다 됐는데도 일을 붙들고 있으면 시스템이 강제로 끄고 크래시 보고서를 남깁니다.</p>
+<p>이상한 크래시입니다. 쓰는 사람은 이미 화면을 떠났으니 못 볼 수도 있습니다. 11월에 그런 보고서가 몇 장 쌓였는데, 마지막 5초 동안 앱이 하던 일이 모두 같았습니다. 지도 위의 핀을 견주고 있었습니다.</p>
+<p>앱 이름은 <a href="https://m1zz.github.io/RestaurantMap/ko/?ct=blog-ko">인생 맛집</a>입니다. 다녀온 식당을 지도에 모으고, 다시 갈 때마다 도장을 찍고, 맛이 어땠는지 적습니다. 지도가 앱의 한가운데 있습니다. 일을 멈출 줄 모르던 것도 그 지도였습니다.</p>
+<h2>동네 모든 식당에 핀을</h2>
+<p>보고서에 나온 핀은 사람들이 저장한 식당이 아니었습니다. 앱을 만들기 시작한 이튿날인 2025년 11월 24일에 제가 얹은 층이었습니다.</p>
+<p>둘레에 무엇이 있는지 보이고, 식당을 눌러 바로 담을 수 있게 하려던 것이었습니다. 지도를 움직이다 멈추면 앱이 화면에 보이는 구역을 애플 지도에서 찾았습니다. 한 번도 아니었습니다. 식당, 카페, 술집, 빵집, 피자, 국수, 초밥 같은 낱말 열다섯 개로 열다섯 번을 찾고, 나온 곳마다 제가 그린 동그란 흰 핀을 세웠습니다.</p>
+<p>옆 동네로 옮기면 새 결과를 먼젓것에 더했습니다. 빼는 일은 없었습니다.</p>
+<p>한 해 가까이는 티가 잘 안 났습니다. 앱은 국내 지도 서비스로 찾는 것이 기본이었고, 애플 쪽 핀은 메뉴에서 바꿔야만 보였습니다. 그러다 올해 11월 25일 새벽에 진짜 문제 하나를 고쳤습니다. 베를린을 보고 있는데 한국 장소만 나오는 문제였습니다. 그때부터 앱은 지도가 어디를 보는지에 따라 고릅니다. 한국 안이면 국내 서비스, 밖이면 애플입니다.</p>
+<p>고칠 것을 고친 셈입니다. 그리고 한국 밖의 모든 사람에게 그 오래된 핀 층을 켜 준 셈이기도 합니다.</p>
+<h2>엉뚱한 이유로 건 첫 한도</h2>
+<p>같은 날 아침, 앱이 죽을 만한 자리를 찾아 코드를 훑었습니다. 그때는 아직 크래시 보고서를 읽지 못해 코드만 보고 짐작한 것이었고, 커밋에도 그렇게 적어 두었습니다.</p>
+<p>자꾸 쌓이는 핀은 금방 눈에 띄었습니다. 이러다 메모리가 모자라겠다고 보고 한도를 걸었습니다. 최근 것 400개까지.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/pile.gif" alt="지어낸 도시를 돌아다닐 때, 앱이 핀을 그리는 쪽과 그리지 않는 쪽" loading="lazy"><figcaption>식당 1,700곳을 아무렇게나 뿌린 가짜 도시에 앱의 옛 규칙을 돌린 결과. 검은 테두리가 화면에 보이는 곳입니다.</figcaption></figure>
+<p>그려 놓고 보면 그 숫자의 이상한 점이 보입니다. 400이라는 한도는 더 쌓이는 것만 막습니다. 한참 전에 떠난 골목의 핀 수백 개는 여전히 지고 다닙니다. 검은 테두리 안에 필요한 것은 그중 일부뿐인데요.</p>
+<p>게다가 문제는 메모리도 아니었습니다. 이틀 뒤에 보고서가 알려 줬습니다.</p>
+<h2>5초 내내 견주기</h2>
+<p>읽을 수 있게 되니 보고서는 시간이 어디로 갔는지 분명하게 말했습니다. 이런 지도는 핀을 세워 두고 끝내지 않습니다. 화면에서 무엇 하나라도 바뀌면 핀을 처음부터 훑으며 새로 생긴 것, 없어진 것, 옮겨진 것을 가려냅니다. 지도를 밀어도 훑고, 창을 열어도 훑고, 검색 칸에 글자를 쳐도 훑습니다.</p>
+<p>핀이 열 개면 아무도 모릅니다. 그림자까지 달린 작은 그림이 수백 개면 한 번 훑는 시간이 느껴질 만큼 길어집니다. 그리고 그 일을 하는 일꾼이, iOS가 이제 닫자고 할 때 대답해야 하는 바로 그 일꾼입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/five-seconds.png" alt="iOS가 준 5초를 앱이 다 써 버린 모습" loading="lazy"><figcaption>보고서에서 앱이 일한 시간은 5.0초에서 5.4초. 전부 핀에 썼습니다.</figcaption></figure>
+<p>앱은 멎은 것도, 메모리가 모자란 것도 아니었습니다. 제가 시킨 일을 시킨 대로 하고 있었습니다. 이제 아무도 안 보는 식당들을 위해서요. 남은 시간보다 일이 많았을 뿐입니다.</p>
+<p>1초쯤 멈췄다가 돌아온 가벼운 보고서도 두어 장 있었습니다. 그중 하나는 제 동그란 흰 핀을 그리는 바로 그 줄을 가리켰습니다.</p>
+<h2>같은 식당을 두 번 그리고 있었다</h2>
+<p>한도를 낮추는 것이 먼저 떠오르는 방법입니다. 이백 개나 백 개로요.</p>
+<p>그런데 바로 전날 바꾼 것 때문에 그럴 까닭이 없어졌습니다. 지도에서 더 빨리 저장하고 싶다는 의견이 두 건 왔고, 그중 하나는 지도에 식당이 이미 있는데 왜 그걸 누를 수 없느냐는 물음이었습니다. 애플 지도에는 식당과 카페를 알리는 작은 표시가 원래 찍혀 있습니다. 제 앱에서는 눌러도 아무 일이 없었고, 제가 세운 핀만 눌렸습니다. 그래서 11월 26일에 애플의 표시를 누를 수 있게 했습니다. 누르면 이름과 주소와 전화번호가 채워져 바로 담을 수 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/twice.png" alt="제 핀이 하던 일과 애플 표시가 하던 일" loading="lazy"><figcaption>맨 아랫줄은 첫 줄이 하던 일을 다 합니다. 앱이 맞춰 줄 것은 없습니다.</figcaption></figure>
+<p>이제 지도에는 같은 식당을 보여 주고 같은 창을 여는 층이 두 겹이었습니다. 하나는 애플이 그렸고, 애플은 그 일을 아주 잘합니다. 하나는 제가 그렸고, 앱을 죽이고 있었습니다.</p>
+<p>두 층은 처음부터 겹쳐 있었습니다. 2025년 11월의 같은 커밋에서 제가 둘 다 켰습니다. 한 해 동안 제 것을 둘 이유는 애플 표시가 안 눌린다는 것 하나였는데, 그 이유가 전날 낮에 없어진 것입니다.</p>
+<p>11월 27일 새벽 한 시가 되기 전에 층을 걷어냈습니다. 열다섯 번의 검색도, 한도도, 여섯 가지 색의 핀도 같이 사라졌습니다. 지도는 거의 그대로였습니다. 애플이 줄곧 같은 식당을 보여 주고 있었으니까요.</p>
+<h2>닮은 것들 찾기</h2>
+<p>하루 뒤에 나머지 보고서도 마저 읽었습니다. 모두 같은 이야기였고, 모두 그 층이 남아 있던 버전에서 온 것이었습니다. 원인은 사라졌습니다. 그 원인을 만든 버릇은 아직 코드에 있었습니다.</p>
+<p>한국에서 주변 식당 단추를 누르면 국내 서비스에서 최대 30곳을 가져왔는데, 누를 때마다 먼젓것에 30곳을 더했습니다. 심지가 길 뿐 같은 실수입니다. 이제는 누르면 먼젓것을 새것으로 바꿉니다.</p>
+<p>다음은 저장한 식당이었습니다. 사흘 전에 구글 지도에 저장해 둔 곳을 한꺼번에 옮겨 오는 기능을 넣었고, 그러면 수백 곳이 되기도 합니다. 그만큼 핀이 섭니다. 이쪽은 핀이 지도의 주인공이라 걷어낼 수 없습니다. 그래서 한 번에 150개까지만, 지금 보는 곳에서 가까운 것부터 세웁니다. 지도를 옮기면 다시 고릅니다.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/nearest.png" alt="저장한 600곳 가운데 가까운 150곳을 고른 모습" loading="lazy"><figcaption>아무렇게나 뿌린 점 600개에 앱의 규칙을 돌린 결과. 십자가 화면 한가운데입니다. 회색은 그 순간 핀이 없을 뿐 목록에는 그대로 있습니다.</figcaption></figure>
+<p>150곳이 안 되면 달라지는 것이 없습니다. 넘더라도 핀이 안 서는 곳은 지금 보는 데서 먼 곳뿐입니다.</p>
+<p>12월 5일에는 한국 밖의 주변 식당 핀을 다시 넣기까지 했습니다. 단추를 눌러도 지도만 옮겨 가고 새로 보이는 것이 없었기 때문입니다. 이번 것은 누를 때까지 기다리고, 둘레 1킬로미터를 한 번만 찾고, 40개에서 멈춥니다.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/limits.png" alt="핀의 종류마다 전과 뒤의 한도" loading="lazy"><figcaption>이제 모든 핀에 천장이 있고, 지도를 옮긴다고 쌓이는 것은 없습니다.</figcaption></figure>
+<p>12월 7일에 다시 확인했습니다. 지도 때문에 죽은 보고서는 모두 옛 버전 것이었습니다. 새 버전에서 온 것이 한 장 있었는데, 그때 앱은 아무 일도 안 하고 있었습니다.</p>
+<h2>지도가 이미 그려 둔 것</h2>
+<p>저는 지도를 제가 채워야 할 빈 종이로 다뤘습니다. 빈 적이 없었습니다. 식당은 제가 오기 전부터 찍혀 있었고, 모자란 것은 그것을 누를 방법이었습니다.</p>
+<p>그래서 지금 앱이 그리는 것은 애플이 알 수 없는 것들입니다. 몇 번 갔는지 적힌 도장, 가장 아끼는 집의 금빛 별, 아직 못 가 본 집의 책갈피.</p>
+<figure><img src="https://m1zz.github.io/notes/insaengmatjip-map-that-would-not-let-go/img/ko/app.png" alt="도장이 찍힌 지도와 맛 지도" loading="lazy"><figcaption>12월 초의 화면에 예시 식당을 넣은 모습. 작은 주황 표시는 애플이, 도장은 앱이 그린 것입니다.</figcaption></figure>
+<p><a href="https://m1zz.github.io/RestaurantMap/ko/?ct=blog-ko">인생 맛집은 식당 30곳까지 무료이고</a> 지도도 거기 들어 있습니다. 마음껏 밀고 다니셔도 됩니다. 이제는 닫으면 닫힙니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

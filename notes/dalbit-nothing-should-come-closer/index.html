@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<title>Nothing should come towards you in the dark</title>
+<meta name="description" content="It took a sleep app four years to shrink to a single moon. Then I made the moon fly at people who were trying to fall asleep.">
+<link rel="canonical" href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nothing should come towards you in the dark">
+<meta property="og:description" content="It took a sleep app four years to shrink to a single moon. Then I made the moon fly at people who were trying to fall asleep.">
+<meta property="og:url" content="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Dalbit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Nothing should come towards you in the dark", "description": "It took a sleep app four years to shrink to a single moon. Then I made the moon fly at people who were trying to fall asleep.", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Dalbit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Dalbit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1626715109"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/dalbit-nothing-should-come-closer/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/dalbit-nothing-should-come-closer/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/dalbit-nothing-should-come-closer/" hreflang="es">Español</a></nav>
+<article>
+<h1>Nothing should come towards you in the dark</h1>
+<p class="meta">By Leeo · <time datetime="2026-12-26">December 26, 2026</time></p>
+<p>You're in bed with the lights off. Rain is playing from your phone. On the screen, far away and straight ahead, a small grey dot appears. It grows, slowly, right in the middle, until it's as wide as your palm. Then it slides off to one side, and behind it there's another dot.</p>
+<p>I built that in August and thought of it as relaxing. I was picturing a drift through space.</p>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-en">Dalbit</a> is an app for falling asleep to sound. You layer rain, water drops, birds or a piano into a mix, and a timer fades it out after you've gone. The name is Korean for moonlight, and nearly everything you do in it, you do by touching one moon. This is about how it got down to that moon, and about what I did wrong once the moon was all I had to play with.</p>
+<h2>Before there was a moon</h2>
+<p>It didn't start with me alone. I made the first commit on May 22, 2022, and other people's commits followed the next day. Version 1.0 was marked complete a week later. The app was called Lullaby Recipe then, and the screen where you made a sound had three rows, for a base, a melody and something from nature. You picked one from each and pressed Blend.</p>
+<p>In 2023 a team rebuilt it under the name RelaxOn. Most of that work was theirs and not mine. Their version had a dial with four rings, one inside another, for how often a sound repeats, how loud it is, how high, and which variation you hear.</p>
+<p>Then it sat still for more than two years. When I picked it up again at the end of 2025, the idea from 2022 still looked right to me. There's plenty of white noise in the world, and what takes the time is finding the one that suits you. If you build your own and keep it, you only have to look once.</p>
+<p>What didn't look right was how much there was to press. In June 2026 the first screen had a title, two round buttons, a row of suggestions, a glowing ball and a small player at the bottom.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/homes.png" alt="Four versions of the main screen, from three rows of choices to one moon" loading="lazy"><figcaption>Drawn from the layout code of each version. The second one is the screen for shaping a sound, the others are where you began.</figcaption></figure>
+<p>On June 18 I took out the title, the suggestions and the player, and left one very large play button. I had people who can't see the screen in mind as well. One big target is easy to find, and there's always something for it to play.</p>
+<p>Three days later the button was a moon. Tap it and the sound starts or stops. Roll it sideways for another sound. Roll it up and you get the timer, roll it down and you get your saved mixes.</p>
+<h2>The ball that came back</h2>
+<p>Rolling was harder than it sounds. I'd push the moon to the left and it would slide a little, then bounce back to where it was. It didn't look like a ball going round. It looked like a ball refusing to.</p>
+<p>On the night of June 21 I decided the swipe wasn't being recognised. It took 50 points of movement to count, a point being the unit a phone measures its screen in, so I cut that to 24 and wrote it down as the cause.</p>
+<p>Nine minutes later I committed the real one. To animate something, I was handing the system a first picture and a last picture and letting it fill in the middle. For a full turn, those two pictures are the same. The play symbol starts in the centre and ends in the centre, so the system worked out, correctly, that nothing had to move.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/roll.png" alt="A full turn drawn by blending pictures, and by blending the angle" loading="lazy"><figcaption>The same full turn in seven steps. In the top row the start and the end match, so there's nothing to fill in.</figcaption></figure>
+<p>The fix was to have the system blend the angle and redraw the surface at every step. The symbol goes round the edge, disappears behind, and comes back on the other side.</p>
+<p>I fixed the cause and left the first fix in. The 24 points stayed. The whole screen listens for that swipe, so from then on a finger that only brushed it changed the sound. That went on for two months. On August 21 I raised the distance to 130 points, which is about a fifth of a turn, and added a small tap you feel when you've gone far enough.</p>
+<h2>A shadow nobody could have seen</h2>
+<p>While a sound plays, a shadow creeps across the moon. It isn't a progress bar. I wanted a way to feel that time was passing without showing a number, because numbers wake you up.</p>
+<p>In August I found that it had been standing still.</p>
+<p>The code was running. The shadow took almost nineteen minutes to cross, and I'd used the standard gentle curve, the kind that starts slowly and ends slowly. Stretched over nineteen minutes, the slow start lasts longer than anybody looks at the screen. In the first 24 seconds after it got going, it covered less than a thousandth of its path, and its edge is blurred as well.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/shadow.png" alt="The moon&#x27;s shadow at six moments, before and after the fix" loading="lazy"><figcaption>Both versions of the shadow's timing, worked out at the same moments. In the top row, minute one and minute two are nearly the same picture.</figcaption></figure>
+<p>So it moves at a steady pace now and takes eight minutes. I'd mixed up slow and calm with not changing. It was a useful thing to learn, and I went on to learn it too well.</p>
+<h2>Who is moving?</h2>
+<p>On August 20 the moon became a real 3D ball, with craters and light coming from one side. It looked good, and I wanted it to float.</p>
+<p>First I let it wander a little. That looked like a moon sliding around on a screen. What I was after was the other thing, the feeling that you're the one drifting. For that, everything has to shift together, with the near things shifting more than the far ones. So I tied the stars and the moon to one slow sway.</p>
+<p>It still only swayed. To really travel, I decided, you have to pass something. That evening I gave the moon a path. It would come out of the distance, go by and fade, while a second one set off behind it, so there would always be one on the way.</p>
+<p>Then I noticed that the stars were moving inwards, towards the centre, which is what you'd see if you were going backwards. I turned them round. The bodies now came from dead ahead, grew, and only slipped aside at the last moment. All of it finally said the same thing: you're moving forward.</p>
+<p>Each of those steps made the one before it more convincing. I never stopped to ask what it was convincing you of.</p>
+<p>One warning sign did turn up that night. The journey ran on the clock, so when you opened the app the moon might be anywhere, or mostly gone, and the moon is the thing you press. I patched that too. The trip would start over whenever you came back, and the moon would wait in front of you for a while before leaving. I'd noticed that my only button flew away, and my answer was to delay the flight.</p>
+<h2>It reads as a collision</h2>
+<p>The version with the travelling moon went out in October. On November 21 I took the journey apart.</p>
+<p>The note I left explains it in a line. Something that grows as it comes straight at you is read, by instinct, as something that's about to hit you. In a game that's the point. In an app for falling asleep it's close to the worst thing you could put on the screen, and I'd put it there on a loop, with a new one roughly every minute.</p>
+<p>Earlier that same day I had tried to rescue it by making the trip twice as long. That gave you a slower collision.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/approach.gif" alt="August&#x27;s approaching moons next to the single moon of today" loading="lazy"><figcaption>Two minutes squeezed into five seconds, using the app's own formulas for both paths. The drawing of the moon is mine.</figcaption></figure>
+<p>Now there's one moon and it stays in the middle. It drifts by a few points over a minute or two, in a loop that doesn't quite repeat. It still moves nearer and further, but the size changes by less than two percent either way, which you won't notice.</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/size.png" alt="How large each body looks over four minutes" loading="lazy"><figcaption>Worked out from the two versions of the path. The pink and orange lines are the moons that came and went.</figcaption></figure>
+<p>The feeling of floating didn't go away with the journey. The stars and some faint clouds far behind them carry it now, along with that slow sway. A blinking spaceship and some flat planets used to cross the sky too. They left the same day, since a light that blinks is asking to be looked at.</p>
+<p>The shadow got another repair as well. The 3D moon had lost it, and since that day it's made by the light itself. While a sound plays, the sun moves slowly round to the side. When you stop, the moon fills up again.</p>
+<h2>One thing to press</h2>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/app.png" alt="Dalbit today: the saved sounds, the moon and the timer" loading="lazy"><figcaption>Dalbit now. The other two screens are above and below the moon, and you roll it to reach them.</figcaption></figure>
+<p>There's a comment at the top of the moon's file now, and it begins with "don't make it come towards you". Below it are the reasons. One is the collision. The other is simpler than anything about instinct: this is the thing people touch, so if it leaves the middle of the screen, they don't know what to press.</p>
+<p>Four years of taking things away had ended with one object that does everything, and that's why it was the wrong object to send on a trip.</p>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-en">Dalbit is free to download</a>, and so is listening to its sounds. Start one and put the phone face down if you like. The moon will be where you left it.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

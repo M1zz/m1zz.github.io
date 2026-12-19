@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/">
+<title>내 일시정지 버튼이 남의 타이머를 멈췄다</title>
+<meta name="description" content="발표자가 Mac에 손대지 않게 하려고 iPhone 리모컨을 만들었습니다. 같은 Wi-Fi에 Mac이 두 대 있으면 무슨 일이 생기는지는 빠뜨린 채였습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="내 일시정지 버튼이 남의 타이머를 멈췄다">
+<meta property="og:description" content="발표자가 Mac에 손대지 않게 하려고 iPhone 리모컨을 만들었습니다. 같은 Wi-Fi에 Mac이 두 대 있으면 무슨 일이 생기는지는 빠뜨린 채였습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "내 일시정지 버튼이 남의 타이머를 멈췄다", "description": "발표자가 Mac에 손대지 않게 하려고 iPhone 리모컨을 만들었습니다. 같은 Wi-Fi에 Mac이 두 대 있으면 무슨 일이 생기는지는 빠뜨린 채였습니다.", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/stickypresenter-the-other-macs-timer/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-the-other-macs-timer/" hreflang="es">Español</a></nav>
+<article>
+<h1>내 일시정지 버튼이 남의 타이머를 멈췄다</h1>
+<p class="meta">글 Leeo · <time datetime="2026-12-30">2026년 12월 30일</time></p>
+<p>같은 건물, 같은 Wi-Fi에서 두 사람이 발표를 합니다. 둘 다 Mac에 제 타이머를 띄워 두었습니다. 한 사람이 남은 시간을 보려고 iPhone을 봅니다. 9분이라고 나옵니다. 곧 3분 40초로 바뀌고, 다시 9분이 됩니다. 일시정지를 눌렀더니 옆방 사람의 타이머가 멈춥니다.</p>
+<p>제가 처음 만든 리모컨이 이랬습니다. 주변에 Mac이 한 대뿐일 때는 아무 문제가 없었습니다.</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">발표자 도구</a>는 발표하는 사람을 위한 Mac 앱입니다. 영어 이름은 StickyPresenter입니다. Keynote가 화면을 가득 채워도 그 위에 메모와 남은 시간을 띄워 줍니다. iPhone 리모컨은 나중에 붙였습니다. 타이머가 하필 발표 중에는 다가갈 수 없는 Mac 안에 있었기 때문입니다.</p>
+<p>이 글은 발표자가 Mac에 손대지 않게 하려던 이야기입니다. 하나를 고치면 다른 이유로 다시 Mac 앞에 서야 하는 일이 몇 번이나 있었습니다.</p>
+<h2>누구에게나 열린 리모컨</h2>
+<p>리모컨을 처음 커밋한 날은 2026년 8월 19일입니다. iPhone이 같은 네트워크에서 앱이 켜진 Mac을 찾아 붙고, 타이머를 보여 줍니다. 시작하고, 멈추고, 30초를 더하거나 뺄 수 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/ko/remote.png" alt="Mac에 떠 있는 타이머와 iPhone 리모컨" loading="lazy"><figcaption>두 앱의 실제 화면입니다. 따로 찍어서 시간은 서로 다릅니다.</figcaption></figure>
+<p>사람이 많은 곳의 Wi-Fi에서는 신호가 종종 사라집니다. 그래서 잃어버렸을 때 어떻게 할지를 방향마다 다르게 정했습니다. Mac은 모든 타이머의 상태를 1초마다 통째로 보내고, 잘 갔는지는 확인하지 않습니다. 하나가 사라져도 1초 뒤에 오는 것이 메워 줍니다. 반대로 버튼을 누른 신호는 뒤따라와 메워 줄 것이 없습니다. 이쪽은 반드시 도착하는 방식으로 보냅니다.</p>
+<p>누구를 받아 줄지도 정해야 했습니다. 다른 기기가 연결을 청하면 보통은 Mac에 '수락' 창이 뜹니다. 저는 일부러 뺐습니다. 발표 직전에 슬라이드 위로 창이 뜨고, 그걸 누르러 Mac 앞으로 가야 한다면 리모컨을 만든 보람이 없습니다. 그래서 Mac은 누가 오든 받아 주었고, 저는 그것을 편의라고 생각해 코드에 그렇게 적어 두었습니다.</p>
+<h2>슬라이드 밖으로, 화면 안으로</h2>
+<p>엿새 뒤에는 Mac으로 뛰어가게 만드는 또 다른 이유를 손봤습니다. 슬라이드 위에 떠 있는 타이머는 언젠가 꼭 보여 줘야 할 숫자를 가립니다.</p>
+<p>이제 iPhone에 Mac 화면을 줄여 그린 판이 나옵니다. 타이머는 그 안의 파란 네모입니다. 네모를 끌면 진짜 창이 따라 움직입니다. 발표할 때는 노트북과 빔프로젝터처럼 화면이 둘인 경우가 많아서, 판에도 둘 다 그리고 한쪽에서 다른 쪽으로 넘길 수 있게 했습니다.</p>
+<p>여기에 함정이 하나 있었습니다. 화면을 넘나들려면 모든 화면을 감싸는 큰 사각형을 기준으로 자리를 재야 합니다. 그런데 화면 크기가 서로 다르면 그 사각형 안에 화면이 없는 빈 구석이 생깁니다. 타이머를 큰 사각형 안에만 붙잡아 두면 그 구석에 놓을 수 있고, 거기서는 아무에게도 보이지 않습니다. 결국 타이머를 찾으러 Mac 앞에 가야 합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/ko/corner.gif" alt="손가락이 타이머를 빈 구석으로 끌고 갈 때, 두 규칙의 차이" loading="lazy"><figcaption>노트북 옆에 더 큰 화면을 둔 경우에 두 규칙을 돌린 결과입니다. 주황 점이 손가락, 네모가 타이머입니다.</figcaption></figure>
+<p>그래서 손가락이 가리키는 화면을 먼저 찾고, 화면이 없는 자리면 가장 가까운 화면을 골라, 창 전체를 그 안에 넣습니다. 이 글을 쓰면서 그림 속 두 화면에 고르게 441곳을 찍어 두 규칙을 돌려 보았습니다. 큰 사각형 규칙에서는 49곳에서 타이머가 사라지고 23곳에서 잘립니다. 화면 규칙에서는 441곳 모두에서 온전히 보입니다.</p>
+<p>iPhone도 Mac과 똑같이 계산합니다. 그래서 손가락 밑의 네모가 멈춘 자리에 진짜 창도 멈춥니다. 끄는 동안에는 Mac의 답을 기다리지 않고 바로 따라오게 했고, 0.6초가 지나도 Mac의 생각이 다르면 Mac을 따릅니다.</p>
+<h2>이 타이머는 누구 것인가</h2>
+<p>옆방 문제가 남아 있었습니다.</p>
+<p>iPhone은 찾은 Mac마다 연결을 청했고, Mac은 모두 받아 주었습니다. 두 대에 붙으면 두 대가 저마다 1초에 한 번 상태를 보내고, iPhone은 방금 온 것을 그렸습니다. 내 타이머, 남의 타이머, 내 타이머, 남의 타이머가 번갈아 나온 까닭입니다.</p>
+<p>버튼을 누르면 그 순간 화면에 떠 있는 타이머에 신호가 갑니다. 화면이 이렇게 바뀌고 있으면 내 시계를 멈출지 모르는 사람의 시계를 멈출지는 엄지가 닿은 순간에 달려 있었습니다. 새로 5분 타이머를 시작하면 두 Mac에서 함께 시작됐습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/ko/two-macs.gif" alt="Mac 두 대와 iPhone 한 대, 짝을 맺기 전과 후" loading="lazy"><figcaption>같은 두 Mac에서 같은 순간에 눌렀을 때 8월 규칙과 9월 규칙의 차이입니다. 두 버전의 코드를 옮겨 돌려 그린 그림입니다.</figcaption></figure>
+<p>8월의 제 코드에는 같은 네트워크에 있는 기기만 여기까지 온다고 적혀 있습니다. 그것으로 충분하다는 듯이요. 하지만 사무실이나 행사장에서 같은 네트워크란 거기 있는 모두입니다.</p>
+<p>그래도 수락 창은 띄우고 싶지 않았습니다. 9월 9일에 확인하는 일을 iPhone 쪽으로 옮겼습니다. Mac 메뉴에 네 자리 코드가 떠 있습니다. iPhone은 보이는 Mac을 목록으로 보여 주고, 사용자는 내 Mac을 골라 코드를 넣습니다. 처음 한 번이면 됩니다. 그 뒤로는 Mac이 그 iPhone을 기억해서 리모컨을 열기만 하면 붙습니다.</p>
+<p>기억하는 기준은 바뀌지 않는 식별자입니다. 컴퓨터 이름은 쓸 수 없었습니다. 이름은 바꿀 수 있고, 회의실에 "MacBook Pro"가 세 대 있는 일도 흔합니다. 짝을 맺은 뒤에는 다른 Mac이 보낸 것을 모두 무시합니다.</p>
+<p>대가도 있었습니다. 옛 리모컨은 코드를 보낼 줄 모르니 새 Mac 앱이 거절할 수밖에 없고, 두 앱을 함께 업데이트해야 했습니다. 옛 리모컨을 살려 두려면 문을 계속 열어 두어야 했습니다.</p>
+<h2>이유를 말하지 않는 거절</h2>
+<p>거절할 수 있게 되었으면 왜 거절했는지도 말해야 합니다. 그런데 제가 쓰는 연결 방식에는 거절에 이유를 실어 보낼 길이 없습니다. 코드를 넣었는데 아무 일 없이 목록으로 돌아옵니다. 코드가 틀렸을까요, Mac이 잠들었을까요? 알려면 Mac까지 걸어가야 합니다.</p>
+<p>실마리는 걸린 시간이었습니다. 거절은 1초 안팎에 돌아옵니다. Mac에 아예 닿지 못했으면 아무 답도 오지 않고, iPhone은 15초 뒤에 포기합니다. 10월 25일부터 리모컨은 이 시간을 읽습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/ko/answers.png" alt="리모컨이 실패의 이유를 나누는 방법" loading="lazy"><figcaption>숫자는 코드에 있는 값 그대로입니다. 8초를 기준으로 거절과 무응답을 나눕니다.</figcaption></figure>
+<p>코드를 넣었는데 금방 거절당했다면 코드가 다른 것입니다. 코드 없이 붙으려다 금방 거절당했다면 Mac이 이 iPhone을 잊은 것입니다. 한참 뒤에 실패했다면 Mac이 듣지 못한 것이니 잠들지 않았는지, 같은 Wi-Fi인지, VPN이 켜져 있지 않은지 보라고 안내합니다.</p>
+<p>가장 까다로운 것은 iPhone에서 로컬 네트워크 권한을 꺼 둔 경우입니다. 이때는 실패조차 하지 않습니다. 오류 없이 끝없이 Mac을 찾기만 합니다. 할 수 있는 일은 시간을 재는 것뿐이라, 10초 동안 Mac이 하나도 안 보이면 점검표를 보라고 말합니다.</p>
+<p>이 부분을 고치다가 맞는 코드를 넣어도 실패하는 경우를 찾았습니다. iPhone이 잠들었다 돌아오면 예전의 죽은 연결이 Mac에 남아 새 연결을 막았습니다. 이제는 iPhone이 올 때마다 연결을 새로 하나씩 열고, 죽은 연결은 통째로 버립니다.</p>
+<h2>iPhone도 잠든다</h2>
+<p>이제 리모컨은 믿을 만해졌지만 iPhone 안에서는 풀 수 없는 약점이 남아 있었습니다. 손이나 주머니에 있는 iPhone은 화면이 꺼집니다. 그러면 iOS가 곧 연결을 끊기 때문에, 리모컨은 스스로 Mac을 놓았다가 다시 열 때 찾아 붙습니다. 버튼을 누르기에는 이걸로 충분합니다. 하지만 남은 시간을 알려면 사람들 앞에서 iPhone을 깨워 들여다봐야 합니다.</p>
+<p>11월 5일에 타이머가 손목까지 왔습니다. Apple Watch에 남은 시간이 보이고, 5분 남았을 때와 1분 남았을 때, 그리고 끝날 때 손목을 울려 줍니다.</p>
+<p>Mac이 iPhone에 하듯 남은 초를 넘겨줄 수도 있었습니다. 하지만 그 숫자는 보내는 순간 낡기 시작하고, iPhone이 잠들면 워치는 더 알 길이 없습니다. 그래서 iPhone은 <strong>발표가 끝나는 시각</strong>을 보냅니다. 나머지는 워치가 스스로 세고, 알림 세 개도 직접 걸어 둡니다.</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/ko/wrist.png" alt="15분 발표 동안 Mac, iPhone, 워치가 하는 일" loading="lazy"><figcaption>코드의 규칙에 가상의 발표를 넣어 돌린 결과입니다. 오른쪽 워치는 실제 화면입니다.</figcaption></figure>
+<p>그림에서는 4분에 30초를 더하고, 6분에 iPhone이 잠듭니다. 그때까지 iPhone이 Mac에서 받은 소식은 360번인데, 워치에 전한 말은 세 번뿐입니다. 시작했다는 것, 시간을 더했다는 것, 이제 끊긴다는 것입니다. 그 뒤에도 손목은 제때 울립니다. 더한 30초만큼 늦춰진 시각에요.</p>
+<p>워치에서도 버튼을 누를 수 있고, 크라운을 한 칸 돌리면 30초가 더해지거나 빠집니다. 다만 iPhone이 Mac에 붙어 있을 때만 됩니다. 끊겨 있으면 버튼을 감춥니다. 누른 것을 간직했다가 나중에 전할 수도 있었습니다. 그러면 안 눌렸다고 여긴 일시정지가 3분 뒤에 도착해, 한창 말하는 중에 시계를 멈출 수 있습니다. 버튼이 없는 편이 낫습니다.</p>
+<p>워치가 알 수 없는 일도 하나 있습니다. iPhone이 잠든 사이 누군가 Mac에서 직접 타이머를 바꾸면, 리모컨을 다시 열 때까지 손목은 예전 시각을 믿고 있습니다.</p>
+<h2>지금 하는 일</h2>
+<p>네 자리 숫자를 한 번 넣습니다. 발표하는 날에는 리모컨을 열고, 타이머를 시작하고, 이야기합니다. 손목이 처음 울리면 5분이 남은 것입니다.</p>
+<p>Mac에서는 메모 다섯 장, 타이머 두 개, 텔레프롬프터가 무료입니다. 리모컨 버튼은 발표 세 번까지 그냥 써 볼 수 있고, 그다음부터는 Pro 요금제가 필요합니다. 창을 끌어 옮기는 것과 워치도 Pro에 들어 있습니다. <a href="https://m1zz.github.io/StickyPresenter/ko/?ct=blog-ko">발표자 도구는 App Store에 있습니다</a>. Mac 앱과 iPhone 리모컨이 같은 페이지에 있습니다. 복도 건너편의 다른 발표자가 같은 앱을 쓰고 있어도, 이제는 서로 모르고 지나갑니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

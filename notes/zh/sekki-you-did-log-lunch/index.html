@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sekki-you-did-log-lunch/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sekki-you-did-log-lunch/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sekki-you-did-log-lunch/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sekki-you-did-log-lunch/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sekki-you-did-log-lunch/">
+<title>你记了午饭，朋友的手机却说你没记</title>
+<meta name="description" content="在和朋友共享的饮食日记里，一块空白是在评价一个人。而我的应用，每次上传失败都在这么说。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="你记了午饭，朋友的手机却说你没记">
+<meta property="og:description" content="在和朋友共享的饮食日记里，一块空白是在评价一个人。而我的应用，每次上传失败都在这么说。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "你记了午饭，朋友的手机却说你没记", "description": "在和朋友共享的饮食日记里，一块空白是在评价一个人。而我的应用，每次上传失败都在这么说。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-you-did-log-lunch/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/sekki-you-did-log-lunch/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/sekki-you-did-log-lunch/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/sekki-you-did-log-lunch/" hreflang="es">Español</a></nav>
+<article>
+<h1>你记了午饭，朋友的手机却说你没记</h1>
+<p class="meta">作者 Leeo · <time datetime="2026-12-27">2026年12月27日</time></p>
+<p>“Leeo hasn't logged any food today.”（Leeo 今天还没有记录任何食物。）这行字下面有一个写着 Nudge（戳一下）的按钮。按下去，应用就会就那顿还没记的饭，轻轻戳 Leeo 一下。</p>
+<p>现在假设 Leeo 其实记了。12 点 40 分，他在一家没信号的餐馆里拍了照片，照片好端端地躺在他自己的日记里。只是它从没离开过他的手机。两边的屏幕上都没有哪句话提到这一点。</p>
+<p>我做的应用叫 <a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-zh">Sekki</a>，是一本用照片做成的饮食日记。Sekki 在韩语里是一日三餐的意思。吃之前拍一张，这一天就自己填上了。你还可以和朋友连起来，看彼此吃了什么，互相打气。日记只给自己看的时候，空白就只是空白。朋友能看到之后，空白的意思就成了你没做某件事，而我的应用给起空白来非常大方。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/nudge.gif" alt="一张没发出去的午饭照片，在旧规则和新规则下出现在朋友手机上的样子" loading="lazy"><figcaption>一张示意图，用的是应用里真实的文字和新旧两套发送规则。食物是示例数据。</figcaption></figure>
+<h2>半夜吃的午饭</h2>
+<p>我最先修的，是那些看得见的问题。</p>
+<p>7 月，我把共享功能重做了，让它跑在 iCloud 上。直到 8 月底，朋友屏幕上的每一顿饭都是凌晨 12:00 吃的。应用发过去的是上传的时间，这本来就发错了东西，而另一头的手机压根没去读它。它把这顿饭的日期当成时间显示了出来，而没有时间的日期就是午夜。</p>
+<p>照片也被裁了。卡片的高度是固定的，图片被放大到填满它，于是上下两头就没了。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/crop.png" alt="8 月 31 日前后的同一张餐食卡片" loading="lazy"><figcaption>按代码里的尺寸，用示例照片重新搭出来的。一张正方形的照片大约丢了五分之二。</figcaption></figure>
+<p>8 月 31 日，照片拿回了自己的形状，时间也变成了你实际拍照的那一刻。对于更早的记录，真实时间从来没有发送过，卡片现在干脆不显示时间。比起午夜，我宁愿这样。</p>
+<p>那些是错的答案，而错的答案至少看着奇怪。没有人天天半夜吃拌饭。一顿缺掉的饭，看起来却一点都不奇怪。</p>
+<h2>发了，至少它是这么以为的</h2>
+<p>你保存一顿饭的时候，Sekki 会把那一天记到一张短短的待发送清单上。五秒钟后，它把清单上的东西发出去。</p>
+<p>旧代码先把清单上的东西全部划掉，然后才去发。如果发送失败，它就往一份用应用的人永远不会看到的日志里写一行，接着宣布上传完成。那张清单还只存在内存里，所以在不凑巧的时刻关掉应用，效果也一样。</p>
+<p>还有一种更安静的情况。如果应用还没确认你用的是哪个 iCloud 账号，发送这一步就什么都不做，直接返回。调用它的那部分把这当成了成功。</p>
+<p>读取的那一边，从另一个方向犯了同样的错。如果朋友的手机加载不出你的餐食，它就把那些天当成空的填上。所以，不管哪一边的手机网络不好，出来的都是同一句话，就是说你什么都没记的那一句。</p>
+<h2>一个 bug 在替另一个打掩护</h2>
+<p>这些我都在 10 月 19 日修掉了。让我意外的是它本来可以藏多久，而原因是另一个 bug，那个 bug 是在不到一天之前修的。</p>
+<p>8 月的时候，我改了应用决定发送什么的方式。在那之前，它每次都发最近三天的内容，所以你要是改了更早的一顿饭，朋友永远看不到这个改动。新版本给每一天做一个指纹，也就是根据那天的餐食、备注和照片算出来的一个数。如果某一天的数和上次存下的不一样，就说明那天变了，需要发送。</p>
+<p>我用来算这些数的工具，会故意在应用每次启动时给出不同的结果。这是写在文档里的，对它本来的用途来说是件好事。但对一个你想存下来、明天拿来比较的数来说，它毫无用处。每次重启之后，每一天看起来都变了。在一台存了 44 天餐食的真机上，拍下第一张新照片，就把 44 天全部重发了一遍。</p>
+<p>这是很糟糕的浪费。但它也意味着，星期一失败的一张照片，会在你下次重启应用并记点什么的时候，跟着别的东西一起被卷进去发掉。浪费把丢失给盖住了。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/retry.png" alt="四个版本的发送规则，用在同一张丢失的照片上" loading="lazy"><figcaption>我把四个版本改写成一个小脚本，在同样的情形下跑了一遍。第三个版本只存在了几个小时。</figcaption></figure>
+<p>看第三列。10 月 19 日凌晨，我让指纹在重启前后保持不变，浪费没有了。在只有这一处修复的情况下，一张失败的照片会永远从朋友的视野里消失，除非你碰巧改了同一天的别的东西。第二处修复是当天夜里加上的，下一个版本是在两处都修完之后才发布的。</p>
+<p>现在清单保存在手机上，失败的那一天会回到清单里。只要打开应用，它就会再试一次。而当朋友的手机加载不出你的餐食时，它会说没能加载，并且给一个重试的按钮。</p>
+<h2>本该空着的地方</h2>
+<p>同一天晚上，我把两个人之间会发生的其他事情也过了一遍，其中有些是相反的问题。本该消失的东西还在。</p>
+<p>三顿饭里删掉一顿，朋友还是会一直看到它，因为应用只发了剩下的两顿，对第三顿只字不提。</p>
+<p>删除好友更奇怪。在 Sekki 里，好友关系是两张便条，两个人各写一张，你只能动自己的那张。要删除某个人，应用删掉的是你的便条。对方的那张还在，上面依然写着“好友”。我的应用看到一张来自对方的便条，而你这边没有回应，于是得出了它唯一知道的那个结论。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/unfriend.png" alt="我删除一位好友时手机上显示的内容，修改前后" loading="lazy"><figcaption>应用读这两张便条的规则。橙色的框是我删了人之后得到的东西。</figcaption></figure>
+<p>你删了一个人，下次屏幕刷新的时候，对方却在请求加你为好友。所以现在你的便条不会被删掉，而是改写成“不”。没有回应和说了不，快速读代码的时候看着差不多。可如果说不的人是你，这两者就差得不能再远了。</p>
+<p>那天的工作还加上了一些东西，这些东西在大家能看到彼此的照片并在下面留言的那一刻起就应该有：拉黑、举报，以及可以发给还没装应用的人的邀请。</p>
+<h2>它有时候还是会这么说</h2>
+<p>为了核对这篇文章里的每一个说法，我回去看了今天的代码，发现开头的那句话并没有完全修好。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/still.png" alt="现在的好友页面在加载失败时的样子，两条互相矛盾的消息" loading="lazy"><figcaption>根据今天的代码画的。两条消息是分别决定的，只有其中一条知道加载失败了。</figcaption></figure>
+<p>如果朋友打开你的页面，什么都没加载出来，屏幕中间现在会承认这一点。但上面的那一行是单独决定的。它只检查自己手里有没有今天的餐食，而它一顿都没有。于是这两条待在同一个界面上，第一条带着 Nudge 按钮说你什么都没记，第二条说应用也不清楚。</p>
+<p>还有一个要更久才会显出来的问题。为了省流量，朋友的手机会把已经看过的内容留着。三天以前的日子会原样保留，包括那些空着的日子，因为我想当然地认为过去不会变。可是一张迟到的照片会改变过去。如果朋友在照片缺着的时候看过，下个星期才再来，那么在下拉刷新之前，他看到的还是原来的空白。</p>
+<p>这两个问题和最初那个出自同一个习惯。代码里有一种写下“什么都没有”的办法，而每当它拿不准的时候，这就是最顺手能写的东西。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/app.png" alt="现在的 Sekki，一天的餐食和打开的一顿饭" loading="lazy"><figcaption>装了示例餐食的现在的应用。</figcaption></figure>
+<p><a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-zh">Sekki</a> 已经在 App Store 上架，记录餐食和与朋友分享都是免费的。如果朋友为了一顿你已经记过的午饭来戳你，请别生他们的气。在我修好那一行之前，这很可能是我的错。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

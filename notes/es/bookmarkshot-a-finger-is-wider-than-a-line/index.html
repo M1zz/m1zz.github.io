@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<title>Un dedo es más ancho que un renglón impreso</title>
+<meta name="description" content="Mi app te deja subrayar la foto de una página de un libro y guarda solo esa frase. La primera versión guardaba el doble de palabras de las que tocabas.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Un dedo es más ancho que un renglón impreso">
+<meta property="og:description" content="Mi app te deja subrayar la foto de una página de un libro y guarda solo esa frase. La primera versión guardaba el doble de palabras de las que tocabas.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BookmarkShot/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Un dedo es más ancho que un renglón impreso", "description": "Mi app te deja subrayar la foto de una página de un libro y guarda solo esa frase. La primera versión guardaba el doble de palabras de las que tocabas.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BookmarkShot/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bookmark Shot", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6792787106"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Un dedo es más ancho que un renglón impreso</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-02">2 de enero de 2027</time></p>
+<p>Tómale una foto a una página de un libro y mírala en tu teléfono. Los renglones impresos ahora están separados por unos 13 puntos, donde un punto es la unidad con la que un teléfono mide su pantalla. Cuando mi app calcula qué está tocando la yema de tu dedo, da un margen de 10 puntos en cada dirección. Eso es una franja de 20 puntos de ancho que se desliza sobre renglones separados por 13.</p>
+<p>Así que no puedes tocar un solo renglón. Puedes apuntar a uno, y te llevarás también a sus vecinos.</p>
+<p>Hago <a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-es">Bookmark Shot</a> para la gente que prefiere no escribir en sus libros. Fotografías la página, pasas un dedo sobre la frase que te gusta, y la app guarda esa frase como texto, junto con el libro y el número de página. El dedo es toda la idea. Un teléfono ya sabe leer una página. Lo que no puede saber es qué parte de ella te importó.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/swipe.gif" alt="La misma frase subrayada en la primera versión y en la versión de dos días después" loading="lazy"><figcaption>La página es un texto de muestra mío. Ejecuté en una Mac el código de lectura y de selección que la app tenía en julio, con un dedo imaginario que sigue los renglones a la perfección.</figcaption></figure>
+<h2>El doble de lo que tocaste</h2>
+<p>La primera versión, del 20 de julio, era tan corta como suena. Tomar una foto, dejar que el teléfono encuentre las palabras, deslizar el dedo.</p>
+<p>Cuando el teléfono lee una página, te devuelve cada palabra y un rectángulo que dice dónde está. La app vigila tu dedo, y cada vez que el dedo se acerca a menos de 10 puntos de un rectángulo, esa palabra se pone amarilla.</p>
+<p>Para este artículo escribí una página de texto de muestra, la incliné como se inclina una página cuando la otra mano sostiene el libro, y la pasé por aquel código de julio. La frase que yo buscaba tiene 22 palabras. La app eligió 44.</p>
+<p>Cada trazo había recogido el renglón de arriba y el de abajo. Y eso que era un dedo perfecto. Era un programa que avanzaba por el centro exacto de cada renglón. El tuyo estaría haciendo esto en un tren.</p>
+<p>Hubo una goma de borrar desde el primer día, así que podías quitar lo que no habías querido marcar. Pero una goma tiene el mismo ancho que el dedo.</p>
+<h2>Cajas que no se inclinan</h2>
+<p>El tamaño del dedo era la mitad del asunto. La otra mitad era la forma de los rectángulos.</p>
+<p>Se mantienen horizontales. Si una palabra va cuesta abajo, su rectángulo no puede inclinarse con ella, así que crece en altura hasta que toda la palabra torcida cabe dentro. En una página inclinada todos los rectángulos crecen así, y empiezan a encimarse con las palabras de arriba y de abajo.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/boxes.png" alt="Las cajas de las palabras se superponen en una foto inclinada, y en una página aplanada no" loading="lazy"><figcaption>Los rectángulos que devolvió el teléfono para mi página de muestra, antes y después de aplanarla.</figcaption></figure>
+<p>A la izquierda se ve por qué un dedo cuidadoso no ayuda gran cosa. En esa página hay lugares que pertenecen a dos renglones a la vez.</p>
+<h2>Primero aplanar</h2>
+<p>El 22 de julio, dos días después de la primera versión, entró un paso entre la foto y el dedo.</p>
+<p>La app busca la página en la imagen y pone un punto en cada una de sus cuatro esquinas. Si se equivocó, arrastras los puntos hasta donde corresponde. Luego estira esas cuatro esquinas hasta formar un rectángulo. El escritorio, tu pulgar y la otra página quedan recortados, y los renglones corren derechos.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/corners.png" alt="Cuatro puntos en las esquinas de una página inclinada, y la página ya aplanada" loading="lazy"><figcaption>Aquí las esquinas se encontraron con el mismo tipo de petición que la app le hace a iOS.</figcaption></figure>
+<p>Esto cumple dos funciones. Los rectángulos vuelven a encogerse hasta la altura de sus palabras. Y como la página ahora llena el espacio que antes ocupaba el escritorio, todo es más grande. En mi muestra, los renglones pasaron de estar a 13 puntos a estar a 18.</p>
+<p>Solo con eso, las 44 palabras bajaron a 24. Todavía quedaban dos coladas, una en cada extremo de la frase, una palabra del renglón anterior y otra del siguiente.</p>
+<p>Debo decir lo que cuatro esquinas no pueden hacer. Describen una hoja plana fotografiada en ángulo. Si la página se curva hacia el lomo, las esquinas no saben nada de esa curva, y la curva se queda en la foto. Ayuda apretar el libro para que quede bien abierto.</p>
+<h2>Un dedo más fino</h2>
+<p>La misma actualización te dejó ampliar pellizcando, hasta seis veces. Suena a lo normal, y por sí solo no habría resuelto el problema.</p>
+<p>El detalle está en qué significan los 10 puntos. Si la app los midiera sobre la página, al ampliar las palabras se harían más grandes y el área de toque crecería con ellas, y serías exactamente igual de torpe que antes, solo que más de cerca.</p>
+<p>Por eso el margen se divide entre el zoom. Al doble de tamaño, la app da 5 puntos sobre la página, y a cuatro veces, dos y medio. Tu dedo no ha cambiado, pero en relación con la letra impresa se vuelve más fino cuanto más de cerca miras, como un lápiz que se saca punta solo.</p>
+<p>Con la página plana y el zoom en dos, la cuenta en mi página de muestra es de 22 palabras de 22, y el texto coincide hasta el último punto.</p>
+<p>También probé el zoom sin aplanar. A tres veces el tamaño, sobre la foto inclinada, seguía eligiendo 28 palabras, y estaban en el orden equivocado.</p>
+<h2>El orden equivocado</h2>
+<p>Que haya palabras de más es la parte que notas. Una página inclinada además las barajaba.</p>
+<p>Vuelve a mirar el texto que produjo la versión del 20 de julio. “About a kettle or a door” (sobre una tetera o una puerta) aparece antes que “out with one small sentence” (sale con una pequeña frase). La frase quedó cortada en renglones y vuelta a armar mal.</p>
+<p>Viene de la regla que pone los renglones en orden de lectura. Dos trozos de texto que están casi a la misma altura se consideran uno al lado del otro, y el que está más a la izquierda va primero. En una página derecha eso es lo que quieres. Pero “casi a la misma altura” se mide contra la altura de los rectángulos, y un renglón entero que va cuesta abajo tiene un rectángulo muy alto. En mi página de muestra, renglones separados por 13 puntos volvieron en rectángulos de 45 puntos de alto. Con esa vara, cada renglón y el siguiente estaban a la misma altura.</p>
+<p>Incliné la página de grado en grado para ver cuándo empieza.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/order.png" alt="Cuántos renglones se leen fuera de lugar a medida que la página se inclina de 0 a 12 grados" loading="lazy"><figcaption>El orden de lectura del 20 de julio, aplicado a la página de muestra en trece ángulos.</figcaption></figure>
+<p>Hasta los cuatro grados no falla nada. A los cinco, dos renglones cambian de lugar. A los siete, ni uno solo de los veinte renglones está donde debería. Siete grados no es una mala fotografía. Es una fotografía tomada con una sola mano.</p>
+<p>Aplanar primero la página devuelve a cero cada uno de esos ángulos. Las notas de la versión de julio dicen que las letras se ven más nítidas y más grandes. No mencionan que ese paso también mantenía las frases de una sola pieza, que quizá sea la mitad más útil.</p>
+<h2>¿Y si no puedes deslizar?</h2>
+<p>Todo esto trata de volver más exacto un gesto, y el gesto tiene un defecto mayor. Hay personas que no pueden usarlo en absoluto.</p>
+<p>Si usas VoiceOver, el iPhone lee en voz alta lo que haya bajo tu dedo. Deslizar el dedo es la manera de explorar la pantalla, así que no puede ser también la manera de subrayar. Y la foto de una página, leída en voz alta, es solo “imagen”.</p>
+<p>El 29 de octubre, cada renglón de la página se convirtió en algo sobre lo que VoiceOver podía posarse. Escuchabas el renglón, dabas dos toques, y quedaba subrayado. Eso abrió la puerta, pero la unidad no era la correcta. Los renglones impresos terminan donde se acaba el papel. Para conseguir mi frase de 22 palabras tendrías que tomar tres renglones, y traerían consigo dos palabras de la frase anterior y seis de la siguiente.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/sentence.png" alt="Elegir por renglón trae palabras de más, elegir por frase no" loading="lazy"><figcaption>La página de muestra dividida de las dos maneras. Las palabras en rosa vinieron sin que nadie las pidiera.</figcaption></figure>
+<p>Así que el 21 de noviembre la página recibió una segunda forma. Junto a Swipe (deslizar) ahora está List (lista). La app une los renglones, parte el texto donde terminan las frases y las muestra una debajo de otra. Tocas la que quieres. Con VoiceOver activado, empiezas directamente ahí.</p>
+<p>La había hecho para quienes no podían ver la página, y la nota que dejé en el código dice que también es para cualquiera que no tenga ganas de deslizar. La lista es la única versión de esto en la que tu dedo puede ser todo lo ancho que quiera.</p>
+<h2>Dos maneras de decir “esta”</h2>
+<p>Conservé las dos. La lista solo conoce frases enteras, y lo que quieres de un libro a veces son cuatro palabras del medio de una. El dedo puede con eso, ahora que es lo bastante fino.</p>
+<p>En los dos casos la lectura ocurre en el teléfono, y la foto de tu página no se envía a ninguna parte. Te quedas con la frase y el número de página, y el libro vuelve al estante sin nada escrito.</p>
+<p><a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-es">Bookmark Shot está en el App Store</a>, y es gratis para tus primeros 10 libros y 100 frases. Los puntos de las esquinas casi siempre caen solos en su sitio. Si no, valen los dos segundos, porque una página derecha es la mayor parte de lo que vuelve preciso a un dedo.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

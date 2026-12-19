@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/skydex-forty-eight-colours/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/skydex-forty-eight-colours/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/skydex-forty-eight-colours/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/skydex-forty-eight-colours/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/skydex-forty-eight-colours/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/skydex-forty-eight-colours/">
+<title>1日に48色はない</title>
+<meta name="description" content="1日ぶんの空の色を集めるボードを作りました。ところが1日を測ってみると、空は同じ色を何度も繰り返していました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/skydex-forty-eight-colours/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="1日に48色はない">
+<meta property="og:description" content="1日ぶんの空の色を集めるボードを作りました。ところが1日を測ってみると、空は同じ色を何度も繰り返していました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/skydex-forty-eight-colours/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SkyDex/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "1日に48色はない", "description": "1日ぶんの空の色を集めるボードを作りました。ところが1日を測ってみると、空は同じ色を何度も繰り返していました。", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/skydex-forty-eight-colours/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SkyDex/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SkyDex", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6802295390"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/skydex-forty-eight-colours/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/skydex-forty-eight-colours/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/skydex-forty-eight-colours/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/skydex-forty-eight-colours/" hreflang="es">Español</a></nav>
+<article>
+<h1>1日に48色はない</h1>
+<p class="meta">文 Leeo · <time datetime="2026-12-20">2026年12月20日</time></p>
+<p>朝の10時に空を撮ってください。午後4時にもう一度撮ってください。8月のよく晴れたソウルなら、私のアプリが扱う数字のうえでは、その2枚は同じ青です。</p>
+<p>作りはじめたときは知りませんでした。そのときにはもう、からっぽの丸が48個並んだボードを描いてありました。空が1日のうちに通る色ひとつにつき丸ひとつ。それを埋めてくださいと人に頼んでいたのです。</p>
+<p>私は <a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDex</a> という、空の色を集めるアプリを作っています。写真を撮ると、その空が何色だったかをアプリが割り出し、ボードのビーズがひとつ埋まります。これは、そのボードが時計から1日のカレンダーになり、やがて1日ですらないものになるまでの話です。そして、その理由がわかるまでに私が何を測らなければならなかったか、という話でもあります。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/one-photo.gif" alt="1枚の写真が、古いボードではビーズを8つ、新しいボードでは1つ埋める" loading="lazy"><figcaption>同じ写真を古いボードと新しいボードに入れたところ。どちらのボードもアプリ自身の色のコードで描いています。</figcaption></figure>
+<h2>あなたを審査していたバージョン</h2>
+<p>最初のコミットは8月9日です。そのバージョンでは、1日1枚の写真が色見本帳に育っていき、その空が新しいかどうかはアプリが決めていました。撮った写真をすでに持っている色と比べ、どれかに近すぎれば数に入りません。</p>
+<p>言い方はやわらげようとしました。空を間違いとは決して呼ばず、「already known」（もう知っている空）と呼ぶだけです。それでも、足を止めて見上げたものを、機械が重複だと告げていることに変わりはありませんでした。</p>
+<p>2日後、審査を消しました。2つの色の距離を測るファイルも含めて、まるごとです。新しいルールは、撮れば入る。写真の中にはっきりした空が見つからなければ、アプリは代わりの手を順に試して、取れるなかでいちばんましな色を取ります。こういうアプリは決して「だめ」と言ってはいけないからです。</p>
+<p>それが8月11日で、ボードができた日でもあります。</p>
+<h2>48個の丸</h2>
+<p>ボードは6個ずつ8段です。左上の真夜中から始まり、夜明けと青の時間を通って夕暮れへ行き、また夜で終わります。</p>
+<p>文字は全部外しました。もとは時間帯のラベル、時刻の範囲、集めた数が書いてありました。けれどもボードは下へ行くほど明るくなり、また暗くなっていきます。それを読むのに「夜明け」という文字が要る人はいません。文字は、ただひとつ見る価値のあるものと張り合っていました。</p>
+<p>空きのほうはもっと時間がかかりました。最初は薄く塗った丸にしたのですが、本物と見分けがつきません。曇った正午の写真と、正午の青を薄くしたものはほとんど同じ色で、透明度をどういじっても分かれてくれませんでした。ただのグレーも試しました。すると暗い背景の上で、グレーの丸のほうが、実際に集めた夜空よりも目立ちます。持っていないものがボードの主役になってはいけません。結局、空きは穴のあいた輪になりました。今は形が教えてくれて、色は手伝うだけです。</p>
+<p>その日はもうひとつ案がありました。48個を全部埋めたらボードが96個に、さらに192個に分かれる、というものです。何も失われず、同じ1日がもっと細かい刻みで戻ってきます。</p>
+<p>1日しかもちませんでした。</p>
+<h2>集めるものを間違えていた</h2>
+<p>8月12日、コミットのいちばん上に1行書きました。集めるのは色であって、時刻ではない。</p>
+<p>それまでボードは、写真の行き先を時計で決めていました。48個の丸は1日を48に切ったもので、2時40分に撮った写真は2時40分の区切りに入ります。空の色のアプリなのに、空の色は何も決めていませんでした。</p>
+<p>そこでひっくり返しました。48個の丸は、今日の空が通っていく色になりました。あなたのいる場所での太陽の位置から割り出します。コレクション全体のどれかが十分に近ければ、その丸が埋まります。同じコレクションでも、明日は違うボードを埋めることになります。</p>
+<p>それには前の日に消したファイルが必要でした。一字一句そのまま戻しました。道具ははじめから正しかったのに、私はそれを人を追い返すのに使っていたのです。今度は、持ってきてくれたものの居場所を探すためにあります。</p>
+<p>「十分に近い」はひとつの数字になりました。2つの色が人の目にどれくらい違って見えるかに合わせた尺度で、3.5です。測ってみると、ボードの隣り合う丸は3.2ほど離れていました。つまり1枚の写真はたいてい、自分の丸とそのまわりのいくつかを覆います。それには気づいていて、長所として書き留めました。青をひとつ持っているなら、午後のひと区間をたしかに押さえたことになる、と。</p>
+<p>これは隠すべきバグではない、というメモまで自分に残していました。バグだったとわかるまでに1週間かかりました。</p>
+<h2>青に名前をつける</h2>
+<p>そのあいだに、名前でも間違えました。</p>
+<p>集めた色にはどれも、伝統色のパレットから取った名前と出典がついていました。名前は正確で、役に立ちませんでした。そのひとつが Light Steel Blue（薄い鋼の青）です。そこから空を思い浮かべてみてください。</p>
+<p>そこで2つ目のリストを書きました。本物の色名はひとつも入っていません。入っているのは物です。濡れたジーンズ、薄氷、プールのタイル、トッポッキのたれの赤。ひとつひとつの基準は、写真を見ていない人が言葉だけでその色を思い描けるか、そして両方を見た人がうなずくか、でした。説明が要るたとえは、その時点で落選です。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/names.png" alt="8つの色とその名前" loading="lazy"><figcaption>95個のうちの8つ。どれも台所、洗濯物、文房具、天気、食べものから来ています。</figcaption></figure>
+<p>それからリストを空に当ててみました。晴れ、曇り、雨のサンプル66色を通して、それぞれがいちばん近い名前からどれだけ離れているかを見ました。名前が80個のとき、12の空には近いものがありませんでした。曇った日の夕焼けの濁った茶色という一帯が、まるごと抜けていたのです。誰もポスターには載せない色です。濡れた段ボール、冷めたミルクティー、灰のついたれんがなど15個を足すと、取り残される空はなくなりました。</p>
+<p>名前を直しているつもりでした。同時に、のちにボードを直すことになるものも作っていたのです。</p>
+<h2>同じ一文が、2回</h2>
+<p>8月19日、ボードを見ていて、同じ色が、私の書いた同じメモをつけたまま2か所にあるのに気づきました。</p>
+<p>設計どおりの動きでした。1枚の写真がいくつもの丸に十分近いので、その全部を埋めたのです。48個のボードで、サンプル写真15枚で、36個の丸が埋まっていました。気前よく見えました。実際は、同じ数枚の写真を何度も刷っていただけです。</p>
+<p>夕方がそれをひどくしました。空は明るくなる途中でひと通りの色を通り、暗くなる途中でその多くをもう一度通ります。だから灰色の火曜日ひとつが、1日の両端に現れることがありました。</p>
+<p>最初の直し方は、言うだけなら簡単です。空ひとつは丸をひとつ埋めたら、それで使い切り。選ぶ側も変えました。丸がそれぞれお気に入りの写真を選ぶと、全員が同じ1枚を選びます。丸と写真のすべての組み合わせを一度に見て、いちばん近い組から決めていけば、お気に入りを取られたばかりの丸も2番目の候補を取れます。</p>
+<p>15枚の写真は、15個の丸を埋めるようになりました。ボードの数字は半分以下に減り、初めて本当の数になりました。</p>
+<p>ただ、そのせいでとても埋めにくいボードが残りました。なぜなのか知りたくなりました。</p>
+<h2>1日を測る</h2>
+<p>1枚の写真がいくつもの丸に合うなら、丸どうしが近すぎるのです。それなら間を広げて、はじめから48個すべてを違う色にすればいいのでは？</p>
+<p>どれくらい余地があるのか計算してみました。晴れた日が真夜中から真夜中までに色の中に描く線を取り、その道のりを足し合わせます。226.7でした。どの写真も決して2つの丸に合わないくらい48個を離して置くには、329が必要でした。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/length.png" alt="1日が進む距離と、必要な距離の比較" loading="lazy"><figcaption>尺度は前と同じです。3.5が写真1枚の届く範囲なので、丸と丸のあいだには7が要ります。</figcaption></figure>
+<p>1日が足りません。丸を1か月動かしつづけても、うまくいかなかったはずです。欲しかった色がそこにないのですから。</p>
+<p>しかもその線は、ずっと新しい場所へ進むわけでもありません。折り返してきます。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/strips.png" alt="1日の色を順に並べ、10:00と16:00を同じ青として示した図" loading="lazy"><figcaption>上は空が1日に通る道。下は今のボードを作っている色です。</figcaption></figure>
+<p>朝10時と午後4時の差は0.15です。0.15は誰の目にも見えません。すべての丸をほかのすべての丸と比べると、1,128組のうち164組が1枚の写真を共有できるほど近く、図にするとXの形になります。片方の線は隣どうしで、これは当然です。もう片方は、朝が午後と出会うところです。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/pairs.png" alt="1枚の写真を共有しうるビーズの組をすべて示した図、変更前と変更後" loading="lazy"><figcaption>ピンクは、1枚の写真で両方埋められる2つのビーズです。左が古いボード、右が新しいボード。</figcaption></figure>
+<p>私は1日を48色のリストだと考えていました。実際は、車で出かけていって同じ道を戻ってくる、その道に近いのです。</p>
+<h2>真夜中の卵の黄身</h2>
+<p>1日に48色が入っていないなら、ボードは1日ではありえません。ありとあらゆる空から作るしかありません。</p>
+<p>そのリストならもうありました。95個の名前は、本物の空が行き着く色で、晴れの日、曇りの日、雨の日と照らし合わせてあります。そこでいちばん暗い色から始めて、それまでに選んだどれからもいちばん遠い色を足していき、48個にしました。いちばん近い2つでも7.0離れていて、写真の届く範囲のちょうど2倍です。もうどんな写真も2つの丸には合いません。</p>
+<p>次に、それぞれの色をどこに置くかを決めなければなりませんでした。そこでまず間違えました。</p>
+<p>ボードに今日のことを何か語ってほしい、とまだ思っていました。そこで48色を今日の線に沿って、近いものから順に並べました。晴れた日は問題ありません。曇りの日は線全体が灰色なのに、どの色もどこかには置かなければならず、余った色が余った場所に入ります。曇りのボードでは、真夜中が卵の黄身になりました。雨の日は、アイロンをかけたばかりの白いシャツでした。</p>
+<p>真夜中に卵の黄身があるボードは、同じ色を繰り返すボードより悪いものです。</p>
+<p>そこで今は順番を固定しています。色は、1日がたどる道に沿って一度だけ並べました。消えた画面と硯の黒から、濡れたジーンズ、薄氷、卵の黄身を通って、ぶどうの皮と燃え尽きたマッチまで。そしてそこから動きません。古いボードほどなめらかではありません。色が本当に違うと、こう見えるのです。</p>
+<p>失ったものもあり、当時それを書き留めました。ボードは今日のことを語らなくなった、と。空きの丸をタップすると、2つのことを別々に教えてくれます。探している色と、その時刻の雲ひとつない空の様子です。それまでは1枚の絵に両方の問いを答えさせていて、どちらかの答えはいつも少しだけ嘘でした。</p>
+<figure><img src="https://m1zz.github.io/notes/skydex-forty-eight-colours/img/app.png" alt="ボード、メモのついた空、空きの場所" loading="lazy"><figcaption>今のSkyDex。青い吹き出しの1行だけが、この画面でアプリが自分で割り出したのではないものです。</figcaption></figure>
+<h2>誰も見なかった予報</h2>
+<p>自信のあったものが、もうひとつあります。</p>
+<p>2日目から、SkyDexはAppleの天気サービスに明日の空の様子を尋ねていました。見上げる価値のある空がいつ来るかを知らせるためです。声をかけるのは良い日だけ。灰色の1週間は、静かな1週間になります。</p>
+<p>アプリの審査から、天気データのクレジット表示はどこにあるのかと返ってきました。入れてはいたのですが、画面のいちばん下の1行の文字でした。クレジットを先に読み込み、クレジットがなければ予報も出さないように作り直しました。</p>
+<p>すると審査がまた返ってきました。まだ見えない、と。今度は理由がわかりました。予報は一度も届いていなかったのです。11日のあいだリクエストは失敗しつづけていて、クレジットは予報に結びつけてあったので、クレジットも一度も出ていませんでした。誰のスマートフォンにも現れたことのないものを、何日もかけて磨いていたわけです。</p>
+<p>8月23日に全部外しました。画面で変わったのは2か所だけで、どちらもユーザーが一度も見たことのない場所でした。</p>
+<h2>今やっていること</h2>
+<p>空に向けて撮れば、入ります。今日撮った写真は、どんな色になっていようと、その時刻の30分の枠に入ります。そこにいたのはあなたで、表ではないからです。そのあとは色で居場所を見つけます。1行書き添えることもでき、その丸を押すと、その1行が写真の上に1文字ずつ打ち出されて戻ってきます。</p>
+<p>ある空の色を別の写真に貸すこともできます。それは共有する写真だけの話です。元の写真はカメラが見たままにしておきます。頭の上になかった色がコレクションに入ってしまえば、アプリのどの画面も少しずつ嘘をつきはじめるからです。</p>
+<p>ボードは48個すべて無料です。埋めるのは今も難しいままです。理由はもうわかっていて、直そうとするのはやめました。</p>
+<p><a href="https://m1zz.github.io/SkyDex/en/?ct=blog-ja">SkyDexはApp Storeにあります</a>。一歩先に進んでおきたければ、午後4時は飛ばしてください。それはもう今朝の分で持っています。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

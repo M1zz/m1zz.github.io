@@ -4,6 +4,8 @@
     python3 scripts/build_notes.py                         글을 만든다
     python3 scripts/build_notes.py --preview <초안들> <나갈 곳>   초안을 확인용으로 그린다(사이트는 그대로)
     python3 scripts/build_notes.py --publish <초안 폴더>...      확인받은 초안을 사이트로 옮기고(날짜는 오늘) 만든다
+    python3 scripts/build_notes.py --queue 2026-12-20 <초안 폴더>...   그날부터 하루 한 편씩 예약한다. 날짜가 오기 전에는 주소로만 열리고
+                                                           (블로그 예약 글이 가져간다) 목록 · 사이트맵 · RSS · 검색에는 안 나온다. 날마다 그냥 다시 만들면 공개된다
 
 원글은 늘 여기다. Medium 에는 medium.com/p/import 로 이 주소를 넣어 올린다(원본 주소가 여기로 잡힌다).
 새 글은 .md 하나를 더하고 다시 돌린다. 머리말(--- 사이)의 칸:
@@ -16,7 +18,7 @@
 """
 import html, json, re, shutil, sys
 from email.utils import format_datetime
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 SITE = "https://m1zz.github.io"
@@ -101,6 +103,8 @@ def load(p, img=None):
     d, md = parse(p)
     slug = d["slug"] = p.stem if p.stem != "en" else p.parent.name
     img = img or OUT / slug / "img"
+    if d["date"] > f"{datetime.now():%Y-%m-%d}":  # 예약한 글 — 날짜가 오면 저절로 공개로 만들어진다
+        d["draft"] = "yes"
 
     def finish(d, md, lang):
         d["lang"], d["url"] = lang, f"{SITE}/notes/{'' if lang == 'en' else lang + '/'}{slug}/"
@@ -161,9 +165,9 @@ def preview(drafts, out):
     print(f"초안 {len(done)}편: " + ", ".join(done))
 
 
-def publish(folder):
+def publish(folder, when=None):
     src = Path(folder)
-    (OUT / "_content" / f"{src.name}.md").write_text(re.sub(r"(?m)^date: .*$", f"date: {datetime.now():%Y-%m-%d}", re.sub(r"(?m)^draft: yes\n", "", (src / "en.md").read_text(), count=1), count=1))
+    (OUT / "_content" / f"{src.name}.md").write_text(re.sub(r"(?m)^date: .*$", f"date: {when or datetime.now():%Y-%m-%d}", re.sub(r"(?m)^draft: yes\n", "", (src / "en.md").read_text(), count=1), count=1))
     for l in OTHER:
         if (src / f"{l}.md").exists():
             (OUT / "_content" / l).mkdir(exist_ok=True)
@@ -223,4 +227,7 @@ if __name__ == "__main__":
     else:
         for folder in sys.argv[2:] if sys.argv[1:2] == ["--publish"] else []:
             publish(folder)
+        if sys.argv[1:2] == ["--queue"]:
+            for n, folder in enumerate(sys.argv[3:]):
+                publish(folder, day(sys.argv[2]) + timedelta(days=n))
         main()

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<title>조약돌에게 말을 가르치기</title>
+<meta name="description" content="먼저 말을 거는 캐릭터를 일기 앱에 넣었습니다. 그런데 하루 반 동안, 폰을 무음으로 두는 사람에게는 들리지 않는 목소리였습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="조약돌에게 말을 가르치기">
+<meta property="og:description" content="먼저 말을 거는 캐릭터를 일기 앱에 넣었습니다. 그런데 하루 반 동안, 폰을 무음으로 두는 사람에게는 들리지 않는 목소리였습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "조약돌에게 말을 가르치기", "description": "먼저 말을 거는 캐릭터를 일기 앱에 넣었습니다. 그런데 하루 반 동안, 폰을 무음으로 두는 사람에게는 들리지 않는 목소리였습니다.", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/" hreflang="es">Español</a></nav>
+<article>
+<h1>조약돌에게 말을 가르치기</h1>
+<p class="meta">글 Leeo · <time datetime="2026-12-24">2026년 12월 24일</time></p>
+<p>무음으로 둔 폰이 책상 위에 있습니다. 화면에는 작고 둥근 돌이 하나 있고, 그 돌이 메시지를 치고 있습니다. 글자가 하나씩 찍힐 때마다 웅얼거리는 소리가 나야 합니다. 글자는 나오는데 소리가 없습니다.</p>
+<p>제 컴퓨터의 로그는 소리가 나고 있다고 했습니다. 1초에 스물여섯 번, 오류 0건.</p>
+<p>이 앱은 <a href="https://m1zz.github.io/Rebound-Journal/ko/?ct=blog-ko">모찌모</a>입니다. 작은 친구와 이야기하듯 하루를 남기는 일기장이에요. 7월 말에는 예전 앱을 규칙 하나를 두고 다시 만드는 중이었습니다. 사용자가 하루를 보고하는 것이 아니라 앱이 먼저 말을 건다. 그러려면 캐릭터가 말하는 법을 알아야 했고, 거기에 사흘을 썼습니다. 소리와 촉감, 마지막에는 말 자체가 어떻게 어긋났는지 적어 둡니다.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/three-days.png" alt="조약돌의 목소리와 말을 만든 사흘" loading="lazy"><figcaption>7월 27일부터 29일까지, 커밋 시각으로 그렸습니다. 이 글에 나오는 일만 골랐습니다.</figcaption></figure>
+<h2>왜 먼저 말을 거나</h2>
+<p>예전 앱은 성공과 실패를 적으라고 했고, 미루지 말라는 알림까지 보냈습니다. 다시 만들면서 걷어 냈습니다. 앱을 열어 "실패했다"고 선언하게 할 일이 아닙니다. 적어 둔 것을 앱이 보고, 조용해진 것이 있으면 넌지시 꺼내면 됩니다.</p>
+<p>7월 27일 아침의 첫 버전에는 얼굴이 있는 조약돌이 있었습니다. 오후에는 그 말이 말풍선으로 들어갔습니다. 답이 바로 튀어나오면 자동응답처럼 읽히니, 조금 뜸을 들였다가 한 글자씩 칩니다.</p>
+<p>그렇다고 문장을 소리 내어 읽으면 안 됩니다. 사람과 거의 비슷한 합성 목소리에는 뜻 없는 소리에는 없는 불쾌함이 있습니다. 설계 문서가 가리킨 것은 동물의 숲이었습니다. 그 동물들은 글자에 맞춰 뜻 없는 소리 조각을 빠르게 재잘거립니다. 뜻은 눈으로 읽고, 소리는 누군가 말하고 있다는 것만 알려 줍니다.</p>
+<h2>늦추는 것만으로는 안 된다</h2>
+<p>오후 4시 50분, 글자마다 작은 소리와 작은 진동이 붙었습니다. 타이핑과 소리와 촉감을 하나로 묶어 어긋날 수 없게 했습니다.</p>
+<p>속도는 1초에 스물여섯 자였습니다. 인쇄기입니다.</p>
+<p>사람이 편하게 치는 속도로 늦췄지만 그것만으로는 나아지지 않았습니다. 간격이 일정하면 아무리 느려도 기계로 읽힙니다. 그래서 글자 사이를 0.7배에서 1.35배까지 흔들고, 쉼표에서는 잠깐, 마침표에서는 더 길게 숨을 쉬게 했습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/talk.gif" alt="같은 문장을 세 규칙으로 친 모습" loading="lazy"><figcaption>21분 사이에 해 본 세 규칙으로 조약돌의 인사말을 쳤습니다. 파란 선 하나가 소리 나는 글자 하나입니다.</figcaption></figure>
+<p>11분 뒤에 다시 1초에 열두세 자로 올리고 쉼도 같이 줄였습니다. 글자만 빨라지면 문장이 달려가다가 마침표마다 늘어집니다. 이 숫자들은 지금도 앱에 그대로 있습니다.</p>
+<h2>한 문장 만에 멎은 진동</h2>
+<p>진동은 확인부터 까다로웠습니다. 맥의 아이폰 시뮬레이터는 아예 떨리지 않습니다. 진짜 폰을 손에 쥐어야 합니다.</p>
+<p>처음의 진동은 뭉근하고 약해서 놓치기 쉬웠습니다. 세기뿐 아니라 날카로움까지 정할 수 있는 방식으로 바꾸고, 짧고 또렷하게, 키보드를 치는 느낌에 가깝게 만들었습니다.</p>
+<p>그랬더니 딱 한 문장만 울렸습니다. 첫 문장은 손끝에서 톡톡거렸는데 둘째 문장부터는 아무것도 없었습니다.</p>
+<p>진동에는 엔진이 있고, 그 엔진에 실어 둔 무늬가 있습니다. 엔진은 폰의 소리 주인이 바뀔 때마다 멈춥니다. 조약돌이 소리를 내고 사용자는 말로 답할 수 있는 앱이라 이런 일이 수시로 생깁니다. 제 코드는 엔진이 멈춘 것을 알고 다시 켰습니다. 그런데 무늬도 함께 버려졌다는 것은 챙기지 않았습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/silent-taps.png" alt="첫 문장 뒤에 켜진 것과 사라진 것" loading="lazy"><figcaption>엔진은 돌아왔지만 엔진이 울려야 할 무늬는 돌아오지 않았습니다.</figcaption></figure>
+<p>그 뒤로 글자마다 없는 무늬에게 울리라고 시켰고, 없는 것에게 시키는 일은 오류가 아닙니다. 엔진은 켜져 있고 코드는 끝까지 돌았습니다. 오후 5시 36분, 엔진을 되살릴 때 무늬도 다시 싣게 해서 고쳤습니다.</p>
+<p>그때 사용자 말풍선에는 아무 촉감이 없다는 것도 알았습니다. 대화의 한쪽만 손에 닿고 있었습니다. 이제 그쪽도 한 번, 조금 더 또렷하게 톡 합니다.</p>
+<h2>들리지 않던 목소리</h2>
+<p>소리에도 같은 종류의 문제가 있었고, 29일 새벽 0시 46분에야 고쳤습니다.</p>
+<p>목소리가 없다고 느껴진 이유는 둘이었습니다. 첫째는 단순합니다. 무음 스위치를 따르는 얌전한 설정을 골랐던 것입니다. 폰을 늘 무음으로 두는 사람이 많습니다. 그 사람들은 조약돌의 소리를 들을 일이 없고, 들을 것이 있는 줄도 모릅니다.</p>
+<p>둘째, 소리가 나도 목소리가 아니었습니다. 음을 하나 만들고 배음을 조금 섞은 것이었습니다. 주석에는 배음이 섞여야 목소리처럼 들린다고 적혀 있는데, 들리는 것은 "삐" 하는 전자음이었습니다.</p>
+<p>설계 문서에는 처음부터 방법이 적혀 있었습니다. 진짜 합성 음성을 잘라서 높이를 바꾸고 빠르게 재생한다. 저는 그 방식을 따른다는 주석을 달아 놓고, 그 아래에 다른 것을 짜 두었습니다.</p>
+<p>이제 앱이 뜨면 시스템의 한국어 목소리로 "다", "리", "무" 같은 짧은 음절 일곱 개를 만듭니다. 그리고 앞머리에서 0.055초만 잘라 냅니다. 더 길면 음절이 들려서 조약돌이 정말로 "다"라고 말해 버립니다. 화면에 글자가 찍힐 때마다 초성에 따라 조각 하나를 골라 더 높고 빠르게 들려줍니다.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/grain.png" alt="글자 하나가 내는 소리의 세 가지 판" loading="lazy"><figcaption>첫 줄은 앱의 식으로 만든 음, 아래 두 줄은 맥의 한국어 목소리로 만든 '다'를 앱의 규칙대로 자른 것입니다.</figcaption></figure>
+<p>만드는 동안에도 두 번 더 조용해졌습니다. 한 번은 말해 달라고 부탁하자마자 음성 합성기가 메모리에서 치워져 대답이 영영 오지 않았습니다. 또 한 번은 첫 조각을 받은 변환기가 "이제 끝"이라는 말을 듣고 나머지를 전부 버려, 음절마다 0.004초에서 0.009초만 남았습니다. 어느 쪽도 문제가 있다고 알려 주지 않았습니다.</p>
+<p>새벽 1시 27분에는 소리를 더 둥글게 다듬었습니다. 높이를 낮추고, 조금 늦추고, 높은 소리를 깎고, 조각의 양 끝이 뚝 끊기지 않고 부풀었다 꺼지게 했습니다.</p>
+<p>소리 설정은 무음 모드에서도 들리는 쪽으로 바꿨습니다. 듣던 음악은 끊지 않고, 끄는 스위치는 앱 설정에 따로 있습니다. 회의 중에 조용했으면 한다면 그 스위치를 꺼 두면 됩니다.</p>
+<h2>무슨 말을 하느냐</h2>
+<p>목소리가 생기니 말도 들리기 시작했고, 틀린 말이 있었습니다.</p>
+<p>28일 저녁, 조약돌이 같은 말을 두 번 하는 것을 찾았습니다. 목표에 닿았다고 말한 다음, 질문을 또 목표에 닿았다는 말로 시작했습니다. 화면이 둘로 나뉘어 있으면 괜찮은 말입니다. 말풍선 두 개로 이어 붙으니 듣지 않는 사람의 말이 됐습니다.</p>
+<p>그날 밤에는 반대였습니다. "어제 '그냥 어려워'라고 하셨죠. 그건 어떻게 됐어요?" 그게 뭔데요? 제가 한 말은 인용하면서 어느 목표 얘기였는지는 빠뜨렸습니다.</p>
+<p>매일 같은 문장으로 시작하면 안내판이 됩니다. 다음 날 아침, 문장마다 여러 표현을 두었습니다. 무작위로 고르지는 않습니다. 날짜와 목표가 정하기 때문에 앱을 껐다 켜도 조약돌이 말을 바꾸지 않습니다.</p>
+<p>마지막은 말투였습니다. 잘 안된 하루를 묻는 앱에서는 거리가 중요합니다. 누군가에게는 존댓말이 지켜 주는 예의이고, 누군가에게는 벽입니다.</p>
+<p>기계로 바꿀 수 있을 것처럼 보입니다. 끝의 "요"만 떼면 되니까요.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/manner.png" alt="존댓말 셋에 규칙을 댄 결과와 친구가 하는 말" loading="lazy"><figcaption>코드 주석에 경고로 남겨 둔 세 가지 예입니다.</figcaption></figure>
+<p>규칙은 대부분 맞고 몇 개가 틀립니다. 그런데 이 앱의 문장은 마음이 바닥일 때 읽는 말입니다. 그래서 두 말투를 모두 손으로 적었습니다. 처음에는 존댓말로 시작합니다. 초면이니까요. 조약돌이 먼저 말을 놓는 일은 없고, 설정에서 사용자가 바꾸면 사용자의 답풍선도 같이 바뀝니다. 이 선택은 한국어에서만 나옵니다.</p>
+<h2>이제 조약돌이 아니다</h2>
+<p>11월에 한 사용자가 돌이 말하는 것이 이상하다며 반려동물로 바꿔 달라고 했습니다.</p>
+<p>그래서 귀가 생겼습니다. 말랑한 몸은 그대로 두고 토끼, 햄스터, 카피바라를 비롯해 아홉 친구 중에서 고릅니다. 표정과 호흡, 목소리는 그대로 이어받았습니다. 앱 이름도 거기에 맞춰 바꿨습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/ko/app.png" alt="지금의 모찌모: 친구가 묻고, 대답하고, 누가 물을지 고른다" loading="lazy"><figcaption>지금의 모찌모. 기록은 예시입니다. 친구 고르기는 무료이고 다른 색은 프로에 들어 있습니다.</figcaption></figure>
+<p>7월에서 남은 것은 주로 글자의 박자와 톡톡거림과 웅얼거림입니다. 그리고 진동 파일 맨 위의 메모 하나. 촉감 확인은 반드시 실기기에서 해야 한다. 소리에도 같은 메모가 필요했습니다.</p>
+<p><a href="https://m1zz.github.io/Rebound-Journal/ko/?ct=blog-ko">모찌모는 무료로 받을 수 있고</a>, 목표 세 개까지는 프로 없이 씁니다. 인사는 저쪽에서 먼저 하니, 옆에 누가 있는지는 보고 여세요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

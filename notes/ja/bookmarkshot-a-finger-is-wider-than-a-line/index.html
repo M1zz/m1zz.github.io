@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<title>指は活字の1行より太い</title>
+<meta name="description" content="本のページの写真を指でなぞると、その一文だけを残すアプリを作っています。最初のバージョンは、触れた言葉の2倍を拾っていました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="指は活字の1行より太い">
+<meta property="og:description" content="本のページの写真を指でなぞると、その一文だけを残すアプリを作っています。最初のバージョンは、触れた言葉の2倍を拾っていました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BookmarkShot/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "指は活字の1行より太い", "description": "本のページの写真を指でなぞると、その一文だけを残すアプリを作っています。最初のバージョンは、触れた言葉の2倍を拾っていました。", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BookmarkShot/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bookmark Shot", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6792787106"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="es">Español</a></nav>
+<article>
+<h1>指は活字の1行より太い</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-02">2027年1月2日</time></p>
+<p>本のページを写真に撮って、スマートフォンで見てみてください。行と行の間隔はおよそ13ポイントになります。ポイントというのは、スマートフォンが画面を測るときの単位です。私のアプリは、指先がどこに触れているかを判断するとき、上下左右に10ポイントずつの余裕を見ます。つまり幅20ポイントの帯が、13ポイント間隔の行の上を滑っていくわけです。</p>
+<p>ですから、1行だけに触れることはできません。1行を狙うことはできても、隣の行まで付いてきます。</p>
+<p>私は<a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-ja">Bookmark Shot</a>というアプリを作っています。本に書き込みたくない人のためのものです。ページを撮影して、気に入った一文を指でなぞると、アプリがその文を文字として、本の名前とページ番号と一緒に残します。このアプリの考えは、指に尽きます。ページを読むことなら、スマートフォンはもうできます。わからないのは、そのうちのどこをあなたが気に入ったのか、です。</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/swipe.gif" alt="最初のバージョンと2日後のバージョンで同じ文をなぞった様子" loading="lazy"><figcaption>ページは私が自分で書いたサンプルの文章です。7月時点の読み取りと選択のコードをMacで動かし、行を完璧にたどる架空の指でなぞらせました。</figcaption></figure>
+<h2>触れた分の2倍</h2>
+<p>7月20日の最初のバージョンは、聞いたとおりの短いものでした。写真を撮り、スマートフォンに単語を見つけさせ、なぞる。</p>
+<p>スマートフォンはページを読むと、単語ひとつひとつと、その単語がどこにあるかを示す長方形を返してきます。アプリは指を見張っていて、指が長方形から10ポイント以内に入るたびに、その単語を黄色くします。</p>
+<p>この記事のためにサンプルの文章を1ページ書き、もう片方の手で本を持っているときのように傾けて、7月のコードにかけてみました。なぞりたかった文は22語です。アプリが選んだのは44語でした。</p>
+<p>ひとなぞりごとに、上の行と下の行まで拾っていたのです。しかも、それは完璧な指でした。各行のちょうど真ん中を進むプログラムだったのですから。あなたの指は、これを電車のなかでやることになります。</p>
+<p>消しゴムは初日からあったので、意図しなかった部分は消せました。ただ、消しゴムも指と同じ太さです。</p>
+<h2>傾かない箱</h2>
+<p>指の太さは、問題の半分でした。残りの半分は、長方形の形です。</p>
+<p>長方形はいつも水平のままです。単語が斜めに下がっていても、一緒に傾くことができないので、斜めの単語全体が収まるまで背が高くなります。傾いたページではすべての長方形がこうして伸び、上下の単語と重なりはじめます。</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/boxes.png" alt="傾いた写真では単語の箱が重なり、平らにしたページでは重ならない" loading="lazy"><figcaption>サンプルのページに対してスマートフォンが返した長方形。平らにする前と後です。</figcaption></figure>
+<p>左側では、丁寧になぞってもあまり意味がない理由が見て取れます。あのページには、同時に2つの行に属している場所があるのです。</p>
+<h2>先に平らにする</h2>
+<p>最初のバージョンから2日後の7月22日、写真と指のあいだに工程がひとつ入りました。</p>
+<p>アプリが写真のなかからページを探し、四隅にひとつずつ点を置きます。見当が外れていたら、点を正しい位置までドラッグします。そのあと、4つの角を長方形に引き伸ばします。机も、親指も、隣のページも切り落とされ、行は水平に並びます。</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/corners.png" alt="傾いたページの四隅に置かれた4つの点と、平らに引き伸ばしたページ" loading="lazy"><figcaption>ここの四隅は、アプリがiOSに出すのと同じ種類のリクエストで見つけたものです。</figcaption></figure>
+<p>これは2つの働きをします。長方形は単語の高さまで縮みます。そして、机が占めていた場所までページが広がるので、すべてが大きくなります。私のサンプルでは、行の間隔が13ポイントから18ポイントになりました。</p>
+<p>それだけで44語が24語まで減りました。それでもまだ余計な語が2つ、文の両端にひとつずつ残っていました。前の行の1語と、後ろの行の1語です。</p>
+<p>四隅ではできないことも書いておくべきでしょう。四隅が表すのは、斜めから撮られた平らな紙です。ページがのどに向かって丸まっていても、四隅はその丸みについて何も知らず、丸みは写真に残ります。本を押さえて開いておくと、うまくいきやすくなります。</p>
+<h2>細くなる指</h2>
+<p>同じアップデートで、ピンチで6倍まで拡大できるようにしました。ごくふつうの対処に聞こえますが、それだけでは問題は解けなかったはずです。</p>
+<p>肝心なのは、10ポイントが何を指すかです。アプリがそれをページの上で測るなら、拡大すれば単語が大きくなり、触れる範囲も一緒に大きくなります。近づいただけで、不器用さは前とまったく同じです。</p>
+<p>そこで、この余裕を拡大率で割ります。2倍のときはページ上で5ポイント、4倍なら2.5ポイントです。あなたの指は変わっていませんが、活字に対しては、近づいて見るほど細くなっていきます。ひとりでに削れていく鉛筆のようなものです。</p>
+<p>ページを平らにして2倍に拡大すると、サンプルのページでは22語中22語が選ばれ、文章は最後の句点まで一致します。</p>
+<p>平らにせず拡大だけ、というのも試しました。傾いた写真を3倍にしても、まだ28語を選び、しかも順番が違っていました。</p>
+<h2>順番の間違い</h2>
+<p>語が多すぎるのは、目につくほうの問題です。傾いたページは、語の並びも入れ替えていました。</p>
+<p>7月20日のバージョンが出した文章を、もう一度見てください。「About a kettle or a door」（やかんやドアについての）が、「out with one small sentence」（小さな一文を持って出てくる）より前に来ています。文が行ごとに切られ、間違った順でつなぎ直されているのです。</p>
+<p>原因は、行を読む順に並べる規則にあります。ほぼ同じ高さにある2つのテキストは横に並んでいるとみなし、左にあるほうを先にします。水平なページでは、それで正しいのです。ただし「ほぼ同じ高さ」は長方形の高さを基準に測っており、斜めに下がっていく1行をまるごと収めた長方形は、とても背が高くなります。私のサンプルのページでは、13ポイント間隔の行が、高さ45ポイントの長方形に入って返ってきました。その物差しでは、どの行も次の行と同じ高さにあることになります。</p>
+<p>どこから始まるのかを見るために、ページを1度ずつ傾けてみました。</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/order.png" alt="ページを0度から12度まで傾けたとき、位置がずれて読まれる行の数" loading="lazy"><figcaption>7月20日の読み順の規則を、サンプルのページに13通りの角度でかけた結果。</figcaption></figure>
+<p>4度までは何も起きません。5度で2行が入れ替わります。7度になると、20行のうち正しい位置にある行はひとつもありません。7度というのは、下手な写真ではありません。片手で撮った写真です。</p>
+<p>先にページを平らにすれば、そのすべての角度がゼロに戻ります。7月のリリースノートには、文字がはっきり大きく見えるようになったと書いてあります。この工程が文をばらばらにしない役目も果たしていたことには触れていませんが、役に立っているのはむしろそちらかもしれません。</p>
+<h2>なぞれない人は</h2>
+<p>ここまでは、ひとつのジェスチャーをより正確にする話でした。そのジェスチャーには、もっと大きな欠陥があります。まったく使えない人がいるのです。</p>
+<p>VoiceOverを使っていると、iPhoneは指の下にあるものを読み上げます。指を滑らせるのは画面を探るための操作なので、同時に下線を引く操作にはできません。それに、ページの写真は読み上げられると、ただの「画像」です。</p>
+<p>10月29日、ページの各行をVoiceOverが止まれる要素にしました。行を聞いて、ダブルタップすれば下線が引かれます。これで入口は開きましたが、単位が合っていませんでした。印刷された行は、紙が終わるところで終わります。22語の文を取るには3行を選ぶ必要があり、前の文から2語、後ろの文から6語が付いてきます。</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/sentence.png" alt="行で選ぶと余計な語が付いてきて、文で選ぶと付いてこない" loading="lazy"><figcaption>サンプルのページを2通りに分けたもの。ピンクは、頼んでいないのに付いてきた語です。</figcaption></figure>
+<p>そこで11月21日、ページにもうひとつの形ができました。Swipe（なぞる）の隣に、いまはList（リスト）があります。アプリが行をつなぎ合わせ、文が終わるところで区切って、上から順に並べます。欲しい文をタップするだけです。VoiceOverがオンなら、最初からこちらの画面で始まります。</p>
+<p>ページが見えない人のために作ったものですが、コードに残したメモには、なぞるのが面倒な人のためでもあると書いてあります。指がどれだけ太くてもかまわないのは、このリストだけです。</p>
+<h2>「これ」と伝える2つの方法</h2>
+<p>両方とも残してあります。リストが知っているのは完全な文だけで、本から欲しいものは、ときに文の真ん中の4語だったりします。指ならそれができます。いまは十分に細くなったので。</p>
+<p>どちらの場合も読み取りはスマートフォンのなかで行われ、ページの写真がどこかに送られることはありません。手元には文とページ番号が残り、本は何も書き込まれないまま棚に戻ります。</p>
+<p><a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-ja">Bookmark ShotはApp Storeにあり</a>、最初の10冊と100文までは無料です。四隅の点は、たいていひとりでに合います。合わなかったら、2秒かけて直す価値があります。指が正確になる理由の大半は、ページがまっすぐであることだからです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

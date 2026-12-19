@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/goldweek-two-screens-two-numbers/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/goldweek-two-screens-two-numbers/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/goldweek-two-screens-two-numbers/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/goldweek-two-screens-two-numbers/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/">
+<title>Two screens, two different numbers</title>
+<meta name="description" content="My leave tracker showed one count on Home and another in the history, under the same label. The tests I wrote agreed with both of them.">
+<link rel="canonical" href="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Two screens, two different numbers">
+<meta property="og:description" content="My leave tracker showed one count on Home and another in the history, under the same label. The tests I wrote agreed with both of them.">
+<meta property="og:url" content="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Goldweek/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Two screens, two different numbers", "description": "My leave tracker showed one count on Home and another in the history, under the same label. The tests I wrote agreed with both of them.", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Goldweek/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Goldweek", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755983135"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/goldweek-two-screens-two-numbers/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/goldweek-two-screens-two-numbers/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/goldweek-two-screens-two-numbers/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/goldweek-two-screens-two-numbers/" hreflang="es">Español</a></nav>
+<article>
+<h1>Two screens, two different numbers</h1>
+<p class="meta">By Leeo · <time datetime="2026-12-22">December 22, 2026</time></p>
+<p>Say you get 15 days off a year. By the middle of August you've had three days in March, a half day in May, two sick days and a three-day business trip. How many days have you used?</p>
+<p>Until August 16, my app had two answers. Home said 3.5. One tap away, in the leave history, it said 8.5. Both numbers had the same word over them: Used.</p>
+<p>I make <a href="https://m1zz.github.io/Goldweek/en/?ct=blog-en">Goldweek</a>, an iPhone app that finds where a day of leave will stretch a public holiday the furthest. To do that it has to know how many days you've got left, so it also keeps count. Counting is the dull half of the app. It's also the half where being wrong costs somebody a holiday.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/two-screens.gif" alt="The same four leaves entered one by one, with Home and Leave History drifting apart" loading="lazy"><figcaption>An illustration. The numbers come from the rules both screens used until August 15, copied into a small script and run on a made-up year.</figcaption></figure>
+<h2>Both of them could count</h2>
+<p>Neither screen had its arithmetic wrong. They were answering different questions.</p>
+<p>Home was counting what had been taken out of your 15 days. A sick day doesn't come out of them, and a business trip certainly doesn't. Three days and a half day make 3.5.</p>
+<p>The history was counting the days you weren't at your desk. Everything on the list went in, whatever kind it was. That's 8.5.</p>
+<p>You could want to know either. But if you're standing in front of the history with 15 days in your head, you take 8.5 away from 15 and plan the rest of your year around 6.5. The real answer is 11.5. Five days have gone missing, and the app never told you they were a different sort of day.</p>
+<h2>The fix that caused it</h2>
+<p>What bothers me most is that the history hadn't always done this. I changed it on purpose, on May 3, and I called it a bug fix.</p>
+<p>Before that day, the history left out anything that didn't come off your allowance. That gave it a strange face. Suppose the only thing you'd recorded was one sick day. The card at the top said zero days, and right beside it, one entry. Zero days and one entry can't both be right, or at least they don't look it.</p>
+<p>So I made the history add up every kind of leave. The sick day became one day, the card stopped contradicting itself, and I wrote a comment above the code to say that this was intended.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/history.png" alt="What each version of the history showed for three different people, next to Home" loading="lazy"><figcaption>The old rules and the current one, run on the same records.</figcaption></figure>
+<p>Look at the middle row. I fixed the card by making it disagree with Home. The contradiction hadn't gone away. It had moved from inside one screen to the gap between two, where it's much harder to see, because nobody looks at both at once.</p>
+<p>There was another way out that I didn't notice until August. The zero was right. It was the "one entry" that was counting something else.</p>
+<h2>Twenty-eight tests, all green</h2>
+<p>The same commit came with 28 tests for the leave counting. Checking numbers by hand across several screens is tedious, and this is what tests are for. I ran them, they passed, and I trusted them.</p>
+<p>A test is a small program that runs your code on a known case and complains if the answer is off. Mine didn't quite do that. The sums lived inside the screens, where a test can't easily reach them, so I had copied each screen's sum into the test file and tested the copies.</p>
+<p>One of those tests took a day of annual leave, a sick day and a day in lieu, and checked the result from each side: 1 for Home, 3 for the history. Then it checked that the history was the larger of the two. It even had that in its name.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/tests.png" alt="Where the tests got their numbers before and after August 16" loading="lazy"><figcaption>Before, the tests looked at copies. Now the screens and the tests use the same code.</figcaption></figure>
+<p>So I had two screens telling people different things, and a test whose job was to make sure they kept doing it. For three and a half months, anyone who tidied up the history would have been stopped by a red light.</p>
+<p>The tests did exactly what I'd asked. I'd asked them whether the code still behaved the way it did on the day I wrote them. I never asked whether the same word meant the same thing in both places.</p>
+<h2>Six copies of one sum</h2>
+<p>When I finally went looking, on the night of August 16, the sum wasn't in two places. It was in six. Home had one, the history had one, and so did Settings, the page where you add a leave, the page where you edit one, and the suggestions.</p>
+<p>Copies drift. In May I had taught Home, Settings and the widget to look only at the current year, because last year's days have nothing to do with what's left in this one. I hadn't taught the page for adding a leave.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/copies.png" alt="Days left according to Home, Settings and the Add leave page" loading="lazy"><figcaption>The rules from the August 15 code, run on one set of made-up records that includes a previous year.</figcaption></figure>
+<p>With ten days recorded last year, Home would tell you that you had 9.5 days left. Then you'd go to book one of them, and the page for booking would say you didn't have enough. That isn't a difference of opinion about sick days. It's a locked door.</p>
+<h2>One place, and a definition</h2>
+<p>The repair was to give the sum a home of its own. There's now one file that works out how many days you've used and how many are left, and those six places ask it. They aren't supposed to add anything up themselves.</p>
+<p>Moving the code was quick. Writing down what the words mean took more care, and that part sits at the top of the file. A leave belongs to the year it starts in. It counts as used if you've marked it used, or if it was planned and the date has gone by. A cancelled one counts nowhere. And any number shown next to your yearly total has to be days that come out of that total.</p>
+<p>The other number wasn't a bad number, so it has its own name in there now. It answers "how many days was I away", and it's kept well apart from "how many have I used". The entry count beside the total follows the total's rule, too. If the days leave out your sick leave, so does the count. That settles the zero and the one.</p>
+<p>A quarter of an hour later I threw out the copies in the tests. They call the same file as the screens now. The test that insisted on the history being larger says the opposite today: the two must be equal.</p>
+<h2>Twenty-six minutes</h2>
+<p>I'd like to say that was the end of it.</p>
+<p>Some companies give you extra days, for working a holiday, say, and those often expire. Home had been careful about that and ignored the expired ones. When I moved its sum into the new file I wrote a shorter version, extra days given minus extra days used, and the expired ones came back to life on Home. Settings still had its own careful rule for this, so for a moment the two disagreed again.</p>
+<p>It took me 26 minutes from the first commit to the one that put it right. Before, I'd needed three and a half months to find a difference like that. I'd have found this one slowly as well if there had still been six places to compare.</p>
+<h2>Everyone agrees, and everyone is wrong</h2>
+<p>There was one more mistake in the counting, and this time every screen had it.</p>
+<p>If you booked Friday to Monday, Goldweek took four days from your allowance. It was counting squares on the calendar. At most jobs that's two days of leave and a weekend you already had.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/weekend.png" alt="Friday to Monday counted as four days before September 29 and two days after" loading="lazy"><figcaption>Public holidays are skipped in the same way.</figcaption></figure>
+<p>All the screens agreed on four. Getting them to agree was never going to turn up something like this, because agreeing only means they've read the same definition. Somebody still has to check the definition against a real week off.</p>
+<p>But the repair was a different kind of job. On September 29 I changed what a day of leave is, and that day the totals on Home, in the history and on the widget moved together, along with the pages for adding and editing. Leaves saved earlier from a suggestion, weekend included, were split up into the working days they should have been.</p>
+<p>Since then the rules have become much fussier. Your leave year can begin on the day you were hired, even if that's the 21st of March. Days can carry over from last year and expire in spring. Some people earn a few hours with every payday. I've added each of those to that file, under the same list of definitions, and I wouldn't have wanted to add any of them six times.</p>
+<figure><img src="https://m1zz.github.io/notes/goldweek-two-screens-two-numbers/img/app.png" alt="Goldweek today: the home card and next January&#x27;s calendar" loading="lazy"><figcaption>Today's app with sample records. Used, planned and left sit under one bar.</figcaption></figure>
+<h2>The word on top</h2>
+<p>I used to think of this as a problem with numbers. The sums were right all along, though. What I'd got wrong was the label. I had put one word over two things, and then, each time somebody might have been confused, I'd adjusted the number instead of reading the word.</p>
+<p>On the history page now, Used is the number from Home. If you want the sick days and the business trips, they're one tap further in, listed by kind, each under its own name.</p>
+<p><a href="https://m1zz.github.io/Goldweek/en/?ct=blog-en">Goldweek is free to download</a>, and keeping track of your leave doesn't cost anything. In our made-up year, it says 3.5 wherever you look, and the other five days are still there, called what they were.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

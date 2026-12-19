@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/">
+<title>一个可以对它说话的节拍器</title>
+<meta name="description" content="开口就能让它启动，这一点第一版就做到了。弄清它不该听见什么，再让它别被麦克风搞崩溃，花掉了这一年剩下的时间。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/notmytempo-a-metronome-you-can-talk-to/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一个可以对它说话的节拍器">
+<meta property="og:description" content="开口就能让它启动，这一点第一版就做到了。弄清它不该听见什么，再让它别被麦克风搞崩溃，花掉了这一年剩下的时间。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/notmytempo-a-metronome-you-can-talk-to/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/HandsFreeMetronome/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "一个可以对它说话的节拍器", "description": "开口就能让它启动，这一点第一版就做到了。弄清它不该听见什么，再让它别被麦克风搞崩溃，花掉了这一年剩下的时间。", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/notmytempo-a-metronome-you-can-talk-to/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/HandsFreeMetronome/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Not My Tempo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6781537149"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/notmytempo-a-metronome-you-can-talk-to/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/notmytempo-a-metronome-you-can-talk-to/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/notmytempo-a-metronome-you-can-talk-to/" hreflang="es">Español</a></nav>
+<article>
+<h1>一个可以对它说话的节拍器</h1>
+<p class="meta">作者 Leeo · <time datetime="2026-12-29">2026年12月29日</time></p>
+<p>你刚练完一段很难的乐句，屋里有人用英语说了一句“That was good”，节拍器就嗒嗒地响了起来。</p>
+<p>它没有闹鬼。它在留意几个简短的英语单词，其中一个是“go”。而“good”的开头就有一个“go”。</p>
+<p>我做的应用叫 <a href="https://m1zz.github.io/HandsFreeMetronome/en/?ct=blog-zh">Not My Tempo</a>，是一个用声音操作的节拍器，这样你的手可以一直放在乐器上。说“start”它就开始，说“faster”速度就加五。不过，把节拍器建在麦克风上是件挺奇怪的事。麦克风什么都听得见，而且会在你用到一半的时候消失。从 6 月以来我学到的东西，大部分都和这两个问题有关。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/words.png" alt="有人说出七句平常的话时，应用做了什么" loading="lazy"><figcaption>我把应用的单词规则改写成一个小脚本，一个词一个词地喂给它。6 月的规则和现在的规则在这里给出的结果相同。</figcaption></figure>
+<h2>什么才算命令</h2>
+<p>第一版是 6 月 18 日的。应用给每条命令备了一份单词表，在到目前为止听到的话里，只要哪里出现了这些词就算数。它不等句子说完，因为一个要先想一秒钟才停下的节拍器没多大用处。</p>
+<p>这两个选择都让它反应快，也都让它一惊一乍。它能在“supper”里找到“up”，在“playing”里找到“play”。你要是说“stop playing so loud”，它会停下，然后又开始。</p>
+<p>我最先修的是一件比这更小的事。关闭帮助页面可以说“done”。语音识别常把“done”听成“down”，所以我让“down”也能关页面。可“down”是个又短又闷的音，房间里的杂音就足以被听成它。帮助页面老是自己关掉。第二天我就把这条规则拿掉了。“close”“okay”和“exit”留了下来，因为它们不那么容易听错。</p>
+<p>同一份单词表里还有个更蠢的错误。我把韩语单词也放了进去，这样你可以用韩语说“开始”。可单词表背后的识别器设置的是英语。它永远不可能写出一个韩语单词，所以那些条目永远不可能匹配上任何东西。在承诺了四天办不到的事情之后，它们在 6 月 22 日被删掉了。用你自己的语言下命令，到 11 月 6 日才真正实现，这一次每种语言都配了自己的识别器。默认仍然是英语。</p>
+<h2>听了一条命令就聋了</h2>
+<p>一直听着，本身也有问题，而且和单词无关。</p>
+<p>应用按“faster”行动之后，必须把它忘掉，不然过一会儿它又会找到同一个“faster”。所以每执行完一条命令，它就把转写的文字扔掉，重新开一份。可是关掉旧的那份会被算作一次错误。我的代码把错误当成重新开始的理由。重新开始又关掉了新的那份，这同样是一次错误。</p>
+<p>只要应用开着，它就这样一圈一圈地转下去，结果是一个听从你第一句话、之后再也听不见任何话的节拍器。现在每一轮聆听都带着一个编号，旧的一轮发来的抱怨会被忽略。</p>
+<p>这个问题在我提交的第一个版本里就已经修好了。下一个问题走得更远。</p>
+<h2>刚点完允许就崩溃</h2>
+<p>7 月 3 日，我修了一个 App Store 审核时撞上的崩溃。他们做的是拿到一个新应用时最平常不过的事。安装，打开，允许使用麦克风。</p>
+<p>我的应用一打开就会把声音准备好。第一次启动时，这一步发生在询问你麦克风权限之前，所以这时还没有权限，准备工作可能悄悄失败。接着询问弹出来，你点了允许，应用就去连接它以为自己已经拥有的麦克风。</p>
+<p>要连接，它先要问一份说明，描述即将收到的声音：每秒多少个采样，有几个声道。得到的回答是零和零。iOS 不接受连到这样一个麦克风上，也不会返回一个你能处理的错误。它直接结束应用。</p>
+<p>在一部已经允许过一次的手机上，这些都不会发生。所以它只在全新安装时才出现。</p>
+<p>现在，应用会在你允许之后把声音重新准备一遍，并且在连接之前先看一眼那份说明。如果上面写的是零，屏幕会告诉你语音不可用，节拍器不靠它照常运行。</p>
+<h2>停下的时候更糟</h2>
+<p>两天后，我在修另一头。6/8 拍、三连音、慢速，这时说“stop”，应用每次都会崩。</p>
+<p>这一次和声音毫无关系。播放时，应用会画一个小球，在几个标记好的点之间来回摆动，每一下嗒声对应一个点。你停下时，这个画面会在一小段时间里淡出。有那么一帧，节拍器已经停下并回到了开头，画面却还记得自己在第几拍。它用开头的位置减去了那个拍数。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/stop.png" alt="停在不同的拍上时，画面去要的是哪个点" loading="lazy"><figcaption>根据 7 月 3 日的代码算出来的，对应停下之后的第一帧。</figcaption></figure>
+<p>停在第一拍，你能躲过去。停在别的任何一拍，画面要的就是第 -3 号点，甚至更糟。应用里出声的那一半把活干完了，装饰的那一半却把它弄垮了。</p>
+<p>那是一次以稳定性为主的发布。我把其他每一个可能让应用结束的地方都过了一遍，也都堵上了。我以为麦克风的事到此为止了。</p>
+<h2>用乐器本身来停</h2>
+<p>语音有一个缺口，是哪份单词表都补不上的。嘴里含着小号，你说不出“stop”。</p>
+<p>10 月 12 日我加了第二条路。你用自己的乐器录一小段乐句，两到五个音，从此以后只要演奏它，嗒声就会开始或停下。应用里本来就有麦克风，还有一个能叫出音名的调音器，所以新的部分是判断一个音什么时候是说给节拍器听的。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/signal.gif" alt="短音一一掠过，随后两个拉长的音让节拍器停下" loading="lazy"><figcaption>示意图，用编造的音在应用的音符规则上跑出来的。同样的两个音高先掠过了好几次，之后才被拉长。</figcaption></figure>
+<p>一个音要持续响 0.3 秒才算数，下一个音得紧跟着来，八度也必须对得上。我在代码里的备注说，快速经过的音永远不会符合条件，这话没错。但并不是所有音乐都快。</p>
+<p>写这篇文章的时候，我把这些规则抄进一个脚本，给了它一段朴素的小曲子，里面 E 和 C 挨在一起，和信号是同样的两个音。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/tune.png" alt="一段简单的曲子在八种速度下触发信号的次数" loading="lazy"><figcaption>音是电脑生成的，规则是应用自己的。真实房间里的真实乐器会有所不同。</figcaption></figure>
+<p>每分钟 180 拍时，这段曲子平安无事地过去了。120 拍时，两次都触发了信号。所以如果你在慢练，稳妥的信号是曲子里没有的音。录制信号的那个页面现在还没有告诉你这一点。</p>
+<h2>同一个崩溃，又多了三种走法</h2>
+<p>11 月，我又回到了代码里的同一个地方。iOS 出于同一个原因结束应用，走的却是不同的路线。</p>
+<p>11 月 7 日我处理了耳机。如果应用正在聆听时你接上了耳机，麦克风会换成你耳朵上的那一个，它的说明也不一样。我的应用却照着旧的那份继续。11 月 23 日我修了另一种情况，应用去问的时候声音还在准备当中，所以那份说明读到时是对的，转眼就错了。</p>
+<p>12 月 6 日，我翻看了用户手机上传来的崩溃报告，找到了最后一道缝。11 月 7 日的修复只在应用正在聆听时起作用。如果你是在它安静的时候接上耳机，或者上了车，应用就对这个消息置之不理。等你下次按下 Listen，它就凭记忆里的那份去连接。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/four.png" alt="四个日期，发生了什么，以及当时应用描述的是哪个麦克风" loading="lazy"><figcaption>手里攥着一份过时的麦克风说明的四种方式。</figcaption></figure>
+<p>修了四次，每一次应用描述的都是一个已经不在那儿的麦克风。7 月的那道检查问的是这份说明是不是零。它没有问这份说明是不是还成立。</p>
+<p>所以现在它什么都不留。每次开始聆听，应用都把音频那部分从头搭一遍，并且询问此刻连着的是什么。这有点浪费。我手里的报告还不够多，没法说这就是最后一次。</p>
+<h2>它现在还会听错的</h2>
+<p>就在我写下这些的时候，“good”依然会让节拍器启动。这是我在做本文第一张图时发现的，因为我现有的测试只检查该起作用的词是否起作用，而它们确实起作用。</p>
+<p>它没有听上去那么要紧。如果嗒声已经在响，“start”什么也不会做。三分钟没有命令，应用会自己停止聆听。另外还有一个按钮，可以在聊天开始前先把它的耳朵关上。</p>
+<figure><img src="https://m1zz.github.io/notes/notmytempo-a-metronome-you-can-talk-to/img/app.png" alt="正在播放的 Not My Tempo，以及说 help 时它显示的命令" loading="lazy"><figcaption>说一声“help”，屏幕上的每个部分都会显示它听得懂的词。</figcaption></figure>
+<p><a href="https://m1zz.github.io/HandsFreeMetronome/en/?ct=blog-zh">节拍器、语音命令和乐器信号全部免费</a>。它做了你没让它做的事时，看看按钮上方的那一行。那里显示着它以为自己听到的词，通常这就是全部的解释。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

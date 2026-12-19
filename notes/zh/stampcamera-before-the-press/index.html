@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stampcamera-before-the-press/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stampcamera-before-the-press/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stampcamera-before-the-press/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/stampcamera-before-the-press/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stampcamera-before-the-press/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stampcamera-before-the-press/">
+<title>贴纸在你按下之前就开始了</title>
+<meta name="description" content="我的相机 App 起初是一台邮票打孔器，按下去有一声沉甸甸的好听的咔嗒。打孔器现在没了。留下来的是拍摄前一刻的七小帧。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/stampcamera-before-the-press/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="贴纸在你按下之前就开始了">
+<meta property="og:description" content="我的相机 App 起初是一台邮票打孔器，按下去有一声沉甸甸的好听的咔嗒。打孔器现在没了。留下来的是拍摄前一刻的七小帧。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/stampcamera-before-the-press/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StampCamera/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "贴纸在你按下之前就开始了", "description": "我的相机 App 起初是一台邮票打孔器，按下去有一声沉甸甸的好听的咔嗒。打孔器现在没了。留下来的是拍摄前一刻的七小帧。", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/stampcamera-before-the-press/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StampCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Punching", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779659029"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/stampcamera-before-the-press/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/stampcamera-before-the-press/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/stampcamera-before-the-press/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/stampcamera-before-the-press/" hreflang="es">Español</a></nav>
+<article>
+<h1>贴纸在你按下之前就开始了</h1>
+<p class="meta">作者 Leeo · <time datetime="2026-12-28">2026年12月28日</time></p>
+<p>一只狗跳了起来。你看见了，心里“哦”了一声，拇指按了下去。这时狗已经又站在草地上看着你了，你拍到的就是这一张。</p>
+<p>不是你慢。每个人都是在那件让自己想拍的事过去一瞬之后才拍的。<a href="https://m1zz.github.io/StampCamera/en/?ct=blog-zh">Punching</a> 是我做的相机 App，它把相机看到的东西剪成贴纸，其中有些贴纸会动。对这些贴纸来说，过去之后的那一瞬毫无用处。一张刚跳完的狗的动态贴纸，就是一张狗站着不动的贴纸。</p>
+<p>我过了一阵才走到这个问题跟前，因为一开始我忙着琢磨按钮的声音。</p>
+<h2>一台打邮票的机器</h2>
+<p>6 月 7 日的第一版，屏幕中间有一台机器。那是一把手工打孔器，用手捏的那种，中间开着一个小窗。你把东西对在小窗里，然后按机器本身。它沉下去，咔嗒一声，又弹回来，一张带齿边的邮票掉出来，进到你的收藏里。</p>
+<p>有四天时间，我都在调这个手感。按下和松开成了两个分开的步骤。快门没了声音，换上了大约一秒长的打孔声。纸齿排得匀匀的，顶上六个，侧边八个。我加了一种像棘轮似的震动，仿佛刀刃正咬穿卡纸，邮票从孔里蹦出来，晃几下，然后落定。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-before-the-press/img/screens.png" alt="相机界面上的打孔机，以及现在用来挑选要剪什么的界面" loading="lazy"><figcaption>左边是那台机器，右边是现在的 App。两边用的都是示例照片。</figcaption></figure>
+<p>它是个玩具，而玩具正是重点。然后，在 6 月 12 日凌晨，我让邮票动了起来。</p>
+<h2>错的那一秒</h2>
+<p>想法很简单。你拍一张邮票，App 会在一秒多一点的时间里不断从相机抓取小画面。一共十二帧，每秒十帧，在齿边里面循环播放。</p>
+<p>它录下的是错的那一秒。这十二帧是从你拍的那一刻开始的，而那时让你有反应的事已经结束了。</p>
+<p>iPhone 对此有个答案。实况照片既包含按下之后的时间，也包含按下之前的，所以我想用它。那是系统替你做的一小段影片。在我的 App 里，它得和另一路相机画面并排运行，预览和动态帧都要用到那一路，而这两者合不来。有时候影片根本不来，也不报错。有时候画面卡住不动。一张大多数时候会动的贴纸，是没法放到一个按钮上的。</p>
+<p>所以到同一天傍晚，实况照片已经撤掉，我自己做了一个小号的。</p>
+<h2>永远七帧</h2>
+<p>别人还没吩咐，你怎么录下一件事？一直录，然后几乎全扔掉。</p>
+<p>相机开着的时候，Punching 会留着最近的七小帧，大约十分之七秒。新的一帧进来，最旧的一帧出去。它们大多数永远不会被任何人看到。你一拍，App 就不再往外扔了。那七帧留下，后面再接上十二帧。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-before-the-press/img/ring.gif" alt="狗起跳时不停滚动的七个格子，按下的一刻定住，同时另外十二格逐渐填满" loading="lazy"><figcaption>App 的规则，配上一次编出来的跳跃。狗起跳 0.4 秒后手指才落下。</figcaption></figure>
+<p>我喜欢它这么省事。用不着猜什么时候会有有意思的事发生。App 并不知道有只狗跳了。它只是把刚过去的那一刻记得比你想的久一点，而告诉它那一刻要紧的人是你。</p>
+<p>下面是同一次跳跃在两条规则下的样子，一条是那天夜里的，一条是傍晚的。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-before-the-press/img/two.png" alt="同一次跳跃用两条规则，十二帧狗都在地上，十九帧里有四帧在空中" loading="lazy"><figcaption>每条规则会留下的帧。带绿边的那些，狗在空中。</figcaption></figure>
+<p>按第一条规则，十二帧全是草地上的狗。按第二条，这一跳从头到尾都在里面，而你按下按钮的时间分毫不差。</p>
+<h2>剪一个不肯待着不动的东西</h2>
+<p>邮票的边是固定的，所以里面什么在动都没关系。App 还能不带背景，沿着东西自身的轮廓把它剪下来。这本该是好玩的那一种，结果坏掉的也是它。</p>
+<p>一开始每一帧是分开剪的。剪出来的小块大小不一，时不时还会缺一帧。于是在 6 月 13 日我改成只在中间那一帧找一次轮廓，再把这个形状用到所有帧上。这下全都一样大了，也不再丢帧。</p>
+<p>狗一动会怎样，你大概猜得到。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-before-the-press/img/masks.png" alt="上排是一个蒙版用在三帧上，狗原来所在的地方露出了背景。下排是每帧各有一个蒙版" loading="lazy"><figcaption>两种剪法的示意图。条纹代表本该被去掉的背景。</figcaption></figure>
+<p>洞留在狗原来待的地方。狗少了一半，剩下的是一块狗形状的院子。到第二天早上，它又改回每一帧取一次新轮廓，但这回每一块都留在一张和整张照片一样大的底板上。大小对得上，不会抖，形状跟着狗走。</p>
+<p>接下来是发送。贴纸在“信息”的贴纸抽屉里动得好好的，一发出去就定住了。原来“信息”在抽屉里播放的是某一种动图，在对话里却需要一张普通的 GIF。所以 App 发的是 GIF。要是文件对“信息”来说太重，它会先减帧，再考虑把贴纸缩小，因为一张小不点儿的贴纸算不上什么礼物。</p>
+<h2>把机器拆掉</h2>
+<p>夏天余下的日子里，它还是一个顺带能做动态贴纸的邮票 App。10 月，我坐下来把它是干什么用的写了出来。那份笔记说，它是一台拍动态贴纸的相机。里面的每样东西都得属于三件事之一，就是把贴纸撕下来，把它收好，还有用它。</p>
+<p>那之后机器没撑多久。11 月 20 日，我把它从屏幕上拿掉了。它那个小窗逼着你瞄准，你得在拍照之前就决定贴纸是什么。现在相机铺满整个屏幕。你拍得宽一些，之后它认出来的东西会亮起来。你点想要的那些，或者用手指绕着什么画一圈，一张照片可以取好几张贴纸。</p>
+<p>几个小时后，剩下的也没了。新贴纸不再带齿边。那一秒的打孔声和棘轮震动也去掉了。我放在那个按钮上的所有效果里，剩下的只有拇指下面轻轻的一下。</p>
+<p>留下来的是没人看得见的那部分。从你打开相机的那一刻起，它仍然在滚动那七帧。</p>
+<h2>你可以以后再决定</h2>
+<p>同一周，我又给这些帧派了两件事。</p>
+<p>手从来不会完全不动，所以剪出来的狗以前会跟着拿手机的人一起抖。现在 App 在剪之前先把每一帧和中间那帧对齐。如果整个画面滑了一点，它就把它滑回去，剩下还在动的就是狗。如果画面滑了很多，它会当作你是故意移动相机，不去碰它。</p>
+<p>还有，贴纸一开始是静止的。10 月我把会动的设成了默认，11 月又把它反了过来。拍完之后你看到的是普通贴纸，旁边有个按钮，想让它动就按一下。不管哪种，帧都存着。所以你可以今天发一张静止的，下个月打开它，拨一下开关，狗就跳起来。</p>
+<figure><img src="https://m1zz.github.io/notes/stampcamera-before-the-press/img/use.png" alt="聊天里的贴纸，和它所在的那个收藏" loading="lazy"><figcaption>它们最后去的地方。聊天是画出来的例子，贴纸是从示例照片上剪的。</figcaption></figure>
+<p>比起那一声咔嗒，我觉得做出这个更让人高兴。照片是你按下那一刻的。在它背后，不管你要没要，是让你按下去的那一小段。</p>
+<p>做贴纸、收贴纸、发贴纸，<a href="https://m1zz.github.io/StampCamera/en/?ct=blog-zh">在 Punching 里都是免费的</a>。等你找到值得拍的东西，它早就在录了。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

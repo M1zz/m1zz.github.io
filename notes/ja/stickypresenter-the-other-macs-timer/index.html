@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/">
+<title>私の一時停止ボタンは、他人のタイマーを止められた</title>
+<meta name="description" content="発表者がMacに触らずに済むように、iPhoneのリモコンを作りました。何が抜けていたかは、Macが2台ある部屋でのタップ1回でわかりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="私の一時停止ボタンは、他人のタイマーを止められた">
+<meta property="og:description" content="発表者がMacに触らずに済むように、iPhoneのリモコンを作りました。何が抜けていたかは、Macが2台ある部屋でのタップ1回でわかりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "私の一時停止ボタンは、他人のタイマーを止められた", "description": "発表者がMacに触らずに済むように、iPhoneのリモコンを作りました。何が抜けていたかは、Macが2台ある部屋でのタップ1回でわかりました。", "datePublished": "2026-12-30", "dateModified": "2026-12-30", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/stickypresenter-the-other-macs-timer/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StickyPresenter/img/en/01-sticky-notes.jpg", "about": {"@type": "SoftwareApplication", "name": "StickyPresenter", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6778457299"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/stickypresenter-the-other-macs-timer/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/stickypresenter-the-other-macs-timer/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/stickypresenter-the-other-macs-timer/" hreflang="es">Español</a></nav>
+<article>
+<h1>私の一時停止ボタンは、他人のタイマーを止められた</h1>
+<p class="meta">文 Leeo · <time datetime="2026-12-30">2026年12月30日</time></p>
+<p>2人が同じ建物の中で、同じWi-Fiを使って発表しています。どちらのMacでも私のタイマーが動いています。ひとりが残り時間を見ようとiPhoneに目をやると、9分と出ています。次の瞬間には3分半。また9分。彼女が一時停止を押すと、隣の部屋で別の人のタイマーが止まります。</p>
+<p>私のリモコンの最初のバージョンは、そう動くものでした。まわりにMacが1台しかないかぎりは、完璧に動きました。</p>
+<p><a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-ja">StickyPresenter</a> は、発表をする人のためのMacアプリです。Keynoteが画面いっぱいに広がっていても、メモとカウントダウンをスライドの上に浮かべておけます。iPhoneの側はあとから加わりました。理由は単純です。Macの上のタイマーは、話の途中で歩み寄るわけにいかない、まさにその1台の上にあるのです。</p>
+<p>これは、発表者の手をそのMacから遠ざけておこうとした話です。そして、ひとつを直すたびに、その直し方が何度発表者をMacへ戻らせたか、という話でもあります。</p>
+<h2>誰でも信じるリモコン</h2>
+<p>リモコンをコミットしたのは2026年8月19日です。iPhoneは同じネットワークでアプリを動かしているMacを探し、接続し、タイマーを表示します。開始、一時停止、30秒の追加と短縮ができます。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/remote.png" alt="Macの上に浮かぶタイマーと、iPhoneのリモコン" loading="lazy"><figcaption>2つのアプリの実際の画面です。別々に撮ったので、時間は一致していません。</figcaption></figure>
+<p>満員の部屋のWi-Fiはものを落とします。だからメッセージが消えたときにどうなるかを決めておく必要がありました。2つの向きには別々の答えを出しました。Macはすべてのタイマーの状態をまるごと1秒に1回送り、届いたかどうかは確かめません。ひとつ失われても、1秒後に次のものが埋め合わせます。ボタンを押した操作には、あとから埋め合わせてくれるものが来ません。だからこちらは、必ず届くまで粘る方法で送ります。</p>
+<p>誰に接続を許すかも決めなければなりませんでした。デバイスが参加を求めてきたとき、ふつうはMacに「Accept」（承認）ボタンのついたウインドウを出します。私はそれをわざと省きました。発表の直前に、スライドの上に飛び出してきて、Macでのクリックを求めるウインドウ。それこそ、このリモコンがなくそうとしたものです。だからMacは誰にでも「はい」と答え、私はそれを便利な点として書き留めました。</p>
+<h2>スライドの外へ、そして画面の外へ</h2>
+<p>6日後、演台へ駆け戻るもうひとつの理由に手をつけました。スライドの上に浮かぶタイマーは、遅かれ早かれ、見せに来たはずの数字の上に浮かびます。</p>
+<p>iPhoneは今、Macの画面の小さな地図を描き、その上にタイマーを小さな青いブロックとして置きます。ブロックをドラッグすると、本物のウインドウが動きます。発表する人はノートパソコンとプロジェクターの2画面を使うことが多いので、地図には両方が出て、タイマーを片方からもう片方へドラッグで渡せます。</p>
+<p>この地図には罠がありました。タイマーが画面をまたげるように、私はすべての画面を包む大きな長方形ひとつの上で位置を測っています。画面の大きさが違うと、その長方形には画面のない空っぽの角ができます。タイマーを長方形の内側に収めるだけでは、その角に落とせてしまい、そこは誰にも見えません。そうなるとMacまで探しに行くことになります。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/corner.gif" alt="指がタイマーを空っぽの角へドラッグする様子を、2つのルールで" loading="lazy"><figcaption>ノートパソコンとそれより大きなディスプレイを並べて、両方のルールを動かしました。オレンジの点が指、四角がタイマーです。</figcaption></figure>
+<p>そこでルールは、指の下にある画面を見つけ、なければいちばん近い画面を選び、ウインドウ全体をその中に収める、としました。この記事のために、図の2画面で両方のルールを動かし、等間隔に並べた441か所を試しました。長方形のルールでは、タイマーが49か所で消え、さらに23か所で欠けます。画面のルールでは、毎回、全体が見えます。</p>
+<p>iPhoneはMacと同じ計算をするので、指の下のブロックは、ウインドウが止まるのとぴったり同じ場所で止まります。動く前にMacの確認を待つこともしません。0.5秒ほどたってもMacの言い分が違っていれば、Macが勝ちます。</p>
+<h2>誰のタイマーなのか</h2>
+<p>残ったのが、隣の部屋です。</p>
+<p>iPhoneは見つけたすべてのMacに接続を求め、すべてのMacが「はい」と答えました。2台がつながると、どちらも毎秒自分の状態を送り、iPhoneは最後に届いたほうを描きます。あなたのタイマー、向こうのタイマー、あなたの、向こうの。</p>
+<p>タップは、その瞬間に画面に出ているタイマーに届きます。表示がそうやって入れ替わっているので、自分の時計を止めたのか見知らぬ人の時計を止めたのかは、親指が1秒のどちらの半分に下りたかで決まりました。それに、新しく5分のタイマーを始めると、両方のMacで始まりました。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/two-macs.gif" alt="2台のMacと1台のiPhone、ペアリングの前と後" loading="lazy"><figcaption>同じ2台のMac、同じタップで、8月のルールと9月のルールを比べました。それぞれのバージョンのコードを動かして描いた図です。</figcaption></figure>
+<p>8月のあの週の私のメモには、ここに到達できるのは同じネットワーク上のデバイスだけだ、とあっさり書いてあります。それで片がついたかのように。オフィスやカンファレンスでは、同じネットワークとは全員のことです。</p>
+<p>それでも「Accept」のウインドウは出したくありませんでした。9月9日、その問いをiPhoneの側へ移しました。Macはメニューに4桁のコードを表示します。iPhoneには見えているMacが並ぶので、自分のものを選び、コードを打ち込みます。儀式はそれで全部で、やるのは一度きりです。そのあとはMacがあなたのiPhoneを覚えているので、リモコンを開くだけで済みます。</p>
+<p>覚えるのには、決して変わらないIDを使います。コンピュータの名前は使えませんでした。名前は書き換えられますし、会議室ひとつに「MacBook Pro」という名のMacが3台あることも珍しくありません。いったんペアリングすると、iPhoneはほかのMacから来るものをすべて無視します。</p>
+<p>代償もありました。古いリモコンはコードの送り方を知らないので、新しいMacアプリはそれを断るしかなく、使う人は両方のアプリを一緒にアップデートしなければなりませんでした。扉を開けたままにせずに古いほうを動かしつづける方法は、私には見つかりませんでした。</p>
+<h2>理由は告げられない</h2>
+<p>「いいえ」と言える扉は、なぜなのかも言えなければなりません。私の扉は言えませんでした。MacがiPhoneを断るとき、私がここで使っている仕組みには理由を添える手段がありません。コードを打ち込んだのに何も起きず、気づけばまた一覧を見ています。コードが違ったのか。Macがスリープしていたのか。歩いていって確かめるしかありません。</p>
+<p>手がかりはひとつあって、それはかかった時間でした。拒否は1秒ほどで返ってきます。Macにメッセージが届いていなければ何も返ってこず、iPhoneは15秒であきらめます。10月25日から、リモコンはそれを読み取っています。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/answers.png" alt="リモコンが失敗の種類を見分ける方法" loading="lazy"><figcaption>しきい値はコードにあるとおりです。拒否と無応答を分けるのは8秒です。</figcaption></figure>
+<p>「いいえ」がすぐに来て、コードを入力していたなら、コードが違います。すぐに来て、入力していなかったなら、MacがこのiPhoneを忘れています。遅く来たなら、Macにはあなたの声が届いていません。そのときのメッセージは、Macがスリープしていないか、両方が同じWi-Fiにいるか、VPNが入っていないかを確かめるよう伝えます。</p>
+<p>いちばん厄介なのは、アプリにローカルネットワークを見せないようiPhoneに指示してある場合です。このときは何も失敗しません。iPhoneはただMacを探しつづけ、ひとつも見つからず、エラーも出ません。私にできるのは数えることだけなので、何も見えないまま10秒たつと、チェックリストへ案内します。</p>
+<p>そのあたりを触っているうちに、正しいコードでも失敗しうることに気づきました。iPhoneがスリープして戻ってくると、死んだ古い接続がMacに居座ったままで、新しい接続の邪魔をしていたのです。今はiPhoneごとにまっさらな専用の接続を用意し、死んだほうは、ぶら下がっているものごと捨てます。</p>
+<h2>iPhoneも眠る</h2>
+<p>そのころにはリモコンは頼れるものになっていましたが、iPhoneの側では直せない弱点がまだひとつありました。iPhoneは手の中か、ポケットの中にあって、画面が暗くなります。ほどなくiOSが接続を切るので、リモコンは自分からMacを手放し、開いたときにまた見つけます。ボタンを押すぶんにはそれで問題ありません。時間を知るとなると、人前でiPhoneを起こして眺めることになります。</p>
+<p>11月5日、タイマーは手首に届きました。Apple Watchに残り時間が表示され、残り5分のとき、1分のとき、そして終わりに、トンと叩いて知らせます。</p>
+<p>MacがiPhoneにしているように、残り秒数を渡すこともできました。けれどもその数字は送った瞬間に古くなりますし、iPhoneが眠ったとたんにウォッチは空白になるか、間違った表示になっていたはずです。そこでiPhoneは、発表が終わる時刻を送ります。残りはウォッチが自分で計算し、自分で3つのアラームを仕掛けます。</p>
+<figure><img src="https://m1zz.github.io/notes/stickypresenter-the-other-macs-timer/img/wrist.png" alt="15分の発表を、Mac、iPhone、ウォッチで見たところ" loading="lazy"><figcaption>作りものの発表を、コードにあるルールに通したものです。右のウォッチは実際の画面です。</figcaption></figure>
+<p>図では、4分の時点で30秒を追加し、6分の時点でiPhoneが眠ります。それまでにiPhoneはMacから360回知らせを受け取り、ウォッチには3つのことを伝えています。いつ始めたか、いつ時間を足したか、そして自分はもう離れるということ。それでも合図は正しいタイミングで来ます。最初の予定より30秒遅く。</p>
+<p>ウォッチからボタンを押すこともできます。クラウンを回せば30秒の増減です。ただし、iPhoneがMacにつながっているあいだだけです。つながっていないときは、ボタンが消えます。押した操作をとっておいて、あとで届けることもできました。そうすると、あきらめたはずの一時停止が3分後に届いて、話している最中に時計を止めることになります。それは、そこにないボタンよりも悪いことです。</p>
+<p>ウォッチに知りようのないことがひとつあります。iPhoneが眠っているあいだに誰かがMacで直接タイマーを変えると、あなたの手首は、リモコンをもう一度開くまで古い終了時刻を信じつづけます。</p>
+<h2>今、あなたがすること</h2>
+<p>4桁の数字を一度だけ打ち込みます。当日は、リモコンを開き、タイマーを始め、話します。トンと感じたら、あと5分です。</p>
+<p>Macでは、メモ5つ、タイマー2つ、テレプロンプターが無料です。リモコンのボタンは発表3回まで使え、その先はProプランが必要です。ウインドウのドラッグとウォッチもProに含まれます。<a href="https://m1zz.github.io/StickyPresenter/en/?ct=blog-ja">StickyPresenterはApp Storeにあります</a>。MacアプリとiPhoneのリモコンは同じページにあります。廊下の先に同じアプリを使う発表者がもうひとりいても、お互いに気づくことはないでしょう。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dalbit-nothing-should-come-closer/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/">
+<title>黑暗里，不该有东西朝你过来</title>
+<meta name="description" content="一个助眠应用花了四年才缩减到只剩一个月亮。然后我让这个月亮朝着正想入睡的人飞了过去。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="黑暗里，不该有东西朝你过来">
+<meta property="og:description" content="一个助眠应用花了四年才缩减到只剩一个月亮。然后我让这个月亮朝着正想入睡的人飞了过去。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Dalbit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "黑暗里，不该有东西朝你过来", "description": "一个助眠应用花了四年才缩减到只剩一个月亮。然后我让这个月亮朝着正想入睡的人飞了过去。", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/dalbit-nothing-should-come-closer/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Dalbit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Dalbit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id1626715109"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/dalbit-nothing-should-come-closer/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/dalbit-nothing-should-come-closer/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/dalbit-nothing-should-come-closer/" hreflang="es">Español</a></nav>
+<article>
+<h1>黑暗里，不该有东西朝你过来</h1>
+<p class="meta">作者 Leeo · <time datetime="2026-12-26">2026年12月26日</time></p>
+<p>你躺在床上，灯关着。手机里放着雨声。屏幕上，远远的正前方，出现了一个灰色的小点。它在正中间慢慢变大，一直大到和你的手掌一样宽。然后它滑向一边，后面又是一个点。</p>
+<p>这是我 8 月做出来的，当时觉得它让人放松。我脑子里想的是在太空中漂流。</p>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-zh">Dalbit</a> 是一个伴着声音入睡的应用。你把雨声、水滴、鸟鸣或钢琴叠在一起混成一段，等你睡着后，定时器会让它渐渐淡出。这个名字在韩语里是月光的意思，而你在里面做的几乎每一件事，都是通过触碰一个月亮完成的。这篇文章讲的是它怎么一步步只剩下那个月亮，以及当我手里只有月亮可以摆弄时，我做错了什么。</p>
+<h2>有月亮之前</h2>
+<p>它不是我一个人开的头。第一次提交是我在 2022 年 5 月 22 日做的，第二天其他人的提交就跟了上来。一周后，1.0 版被标记为完成。那时应用叫 Lullaby Recipe，做声音的那个界面有三行，分别是底音、旋律和自然声。你从每行里选一个，然后按 Blend（混合）。</p>
+<p>2023 年，一个团队用 RelaxOn 这个名字把它重做了一遍。那些工作大部分是他们的，不是我的。他们的版本里有一个由四个圆环层层相套的旋钮，分别调节声音多久重复一次、音量多大、音调多高，以及听到的是哪种变化。</p>
+<p>之后它搁置了两年多。2025 年底我重新拾起它的时候，2022 年的那个想法在我看来仍然是对的。世界上的白噪音多得很，花时间的是找到适合自己的那一个。如果你自己做一个并保存下来，就只需要找一次。</p>
+<p>看着不对的，是要按的东西太多。2026 年 6 月，首屏上有一个标题、两个圆形按钮、一排推荐、一个发光的球，底部还有一个小播放器。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/homes.png" alt="主界面的四个版本，从三行选项到一个月亮" loading="lazy"><figcaption>根据每个版本的布局代码画的。第二个是调整声音的界面，其余几个是开始的界面。</figcaption></figure>
+<p>6 月 18 日，我去掉了标题、推荐和播放器，只留下一个非常大的播放按钮。我也考虑到了看不见屏幕的人。一个大目标很容易找到，而且按下去总有东西可放。</p>
+<p>三天后，这个按钮变成了月亮。点一下，声音开始或停止。横着滚动它，换成另一种声音。往上滚是定时器，往下滚是你保存的混音。</p>
+<h2>滚回来的球</h2>
+<p>滚动比听上去难。我把月亮往左推，它滑动一点点，又弹回原处。它看起来不像一个在转的球，倒像一个不肯转的球。</p>
+<p>6 月 21 日夜里，我认定是滑动手势没有被识别出来。原来要移动 50 点才算数，点是手机度量屏幕的单位，于是我把它减到 24，并把这记成了原因。</p>
+<p>九分钟后，我提交了真正的原因。要让一样东西动起来，我是把第一幅画面和最后一幅画面交给系统，让它补出中间。而转一整圈时，这两幅画面是一样的。播放符号从中心出发，又回到中心，所以系统正确地算出，什么都不用动。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/roll.png" alt="靠衔接画面画出的一整圈，和靠衔接角度画出的一整圈" loading="lazy"><figcaption>同样的一整圈，分成七步。上面一行的开头和结尾相同，所以没有什么可补的。</figcaption></figure>
+<p>修法是让系统对角度做过渡，并在每一步重新绘制表面。符号绕到边缘，消失在背面，再从另一侧回来。</p>
+<p>我修好了原因，却把第一次的修改留在了里面。24 点没有改回去。整个屏幕都在监听这个滑动，所以从那以后，手指只是蹭一下，声音就换了。这样持续了两个月。8 月 21 日，我把距离提高到 130 点，大约是五分之一圈，并加了一下轻微的震动，滚得够远时手上能感觉到。</p>
+<h2>谁也看不见的影子</h2>
+<p>声音播放的时候，一道影子会慢慢爬过月亮。它不是进度条。我想要一种不显示数字就能感到时间在流逝的方式，因为数字会让人清醒。</p>
+<p>8 月，我发现它一直是静止的。</p>
+<p>代码是在运行的。影子走完全程要将近十九分钟，而我用的是标准的柔和曲线，就是慢慢起步、慢慢收尾的那种。拉长到十九分钟后，这个缓慢的起步比任何人看屏幕的时间都长。启动后的头 24 秒里，它走过的还不到全程的千分之一，而且它的边缘还是模糊的。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/shadow.png" alt="修复前后，月亮影子在六个时刻的样子" loading="lazy"><figcaption>影子时间曲线的两个版本，在相同时刻算出的结果。上面一行里，第一分钟和第二分钟几乎是同一幅画面。</figcaption></figure>
+<p>所以它现在匀速移动，全程八分钟。我把缓慢、平静和没有变化混为一谈了。这是个有用的教训，而我接下来把这个教训学过了头。</p>
+<h2>是谁在动</h2>
+<p>8 月 20 日，月亮变成了一个真正的 3D 球体，有环形山，光从一侧照过来。它很好看，我想让它飘起来。</p>
+<p>我先让它稍微游荡一下。那看起来像是月亮在屏幕上滑来滑去。我要的是另一种感觉，是你自己在漂。要做到这一点，所有东西必须一起移动，而且近处的要比远处的移动得多。于是我把星星和月亮绑在同一个缓慢的摇摆上。</p>
+<p>它仍然只是在摇摆。我认定，要真正地旅行，你得从什么东西旁边经过。那天傍晚，我给月亮设了一条路线。它从远处出来，经过，淡去，同时第二个在它身后出发，这样路上总有一个正在过来。</p>
+<p>接着我注意到，星星是在往里走，朝着中心移动，那是你倒退时才会看到的景象。我把它们掉了个头。于是天体从正前方过来，变大，直到最后一刻才滑向一旁。一切终于说着同一句话：你在前进。</p>
+<p>每一步都让前一步更令人信服。我从没停下来问一问，它让你信服的到底是什么。</p>
+<p>那天夜里确实出现过一个警示信号。这段旅程是按时钟走的，所以你打开应用时，月亮可能在任何位置，或者已经差不多消失了，而月亮正是你要按的东西。这个我也打了补丁。每次你回来，旅程都从头开始，月亮会先在你面前停一会儿再离开。我注意到了我唯一的按钮会飞走，而我的对策是推迟起飞。</p>
+<h2>它被读成了撞击</h2>
+<p>带着旅行月亮的版本在 10 月发布。11 月 21 日，我把这段旅程拆掉了。</p>
+<p>我留下的备注用一句话说明了原因。一个笔直朝你过来、还越来越大的东西，会被本能地读成即将撞上你的东西。在游戏里，这正是目的所在。在一个助眠应用里，这差不多是能放上屏幕的最糟糕的东西，而我把它循环播放，大约每分钟来一个新的。</p>
+<p>同一天更早的时候，我还试过把旅程拉长一倍来挽救它。那只是给了你一次更慢的撞击。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/approach.gif" alt="8 月那些迎面而来的月亮，旁边是如今唯一的月亮" loading="lazy"><figcaption>两分钟压缩成五秒，两条路线用的都是应用自己的公式。月亮是我自己画的。</figcaption></figure>
+<p>现在只有一个月亮，它待在中间。它在一两分钟里漂移几个点，循环并不完全重复。它仍然会靠近和远离，但大小的变化在两个方向上都不到百分之二，你察觉不到。</p>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/size.png" alt="四分钟里每个天体看起来有多大" loading="lazy"><figcaption>根据路线的两个版本算出来的。粉色和橙色的线是那些来了又走的月亮。</figcaption></figure>
+<p>漂浮的感觉并没有随着旅程一起消失。现在承担它的是星星和它们身后很远处的几片淡云，还有那个缓慢的摇摆。从前还有一艘闪烁的飞船和几颗扁平的行星横穿天空。它们在同一天离开了，因为一盏闪烁的灯是在要求别人看它。</p>
+<p>影子也又修了一次。3D 月亮把它弄丢了，从那天起它由光本身来形成。声音播放时，太阳慢慢绕到侧面。你停下来，月亮又重新变圆。</p>
+<h2>只按一样东西</h2>
+<figure><img src="https://m1zz.github.io/notes/dalbit-nothing-should-come-closer/img/app.png" alt="今天的 Dalbit：保存的声音、月亮和定时器" loading="lazy"><figcaption>现在的 Dalbit。另外两个界面在月亮的上方和下方，滚动月亮就能到达。</figcaption></figure>
+<p>现在月亮那个文件的顶部有一条注释，开头是“别让它朝你过来”。下面是理由。一个是撞击。另一个比任何关于本能的说法都简单：这是人们触碰的东西，所以它一旦离开屏幕中间，他们就不知道该按什么了。</p>
+<p>四年的删减，最后剩下一个包办一切的物件，正因如此，它才是最不该被送去旅行的那一个。</p>
+<p><a href="https://m1zz.github.io/Dalbit/en/?ct=blog-zh">Dalbit 可以免费下载</a>，听里面的声音也免费。放一段声音，愿意的话把手机扣过来。月亮会在你离开时的地方。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

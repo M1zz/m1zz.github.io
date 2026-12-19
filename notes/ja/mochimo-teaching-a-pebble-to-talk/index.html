@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/">
+<title>小石に話し方を教える</title>
+<meta name="description" content="日記アプリに、自分から話しかけてくるキャラクターを入れました。ところが一日半のあいだ、ほとんどの人にはその声が聞こえない状態でした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="小石に話し方を教える">
+<meta property="og:description" content="日記アプリに、自分から話しかけてくるキャラクターを入れました。ところが一日半のあいだ、ほとんどの人にはその声が聞こえない状態でした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Rebound-Journal/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "小石に話し方を教える", "description": "日記アプリに、自分から話しかけてくるキャラクターを入れました。ところが一日半のあいだ、ほとんどの人にはその声が聞こえない状態でした。", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/mochimo-teaching-a-pebble-to-talk/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Rebound-Journal/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Mochimo", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450388408"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/mochimo-teaching-a-pebble-to-talk/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/mochimo-teaching-a-pebble-to-talk/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/mochimo-teaching-a-pebble-to-talk/" hreflang="es">Español</a></nav>
+<article>
+<h1>小石に話し方を教える</h1>
+<p class="meta">文 Leeo · <time datetime="2026-12-24">2026年12月24日</time></p>
+<p>マナーモードにしたスマホが机の上に置いてあります。画面には小さな丸い石がいて、こちらにメッセージを打っています。一文字出るたびに、もごもごとつぶやくような小さな声がするはずでした。文字は出てきます。声はしません。</p>
+<p>パソコンのログには、声は鳴っていると出ていました。1秒に26回、エラーなし。</p>
+<p>このアプリは<a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-ja">Mochimo</a>といいます。小さなキャラクターとおしゃべりしながらつける日記です。7月の終わりごろ、以前からあったアプリを、ひとつの決まりを軸に作り直していました。ユーザーが一日を報告するのではなく、アプリのほうから先に話しかける。そのためにはキャラクターに話し方が必要で、そこに3日かけました。音、手ざわり、そして最後には言葉そのものがどうずれていったのかを書いておきます。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/three-days.png" alt="小石の声と言葉を作った3日間" loading="lazy"><figcaption>7月27日から29日まで、コミットの時刻をもとにしています。この話に出てくるものだけです。</figcaption></figure>
+<h2>なぜ先に話しかけるのか</h2>
+<p>以前のアプリは成功と失敗を記録するよう求め、書くのを先延ばしにしないようにという通知まで送っていました。作り直すときに、それは捨てました。アプリを開いて「失敗しました」と宣言させる必要はありません。書いてあるものをアプリが見て、静かになったものがあれば、そっと触れればいいのです。</p>
+<p>そういうわけで、7月27日の朝の最初のバージョンには顔のついた小石がいました。午後には、そのせりふが吹き出しに入りました。返事が一瞬で出てくると留守番電話のように見えるので、小石は少し間を置いてから、一文字ずつ打ちます。</p>
+<p>とはいえ、せりふを声に出して読み上げてはいけません。人間にかなり近い合成音声には、意味のない声にはない気持ち悪さがあります。設計メモが手本に挙げていたのは「どうぶつの森」の動物たちでした。文字に合わせて、意味のない音のかけらを早口でしゃべります。言葉は目で読み、音は誰かがそれを話していることだけを伝えます。</p>
+<h2>遅くするだけでは足りなかった</h2>
+<p>16時50分には、一文字ごとに小さな音と小さな振動がつくようになりました。文字の表示と音と振動はひとつにまとめ、ずれようがないようにしました。</p>
+<p>速さは1秒に26文字。これではプリンターです。</p>
+<p>人が楽に打つくらいの速さまで落としましたが、それだけでは良くなりませんでした。間隔がそろっていると、どんな速さでも機械に聞こえます。そこで文字と文字の間を基本の0.7倍から1.35倍の幅でばらつかせ、読点のあとでひと息、句点のあとではもう少し長く止まるようにしました。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/talk.gif" alt="同じせりふを3つのルールで打ったところ" loading="lazy"><figcaption>21分のあいだに試した3つのルールで、小石のあいさつを打たせたものです。青い印ひとつが、音の鳴る一文字です。当時のアプリは韓国語だけだったので、このせりふは訳したものです。</figcaption></figure>
+<p>その11分後、今度は1秒に12、13文字まで速くして、間もそれに合わせて短くしました。文字だけ速くすると、文が駆け足になっては句点のたびにもたつきます。この数字はいまもアプリに残っています。</p>
+<h2>一文で止まった振動</h2>
+<p>振動のほうは、確かめること自体が厄介でした。MacのiPhoneシミュレータはまったく振動しないからです。実物のiPhoneを手に持つしかありません。</p>
+<p>最初の振動はやわらかくて弱く、気づかないほどでした。強さだけでなく鋭さも指定できる、より低レベルの仕組みに切り替えて、短くくっきりした、キーボードのキーに近い感触にしました。</p>
+<p>すると、ちょうど一文だけ動きました。小石の最初の文は手の中でトントンと鳴り、2つ目の文からは何も起きません。</p>
+<p>振動の仕組みにはエンジンと、そこに読み込んでおくパターンがあります。エンジンは、スマホの音の持ち主が入れ替わるたびに止まります。このアプリでは小石が音を出し、ユーザーは声で答えることもできるので、それがしょっちゅう起きます。私のコードはエンジンが止まったことに気づいて、もう一度起動していました。ところがパターンも一緒に捨てられていて、新しく読み込んではいなかったのです。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/silent-taps.png" alt="最初の文のあとで動いていたものと、なくなっていたもの" loading="lazy"><figcaption>エンジンは戻ってきました。鳴らすはずだったものは戻ってきませんでした。</figcaption></figure>
+<p>それからは一文字ごとに、存在しないパターンに再生を頼んでいたことになります。何もないものに再生を頼んでも、エラーにはなりません。エンジンは動いていて、コードは最後まで走っていました。17時36分、エンジンを起動し直すたびにパターンも読み込み直すようにして直しました。</p>
+<p>ついでに、ユーザー側の吹き出しが何の振動もなく出ていることにも気づきました。会話の片方しか手に伝わっていなかったわけです。いまはそちらも一度、少し強めに鳴ります。</p>
+<h2>誰にも聞こえなかった声</h2>
+<p>音にも同じ種類の問題があり、直せたのは7月29日の0時46分でした。</p>
+<p>小石に声がないように感じられた理由は2つありました。1つ目は単純です。音の設定に、消音スイッチに従う行儀のいいものを選んでいたのです。スマホをいつもマナーモードにしている人は大勢います。その人たちには小石の声が聞こえることはなく、聞くものがあること自体わかりません。</p>
+<p>2つ目は、音が出ていてもそれが声ではなかったことです。私が作っていたのは倍音を少し混ぜたひとつの音で、その横には、倍音があるから声らしく聞こえると書いたコメントがありました。聞こえたのは「ピッ」という電子音でした。</p>
+<p>やり方は設計メモに最初から書いてありました。本物の合成音声を切り刻み、高さを変えて速く再生する。私は、その方法に従っているというコメントをコードに書き、その下に従っていないコードを置いていました。</p>
+<p>いまはアプリが起動すると、システムの韓国語の音声に「da」「ri」「mu」といった短い音節を7つ言わせます。そして、それぞれの頭から1000分の55秒だけ切り出します。それより長いと音節が聞き取れてしまい、小石が本当に「da」と言っていることになります。画面に文字が出るたびに、韓国語ならその文字の最初の子音をもとにかけらをひとつ選び、もっと高く、速く鳴らします。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/grain.png" alt="一文字が鳴らす音、3つの版" loading="lazy"><figcaption>1つ目はアプリの式で作った音です。残りの2つは、Macの韓国語音声の音節「da」をアプリのルールで切ったものです。</figcaption></figure>
+<p>これも作っている途中で2回、無音になりました。1回目は、話すように頼んだとたんに音声合成の部品がメモリから片づけられ、返事が来ませんでした。2回目は、変換器が最初のひとかたまりを受け取ったところで「これで終わり」と告げられて残りを捨て、音節ごとに4から9ミリ秒しか残りませんでした。どちらも、問題があるとは知らせてきませんでした。</p>
+<p>1時27分には、音をもっと丸くしました。高さを下げ、少し遅くし、高い周波数を削り、かけらの両端をぶつ切りにせず、ふわっと立ち上がって消えるようにしました。</p>
+<p>音の設定も、マナーモードでも鳴るものに切り替えました。聴いている音楽を止めることはなく、アプリの設定にはオンとオフのスイッチがあります。会議中は静かにしていてほしいなら、使うのはそのスイッチです。</p>
+<h2>実際に何を言うのか</h2>
+<p>声がつくと言葉にも耳が向くようになり、その中にはおかしなものがありました。</p>
+<p>28日の夕方、小石が同じことを繰り返しているのを見つけました。目標に届きましたねと言ったあと、質問をまた、目標に届きましたねという言葉で始めるのです。別々の画面なら問題ありません。続けて出る2つの吹き出しだと、話を聞いていない人のように聞こえます。</p>
+<p>その夜遅くには逆のことが起きました。「昨日は『ただ難しかった』と言っていましたね。あれはどうなりましたか？」あれとは何でしょう。こちらの言葉は引用しておきながら、どの目標の話だったのかを言い忘れていました。</p>
+<p>毎日同じ文で話し始めるキャラクターは、壁の貼り紙になってしまいます。そこで翌朝、せりふごとにいくつかの言い回しを用意しました。ランダムに変わるわけではありません。日付と目標でどれになるかが決まるので、アプリを閉じて開き直しても、小石が言い方を変えていることはありません。</p>
+<p>最後は言葉づかいでした。韓国語には丁寧な話し方と、親しい相手に使うくだけた話し方があります。うまくいかなかった一日のことを尋ねるアプリでは、その距離が大事になります。丁寧さに守られる人もいれば、それが壁になる人もいます。</p>
+<p>自動で変換できそうに見えます。丁寧な文は、たいてい最後に一音節多くついているだけだからです。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/manner.png" alt="丁寧な言い方3つと、ルールを当てた結果と、友だちならこう言うという形" loading="lazy"><figcaption>警告としてコードに残しておいた3つの例です。</figcaption></figure>
+<p>このルールはほとんどの文で正しく、いくつかで間違えます。そしてこのアプリの文は、いちばん落ち込んでいるときに読むものです。だから、すべてのせりふを両方の言い方で、手で書きました。小石は丁寧な言葉で話し始めます。会ったばかりだからです。小石のほうから勝手に切り替えることはありません。設定で変えることができ、そうするとユーザー自身の返事も一緒に変わります。この選択肢が出るのは韓国語のときだけです。</p>
+<h2>もう小石ではない</h2>
+<p>11月、アプリを使っている人から、石がしゃべるのは変だ、ペットにしてほしい、という声が届きました。</p>
+<p>それで耳が生えました。体は同じやわらかい形のままで、ウサギ、ハムスター、カピバラ、そのほか6種類から選べます。顔も、呼吸も、声も、そのまま引き継ぎました。アプリの名前もそれに合わせて新しくしました。</p>
+<figure><img src="https://m1zz.github.io/notes/mochimo-teaching-a-pebble-to-talk/img/app.png" alt="いまのMochimo。友だちがたずね、あなたが答え、誰がたずねるかを選ぶ" loading="lazy"><figcaption>いまのMochimo。記録はサンプルです。友だちは無料で選べます。追加の色はProに含まれます。</figcaption></figure>
+<p>7月から残っているのは、主に文字のテンポと、トントンという振動と、もごもごした声です。それから振動のファイルの先頭にあるメモがひとつ。確認は必ず実機で行うこと、と書いてあります。音にも同じメモを使えたはずでした。</p>
+<p><a href="https://m1zz.github.io/Rebound-Journal/en/?ct=blog-ja">Mochimoは無料でダウンロードできます</a>。目標3つまではProなしで使えます。あいさつは向こうから先にしてくるので、開く前に、部屋に誰がいるか確かめておくといいかもしれません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

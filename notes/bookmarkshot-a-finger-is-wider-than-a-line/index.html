@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<title>A finger is wider than a line of print</title>
+<meta name="description" content="My app lets you underline a photo of a book page and keeps only that sentence. The first version kept twice as many words as you touched.">
+<link rel="canonical" href="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A finger is wider than a line of print">
+<meta property="og:description" content="My app lets you underline a photo of a book page and keeps only that sentence. The first version kept twice as many words as you touched.">
+<meta property="og:url" content="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BookmarkShot/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A finger is wider than a line of print", "description": "My app lets you underline a photo of a book page and keeps only that sentence. The first version kept twice as many words as you touched.", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BookmarkShot/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bookmark Shot", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6792787106"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/bookmarkshot-a-finger-is-wider-than-a-line/" hreflang="es">Español</a></nav>
+<article>
+<h1>A finger is wider than a line of print</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-02">January 2, 2027</time></p>
+<p>Take a photo of a book page and look at it on your phone. The lines of print are now about 13 points apart, where a point is the unit a phone measures its screen in. When my app works out what your fingertip is touching, it allows 10 points in every direction. That's a band 20 points wide, sliding along lines that are 13 points apart.</p>
+<p>So you can't touch one line. You can aim at one, and you'll get its neighbours too.</p>
+<p>I make <a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-en">Bookmark Shot</a> for people who'd rather not write in their books. You photograph the page, run a finger over the sentence you like, and the app keeps that sentence as text, with the book and the page number. The finger is the whole idea. A phone can already read a page. What it can't know is which part of it you cared about.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/swipe.gif" alt="The same sentence underlined in the first version and in the version two days later" loading="lazy"><figcaption>The page is my own sample text. I ran the app's reading and picking code from July on a Mac, with an imaginary finger that follows the lines perfectly.</figcaption></figure>
+<h2>Twice what you touched</h2>
+<p>The first version, from July 20, was as short as it sounds. Take a photo, let the phone find the words, swipe.</p>
+<p>When the phone reads a page it gives you back each word and a rectangle saying where the word is. The app watches your finger, and whenever the finger comes within 10 points of a rectangle, that word turns yellow.</p>
+<p>For this article I wrote a page of sample text, tilted it the way a page tilts when the other hand is holding the book, and put it through that July code. The sentence I was after has 22 words. The app picked 44.</p>
+<p>Every stroke had collected the line above and the line below. That finger was a perfect one, too. It was a program moving along the exact middle of each line. Yours would be doing this on a train.</p>
+<p>There was an eraser from the first day, so you could rub out what you hadn't meant. But an eraser has the same width as the finger.</p>
+<h2>Boxes that don't tilt</h2>
+<p>The size of the finger was half of it. The other half was the shape of the rectangles.</p>
+<p>They stay level. If a word runs downhill, its rectangle can't lean with it, so it grows taller until the whole slanting word fits inside. On a tilted page all the rectangles grow like this, and they start to overlap the words above and below.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/boxes.png" alt="Word boxes on a tilted photo overlap, and on a flattened page they don&#x27;t" loading="lazy"><figcaption>The rectangles the phone returned for my sample page, before and after flattening.</figcaption></figure>
+<p>You can see why a careful finger doesn't help much on the left. There are places on that page that belong to two lines at once.</p>
+<h2>Flatten first</h2>
+<p>On July 22, two days after the first version, a step went in between the photo and the finger.</p>
+<p>The app looks for the page in the picture and puts a dot on each of its four corners. If it has guessed wrong, you drag the dots to where they belong. Then it pulls those four corners out to a rectangle. The desk, your thumb and the other page are cut away, and the lines run level.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/corners.png" alt="Four dots on the corners of a tilted page, and the page pulled out flat" loading="lazy"><figcaption>The corners here were found by the same kind of request the app makes to iOS.</figcaption></figure>
+<p>This does two jobs. The rectangles shrink back to the height of their words. And since the page now fills the space the desk used to take up, everything is bigger. On my sample the lines went from 13 points apart to 18.</p>
+<p>That alone brought the 44 words down to 24. There were still two strays, one at each end of the sentence, a word from the line before and a word from the line after.</p>
+<p>I should say what four corners can't do. They describe a flat sheet that's been photographed at an angle. If the page curls down into the spine, the corners know nothing about the curl, and it stays in the picture. It helps to press the book open.</p>
+<h2>A smaller finger</h2>
+<p>The same update let you pinch to zoom in, up to six times. That sounds like the ordinary thing to do, and on its own it wouldn't have solved the problem.</p>
+<p>The catch is what the 10 points mean. If the app measured them on the page, then zooming in would make the words bigger and the touch area bigger along with them, and you'd be exactly as clumsy as before, only closer.</p>
+<p>So the allowance is divided by the zoom. At twice the size, the app allows 5 points on the page, and at four times, two and a half. Your finger hasn't changed, but relative to the print it gets finer the closer you look, like a pencil that sharpens itself.</p>
+<p>With the page flat and the zoom at two, the count on my sample page is 22 words out of 22, and the text matches to the last full stop.</p>
+<p>I tried the zoom without the flattening as well. At three times the size, on the tilted photo, it still picked 28 words, and they were in the wrong order.</p>
+<h2>The wrong order</h2>
+<p>Too many words is the part you notice. A tilted page also shuffled them.</p>
+<p>Look again at the text the July 20 version produced. "About a kettle or a door" comes before "out with one small sentence". The sentence has been cut into lines and put back together wrong.</p>
+<p>It comes from the rule that puts the lines in reading order. Two pieces of text at nearly the same height are treated as sitting side by side, and the one further left goes first. On a level page that's what you want. "Nearly the same height" is measured against the height of the rectangles, though, and a whole line of print that runs downhill has a very tall rectangle. On my sample page, lines that were 13 points apart came back in rectangles 45 points tall. By that measure, each line and the next were at the same height.</p>
+<p>I tilted the page one degree at a time to see when it starts.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/order.png" alt="How many lines are read out of place as the page tilts from 0 to 12 degrees" loading="lazy"><figcaption>The July 20 reading order, run on the sample page at thirteen angles.</figcaption></figure>
+<p>Up to four degrees, nothing goes wrong. At five, two lines change places. At seven, not one of the twenty lines is where it should be. Seven degrees is not a bad photograph. It's a photograph taken with one hand.</p>
+<p>Flattening the page first brings every one of those angles back to zero. The release notes from July say the letters look clearer and bigger. They don't mention that the step was also keeping sentences in one piece, which may be the more useful half.</p>
+<h2>What if you can't swipe</h2>
+<p>All of this is about making one gesture more exact, and the gesture has a bigger flaw. Some people can't use it at all.</p>
+<p>If you use VoiceOver, the iPhone reads out whatever is under your finger. Sliding your finger is how you explore the screen, so it can't also be how you underline. And a photo of a page, read out loud, is just "image".</p>
+<p>On October 29 each line of the page became something VoiceOver could land on. You'd hear the line, double-tap, and it was underlined. That opened the door, but the unit was wrong. Printed lines end wherever the paper ends. To get my 22-word sentence you'd have to take three lines, and they'd bring along two words from the sentence before and six from the one after.</p>
+<figure><img src="https://m1zz.github.io/notes/bookmarkshot-a-finger-is-wider-than-a-line/img/sentence.png" alt="Choosing by line brings extra words, choosing by sentence doesn&#x27;t" loading="lazy"><figcaption>The sample page split both ways. Pink words came along without being asked.</figcaption></figure>
+<p>So on November 21 the page got a second form. Next to Swipe there's now List. The app joins the lines together, splits the text where the sentences end, and shows them one under another. You tap the one you want. With VoiceOver on, that's where you start.</p>
+<p>I'd built it for people who couldn't see the page, and the note I left in the code says it's also for anyone who can't be bothered to swipe. The list is the only version of this where your finger can be as wide as it likes.</p>
+<h2>Two ways to say "this one"</h2>
+<p>I've kept both. The list only knows whole sentences, and what you want from a book is sometimes four words out of the middle of one. The finger can do that, now that it's thin enough.</p>
+<p>In both cases the reading happens on the phone, and the photo of your page isn't sent anywhere. You end up with the sentence and the page number, and the book goes back on the shelf with nothing written in it.</p>
+<p><a href="https://m1zz.github.io/BookmarkShot/en/?ct=blog-en">Bookmark Shot is on the App Store</a>, and it's free for your first 10 books and 100 sentences. The corner dots will usually land by themselves. If they don't, they're worth the two seconds, because a straight page is most of what makes a finger accurate.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>
