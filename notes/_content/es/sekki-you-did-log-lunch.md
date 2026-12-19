@@ -6,7 +6,7 @@ description: En un diario de comidas compartido con amigos, un espacio vacío di
 
 Ahora supón que Leeo sí la registró. Tomó la foto a las 12:40, en un restaurante sin señal, y está en su propio diario con un aspecto perfectamente normal. La foto nunca salió de su teléfono. Nada en ninguna de las dos pantallas lo dice.
 
-Hago [Sekki]({app}), un diario de comidas hecho de fotos. *Sekki* significa en coreano las tres comidas del día. Tomas una foto antes de comer y el día se va llenando solo. También puedes conectarte con amigos, ver las comidas de los demás y animarse entre todos. Mientras el diario era solo para ti, un hueco era solo un hueco. En cuanto los amigos pudieron verlo, un hueco significaba que no habías hecho algo, y mi app repartía huecos con mucha soltura.
+Hago [Sekki]({app}), un diario de comidas hecho de fotos. Sekki significa en coreano las tres comidas del día. Tomas una foto antes de comer y el día se va llenando solo. También puedes conectarte con amigos, ver las comidas de los demás y animarse entre todos. Mientras el diario era solo para ti, un hueco era solo un hueco. En cuanto los amigos pudieron verlo, un hueco significaba que no habías hecho algo, y mi app repartía huecos con mucha soltura.
 
 ![Una foto de almuerzo que no llega a enviarse, vista en el teléfono de un amigo con la regla antigua y con la nueva]({img}/nudge.gif "Un dibujo, con el texto real de la app y sus reglas de envío antigua y nueva. La comida es de muestra.")
 

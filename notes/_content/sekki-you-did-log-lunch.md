@@ -12,7 +12,7 @@ image: https://m1zz.github.io/RoutineCamera/img/en/og.jpg
 
 Now suppose Leeo did record it. He took the photo at 12:40, in a restaurant with no signal, and it's sitting in his own diary looking perfectly normal. The photo never left his phone. Nothing on either screen says so.
 
-I make [Sekki]({app}), a food diary made of photos. *Sekki* is Korean for three meals. You take a picture before you eat and the day fills itself in. You can also connect with friends, look at each other's meals and cheer each other on. While the diary was only for you, a blank was just a blank. Once friends could see it, a blank meant you hadn't done something, and my app was very free with blanks.
+I make [Sekki]({app}), a food diary made of photos. Sekki is Korean for three meals. You take a picture before you eat and the day fills itself in. You can also connect with friends, look at each other's meals and cheer each other on. While the diary was only for you, a blank was just a blank. Once friends could see it, a blank meant you hadn't done something, and my app was very free with blanks.
 
 ![One lunch photo that fails to send, seen on a friend's phone under the old rule and the new one]({img}/nudge.gif "A drawing, using the app's real wording and its old and new sending rules. The food is sample data.")
 
