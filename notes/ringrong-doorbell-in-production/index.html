@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<title>The doorbell that only rang on my desk</title>
+<meta name="description" content="Every ring worked while I was building it. In the copy people download, every single one was refused, and the screen blamed their internet.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The doorbell that only rang on my desk">
+<meta property="og:description" content="Every ring worked while I was building it. In the copy people download, every single one was refused, and the screen blamed their internet.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FindMe/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The doorbell that only rang on my desk", "description": "Every ring worked while I was building it. In the copy people download, every single one was refused, and the screen blamed their internet.", "datePublished": "2027-01-10", "dateModified": "2027-01-10", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/ringrong-doorbell-in-production/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FindMe/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "RingRong", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758373947"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/" hreflang="es">Español</a></nav>
+<article>
+<h1>The doorbell that only rang on my desk</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-10">January 10, 2027</time></p>
+<p>When you press a doorbell and nobody comes, you assume nobody's home. You wait a bit, maybe press it again, and go. It doesn't cross your mind that the bell is broken, and the person inside has no idea you were there.</p>
+<p>A broken doorbell is about the quietest failure there is. Nobody on either side has anything to report.</p>
+<p>I make <a href="https://m1zz.github.io/FindMe/en/?ct=blog-en">RingRong</a>, a doorbell you print. You put a QR code on your door, your office or your lab. A visitor points an iPhone at it, a small screen opens without installing anything, and they press the button. Your phone goes ding-dong wherever you are, and you can send back "I'm coming out" or "Free in 30 minutes".</p>
+<p>At the start of December I rebuilt the whole app around that button. On December 4 I wrote a commit saying that in the App Store version, every ring was failing.</p>
+<h2>Two servers with the same name</h2>
+<p>A ring has to pass through a server to get from the visitor's phone to yours. I use Apple's, which is called CloudKit, and it comes in two copies. One is for development, where I can make a mess. The other is production, which is the real one.</p>
+<p>The app picks between them by itself. A build I run from my own computer talks to the development server. The build you get from the App Store talks to production. It's a good arrangement, and it means the copy I press all day and the copy you press have never spoken to the same server.</p>
+<p>The server doesn't accept rings from just anyone, either. Each request has to show an ID that the server has on its list. Mine was on the development list. It had never been added to the production list, and the two servers give out different IDs anyway. My app had one ID written in it, and it showed that one to both.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/two-servers.gif" alt="The same ring sent by the development build and by the App Store build" loading="lazy"><figcaption>A diagram of the rule before December 4. The only difference between the two rows is which server is asked.</figcaption></figure>
+<p>So on my desk: accepted, ding-dong. From the App Store: 401, which is the web's way of saying "I don't know you". It wasn't some of the rings, or the ones on bad Wi-Fi. It was all of them.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ids.png" alt="Which build showed which ID to which server, before and after the fix" loading="lazy"><figcaption>The fix was to register with the real server and have each build show the ID that belongs there.</figcaption></figure>
+<p>The fix was one registration and a few lines of code. It has a comment above it now, which says what happens if you send the development ID to production.</p>
+<h2>It wasn't new</h2>
+<p>This looks like a slip from a week of rebuilding. But when I went back through the history for this article, the mismatch was there on February 8.</p>
+<p>That was the day I changed how rings are sent. Before that, the visitor's side had a way of getting in that needed more from the visitor, and I wanted somebody with no iCloud sign-in to be able to ring. The new method did that. The same commit introduced the switch between the two servers, with a single ID for both of them.</p>
+<p>The December rebuild changed nearly everything a person can see, and carried that line along untouched.</p>
+<h2>What the visitor was told</h2>
+<p>If every ring fails, somebody should notice. So I looked at what each version of the app actually said when a ring didn't go through.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/messages.png" alt="What three versions of the app told a visitor in three situations" loading="lazy"><figcaption>Read from the code of each version. The wording is shortened.</figcaption></figure>
+<p>The first version, from January, is the worst. It let the owner know as soon as a visitor opened the page, and then showed a banner saying the message had been sent. It showed the banner when the message went. It showed the banner when there was no internet, and when the server said no. The code knew about the failure, because it wrote a line about it in a log that only a developer would ever see. Then it carried on and told the visitor it was done.</p>
+<p>February's version fixed that. If sending failed, it said that sending failed.</p>
+<p>December's version tried to be more helpful. It said: couldn't ring, check your connection and try again. For most failures that's good advice. For this one it sent a person standing at a door to look at their Wi-Fi, which was fine, and to press a button again that could never work. A vague message would have been closer to the truth.</p>
+<p>That sentence is still in the app today. The refusal it was wrong about has gone, but the app still has one message for every kind of failure.</p>
+<h2>What the owner was told</h2>
+<p>The owner's side was calmer. Too calm.</p>
+<p>The rebuilt app has a card on the main screen that says "Your doorbell is on". It isn't a decoration. It checks that notifications are allowed, that you're signed in to iCloud, and that your phone has asked the server to pass on your rings. If any of them is missing it tells you which.</p>
+<p>All three are about your ability to hear the bell. None of them is about whether anybody can press it. The visitor's button uses a different way into the server than your phone does, and the card never looks there.</p>
+<p>There was also a test button in the settings. It sent you a ring by exactly the route a visitor's would take, so it was the right idea. In a copy from the App Store it would have failed and shown the truth, more or less: "Couldn't send. Check your network connection." On my desk it passed.</p>
+<p>It had a second weakness as well. When the server accepted the ring, the button said it had been sent and the notification would come shortly. It didn't wait to see. If nothing came, the only one who could know was you, sitting there, deciding how long "shortly" is.</p>
+<h2>Waiting for the sound</h2>
+<p>On December 10 I rewrote that button.</p>
+<p>It starts by going through the three things on the card, and repairs the one it can. Then it sends the ring by the visitor's route. Then it waits, up to 20 seconds, for that particular ring to come back to the phone in your hand. Only then does it say that it worked.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/check.png" alt="How far each check looked along the path of a ring" loading="lazy"><figcaption>The card was never wrong about what it checked. It just stopped halfway.</figcaption></figure>
+<p>There are four ways for it to end now, and each has its own words. Something on your side isn't ready. It couldn't be sent. It was sent but nothing arrived in 20 seconds, so look at Focus and your notification settings. Or the notification arrived, and a ring from your door will sound just like it.</p>
+<p>The test ring used to be labelled as a test, too. Now it carries the name of your own doorbell and looks exactly like the real thing. A test that looks different from the real thing has already told you it took a different path somewhere.</p>
+<p>Looking at arrivals made me look at how they arrive. Along with each ring I'd been asking the system to wake the app in the background so it could write the visit down. Requests like that can be sent at a lower priority, which means late, or without a sound. For a doorbell, late is the same as never. So the rings don't carry that request any more. If you're not looking at the app, the visit is written down the next time you open it.</p>
+<h2>The part I can't press from here</h2>
+<p>On December 16 the app went through a long run of checks on a real iPhone. Making a doorbell worked, and so did the test ring, which came back to the phone as it should.</p>
+<p>The report still ends with a list of things it couldn't do, and the first one is this. Take a second iPhone that doesn't have the app. Scan the code on the door. Press the button. See if the first phone rings.</p>
+<p>That's the whole product in four short steps, and it's the one thing a run on a single phone can't prove. It needs two phones, a person, and a copy of the app that came from the same place as yours.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/app.png" alt="RingRong now: the button a visitor presses and the owner&#x27;s list" loading="lazy"><figcaption>Today's app, with sample names. The green card is the one from the story.</figcaption></figure>
+<p>"It works" is a sentence with a word missing. It works here. The February version worked here, and it stayed that way for almost ten months.</p>
+<p><a href="https://m1zz.github.io/FindMe/en/?ct=blog-en">RingRong is free</a>. When you've stuck the code on your door, go to the settings and run the check once. After that, borrow a friend's phone and ring your own bell.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

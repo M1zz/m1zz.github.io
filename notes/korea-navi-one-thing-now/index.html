@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<title>I deleted the whole trip and kept the next station</title>
+<meta name="description" content="My Seoul subway guide showed a trip as ten boxes. One evening I cut it to a single block, and then found out what that block had to get right.">
+<link rel="canonical" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="I deleted the whole trip and kept the next station">
+<meta property="og:description" content="My Seoul subway guide showed a trip as ten boxes. One evening I cut it to a single block, and then found out what that block had to get right.">
+<meta property="og:url" content="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "I deleted the whole trip and kept the next station", "description": "My Seoul subway guide showed a trip as ten boxes. One evening I cut it to a single block, and then found out what that block had to get right.", "datePublished": "2027-01-19", "dateModified": "2027-01-19", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/korea-navi-one-thing-now/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/" hreflang="es">Español</a></nav>
+<article>
+<h1>I deleted the whole trip and kept the next station</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-19">January 19, 2027</time></p>
+<p>At 5:35 on the evening of May 26, my subway app could show you a trip from Seoul Station to Gangnam in ten boxes. At 9:59 the same trip was one box and a button.</p>
+<p>Nothing about the route had changed in those four hours. Line 4 to Sadang, change, Line 2 to Gangnam. I had only stopped showing most of it.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/evening.gif" alt="The guidance screen at four moments on one evening, going from a list of ten boxes to a single block" loading="lazy"><figcaption>Redrawn from the code as it stood at each of four saves that evening. The labels were in Japanese then and are translated here.</figcaption></figure>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-en">Korea Navi</a> is an iPhone guide to the subway in Korea for people who are visiting. I started it the day before, on May 25, for Japanese tourists in Seoul. It finds the route, like any subway app. The part I cared about comes after that, when you're standing on a platform with a train on either side and station names in an alphabet you can't read.</p>
+<h2>Ten boxes</h2>
+<p>The first guide was a list, because a trip is a list. Take this train. Here's where that train is at the moment. The next stop will be this. Change here. Take that train, and so on down to a grey button at the bottom for when you'd arrived.</p>
+<p>It was all correct, and on a platform nearly all of it is about later. The change at Sadang is seven stops off. The second train is a problem for a different platform. The thing you need is in the first box or two, and it looks the same as the other eight.</p>
+<p>My first idea was to let you clear the list as you went. You'd swipe a ride away once you were on it. That lasted one save. A list that scrolls up and down has its own opinion about what a finger moving across it means, and the scrolling won every time. The next save replaced the swipe with a small "boarded" button on each ride.</p>
+<p>At 9:13 I added a bar along the bottom that said what to do at this moment: tap when you're on the train, then tap when you're off. The current ride stayed bright and the others went dim.</p>
+<p>So now the screen had a bar telling you the one thing to do, sitting under a list of everything else.</p>
+<h2>One train, one block</h2>
+<p>Twenty-five minutes later the list was gone. The note I left with that change says the screen now shows only what to do right now. Rides you'd finished disappeared, and rides still to come weren't drawn at all. About 480 lines of code that drew the list went with it.</p>
+<p>That version counted steps. Two trains made four steps: wait for the first, ride it, wait for the second, ride that. There was a little row of four dashes at the top to show how far along you were.</p>
+<p>It was gone 21 minutes after that. On a platform you don't think in steps. You think in trains. So a trip with one change became two blocks, one for each train, and changing lines stopped being a step of its own. It's just where the first block tells you to get off.</p>
+<p>The whole trip did come back, ten days later, in a different place. On June 5 I added a screen between choosing your destination and starting: both stations, the lines, where you change, how many stops. You read it once, before you leave, when you've time to read. Then you press start and it's out of the way.</p>
+<h2>A train that doesn't exist</h2>
+<p>With one block on the screen, everything in it gets believed. Mine opened with the train to look for, in the largest letters: Line 4, the train for Oido. That's what the sign on the platform says, so you match the two and get on.</p>
+<p>Then you change at Sadang, and the second block says to look for the Line 2 train for Gangnam.</p>
+<p>There isn't one. Line 2 is a circle. Its trains don't end anywhere, and the signs say inner loop or outer loop. My code worked out direction by asking where the train finishes, and on a circle it gave up and used the station where you get off.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/loop.png" alt="What the app told riders to look for on two Line 2 rides, before and after May 28" loading="lazy"><figcaption>I ran the route code from each of those days on the same two trips.</figcaption></figure>
+<p>In the ten-box list this was one odd label among many. As the headline of the only block on the screen, it sends somebody up and down a platform looking for a word that isn't on any sign. I fixed it on May 28, the fourth day, so the loop says which way round.</p>
+<p>The second line of that block had been right the whole time. Next stop, Bangbae. Whatever a train calls itself, it can only go to one next station, and the display inside the car shows it once you're moving.</p>
+<h2>The biggest word</h2>
+<p>I'd already begun to trust the next stop more than the name of the train. At about one in the morning on May 27, I made it the main thing in the block.</p>
+<p>Until then it had been a small row: where you are, an arrow, the next station. The station was written large in Japanese, since the app was in Japanese, with the Korean in tiny grey letters underneath. That's exactly backwards. The display in the train is in Hangul. A visitor is matching shapes, and I'd printed the shapes they need at the size of a footnote.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/hangul.png" alt="The next-stop card at three points, with the Korean name growing from 12 points to 44 and settling at 32" loading="lazy"><figcaption>Type sizes are from the code. The cards are drawn to scale with each other, not copied from the screen.</figcaption></figure>
+<p>So the Korean went up to 44 points, the largest text on the screen, and the reading in your own language went below it as a help. Forty minutes later I'd shrunk the card again, because it now filled the screen and came with two sentences of advice nobody would read on a platform. The advice became a one-time tip. The order stayed: Hangul first and big, your language second and small. It's 32 points today.</p>
+<h2>After the doors close</h2>
+<p>Once you tap that you're on, the block has a different job. The train to look for no longer matters. What matters is where you get off, and how soon.</p>
+<p>That same night the block learned to change with the distance. Far out, the station where you get off sits there quietly in grey. With three stops left it turns orange and says to get ready. At one stop it's red, and when you arrive it's green and large.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/countdown.png" alt="The get-off card at four distances from the station" loading="lazy"><figcaption>The rule is from May 27. Colours, words and sizes are today's.</figcaption></figure>
+<p>There's a risk in a screen this sure of itself, and I found it in June. The app counts stops partly by the clock and by the phone's own sense of the train moving, and it can get ahead of the train. If it does, a big red "next stop" is how somebody ends up on the wrong platform one station early. Since June 19 the loud version only fires when the position has been confirmed by something outside the phone's own counting, such as the city's live train data, GPS or the announcement in the car. When it hasn't, the card says to check the station name before getting off.</p>
+<h2>Keeping it at one</h2>
+<p>The file that draws this screen was 1,389 lines long on the night I deleted the list.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/size.png" alt="The length of the guidance screen&#x27;s code at five points, from 1,389 lines to 4,570" loading="lazy"><figcaption>Line counts of one file. It holds the station search and the route screen as well, so read it as a trend.</figcaption></figure>
+<p>Everything added since has wanted a place in that block. A camera that reads the sign for you. A hint for people with luggage. The name of the train came off on June 19, when I decided the direction of your own stop was a safer thing to show, and went back on June 22 as one small line at the top, so you can hold it up against the sign on the platform.</p>
+<p>So deleting turned out to be a chore that comes round again. On November 29 I went through the screens with one rule, that a screen says a thing once. A title that repeated the destination came off the progress drawing. Korean names that appeared twice in a row lost the second copy.</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/app.png" alt="The route screen, the block before boarding, and the block on the train" loading="lazy"><figcaption>From the App Store pictures, taken in October. A few labels have moved since.</figcaption></figure>
+<p>Routes, the direction to take and the camera check are free in <a href="https://m1zz.github.io/KORA/en/?ct=blog-en">Korea Navi</a>. The alerts for getting off are free for your first three trips and a one-time purchase after that. The route screen still shows the whole trip, every change and every stop count. It's there before you press start, which is the last moment you'll have time to read it.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

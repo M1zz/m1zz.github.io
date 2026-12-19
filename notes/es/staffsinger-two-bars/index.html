@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/staffsinger-two-bars/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/staffsinger-two-bars/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/staffsinger-two-bars/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/staffsinger-two-bars/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/staffsinger-two-bars/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/staffsinger-two-bars/">
+<title>Dos compases bastan</title>
+<meta name="description" content="Una sola mirada con una cámara que tiembla no alcanza para leer una partitura. Así es como dos compases, leídos muchas veces y nota por nota, hicieron que funcionara.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/staffsinger-two-bars/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dos compases bastan">
+<meta property="og:description" content="Una sola mirada con una cámara que tiembla no alcanza para leer una partitura. Así es como dos compases, leídos muchas veces y nota por nota, hicieron que funcionara.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/staffsinger-two-bars/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/StaffSinger/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Dos compases bastan", "description": "Una sola mirada con una cámara que tiembla no alcanza para leer una partitura. Así es como dos compases, leídos muchas veces y nota por nota, hicieron que funcionara.", "datePublished": "2027-01-24", "dateModified": "2027-01-24", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/staffsinger-two-bars/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/StaffSinger/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "StaffSinger", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6779262832"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/staffsinger-two-bars/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/staffsinger-two-bars/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/staffsinger-two-bars/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/staffsinger-two-bars/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Dos compases bastan</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-24">24 de enero de 2027</time></p>
+<p>Tienes delante una línea de música que nunca has oído. Sabes dónde están las notas. Hasta puedes nombrarlas, despacio, con un dedo sobre el papel. Lo que no puedes es oírla, y en la habitación no hay piano.</p>
+<p><a href="https://m1zz.github.io/StaffSinger/en/?ct=blog-es">StaffSinger</a> es mi app de iPhone y iPad para ese momento. Pones las notas y ella las toca, para que puedas cantar encima. Desde su primer día, el 7 de junio de 2026, ha tenido exactamente dos compases. No puedes deslizar hasta un tercero, porque no existe.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-two-bars/img/app.png" alt="La pantalla de StaffSinger con dos compases de música sobre un teclado de piano" loading="lazy"><figcaption>La partitura entera. Dos compases y un teclado para llenarlos.</figcaption></figure>
+<p>Dos compases suena a un límite que alguien olvidó quitar. Esta es la historia de cómo acabó sosteniendo toda la función de la cámara.</p>
+<h2>Copiar es la parte aburrida</h2>
+<p>En la primera versión apretabas el pentagrama, arrastrabas hacia arriba o hacia abajo hasta oír la nota correcta y soltabas. Es una manera agradable de escribir una nota. Es una manera lenta de escribir doce cuando la página impresa está ahí mismo, al lado del teléfono.</p>
+<p>Un commit de septiembre lo dice sin rodeos: tener la partitura delante y aun así copiarla nota por nota es la mayor fricción. Para entonces llevaba con ese problema desde el segundo día.</p>
+<p>Mi primera respuesta no leía nada. Tomabas una foto, la recortabas a dos compases y quedaba flotando sobre la app como una guía translúcida mientras copiabas a mano. Al día siguiente añadí un botón que intentaba leer las notas de la foto. Sabía tres cosas: una cabeza rellena era una negra, una cabeza hueca con plica era una blanca y una cabeza hueca sola era una redonda. Las corcheas no estaban en la lista. Al terminar, la app te decía que el resultado era experimental y te pedía que lo corrigieras a mano.</p>
+<p>Quise ver lo malo que era en realidad. Así que para este artículo saqué del repositorio el lector de junio y el actual, dibujé dos compases de una melodía que probablemente conoces, los desenfoqué un poco y les di a los dos la misma imagen.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-two-bars/img/readers.png" alt="Una partitura borrosa de dos compases con la lectura de junio, una de doce bien, encima de la lectura actual, doce de doce bien" loading="lazy"><figcaption>La misma imagen pasada por los dos lectores. La partitura la dibujé yo para esta prueba. Una foto de teléfono saldría más sucia.</figcaption></figure>
+<p>El lector de junio sacó siete nombres de nota y se quedó sin sitio, porque había estirado las corcheas hasta hacerlas negras y había convertido una negra en blanca. Solo una de las doce tenía bien el nombre y también la duración. Con una copia perfectamente nítida de la imagen lo hizo peor: dijo que todas las cabezas eran blancas, y con cuatro de esas se llenan dos compases.</p>
+<p>Así siguió cinco meses.</p>
+<h2>Una mirada nunca basta</h2>
+<p>La noche del 15 de noviembre rehíce el lector. Ahora encuentra las cabezas de las notas desgastando la tinta hasta que solo quedan las partes gruesas. Cuenta las barras, así que conoce las corcheas y las semicorcheas. Se salta la letra que va bajo el pentagrama, y una duración equivocada en un compás ya no empuja de lado al siguiente.</p>
+<p>Con eso quedó bien para una imagen quieta y limpia. Un teléfono en la mano de alguien es otra cosa. Se inclina, se desenfoca y proyecta una sombra sobre la página. Para ver qué provoca eso, fabriqué una mano temblorosa de mentira: pequeñas inclinaciones, desenfoque, una sombra que cruza la página y algo de barrido lateral. En 2400 fotogramas, el lector actual acertó las doce notas más o menos en la mitad.</p>
+<p>Así que una sola foto es echarlo a cara o cruz. Lo que la salva es que una cámara puede volver a mirar.</p>
+<p>Esa misma noche la cámara dejó de esperar al disparador. Mantienes los dos compases dentro de un marco en la pantalla y la app lee unas cinco veces por segundo. El commit lo compara con una larga exposición: una mirada es débil, y muchas miradas se acumulan hasta formar una imagen. Si cinco de las últimas ocho lecturas eran iguales desde la primera nota hasta la última, la app se las creía.</p>
+<p>Solo puedo hacer eso porque son dos compases. Dos compases se pueden sostener lo bastante quietos, a un tamaño que al lector le gusta. El marco incluso te avisa cuando ve más de dos y te pide que te acerques.</p>
+<h2>Una nota cada vez</h2>
+<p>La regla de las cinco veces duró menos de un día. Tenía un punto débil, y era de los malos para una herramienta así.</p>
+<p>Pongamos que la cámara ve once notas perfectamente y no consigue decidirse con la cuarta. Una vez es un fa, luego un sol, luego un fa que dura el doble. Ahora cada lectura completa es distinta de la anterior. Nunca llegan cinco que coincidan, así que la app sigue esperando y no puede decirte por qué. Once notas buenas quedan retenidas por una.</p>
+<p>Al caer la tarde de ese día ya había cambiado la regla. Ahora las notas se asientan desde la izquierda, una a una. Cuando tres lecturas recientes coinciden en la primera nota, esa nota se pone azul en la página y la oyes. Entonces la app se ocupa de la segunda. Si pasan seis intentos y las lecturas siguen sin coincidir en una nota, la marca en rojo y sigue con las demás.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-two-bars/img/rules.png" alt="Ocho lecturas de los mismos dos compases con una nota que cambia cada vez. La regla antigua no da nada, la nueva da once notas y una roja" loading="lazy"><figcaption>Las dos reglas copiadas en un pequeño script y alimentadas con las mismas lecturas inventadas. Solo la cuarta nota es inestable.</figcaption></figure>
+<p>En una página fácil es más lenta. Doce notas necesitan al menos doce lecturas, porque solo puede asentarse una cada vez. Me parece un precio justo, y la espera se siente distinta cuando las notas van sonando una tras otra.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-two-bars/img/settle.gif" alt="Fotogramas temblorosos de una partitura, con notas que se asientan en azul una tras otra desde la izquierda" loading="lazy"><figcaption>El propio código de la app actual con 26 fotogramas temblorosos inventados. Solo 12 se leyeron bien del todo, y aun así las 12 notas se asientan.</figcaption></figure>
+<h2>Señalar el problema</h2>
+<p>La marca roja resultó ser la parte útil, y media hora después había construido una pantalla a su alrededor. Cuando se asienta la última nota, la imagen se congela con un nombre escrito junto a cada nota. Las rojas son aquellas en las que la app se rindió.</p>
+<p>Si una nota te parece mal, tócala y también se pone roja. Entonces puedes pedirle a la app que vuelva a leer solo las notas rojas, y el resto se queda como está. También puedes empezar de nuevo, o meterlo todo tal cual y corregirlo después.</p>
+<p>Eso solo funciona porque hay muy poco que mirar. En una página entera, comprobar cada cabeza con su etiqueta es una tarea pesada que la mayoría se saltaría. Con dos compases has terminado antes de decidir si te tomas la molestia.</p>
+<h2>Tararea la que está mal</h2>
+<p>Algunas notas seguirán estando mal cuando ya estén en la app. El lector no conoce los silencios, ni los acordes, ni un sostenido impreso delante de una nota. Así que el último paso es una persona corrigiendo una nota, y en eso había trabajado dos semanas antes de que la cámara mejorara.</p>
+<p>Eliges la nota y luego pulsas una tecla del pequeño piano. O mantienes pulsado un botón y tarareas. La app escucha en el propio teléfono, escribe encima de la nota que elegiste y pasa a la siguiente.</p>
+<p>Tararear tenía una trampa. Una melodía impresa suele estar más aguda que la voz de quien está en la habitación. Si tarareas un la grave (A) para corregir una nota de la parte alta del pentagrama, escribir exactamente lo que cantaste dejaría caer la nota dos octavas, muy por debajo de las líneas.</p>
+<figure><img src="https://m1zz.github.io/notes/staffsinger-two-bars/img/octave.png" alt="Una fila de teclas de piano con un A2 tarareado, una nota equivocada G4 y la nota corregida escrita como A4" loading="lazy"><figcaption>La regla de la app, con una voz grave. La nota equivocada le dice a qué la (A) te refieres.</figcaption></figure>
+<p>Así que la app toma de tu voz solo el nombre. La octava sale de la partitura: elige el la más cercano a la nota que estás corrigiendo. Si el lector falló por uno o dos grados, su error sigue siendo una buena pista de por dónde anda la respuesta correcta.</p>
+<p>Es la misma idea que la de las notas rojas, vista desde el otro lado. La mala suposición de la máquina todavía lleva algo útil, siempre que el trozo sea lo bastante pequeño como para que una persona lo mire y diga qué parte está mal.</p>
+<h2>Siguen siendo dos compases</h2>
+<p>Desde junio he añadido claves, silencios, tresillos y una segunda voz. El pentagrama nunca se alargó. Querría un lector mucho mejor antes de intentar una página entera, y me haría falta una respuesta para cómo la comprobarías.</p>
+<p>Mientras tanto, dos compases son una cantidad decente de música para aprender de una vez. Los oyes, los cantas y luego mueves el marco hacia adelante. <a href="https://m1zz.github.io/StaffSinger/en/?ct=blog-es">StaffSinger</a> es gratis para escribir y escuchar, y puedes probar la cámara unas cuantas veces antes de pagar por ella.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

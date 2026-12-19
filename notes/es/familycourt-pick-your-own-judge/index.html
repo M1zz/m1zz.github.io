@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/familycourt-pick-your-own-judge/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/familycourt-pick-your-own-judge/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/familycourt-pick-your-own-judge/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/familycourt-pick-your-own-judge/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/">
+<title>Se abre la sesión, en la cena</title>
+<meta name="description" content="Una pelea familiar se convierte en un juicio con guion, temporizador y mazo. Quien tiene la queja es quien elige al juez.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/familycourt-pick-your-own-judge/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Se abre la sesión, en la cena">
+<meta property="og:description" content="Una pelea familiar se convierte en un juicio con guion, temporizador y mazo. Quien tiene la queja es quien elige al juez.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/familycourt-pick-your-own-judge/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FamilyCourt/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Se abre la sesión, en la cena", "description": "Una pelea familiar se convierte en un juicio con guion, temporizador y mazo. Quien tiene la queja es quien elige al juez.", "datePublished": "2027-01-12", "dateModified": "2027-01-12", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/familycourt-pick-your-own-judge/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FamilyCourt/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Family Court", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790131247"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/familycourt-pick-your-own-judge/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/familycourt-pick-your-own-judge/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/familycourt-pick-your-own-judge/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Se abre la sesión, en la cena</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-12">12 de enero de 2027</time></p>
+<p>En un tribunal de verdad, la persona que presenta el caso no puede elegir al juez. Sería un escándalo. En el tribunal que hice para las familias, es lo primero que hacen.</p>
+<p>Escribes un título, como «Mi hermana no me da el control remoto». Dices quién eres y contra quién va. Luego eliges al juez entre los que quedan. Nadie tiene que aprobarlo. El caso tiene un número, y está esperando a que todos se sienten.</p>
+<p>La app es <a href="https://m1zz.github.io/FamilyCourt/en/?ct=blog-es">Family Court</a>. Convierte una pelea en casa en un juicio corto, con papeles que interpretar, un guion que leer y un mazo de madera que golpear. Quiero explicar esa regla tan rara sobre el juez, porque casi toda la app se deriva de ella, y después qué tuve que cambiar para que las personas a las que iba dirigida pudieran leer sus propias líneas.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/floor.gif" alt="Ocho pasos de un juicio civil, con la persona que tiene la palabra iluminada" loading="lazy"><figcaption>Los ocho pasos de un caso civil y los temporizadores reales de la app, acelerados. El dibujo es mío.</figcaption></figure>
+<h2>Nadie manda en este tribunal</h2>
+<p>La forma obvia de construir esto es poner al mando a uno de los padres. Mamá o papá montan el tribunal, reciben las quejas, reparten los papeles y dicen cuándo empieza.</p>
+<p>La nota que acompañaba a la primera versión, el 12 de julio, descarta eso antes de explicar nada más: no hay un responsable fijo. Los papeles pertenecen a un caso, no a una persona. Quien lo presenta decide quién más participa.</p>
+<p>Así, alguien pequeño puede iniciar un juicio sin pedirle permiso a nadie más grande. Un niño puede presentar un caso contra uno de sus padres. Un padre puede presentar uno contra un hijo. Si se trata de una norma de la casa que se ha incumplido, es un caso penal, y quien lo vio pasar se convierte en fiscal y tiene que decir qué norma.</p>
+<p>Funciona solo gracias a un límite. El juez no puede ser ninguna de las dos personas del caso. En cuanto las nombras, la app quita a las dos de la lista.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/judge.png" alt="Todos los casos posibles en una familia de cuatro, y quién podría juzgarlos" loading="lazy"><figcaption>La regla de la app, aplicada a cada pareja de una familia inventada de cuatro miembros.</figcaption></figure>
+<p>Mira la fila de abajo. Si papá tiene un caso contra mamá, el juez es uno de los hijos. Nada en la app se escribió para que ocurriera eso. Es lo que queda cuando a cuatro personas les quitas dos.</p>
+<p>Con tres personas solo queda una, así que la elección se hace sola. Con dos no se puede celebrar ningún juicio, y la app lo dice: hace falta un juez.</p>
+<h2>Un guion para no interrumpir</h2>
+<p>Cuando todos se han sentado, la app muestra un paso cada vez. Arriba está el nombre de la persona a la que le toca hablar. Debajo, lo que podría decir.</p>
+<p>El juez abre leyendo en voz alta el nombre del tribunal, el número del caso y el título, y les pide a todos que se sienten bien. El demandante tiene dos minutos para contar qué pasó, cómo se sintió y qué quiere. Luego el demandado tiene dos minutos, con una regla escrita en la pantalla: escucha hasta el final, no interrumpas. Se hacen preguntas el uno al otro. Alguien habla en favor del demandado. Los dos tienen una última palabra. El juez cierra los ojos diez segundos y piensa, y entonces cae el mazo.</p>
+<p>Toda esa ceremonia está ahí para sostener algo muy simple. Una persona habla y las demás esperan.</p>
+<p>El temporizador hace parte del trabajo. Al sumar los minutos para este artículo, me fijé en cómo se reparten.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/minutes.png" alt="Minutos del temporizador del juicio para cada parte" loading="lazy"><figcaption>Sumados a partir de los temporizadores del guion. En un caso penal el fiscal también lee la acusación y pide una sanción, y esos dos pasos no tienen temporizador.</figcaption></figure>
+<p>La persona acusada es la que más tiempo tiene en el reloj, en los dos tipos de juicio. Su defensor forma parte de eso. Antes de que empiece el juicio, el demandado puede elegir a alguien que lo ayude, entre quienes no estén ya en el caso. Si no hay nadie, el guion hace que hable por sí mismo. También le da una manera de empezar: esto tenía un motivo.</p>
+<h2>Palabras demasiado grandes para la sala</h2>
+<p>La primera versión tenía un solo vocabulario, y era el correcto. Demandante. Demandado. Acusación. Algunas palabras llevaban una breve explicación entre paréntesis.</p>
+<p>Unas doce horas después, esa misma noche, venían en tres tallas. En el nivel más sencillo, para niños en edad de preescolar, el juez es Referee (árbitro) y el demandante es Upset One (el que está disgustado). En el nivel más alto son Presiding Judge (juez presidente) y Closing Statement (alegato final), como en una sala de verdad.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/words.png" alt="Los mismos papeles y veredictos en tres niveles de vocabulario" loading="lazy"><figcaption>Texto tomado de la app. El juicio que hay debajo es el mismo.</figcaption></figure>
+<p>Parece un trabajo para buscar y reemplazar. En coreano no lo es, porque la palabrita que sigue a un sustantivo cambia según el último sonido del sustantivo. «El juez» lleva una terminación y «el árbitro» lleva otra. Cambia el sustantivo sin tocar la terminación, y cada frase del guion lleva un pequeño error, leído en voz alta por un niño que está aprendiendo a leer. Así que la app mira la última letra de cada palabra y elige la terminación que encaja.</p>
+<p>El resultado de un juicio no se guarda en ninguno de los tres. Se guarda una vez, en una forma estándar, y se traduce al mostrarlo. Si la familia sube de nivel, los veredictos antiguos suben con ella.</p>
+<p>El nombre de la app se encogió de la misma manera. Empezó como Our Family Court. El 16 de julio pasó a ser Bang Bang! Gavel Kids, y antes de que acabara ese día volvió a cambiar, a lo que alguien dice justo antes de necesitar un tribunal. En coreano la app se llama ahora «Eogulhaeyo». Significa «no es justo».</p>
+<h2>Para qué sirve una sanción</h2>
+<p>Un tribunal tiene que acabar en algún punto, y esa noche también tuve que decidir qué podía imponer el juez.</p>
+<p>Cuando presentas un caso penal, el formulario pregunta qué sanción quieres. El ejemplo que aparece en el campo es una semana sin videojuegos. Es lo que escribiría un fiscal enfadado, así que es un buen ejemplo. Pero el juez ve una lista distinta.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/penalties.png" alt="Seis tipos de sanción en el orden en que la app los sugiere" loading="lazy"><figcaption>El orden que usa la app, con un ejemplo de cada grupo.</figcaption></figure>
+<p>Hay seis grupos, y están ordenados según cuánto es probable que un niño aprenda de ellos. Reparar lo que rompiste va arriba del todo, porque está relacionado con lo que hiciste. Después viene cuidar los sentimientos de la otra persona. Una de las sugerencias es proponer una nueva norma de la casa a partir de lo ocurrido, lo que significa que quien perdió un caso puede acabar redactando la ley.</p>
+<p>Quitar los videojuegos y la tele va al final. La nota de al lado dice que sea por poco tiempo y que se use solo cuando no sirva nada más.</p>
+<p>En un caso civil, el juez también puede decidir que nadie ganó. Los dos ceden un poco, y el veredicto es que hagan las paces. Y si se fijó una promesa o una sanción, el caso no termina cuando el juez ha hablado. Se queda ahí, con un interruptor al lado, hasta que alguien la ha cumplido y acciona el interruptor. La quinta norma del código con el que empieza cada familia es que, cuando termina un juicio, sea cual sea el resultado, se abrazan y hacen las paces.</p>
+<h2>El golpe que llegó tarde</h2>
+<p>El mazo es el juguete que está en el centro de todo esto. Es un golpe grave, tres veces, y la app genera el sonido ella misma a partir de un tono descendente.</p>
+<p>Durante meses, golpearlo podía hacer que la app se congelara un instante. Antes de reproducir el sonido, le pedía el altavoz al teléfono y se quedaba inmóvil hasta recibir una respuesta. Normalmente eso es rápido. Si otra app estaba usando el sonido, o alguien acababa de desconectar los auriculares, no lo era, y toda la pantalla esperaba. Pasaba también cuando se acababa el tiempo, así que los dos momentos en que todos miraban el teléfono eran los dos en que podía atascarse.</p>
+<p>El 27 de noviembre aparté el sonido del camino. El teléfono vibra en tu mano al instante, la pantalla sigue adelante y el golpe llega cuando el altavoz está listo.</p>
+<p>También encontré una línea que yo había escrito para el juez, en el último paso, justo después de los diez segundos de silencio. Decía: cuando estés listo, pulsa Next (siguiente). El botón de ahí nunca se había llamado así. Dice que vas a dictar el veredicto. Desde el 7 de diciembre el guion le dice al juez que haga lo que haría un juez, que es golpear tres veces con el mazo.</p>
+<figure><img src="https://m1zz.github.io/notes/familycourt-pick-your-own-judge/img/app.png" alt="Presentar un caso, abrir el juicio y cumplir la promesa" loading="lazy"><figcaption>Family Court hoy, con una familia inventada.</figcaption></figure>
+<h2>Sentarse</h2>
+<p>El 14 de noviembre volví a maquetar la app para el iPad, y la nota de ese cambio dice para qué: un iPad en el centro de la mesa a la hora de cenar, para que todos puedan celebrar el juicio juntos. Un teléfono es de alguien. Algo que está plano entre los platos es más fácil de compartir.</p>
+<p>Los juicios, los veredictos, las promesas y los tres vocabularios son <a href="https://m1zz.github.io/FamilyCourt/en/?ct=blog-es">gratis en Family Court</a>, para una familia de hasta seis personas y un código con hasta doce normas. Los registros se quedan en tu dispositivo.</p>
+<p>Vas a necesitar a tres personas y algo que no sea justo. El juez ya está sentado a la mesa, y puede que todavía no lo sepa.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

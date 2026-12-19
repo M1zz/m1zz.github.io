@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<title>发车牌上几乎从不写你要下的那一站</title>
+<meta name="description" content="在日本，发车牌告诉你的是列车在哪里终止，而不是它停哪些站。我做了一个替你读牌子的应用，它的第一版却把人送错了方向。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="发车牌上几乎从不写你要下的那一站">
+<meta property="og:description" content="在日本，发车牌告诉你的是列车在哪里终止，而不是它停哪些站。我做了一个替你读牌子的应用，它的第一版却把人送错了方向。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JapanTransit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "发车牌上几乎从不写你要下的那一站", "description": "在日本，发车牌告诉你的是列车在哪里终止，而不是它停哪些站。我做了一个替你读牌子的应用，它的第一版却把人送错了方向。", "datePublished": "2027-01-20", "dateModified": "2027-01-20", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JapanTransit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Japan Transit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6827173470"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/" hreflang="es">Español</a></nav>
+<article>
+<h1>发车牌上几乎从不写你要下的那一站</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-20">2027年1月20日</time></p>
+<p>深夜，你在新宿站，要去八王子。发车牌上有三趟车。一趟写着高尾，一趟写着丰田，一趟写着青梅。没有一趟写着八王子。</p>
+<p>去高尾的那趟能把你送到。去丰田的那趟沿着对的线路往对的方向开，在你那一站的前一站就到头了。去青梅的那趟同样老老实实地沿着你的线路开到立川，然后拐上了另一条线。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/three-trains.gif" alt="新宿发车牌上的三趟车，以及它们各自真正的去向" loading="lazy"><figcaption>这几趟车取自我的一张测试用发车牌。线路和停靠站来自应用自己的线路数据。</figcaption></figure>
+<p>我在做 <a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-zh">Japan Transit</a>，一个 iPhone 应用，给在日本坐电车却看不懂发车牌的人用，也给看得懂却还是拿不准的人用。它能帮你查路线，不过这件事做得好的应用多得是。我想让它做的是站台上的那一段：你把镜头对准发车牌或者车头，它告诉你该不该上车。</p>
+<p>这听起来是个认字的活儿。结果发现，它主要是个得知道字里没写什么的活儿。</p>
+<h2>十趟里只有一趟</h2>
+<p>发车牌给你的是列车的种类和它的终点。只有你碰巧要坐到线路尽头的时候，你自己那一站才会出现在上面。</p>
+<p>为了写这篇文章，我数了数这种情况有多常见。应用里有85条线路。把所有只在一条线路上、从任意一站到另外任意一站的行程都算上，一共有24,604种。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/rides.png" alt="24,604种可能的行程里，只有2,360种在线路的最后一站结束" loading="lazy"><figcaption>这数的是可能的行程，不是有多少人这样坐。</figcaption></figure>
+<p>所以，如果你在发车牌上找自己的那一站，十次里有九次，你找的是一个不在那儿的东西。</p>
+<p>问题得倒过来问。先别管你的站。牌子上的那些名字里，哪些会带着你经过它？</p>
+<h2>可以上的名字清单</h2>
+<p>第一个能用的版本是10月21日拼出来的，有东京周边的20条线路。你选好一条路线，它就建两份站名清单。一份装着你要下的站和它后面的所有站，开往其中任何一站的车都可以上。另一份装着对你没用的地方，要么在你身后，要么到得太早。镜头读一行，应用在两份清单里找名字，你就得到绿色或红色。</p>
+<p>还有第二道检查，因为方向对了还不够。从涩谷开往和光市的车会经过北参道，可要是牌子上还写着急行，它就直接开过去了。所以应用还带着哪种车停哪些站的清单，85条线路里有29条存在需要留神的车种。</p>
+<p>这些清单得比应用本身伸得远得多。在日本，列车经常开出自己线路的尽头，接着在另一家公司的线路上继续跑。从涩谷出发的一趟各站停车，牌子上可能写着小手指，那是另一条铁路上很远的地方。如果应用从没听说过它，就没法告诉你，这个古怪的名字对只坐两站的人来说是一趟完全没问题的车。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/names.png" alt="应用里的线路数，和它必须认识的远方站名数" loading="lazy"><figcaption>根据这三个日期的数据统计。橙色横条是发车牌上会出现、应用却没有路线可达的终点。</figcaption></figure>
+<p>第一天晚上，它有20条线路，还有75个它没法带你去的地方的名字。</p>
+<h2>中途拐走的那趟车</h2>
+<p>然后出了这样一件事。你在新桥，要去西马込，浅草线的最后一站。这时来了一趟开往三崎口的普通车。</p>
+<p>10月21日的版本说：上车。</p>
+<p>我知道，因为我为这篇文章又跑了一遍。它错了。开往三崎口的车中途在泉岳寺离开浅草线，沿另一条铁路往南去了。西马込在另一条岔路上。</p>
+<p>我给那条线路做的清单里有一条备注，写着列车可能在泉岳寺离开，还列了它们的去向。我把那些名字归到了好的一边，因为它们是往前而不是往后。对在泉岳寺之前下车的人来说，它们确实是好的。对要过泉岳寺的人来说，它们是唯一一种一路上都感觉没错、其实错了的车。它甚至是沿着你的线路开到岔口的，停的也是你的那些站。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/verdicts.png" alt="应用的三个版本对同样几趟车给出的判断" loading="lazy"><figcaption>我用每个日期的代码和数据跑了同样的几行文字。空心的方框是这样一趟车：应用拒绝它是对的，给的理由却不是真的。</figcaption></figure>
+<p>修复是在10月26日做的，同时加了39条线路。现在应用会看岔口落在哪里。如果在你的站之前，那条岔路上的所有名字都进坏清单。如果你先下车，它们就留在好清单里。同一趟车对你可能是绿的，对你旁边的人却是红的，而这是对的。</p>
+<p>今天应用里的85条线路中，有18条存在这样的岔口。</p>
+<h2>结论对，理由错</h2>
+<p>看看那张图里唯一的空心方框。</p>
+<p>直到11月下旬，去丰田的那趟车得到的是红灯，这没错，还有一句“opposite direction”（反方向），这就是胡说了。它走的正是你的方向。它只是早一站就不走了。</p>
+<p>应用有两份清单，所以只有两种回答，坏清单上的一律叫反方向。如果你在站台上读到这句话，合情合理的做法是走到对面去。那你可就真的坐反了。理由是假的红灯，害处可以和假的绿灯一样大。</p>
+<p>11月21日，这类车有了自己的回答：它到不了那么远。读到这句话的人会留在同一个站台上等下一趟车，这正是他们该做的。</p>
+<h2>我画的15张发车牌</h2>
+<p>人不在站台上，这样的东西怎么测试？</p>
+<p>11月21日，我写了一个画发车牌的脚本，一共15张图，每张都有已知的正确答案。有你能坐的快车，有你不能坐的快车，有提前到头的，有中途拐走的，还有环线，唯一的线索是一个表示它往哪边绕的词。这些图要经过和镜头所用相同的文字识别，答案必须对得上。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/boards.png" alt="其中三张测试用发车牌和应用的回答" loading="lazy"><figcaption>15张里的三张。前两张是同一条线路：先是一趟挂着陌生名字的各站停车，再是一趟挂着熟悉名字的急行。</figcaption></figure>
+<p>我把什么东西弄坏的时候，它们很能逮住我。可它们也干净、端正、光线均匀，而且是写代码的同一个人画的。我的待办清单里，排在第一条的仍然是去真正的车站试试镜头。</p>
+<h2>赶在车来之前拿出来</h2>
+<p>起初，镜头是个你得专门去的地方。你打开路线，找到按钮，按下去。在站台上，拎着包，车正在进站，这步骤太多了。</p>
+<p>到11月底，它一步步靠近了。它成了分步导览的一部分，你等车的时候就已经开在屏幕上。后来摇一摇手机就能把它调出来，对准的是你该坐的那趟车。回答还会以震动的方式传来，可以上是一种，不可以是另一种，这样你的眼睛可以一直盯着车。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/app.png" alt="查找地点、选择路线，以及要找的站牌" loading="lazy"><figcaption>今天的 Japan Transit。深色面板上显示的文字和站台标牌上写的一样。</figcaption></figure>
+<p>路线画面会在你出发之前，更安静地把同样的事做一遍。它画出线路，标出你的站，再用你会在发车牌上看到的写法，列出可以上的名字和不可以上的名字。</p>
+<p>说到底，这份清单才是应用。镜头只是在清单里快速查东西的办法。</p>
+<p><a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-zh">Japan Transit 是免费的</a>，而且不联网也能用，因为85条线路全都存在手机里。挑一个你想去的地方，看看它说可以上的那些名字。其中大多数都不是你要去的地方。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

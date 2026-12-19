@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<title>내 책상에서만 울리던 초인종</title>
+<meta name="description" content="만드는 동안에는 누르는 족족 울렸다. 사람들이 받아 가는 앱에서는 한 번도 빠짐없이 거절당했고, 화면은 인터넷 탓을 했다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="내 책상에서만 울리던 초인종">
+<meta property="og:description" content="만드는 동안에는 누르는 족족 울렸다. 사람들이 받아 가는 앱에서는 한 번도 빠짐없이 거절당했고, 화면은 인터넷 탓을 했다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FindMe/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "내 책상에서만 울리던 초인종", "description": "만드는 동안에는 누르는 족족 울렸다. 사람들이 받아 가는 앱에서는 한 번도 빠짐없이 거절당했고, 화면은 인터넷 탓을 했다.", "datePublished": "2027-01-10", "dateModified": "2027-01-10", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FindMe/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "RingRong", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758373947"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/" hreflang="es">Español</a></nav>
+<article>
+<h1>내 책상에서만 울리던 초인종</h1>
+<p class="meta">글 Leeo · <time datetime="2027-01-10">2027년 1월 10일</time></p>
+<p>초인종을 눌렀는데 아무도 안 나오면 집에 없나 보다 합니다. 조금 기다리다 한 번 더 누르고 돌아섭니다. 초인종이 고장 났을 거라고는 생각하지 않습니다. 안에 있는 사람도 누가 왔다 갔는지 모릅니다.</p>
+<p>고장 난 초인종만큼 조용한 고장도 드뭅니다. 문 양쪽 어디에도 고장을 알릴 사람이 없습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/FindMe/ko/?ct=blog-ko">링롱</a>을 만듭니다. 인쇄해서 붙이는 초인종입니다. 집이나 사무실, 연구실 문에 QR을 붙여 두면 방문자가 iPhone으로 비추고, 아무것도 설치하지 않아도 작은 화면이 열려 단추를 누릅니다. 주인이 어디에 있든 폰이 띵똥 하고 울리고, "지금 나갈게요"나 "30분 후에 가능해요" 같은 답장을 보낼 수 있습니다.</p>
+<p>12월 첫날에 앱을 이 단추 중심으로 새로 짰습니다. 그리고 12월 4일, 앱스토어 앱에서는 띵똥이 전부 실패한다는 커밋을 적었습니다.</p>
+<h2>이름이 같은 두 서버</h2>
+<p>띵똥이 방문자의 폰에서 주인의 폰으로 가려면 서버를 거쳐야 합니다. 저는 애플의 CloudKit을 쓰는데, 이 서버는 두 벌입니다. 하나는 마음껏 어질러도 되는 개발용, 하나는 진짜로 쓰는 운영용입니다.</p>
+<p>어느 쪽과 이야기할지는 앱이 알아서 고릅니다. 제 컴퓨터에서 돌린 앱은 개발용 서버로, 앱스토어에서 받은 앱은 운영 서버로 갑니다. 좋은 방식입니다. 다만 제가 하루 종일 누르는 앱과 여러분이 누르는 앱은 같은 서버와 말을 나눠 본 적이 없는 셈입니다.</p>
+<p>서버가 아무 띵똥이나 받아 주지도 않습니다. 요청마다 서버의 명단에 있는 ID를 내밀어야 합니다. 제 것은 개발용 명단에만 있었습니다. 운영 명단에는 올린 적이 없었고, 올리더라도 두 서버가 주는 ID는 서로 다릅니다. 앱에는 ID가 하나만 적혀 있었고, 양쪽에 그것을 내밀고 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ko/two-servers.gif" alt="개발용 앱과 앱스토어 앱이 보낸 똑같은 띵똥" loading="lazy"><figcaption>12월 4일 전의 규칙을 그린 그림입니다. 두 줄의 차이는 어느 서버에 물었는가뿐입니다.</figcaption></figure>
+<p>그래서 제 책상에서는 통과, 띵똥. 앱스토어 앱에서는 401. 웹에서 "누구신지 모르겠는데요"를 뜻하는 숫자입니다. 몇 번이 실패한 것도, 와이파이가 나쁠 때만 실패한 것도 아니었습니다. 전부였습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ko/ids.png" alt="고치기 전과 후, 어느 앱이 어느 서버에 어떤 ID를 내밀었나" loading="lazy"><figcaption>운영 서버에도 등록하고, 앱마다 그 서버의 ID를 내밀게 한 것이 고친 전부입니다.</figcaption></figure>
+<p>고치는 데는 등록 한 번과 코드 몇 줄이면 됐습니다. 이제 그 위에는 개발용 ID로 운영에 보내면 어떻게 되는지 적은 주석이 있습니다.</p>
+<h2>새로 생긴 잘못이 아니었다</h2>
+<p>앱을 새로 짜다가 한 실수처럼 보입니다. 그런데 이 글을 쓰려고 기록을 거슬러 올라가 보니, 어긋남은 2월 8일에 이미 있었습니다.</p>
+<p>띵똥을 보내는 방식을 바꾼 날입니다. 그 전 방식은 방문자에게 요구하는 것이 더 있었고, 저는 iCloud에 로그인하지 않은 사람도 누를 수 있기를 바랐습니다. 새 방식은 그것을 해냈습니다. 같은 커밋에서 두 서버를 나눠 쓰기 시작했고, ID는 하나만 적었습니다.</p>
+<p>12월에 눈에 보이는 것은 거의 다 바꾸면서도 그 한 줄은 그대로 들고 왔습니다.</p>
+<h2>방문자가 들은 말</h2>
+<p>띵똥이 전부 실패했다면 누군가는 알아챘어야 합니다. 그래서 띵똥이 안 갔을 때 버전마다 화면에 뭐라고 했는지 찾아봤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ko/messages.png" alt="세 가지 상황에서 세 버전이 방문자에게 한 말" loading="lazy"><figcaption>각 버전의 코드에서 읽은 것입니다. 문구는 줄였습니다.</figcaption></figure>
+<p>1월의 첫 버전이 가장 나쁩니다. 방문자가 화면을 열면 바로 주인에게 알리고, 알림을 보냈다는 띠를 띄웠습니다. 갔을 때도 띄웠고, 인터넷이 없을 때도 띄웠고, 서버가 거절했을 때도 띄웠습니다. 코드는 실패를 알고 있었습니다. 개발자만 볼 수 있는 기록에 실패했다고 한 줄 적어 두었으니까요. 그러고는 방문자에게 다 됐다고 했습니다.</p>
+<p>2월 버전이 이것을 고쳤습니다. 전송에 실패하면 실패했다고 말했습니다.</p>
+<p>12월 버전은 더 친절하려고 했습니다. "호출하지 못했어요. 네트워크 연결을 확인하고 다시 눌러주세요." 웬만한 실패에는 맞는 말입니다. 이번에는 문 앞에 선 사람에게 멀쩡한 와이파이를 들여다보게 하고, 절대로 될 리 없는 단추를 또 누르게 했습니다. 차라리 두루뭉술한 말이 사실에 더 가까웠을 겁니다.</p>
+<p>이 문장은 지금도 앱에 있습니다. 거절당하던 원인은 사라졌지만, 어떤 실패든 같은 말을 하는 것은 그대로입니다.</p>
+<h2>주인이 들은 말</h2>
+<p>주인 쪽은 평온했습니다. 지나치게 평온했습니다.</p>
+<p>새로 짠 앱의 첫 화면에는 "초인종이 켜져 있어요"라는 카드가 있습니다. 보기 좋으라고 둔 카드가 아니라 실제로 확인하고 하는 말입니다. 알림이 허용돼 있는지, iCloud에 로그인했는지, 내게 온 띵똥을 전해 달라고 서버에 부탁해 두었는지를 봅니다. 하나라도 빠지면 무엇이 빠졌는지 알려 줍니다.</p>
+<p>셋 다 주인이 들을 수 있는가에 대한 것입니다. 누가 누를 수 있는가는 없습니다. 방문자의 단추는 주인의 폰과 다른 문으로 서버에 들어가는데, 카드는 그 문을 쳐다보지 않습니다.</p>
+<p>설정에는 시험 삼아 울려 보는 단추도 있었습니다. 방문자의 띵똥과 똑같은 길로 보내니 방향은 맞았습니다. 앱스토어에서 받은 앱에서 눌렀다면 실패했을 것이고, "보내지 못했어요. 네트워크 연결을 확인해주세요."라고 했을 겁니다. 절반은 맞는 말입니다. 제 책상에서는 통과했습니다.</p>
+<p>약한 곳이 하나 더 있었습니다. 서버가 띵똥을 받아 주면 단추는 보냈으니 곧 울린다고 했습니다. 정말 울리는지는 기다려 보지 않았습니다. 안 울렸을 때 그것을 알 수 있는 건 폰을 들고 앉아서 "곧"이 얼마나 되는지 가늠하는 주인뿐이었습니다.</p>
+<h2>소리가 날 때까지 기다리기</h2>
+<p>12월 10일에 그 단추를 다시 만들었습니다.</p>
+<p>먼저 카드가 보던 세 가지를 살피고, 고칠 수 있는 것은 고칩니다. 그다음 방문자의 길로 띵똥을 보냅니다. 그러고는 방금 보낸 바로 그 띵똥이 손에 든 폰으로 돌아올 때까지 최대 20초를 기다립니다. 돌아온 다음에야 잘 된다고 말합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ko/check.png" alt="점검마다 띵똥의 길을 어디까지 봤나" loading="lazy"><figcaption>카드는 자기가 본 것에 대해서는 틀린 적이 없습니다. 절반에서 멈췄을 뿐입니다.</figcaption></figure>
+<p>끝나는 길은 이제 넷이고 저마다 다른 말을 합니다. 받을 준비가 덜 됐다. 보내지 못했다. 보냈지만 20초 안에 오지 않았으니 집중 모드와 알림 설정을 보라. 그리고, 잘 도착했고 문 앞에서 눌러도 똑같이 울린다.</p>
+<p>전에는 시험 띵똥에 시험이라고 적혀 있었습니다. 이제는 내 초인종의 이름을 달고 진짜와 똑같은 모습으로 옵니다. 진짜와 다르게 생긴 시험은 어딘가에서 다른 길로 왔다는 뜻이기도 하니까요.</p>
+<p>도착을 들여다보다 보니 어떻게 도착하는지도 보게 됐습니다. 띵똥을 보낼 때마다, 앱을 뒤에서 깨워 방문 기록을 적게 해 달라는 부탁을 함께 싣고 있었습니다. 그런 부탁이 실린 알림은 낮은 순위로 보내져 늦거나 소리 없이 올 수 있습니다. 초인종이 늦게 울리면 안 울린 것과 같습니다. 그래서 부탁을 뺐습니다. 앱을 보고 있지 않았다면 방문 기록은 다음에 앱을 열 때 채워집니다.</p>
+<h2>여기서는 눌러 볼 수 없는 것</h2>
+<p>12월 16일에는 실제 iPhone에서 긴 점검을 돌렸습니다. 초인종 만들기도 됐고, 시험 띵똥도 폰으로 제대로 돌아왔습니다.</p>
+<p>그래도 보고서는 확인하지 못한 것의 목록으로 끝나고, 그 첫 줄은 이렇습니다. 앱이 없는 다른 iPhone을 가져온다. 문에 붙은 QR을 찍는다. 단추를 누른다. 처음 폰이 울리는지 본다.</p>
+<p>이 앱이 하는 일 전부가 그 네 줄인데, 폰 한 대로 돌리는 점검은 그것을 증명하지 못합니다. 폰 두 대와 사람 하나, 그리고 여러분이 받은 곳에서 똑같이 받은 앱이 있어야 합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ko/app.png" alt="지금의 링롱: 방문자가 누르는 단추와 주인의 기록" loading="lazy"><figcaption>지금의 앱이고 이름은 예시입니다. 초록 종이 있는 카드가 이야기 속의 그 카드입니다.</figcaption></figure>
+<p>"된다"는 말에는 낱말 하나가 빠져 있습니다. 여기서는 된다. 2월 버전도 여기서는 됐고, 열 달 가까이 여기서만 됐습니다.</p>
+<p><a href="https://m1zz.github.io/FindMe/ko/?ct=blog-ko">링롱은 무료입니다</a>. 문에 QR을 붙였다면 설정에서 점검을 한 번 돌려 보세요. 그다음에는 친구 폰을 빌려서 우리 집 초인종을 눌러 보세요.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

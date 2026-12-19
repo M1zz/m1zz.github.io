@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<title>もう知っている数字から聞く</title>
+<meta name="description" content="お店のオーナー向けの私のアプリは費用をひとつずつ聞いていたので、苦しい飲食店にお金持ちだと告げていました。おおよその合計を先に聞くようにしたら、答えがまともになりました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="もう知っている数字から聞く">
+<meta property="og:description" content="お店のオーナー向けの私のアプリは費用をひとつずつ聞いていたので、苦しい飲食店にお金持ちだと告げていました。おおよその合計を先に聞くようにしたら、答えがまともになりました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/OwnerProfit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "もう知っている数字から聞く", "description": "お店のオーナー向けの私のアプリは費用をひとつずつ聞いていたので、苦しい飲食店にお金持ちだと告げていました。おおよその合計を先に聞くようにしたら、答えがまともになりました。", "datePublished": "2027-01-29", "dateModified": "2027-01-29", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/OwnerProfit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Shop Check", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6843874174"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/" hreflang="es">Español</a></nav>
+<article>
+<h1>もう知っている数字から聞く</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-29">2027年1月29日</time></p>
+<p>月に2,600万ウォン分の料理を売る小さな飲食店を思い浮かべてください。私のアプリの最初のバージョンは、それを見てオーナーに、今月のあなたの給料は2,600万ウォンですと告げていました。</p>
+<p>計算のバグではありません。給料は売上から費用を引いたもので、費用はまだ何も入力されていませんでした。だからアプリは2,600万から何も引かず、その結果をいちばん大きな文字で見せたのです。</p>
+<p>アプリの名前は<a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-ja">Shop Check</a>で、言いたいことはその正反対です。売上は利益ではありません。一日じゅう忙しくても、オーナーの手元に残るのが最低賃金より少ないことはあります。その金額を月あたりと1時間あたりで見せるのがこのアプリです。帳簿をつけるためのものではありません。月に一度くらい開いて、商売が大丈夫かどうかを見るためのものです。</p>
+<p>最初の答えがでたらめにならないようにするのに、1日かかりました。変えたのは質問の順番です。</p>
+<h2>空欄はすべてゼロ扱いだった</h2>
+<p>12月5日の最初のバージョンでは、費用は6行のリストでした。材料、人、場所、手数料、税金、そのほか全部です。ひとつずつ開いて、払った額を入力します。アプリはそれを足し合わせ、売上から引き、残りをあなたの給料と呼びました。</p>
+<p>6つすべてが埋まれば、それで正しくなります。それまでは間違っていて、しかもいつも同じ方向に間違います。まだ入力していない費用が、存在しない費用として扱われるからです。フォームが空いているほど、お金持ちに見えます。</p>
+<p>これは、アプリのスクリーンショットに使っているサンプルの店です。左が最初のバージョンのルール。右がいまのアプリのルールで、同じ6つの費用を同じ順番で入れています。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/fill.gif" alt="6つの費用をひとつずつ入力していくときの、2つのバージョンのアプリ" loading="lazy"><figcaption>どちらのルールもアプリのコードから写し、同じ架空の店で動かしました。左のバーの灰色の部分は、最初のバージョンが一度も触れなかったお金です。</figcaption></figure>
+<p>左では、給料は2,600万ウォンから始まり、1行ごとに下がっていきます。材料を入れると1,620万。6つのうち3つを入れてもまだ900万ウォンで、これならとても良い月です。数字が意味を持つのは最後の行にたどり着いてからなのに、画面のどこにもそうは書いてありませんでした。</p>
+<p>行き着く先も見てください。すべての欄を埋めると、左は290万ウォン、右は200万ウォンと言います。その差の90万ウォンは、毎月出ていくのに、オーナーが名前を挙げられるどの行にも当てはまらないお金です。最初のバージョンにはそれを見せる方法がありませんでした。教えられたことしか知らなかったからです。</p>
+<h2>人は内訳より先に合計を知っている</h2>
+<p>この前の休暇にいくら使ったかと人に聞けば、たぶん答えが返ってきます。切りのいい数字で、だいたい合っています。それを食事とタクシーとチケットに分けてと頼むと、しばらく時間がかかります。</p>
+<p>お店も似ています。売上の数字はカード端末に出ています。ひと月に口座からいくら出ていったかは、オーナーなら少なくとも見当はつきます。そのうち野菜がいくらだったかは、ずっと難しい質問です。そして私のリストは、難しいほうから始まっていました。</p>
+<p>そこで12月6日、アプリの最初の画面の上のほうに、「Start with the totals」（まず合計から）という新しい区画ができました。欄は2つ、月の売上と月の費用で、その下に、おおよその数字でかまいませんという1行があります。</p>
+<p>2,600万と2,400万を入力すれば、給料は200万ウォンです。数字2つで出た答えです。見当が粗いぶんだけ粗い答えですが、見当違いの場所にはいません。最初のバージョンは、ほぼすべての行を埋めてやっとその近くまで来ました。</p>
+<p>そこから先、細かい項目を埋めることの役目が変わります。材料費を入れても給料は動きません。動くのは、わかっている費用とわからない費用の境目です。最初は2,400万ウォンがまるごと不明です。材料、人、場所を入れると、700万が残ります。思いつくものを全部入れても、サンプルの店には名前のない90万ウォンがまだ残ります。</p>
+<p>この数字には専用の色があります。アプリはそれをオレンジで示し、説明のつかない支出こそがお金の漏れている場所です、と言います。</p>
+<h2>ルールはもう中にあった</h2>
+<p>おかしなことに、これに必要だったコードはごくわずかでした。見当の数字を取っておく方法を、最初のバージョンはすでに知っていたのです。</p>
+<p>材料に金額を入力して、あとからそれを肉、野菜、調味料に分けても、アプリは最初の金額を持ち続けていました。分けたものを合計し、最初の見当と比べ、その差を未分類として見せていました。同じ考え方が初日から、リストのすべての欄で動いていたわけです。</p>
+<p>できなかったのは、費用全体についてだけでした。見当の数字が保存されるのは欄を分けた瞬間で、私は費用を最初から6つに分けた状態で出していました。いちばん上に、見当を入力する空の欄があったことは一度もありません。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/one-level-down.png" alt="最初のバージョンでは、材料は見当を取っておけたのに、費用の合計は取っておけなかった" loading="lazy"><figcaption>1階層ずれていた最初のバージョンのルール。見当がいちばん役に立つ場所だけが、見当を入れられない場所でした。</figcaption></figure>
+<p>アプリは別の場所で、勘の数字を尋ねてさえいました。基本設定の下に、自分ではいくら持ち帰っていると思うかを入れる欄があり、あとで結果と比べられるようになっていました。これから計算してあげるただひとつのものについては見当を欲しがり、計算に必要なものについての見当は置き場所がなかったのです。</p>
+<p>変更は、計算をする部分の20行ほどでした。欄の中に何もなければ、入力した数字がそのまま金額です。すでに内訳があれば、入力した数字は全体についての見当として取っておかれ、内訳はそれと比べられます。</p>
+<h2>見当が外れていたら</h2>
+<p>おおよその合計には、当然の疑問がついてきます。低すぎたらどうなるのか。</p>
+<p>サンプルの店のオーナーが、2,400万ではなく2,000万ウォンと見積もったとします。アプリはまず給料を600万ウォンと表示します。甘すぎる数字です。費用を入れていっても、しばらくは何も変わりません。まだ見当の範囲に収まっているからです。そこへ手数料が入り、行の合計が2,125万ウォンになると、その見当はもうありえなくなります。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/wrong-guess.png" alt="費用を入れるたびの月の給料。最初のバージョンと、2通りの見当の場合" loading="lazy"><figcaption>同じ6つの費用を3通りに動かしたものです。行の合計が見当を超えると、アプリは行のほうを採ります。</figcaption></figure>
+<p>そこからアプリは行のほうを信じます。中の項目の合計が入力した合計より大きいと伝え、大きいほうの数字で計算し、給料もそれに合わせて下がります。低い見当は、最初のバージョンが行き着いたのと同じ290万ウォンで終わります。つまり、低く見積もっても、見積もらない場合より悪くなることはありません。2,600万ではなく600万ウォンから始まるというだけです。高く見積もりすぎた場合、余った分はオレンジ色の不明の山に積まれていて、そこで疑ってみることができます。</p>
+<p>そして6つのうちのどれかがまったくわからないなら、そのためのボタンがあります。その行をあなたの業種のおおよその平均で埋め、疑問符をつけるので、あなたが入力したものになりすますことはありません。</p>
+<h2>すべてを月単位で知っているわけではない</h2>
+<p>アプリは最初の画面に合計の欄を載せて、12月9日にApp Storeに出ました。その2日後、同じ間違いをもっと小さな場所でもう一度直しました。</p>
+<p>どの欄も月あたりの金額を求めていました。けれどもオーブンの代金を月ごとに払う人はいませんし、保険は1年分がまとめて請求されることがよくあります。夜に店を閉めるときに目にするのは1日の売上です。そのどれについても、オーナーは数字を知っていたのに、アプリは別の数字を聞いていたのです。</p>
+<p>いまは行ごとに、どの単位で知っているかを選べます。1日あたり、月あたり、年あたり、または一度きりの支払い。換算はアプリがします。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/units.png" alt="オーナーが知っている単位で入れた4つの金額と、月あたりに直した金額" loading="lazy"><figcaption>韓国ウォンの架空の金額を、アプリの換算にかけたものです。日数は、週に何日働くと答えたかで決まり、ここでは6日です。</figcaption></figure>
+<p>よくあるうっかりにも対応しています。月の欄に1日の売上を入力してしまってから気づいた場合、単位を「per day」（1日あたり）に切り替えれば、数字は入力したまま残ります。変わるのは意味だけです。あなたはアプリに本当のことを伝えたのですから、同じことを二度言わせるべきではありません。</p>
+<h2>2つの数字</h2>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/app.png" alt="合計の入った結果画面と、わかっている分とわからない分に分かれた費用画面" loading="lazy"><figcaption>アプリに入れたサンプルの店です。月286時間働くと、200万ウォンは時給6,993ウォンにあたり、韓国の最低賃金10,320ウォンを下回ります。</figcaption></figure>
+<p>細かい項目から始まるフォームは作りやすいものです。計算がその順番で進むからです。内訳が先で、合計があと。スマホを手にしている人は、その逆です。合計はだいたいわかっていて、内訳のほうを手伝ってほしいのです。</p>
+<p><a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-ja">Shop Checkは無料です</a>。アカウントは不要で、入力した数字は端末の中にとどまります。計算は韓国ウォンで行い、韓国の最低賃金を使います。これを書いている時点でストアにあるバージョンは韓国語で、この文章の画像にある英語版はもう完成していて、次のアップデートで出ます。お店をやっているなら、最初の2つの質問にはお湯が沸く前に答えられるでしょう。面白いのはその次の質問です。残りはどこへ行ったのでしょうか。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

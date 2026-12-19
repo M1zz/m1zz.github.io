@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<title>El panel de salidas casi nunca nombra tu parada</title>
+<meta name="description" content="En Japón, un panel te dice dónde termina el tren, no dónde para. Hice una app que lo lee por ti, y su primera versión mandaba a la gente en la dirección equivocada.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El panel de salidas casi nunca nombra tu parada">
+<meta property="og:description" content="En Japón, un panel te dice dónde termina el tren, no dónde para. Hice una app que lo lee por ti, y su primera versión mandaba a la gente en la dirección equivocada.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JapanTransit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "El panel de salidas casi nunca nombra tu parada", "description": "En Japón, un panel te dice dónde termina el tren, no dónde para. Hice una app que lo lee por ti, y su primera versión mandaba a la gente en la dirección equivocada.", "datePublished": "2027-01-20", "dateModified": "2027-01-20", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JapanTransit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Japan Transit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6827173470"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>El panel de salidas casi nunca nombra tu parada</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-20">20 de enero de 2027</time></p>
+<p>Estás en la estación de Shinjuku, ya entrada la noche, y vas a Hachioji. En el panel hay tres trenes. Uno dice Takao, otro dice Toyoda y otro dice Ome. Ninguno dice Hachioji.</p>
+<p>El tren a Takao te lleva. El de Toyoda va en la dirección correcta por la línea correcta y termina una parada antes de la tuya. El de Ome sigue tu línea con la misma fidelidad hasta Tachikawa, y ahí se desvía por otra.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/three-trains.gif" alt="Tres trenes en un panel de Shinjuku y adónde va de verdad cada uno" loading="lazy"><figcaption>Los trenes son de uno de mis paneles de prueba. La ruta y las paradas salen de los datos de líneas de la propia app.</figcaption></figure>
+<p>Hago <a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-es">Japan Transit</a>, una app para iPhone pensada para quien viaja en tren por Japón y no sabe leer el panel, o sabe leerlo y aun así no se aclara. Te busca una ruta, pero eso ya lo hacen bien muchas apps. Lo que yo quería que hiciera es la parte que ocurre en el andén: apuntas la cámara al panel o al frontal del tren, y te dice si debes subir.</p>
+<p>Suena a un trabajo de leer letras. Resultó ser, sobre todo, un trabajo de saber lo que las letras se callan.</p>
+<h2>Un viaje de cada diez</h2>
+<p>Un panel te da el tipo de tren y el lugar donde termina. Tu parada solo aparece ahí arriba si da la casualidad de que vas hasta el final de la línea.</p>
+<p>Para este artículo conté con qué frecuencia pasa eso. La app tiene 85 líneas. Si tomas todos los viajes posibles que no salen de una sola línea, de cualquier estación a cualquier otra, hay 24 604.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/rides.png" alt="De 24 604 viajes posibles, solo 2360 terminan en la última parada de una línea" loading="lazy"><figcaption>Es un recuento de viajes posibles, no de cuánta gente los hace.</figcaption></figure>
+<p>Así que, si buscas tu estación en el panel, nueve de cada diez veces estás buscando algo que no está.</p>
+<p>Hay que darle la vuelta a la pregunta. Olvídate de tu parada. ¿Cuáles de los nombres que hay ahí arriba te llevarían a través de ella?</p>
+<h2>La lista de nombres buenos</h2>
+<p>La primera versión que funcionaba quedó lista el 21 de octubre, con 20 líneas de los alrededores de Tokio. Cuando eliges una ruta, construye dos listas de nombres de estaciones. Una contiene tu parada y todo lo que hay más allá, y un tren que vaya a cualquiera de esos sitios te sirve. La otra contiene los sitios que no te sirven, los que quedan detrás de ti o demasiado pronto. La cámara lee una fila, la app busca un nombre de cualquiera de las dos listas, y te sale verde o rojo.</p>
+<p>Hay una segunda comprobación, porque la dirección correcta no basta. Un tren a Wakoshi desde Shibuya pasa por Kita-sando, salvo que el panel diga también exprés, en cuyo caso pasa de largo. Así que la app lleva listas de qué tipos paran dónde, y 29 de las 85 líneas tienen algún tipo con el que hay que tener cuidado.</p>
+<p>Las listas tienen que llegar mucho más lejos que la app. En Japón es frecuente que un tren se salga por el final de su propia línea y continúe por la de otra compañía. Un tren local desde Shibuya puede decir Kotesashi, que queda muy lejos, en otro ferrocarril. Si la app nunca ha oído ese nombre, no puede decirte que ese nombre raro es un tren perfectamente válido para ir a un sitio que está a dos paradas.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/names.png" alt="El número de líneas de la app y el número de nombres lejanos que tiene que conocer" loading="lazy"><figcaption>Contado a partir de los datos de esas tres fechas. Las barras naranjas son destinos que aparecen en los paneles y a los que la app no tiene ruta.</figcaption></figure>
+<p>Aquella primera noche tenía 20 líneas, y 75 nombres de sitios a los que no podía llevarte.</p>
+<h2>El tren que se desvía</h2>
+<p>Y luego estaba esto. Estás en Shimbashi y vas a Nishi-Magome, la última parada de la línea Asakusa. Llega un tren local con destino a Misakiguchi.</p>
+<p>La versión del 21 de octubre dice: sube.</p>
+<p>Lo sé porque volví a ejecutarla para este artículo. Está mal. Los trenes a Misakiguchi dejan la línea Asakusa a medio camino, en Sengakuji, y se van hacia el sur por otro ferrocarril. Nishi-Magome está en el otro ramal.</p>
+<p>Mi lista de esa línea tenía una nota que decía que los trenes pueden salirse en Sengakuji, con los nombres de los sitios a los que van. Yo había archivado esos nombres como buenos, porque van hacia delante y no hacia atrás. Para alguien que baja antes de Sengakuji, son buenos. Para alguien que sigue más allá, son la única clase de tren que parece correcta todo el camino y no lo es. Incluso llega hasta la bifurcación por tu línea, parando en tus estaciones.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/verdicts.png" alt="Lo que dijeron tres versiones de la app sobre los mismos trenes" loading="lazy"><figcaption>Ejecuté el código y los datos de cada fecha sobre las mismas filas de texto. El recuadro vacío es un tren que la app hacía bien en rechazar, por un motivo que no era cierto.</figcaption></figure>
+<p>El arreglo llegó el 26 de octubre, junto con 39 líneas más. Ahora la app mira dónde cae la bifurcación. Si está antes de tu parada, todos los nombres de ese ramal van a la lista mala. Si tú bajas antes, se quedan en la buena. El mismo tren puede ser verde para ti y rojo para la persona que tienes al lado, y eso es lo correcto.</p>
+<p>De las 85 líneas que tiene hoy la app, 18 tienen una bifurcación así.</p>
+<h2>No, pero por el motivo equivocado</h2>
+<p>Fíjate en el único recuadro vacío de ese gráfico.</p>
+<p>Hasta finales de noviembre, el tren a Toyoda recibía una luz roja, que es lo correcto, y las palabras «opposite direction» (dirección contraria), que es un disparate. Va exactamente hacia donde vas tú. Solo que se rinde una parada antes.</p>
+<p>La app tenía dos listas, así que tenía dos respuestas, y a todo lo que estaba en la lista mala lo llamaba dirección contraria. Si lees eso en un andén, lo sensato es cruzar al otro lado. Entonces sí que irías en la dirección equivocada. Una luz roja con un motivo falso puede hacer tanto daño como una verde falsa.</p>
+<p>El 21 de noviembre esos trenes recibieron su propia respuesta: no llega tan lejos. Quien lee eso se queda en el mismo andén y espera al siguiente tren, que es lo que debe hacer.</p>
+<h2>Quince paneles que dibujé</h2>
+<p>¿Cómo se prueba algo así sin estar en un andén?</p>
+<p>El 21 de noviembre escribí un script que dibuja paneles de salidas, quince imágenes en total, cada una con una respuesta correcta conocida. Está el tren rápido que puedes tomar, el tren rápido que no, el que termina antes, el que se desvía, y la línea circular, donde la única pista es una palabra que indica en qué sentido gira. Las imágenes pasan por el mismo reconocimiento de letras que usa la cámara, y la respuesta tiene que coincidir.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/boards.png" alt="Tres de los paneles de prueba con las respuestas de la app" loading="lazy"><figcaption>Tres de los quince. Los dos primeros muestran la misma línea: un tren local con un nombre extraño, y luego un exprés con uno conocido.</figcaption></figure>
+<p>Sirven para pillarme cuando rompo algo. También son limpios, rectos, con luz uniforme y dibujados por la misma persona que escribió el código. Mi lista de lo que toca hacer a continuación sigue empezando por probar la cámara en una estación de verdad.</p>
+<h2>Sacarla a tiempo</h2>
+<p>Al principio la cámara era un sitio al que tenías que ir. Abrías la ruta, buscabas el botón y lo pulsabas. En un andén, con una maleta, mientras entra un tren, son demasiados pasos.</p>
+<p>A lo largo de finales de noviembre se fue acercando. Pasó a formar parte de la guía paso a paso, ya abierta en la pantalla mientras esperas. Después bastó con agitar el teléfono para que apareciera, preparada para el tren que te toca tomar. La respuesta llega también como una vibración, de un tipo para el sí y de otro para el no, así que puedes seguir mirando el tren.</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/app.png" alt="Buscar un lugar, elegir una ruta y el cartel que hay que buscar" loading="lazy"><figcaption>Japan Transit hoy. El panel oscuro muestra las palabras tal como están escritas en el cartel del andén.</figcaption></figure>
+<p>La pantalla de la ruta hace una versión más discreta del mismo trabajo antes de que salgas. Dibuja la línea con tu parada marcada, y enumera los nombres con los que puedes subir y aquellos con los que no, con la escritura que verás en el panel.</p>
+<p>Esa lista es la app, en realidad. La cámara es una forma rápida de consultar algo en ella.</p>
+<p><a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-es">Japan Transit es gratis</a>, y funciona sin conexión, porque las 85 líneas están guardadas en el teléfono. Elige un sitio al que te gustaría ir y mira los nombres con los que dice que puedes subir. La mayoría no serán el lugar al que vas.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

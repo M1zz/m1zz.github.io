@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<title>Cien errores, de uno en uno</title>
+<meta name="description" content="En mi lista para desarrolladores júnior, marcar una casilla significa que has cometido ese error. Tardé nueve meses en escribirlo en el botón, y cometí unos cuantos errores propios por el camino.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cien errores, de uno en uno">
+<meta property="og:description" content="En mi lista para desarrolladores júnior, marcar una casilla significa que has cometido ese error. Tardé nueve meses en escribirlo en el botón, y cometí unos cuantos errores propios por el camino.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cien errores, de uno en uno", "description": "En mi lista para desarrolladores júnior, marcar una casilla significa que has cometido ese error. Tardé nueve meses en escribirlo en el botón, y cometí unos cuantos errores propios por el camino.", "datePublished": "2027-01-26", "dateModified": "2027-01-26", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Road to Senior Dev", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6759643878"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Cien errores, de uno en uno</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-26">26 de enero de 2027</time></p>
+<p>"You haven't started yet. Experience your first mistake!" (Todavía no has empezado. ¡Vive tu primer error!)</p>
+<p>Eso dice la pantalla de progreso cuando la abres el primer día. Llega hasta el final y dice: "Congratulations! You've experienced every mistake!" (¡Felicidades! ¡Has vivido todos los errores!). No se me ocurre otra lista que te felicite por subir contraseñas al código (el número 25), desplegar un viernes por la tarde (el 71) y no probar nunca una copia de seguridad (el 80).</p>
+<p><a href="https://m1zz.github.io/JuniorDevMistakes/en/?ct=blog-es">Road to Senior Dev</a> es una lista de cien errores que cometen los desarrolladores júnior, en diez categorías de diez. Cada uno se explica en tres partes: qué pasa, qué hacer en su lugar y qué se aprende. Después hay cuatro preguntas para hacerte a ti mismo, y tus respuestas se van juntando en un diario. Los treinta primeros son gratis.</p>
+<p>Los cien estaban en el primer commit, el 25 de febrero. Lo que yo seguía haciendo mal era más pequeño. La app nunca dejaba claro qué significaba una marca, y te hacía trabajar para pasar de un error al siguiente.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/app.png" alt="Diez categorías, una lista con los errores marcados tachados y el diario de respuestas" loading="lazy"><figcaption>Pantallas del 28 de octubre, con respuestas de ejemplo.</figcaption></figure>
+<h2>¿Qué hace este círculo?</h2>
+<p>En casi todas las listas una marca significa terminado. Aquí significa "este lo he cometido". Es la idea rara sobre la que descansa toda la app, así que uno esperaría verla explicada cerca de lo que se toca.</p>
+<p>No lo estaba. Abrías un error y había dos iconos pequeños en la esquina de arriba. Uno era un marcador. El otro era un círculo vacío, sin palabras. Lo tocabas, se ponía verde y en el encabezado aparecía una insignia que decía "Experienced" (vivido). Así que la app sí te contaba para qué servía el círculo, cuando ya lo habías usado.</p>
+<p>En la lista, un error marcado se ponía gris y con una línea encima, que es como cualquier app de tareas dice hecho. Si leías el número 14, asentías y lo marcabas porque lo habías leído, nada en la pantalla te habría dicho que acababas de confesar algo.</p>
+<p>El círculo se quedó en esa esquina hasta el 17 de noviembre. Entonces salió de ahí y abajo, donde llega el pulgar, entró un botón ancho. Dice "I've made this mistake." (He cometido este error).</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/tick.png" alt="Una marca pequeña y sin etiqueta en la esquina en octubre, y un botón ancho que dice I&#x27;ve made this mistake en noviembre" loading="lazy"><figcaption>A la izquierda, una pantalla real de octubre con mi recuadro. A la derecha, un dibujo de la nueva disposición.</figcaption></figure>
+<p>Es una frase a la que se puede responder. Sí, lo he cometido, o no, y en los dos casos puedes seguir adelante.</p>
+<h2>El número 14</h2>
+<p>Sobre lo de seguir adelante. El 26 de febrero, al día siguiente del primer commit, añadí los planes de pago. Siete de las diez categorías recibieron un candado, y llegaron una pantalla de compra, una pestaña de ajustes, el código que habla con la tienda y un icono para la app. Todo entró en un solo commit que tocó quince archivos y sumó 825 líneas.</p>
+<p>El número 14 de la app es "Changing a lot of working code all at once." (Cambiar de golpe mucho código que funcionaba). Su ejemplo, que para entonces llevaba un día en la app, es alguien que cambia diez archivos y quinientas líneas de una vez y luego no sabe qué cambio rompió las cosas.</p>
+<p>Lo que se rompió fue el primer toque. Abrías una categoría, tocabas un error y no pasaba nada. Volvías atrás, entrabas otra vez y se abría. Para añadir los candados había cambiado la forma en que se abre una categoría, y eso dejó dos maneras distintas de decir "ve a esta pantalla" dentro de una misma pila de pantallas. No se llevaban bien.</p>
+<p>Lo arreglé el 1 de julio, poco después de las diez y media de la noche. El arreglo fueron unas pocas líneas: ahora todos los destinos se declaran en un solo lugar y de una sola manera. El commit que lo arregló tocó dos archivos. El número 14 también recomienda eso.</p>
+<h2>Cien cuadrados</h2>
+<p>Diecinueve minutos después de ese arreglo cambió la pantalla de progreso.</p>
+<p>Mostraba diez barras, una por categoría, cada una con un nombre y una puntuación como 7/10. Cuando una categoría se completaba, su barra se ponía verde. Como forma de mostrar el progreso no tenía nada de malo. Pero una barra llena en siete décimas no puede decirte cuáles son los tres que faltan, y hace que diez errores distintos parezcan una sola cantidad.</p>
+<p>Así que las barras dieron paso a una cuadrícula de diez cuadrados por diez. Cada cuadrado es un error y cada fila es una categoría con su propio color. Marca el número 14 y se rellena el cuarto cuadrado de la segunda fila.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/grid.png" alt="Diez barras de progreso junto a las mismas 23 marcas como cuadrados en una cuadrícula de diez por diez" loading="lazy"><figcaption>Las mismas 23 marcas, dibujadas de las dos formas con los colores de la app. Qué cuadrados están rellenos es inventado.</figcaption></figure>
+<p>Los nombres desaparecieron, y las puntuaciones también. Las dos cosas siguen a la vista en la primera pantalla, donde la tarjeta de cada categoría tiene su propia barrita. Lo que tiene la cuadrícula es un sitio para cada error, y los cien caben en un teléfono sin deslizar hacia los lados ni encogerse hasta ser puntos.</p>
+<p>La cifra tardó más en asentarse. En octubre la pantalla decía 23 tres veces: en el anillo grande, en una tarjeta debajo y otra vez encima de la cuadrícula. A finales de noviembre se fueron la segunda y la tercera.</p>
+<h2>Veinte toques para diez errores</h2>
+<p>Lo otro que cambió el 17 de noviembre fue el recorrido.</p>
+<p>Hasta entonces, si querías leer los diez primeros errores en orden, abrías la categoría, abrías el número 1, lo leías, volvías a la lista, abrías el número 2, lo leías y volvías. Son veinte toques para diez errores, y nueve de ellos son "atrás". Haz los cien así y son 218.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/taps.gif" alt="Puntos que cuentan toques, veinte para leer diez errores por la ruta antigua y diez por la nueva" loading="lazy"><figcaption>Contado según el orden de las pantallas de la app, empezando en la primera.</figcaption></figure>
+<p>Ahora hay un botón "Next" (siguiente) junto al grande, y la página cambia al error siguiente sin moverse de su sitio y vuelve arriba. La primera pantalla tiene una tarjeta llamada "Continue" (continuar), que abre el primer error que no has marcado. Con todo desbloqueado y empezando de cero, son cien toques para cien errores. No espero que nadie lo haga de una sentada. Está ahí para que leer uno más cueste un toque.</p>
+<p>Ese mismo día llegó un buscador, porque a veces sabes exactamente qué error estás cometiendo en ese momento.</p>
+<h2>Preguntar antes de olvidar</h2>
+<p>Había una cosa más en el commit de ese día, y podría pasar por el número 101.</p>
+<p>El diario es la parte que escribes tú. Junto a cada respuesta había una papelera pequeña y pálida. La tocabas y la respuesta desaparecía, sin ninguna pregunta. Y si estabas a mitad de escribir una y deslizabas la página hacia abajo, eso también se perdía. Una app que te pide pensar con cuidado en lo que salió mal podía tirar lo pensado con un dedo descuidado.</p>
+<p>Ahora pregunta primero en los dos sitios. Si no has escrito nada, la página se sigue cerrando sin más. La papelera también es más grande, igual que el círculo de la lista: puedes acertarle en cualquier punto de un cuadrado de 44 puntos, cuando antes un toque algo desviado abría la página si solo querías marcar la fila.</p>
+<p>Ninguno de estos cambios tocó los errores en sí. Los cien son los cien de febrero, y las preguntas también, con más idiomas alrededor. Lo que ha cambiado es que puedes llegar al siguiente, y que el botón te dice qué estás admitiendo.</p>
+<p>Si quieres ver cuántos son tuyos, <a href="https://m1zz.github.io/JuniorDevMistakes/en/?ct=blog-es">Road to Senior Dev</a> está en el App Store. A mí apúntame el número 14.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

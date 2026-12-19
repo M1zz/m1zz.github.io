@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/">
+<title>El código que comprobaba el wifi era el que lo cortaba</title>
+<meta name="description" content="Añadí un paso para asegurarme de que mi app se había unido de verdad a la red. Se rendía a los cinco segundos y deshacía conexiones que estaban funcionando.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El código que comprobaba el wifi era el que lo cortaba">
+<meta property="og:description" content="Añadí un paso para asegurarme de que mi app se había unido de verdad a la red. Se rendía a los cinco segundos y deshacía conexiones que estaban funcionando.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/WifiSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "El código que comprobaba el wifi era el que lo cortaba", "description": "Añadí un paso para asegurarme de que mi app se había unido de verdad a la red. Se rendía a los cinco segundos y deshacía conexiones que estaban funcionando.", "datePublished": "2027-01-11", "dateModified": "2027-01-11", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/WifiSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "MyFi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793472383"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/myfi-the-check-that-cut-the-wifi/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/myfi-the-check-that-cut-the-wifi/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>El código que comprobaba el wifi era el que lo cortaba</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-11">11 de enero de 2027</time></p>
+<p>Escribes el nombre del wifi de la cafetería y su contraseña, los dos correctos. Tu teléfono empieza a conectarse. La app que usaste está vigilando, para asegurarse de que funcionó. Pasados cinco segundos no ha visto ninguna prueba, así que decide que debes de haberte equivocado en algo. Elimina la red, tu teléfono se desconecta y un mensaje dice que no se pudo encontrar el wifi.</p>
+<p>Esa era mi app, durante cuatro días de este verano, y la parte que la rompió fue la que yo había añadido para hacerla más cuidadosa.</p>
+<p>Yo hago <a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-es">MyFi</a>. Le tomas una foto al cartel del wifi que hay en la pared, la app lee el nombre y la contraseña, y conecta tu teléfono a la red. También convierte una red que conoces en un código QR, para que la siguiente persona no tenga que escribir nada. Conectarse es toda su razón de ser, así que es un lugar vergonzoso para tener un error. Así fue como llegué ahí, un paso razonable tras otro.</p>
+<h2>Sí no significa sí</h2>
+<p>Una app de iPhone no puede unirse a una red por su cuenta. Le entrega a iOS un nombre y una contraseña, iOS te pide permiso a ti, y luego iOS le responde a la app.</p>
+<p>La primera versión, del 20 de julio, se tomaba esa respuesta al pie de la letra. Si iOS volvía sin un error, la app decía "conectado" y seguía adelante.</p>
+<p>El problema es qué abarca esa respuesta. Significa que iOS ha aceptado la configuración. No significa que el teléfono esté en la red. Puedes entregarle el nombre de una red que no existe y aun así no recibes ningún error. El teléfono, en silencio, no hace nada.</p>
+<p>Para una app que lee nombres en fotos, esto es terreno habitual. La cámara lee mal una letra, la app pide una red que nadie tiene, iOS no pone ninguna objeción y la app guarda el nombre equivocado como un éxito.</p>
+<h2>Así que añadí una comprobación</h2>
+<p>El 30 de julio lo arreglé. Después de que iOS dijera que sí, la app haría una segunda pregunta: ¿en qué red está este teléfono ahora mismo? Si el nombre coincidía, bien. Si no, esperaba un segundo y volvía a preguntar, durante cinco segundos.</p>
+<p>Cuando se acababa el tiempo, limpiaba. Una red que no existe no debería quedarse para siempre en tus ajustes, así que la app borraba lo que acababa de añadir y te decía que no había podido encontrar ese wifi.</p>
+<p>Leído como un plan, es difícil de discutir. Los nombres inventados dejaron de guardarse como éxitos. También había cerrado la otra puerta, de modo que nada leído en una foto se conservaba hasta que una conexión se hubiera completado de verdad.</p>
+<p>En lo que no había pensado era en el significado del silencio.</p>
+<h2>Cinco segundos de silencio</h2>
+<p>Unirse a una red lleva un rato. El teléfono tiene que encontrar el router, ponerse de acuerdo sobre la contraseña y luego recibir de él una dirección. Eso suele tardar más de cinco segundos. Mientras ocurre, la pregunta "¿en qué red estás?" no tiene respuesta. iOS no devuelve nada.</p>
+<p>Mi comprobación trataba la nada como un no.</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/race.gif" alt="La misma conexión con la regla antigua y con la nueva, lado a lado" loading="lazy"><figcaption>Una ilustración hecha con los dos límites de tiempo reales de la app. La conexión es idéntica. Lo único distinto es la paciencia.</figcaption></figure>
+<p>Así que una conexión lenta pero perfectamente buena iba así. iOS acepta la configuración. La app pregunta, no oye nada y vuelve a preguntar. A los cinco segundos se rinde y borra la configuración, y borrar la configuración es también lo que desconecta el teléfono. Luego le echa la culpa al nombre que escribiste.</p>
+<p>De las dos versiones, esta era la peor. La primera te mentía, pero dejaba tu wifi en paz.</p>
+<h2>Tres respuestas donde antes había dos</h2>
+<p>El arreglo entró tarde el 3 de agosto. Una parte es aburrida: esperar diez segundos y preguntar un poco más seguido.</p>
+<p>La parte que importaba fue dejar que la comprobación dijera una tercera cosa. Hasta entonces tenía dos respuestas, conectado y no conectado, y todo lo incierto se vertía en la segunda. Ahora existe también "no lo sé". Cuando la app no lo sabe, deja tu configuración donde está.</p>
+<p>Suena a caso raro. No lo es, por una regla del iPhone. Para leer el nombre de la red en la que estás, una app necesita permiso para usar tu ubicación. Mucha gente tiene buenas razones para negarlo. Sin ese permiso, mi segunda pregunta no puede responderse nunca.</p>
+<p>La versión de julio tenía un atajo para esas personas. Se saltaba la comprobación y anunciaba "conectado" todas las veces, así que la vieja mentira seguía ahí dentro. La versión de agosto usa lo único que se le permite ver, que es si el teléfono tiene algún wifi funcionando. Si a los diez segundos no hay ninguno, falló. Si hay alguno, puede ser la red nueva o la de antes. Así que la app dice lo que sabe: la conexión está configurada, y haría falta acceso a la ubicación para confirmarla.</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/answers.png" alt="Seis situaciones y lo que dijo cada una de las tres versiones" loading="lazy"><figcaption>Reescribí las tres versiones de la regla como un pequeño script y las ejecuté en seis situaciones. El verde es una respuesta verdadera.</figcaption></figure>
+<p>Fíjate en la tercera fila, porque no está resuelta. Si has dado acceso a la ubicación y tu router tarda más de diez segundos, la app de hoy todavía se rinde y todavía elimina la red. Moví la línea a un lugar mejor. No me deshice de ella.</p>
+<h2>El nombre correcto, mal escrito</h2>
+<p>Con la comprobación reparada, algunas conexiones seguían fallando por un motivo honesto. El nombre estaba mal, aunque nadie que lo leyera lo diría.</p>
+<p>Los nombres de red distinguen mayúsculas de minúsculas. <code>SK_WiFiGIGA1A2B</code> y <code>SK_WIFIGIGA1A2B</code> te parecen el mismo cartel, y para un teléfono son dos redes sin relación. Las mayúsculas son además lo que una cámara confunde más a menudo, porque muchas letras tienen la misma forma en los dos tamaños.</p>
+<p>iOS no le da a una app la lista de redes cercanas, así que no podía consultar la grafía correcta. Lo que sí podía hacer era adivinar. Los routers coreanos vienen con unos cuantos nombres estándar, así que escribí una pequeña lista de cómo los escriben realmente las marcas. Si el primer intento falla, la app prueba una vez más con la grafía de la marca. Solo una vez, porque cada intento hace aparecer de nuevo el cuadro de permiso del sistema.</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/spelling.png" alt="Dos nombres tomados de carteles y las grafías que la app prueba después" loading="lazy"><figcaption>Resultado real del código de agosto y del código de hoy, con nombres inventados.</figcaption></figure>
+<p>La lista misma estaba mal en un punto. Había escrito la palabra "giga" como GIGA para todos. KT, una de las grandes operadoras, la emite como GiGA, mientras que sus carteles a menudo imprimen GIGA. Si le dabas a la versión de agosto un cartel de KT, no encontraba nada que corregir, así que gastaba su único segundo intento en un nombre todo en minúsculas. Eso quedó resuelto el 3 de noviembre.</p>
+<p>La misma actualización admite lo que la app no sabe. Cuando una conexión falla, iOS no dice si la culpa fue del nombre o de la contraseña. Así que la app te muestra las dos cosas: otras grafías para tocar, y letras de la contraseña que pudieron leerse mal, como un cero por una O.</p>
+<h2>Limpiar lo que ya estaba limpio</h2>
+<p>El arreglo del 3 de agosto trajo su propia copia del error, y necesité una semana para verla.</p>
+<p>El texto copiado de otro lado puede traer cosas que no se ven, como un espacio sin ancho. También puede traer caracteres parecidos, como comillas curvas en lugar de rectas. Un nombre así se ve bien en pantalla y falla sin decir palabra. Así que hice que la app limpiara cada nombre y cada contraseña antes de usarlos.</p>
+<p>Después trabajé en compartir tu propio punto de acceso. El punto de acceso de un iPhone suele llamarse algo como Leeo’s iPhone, y el apóstrofo que lleva es el curvo. Mi limpieza lo convertía en uno recto.</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/apostrophe.png" alt="El nombre del punto de acceso antes y después de la limpieza, con los bytes que compara un teléfono" loading="lazy"><figcaption>Las casillas pequeñas son lo que compara un teléfono. Basta un carácter para que sea otra red.</figcaption></figure>
+<p>El código QR hecho con ese nombre se veía bien y apuntaba a una red que no existe.</p>
+<p>Con las contraseñas pasaba lo mismo. La nota que había dejado en el código decía que de las contraseñas solo se quitaban los caracteres invisibles, porque todos los demás cuentan. El código de abajo hacía la limpieza completa de todos modos. Si tu contraseña tenía una comilla curva y la escribías exactamente bien, la app la cambiaba y luego fallaba por una razón que nadie habría podido deducir.</p>
+<p>Desde el 10 de agosto, solo se quitan los caracteres invisibles de cualquier cosa que hayas escrito para un código QR, y de cualquier contraseña. Si lo escribiste tú, la app da por hecho que así lo querías.</p>
+<h2>Una red a la que tu teléfono nunca puede unirse</h2>
+<p>El punto de acceso sacó a la luz otra cosa. En julio había decidido que nada se guarda hasta que se haya conectado. Parecía una manera decente de dejar fuera la basura.</p>
+<p>Pero tu teléfono no puede unirse a su propio punto de acceso, porque él es el punto de acceso. Así que la red que más probablemente te van a pedir era justo aquella para la que la app nunca podía hacer un código QR. Lo mismo pasaba con el alojamiento que reservaste para la semana que viene, o con una tienda al otro lado de la ciudad. Conoces el nombre y la contraseña. Simplemente no estás ahí.</p>
+<p>El 9 de agosto añadí una forma de hacer el código sin conectarse. Al día siguiente, los puntos de acceso recibieron su propio trato. Cuando el nombre parece el de un teléfono, el botón grande es el que hace un QR, y el botón de conectar pasa a segundo plano, porque pulsarlo solo podía fallar. Ahí la app está adivinando a partir del nombre, así que hay un interruptor para corregirla.</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/app.png" alt="MyFi hoy: leyendo un cartel, mostrando un código QR y la lista guardada" loading="lazy"><figcaption>La app de hoy, con redes de ejemplo. El punto de acceso de la lista lleva su propia etiqueta.</figcaption></figure>
+<h2>En qué me fijo ahora</h2>
+<p>Cada una de estas cosas era una salvaguarda. La comprobación, la limpieza y la regla sobre guardar estaban ahí para protegerte de un nombre malo o de una contraseña mala. Y cada una de ellas, cuando no estaba segura, actuaba como si quien se había equivocado fueras tú.</p>
+<p>Ahora hay una nota al principio de ese archivo. Dice que el hecho de que iOS acepte la configuración no significa que el teléfono esté conectado, y que si la app se apresura a llamar fallo a un resultado poco claro, cortará una conexión que estaba bien. Nada en la versión de los cinco segundos parecía mal al leerla, así que la advertencia tiene que quedar por escrito.</p>
+<p><a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-es">MyFi se puede descargar gratis</a>, y leer un cartel, conectarse y hacer un código QR no cuestan nada para tus primeras 20 redes. Si la pruebas con un router lento, cuenta hasta diez.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

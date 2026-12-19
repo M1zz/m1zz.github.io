@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<title>100個のミスを、ひとつずつ</title>
+<meta name="description" content="若手開発者向けのこのチェックリストでは、チェックは「そのミスをやった」という意味です。それをボタンに書くまでに9か月かかり、そのあいだに私自身のミスもいくつかありました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="100個のミスを、ひとつずつ">
+<meta property="og:description" content="若手開発者向けのこのチェックリストでは、チェックは「そのミスをやった」という意味です。それをボタンに書くまでに9か月かかり、そのあいだに私自身のミスもいくつかありました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "100個のミスを、ひとつずつ", "description": "若手開発者向けのこのチェックリストでは、チェックは「そのミスをやった」という意味です。それをボタンに書くまでに9か月かかり、そのあいだに私自身のミスもいくつかありました。", "datePublished": "2027-01-26", "dateModified": "2027-01-26", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Road to Senior Dev", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6759643878"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/" hreflang="es">Español</a></nav>
+<article>
+<h1>100個のミスを、ひとつずつ</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-26">2027年1月26日</time></p>
+<p>「You haven't started yet. Experience your first mistake!」（まだ始めていません。最初のミスを経験しましょう！）</p>
+<p>初日に進捗画面を開くと出てくる言葉です。最後までたどり着くと、こう変わります。「Congratulations! You've experienced every mistake!」（おめでとうございます！すべてのミスを経験しました！）パスワードをコードにコミットし（25番）、金曜の午後にデプロイし（71番）、バックアップを一度も試さなかった（80番）人を祝ってくれるチェックリストを、私はほかに知りません。</p>
+<p><a href="https://m1zz.github.io/JuniorDevMistakes/en/?ct=blog-ja">Road to Senior Dev</a> は、若手開発者がやりがちなミスを100個集めたリストです。10のカテゴリに10個ずつ入っています。ミスごとに、何が起きるのか、代わりにどうすればいいのか、そこから何を学べるのかの3つに分けて説明してあります。その下には自分に問いかける質問が4つあり、答えを書くとジャーナルにたまっていきます。最初の30個は無料です。</p>
+<p>100個は2月25日の最初のコミットですべて揃っていました。私が何度もしくじったのは、もっと小さなところです。チェックが何を意味するのかをアプリははっきり伝えていませんでしたし、ひとつのミスから次のミスへ進むのにも手間をかけさせていました。</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/app.png" alt="10のカテゴリ、チェックしたミスに取り消し線が引かれたリスト、答えを集めたジャーナル" loading="lazy"><figcaption>10月28日の画面です。答えはサンプルです。</figcaption></figure>
+<h2>この丸は何をするもの？</h2>
+<p>ふつうのリストでは、チェックは「済み」の意味です。ここでは「これ、やったことがある」という意味になります。アプリ全体がこの風変わりな考えの上に乗っているのですから、タップする場所の近くにそう書いてあると思うでしょう。</p>
+<p>書いてありませんでした。ミスをひとつ開くと、上の隅に小さなアイコンが2つありました。ひとつはブックマーク。もうひとつは、文字のない空っぽの丸です。タップすると緑になり、ヘッダーに「Experienced」（経験済み）というバッジが出ました。つまり、丸が何のためのものかをアプリは教えてくれたのです。使ってしまったあとで。</p>
+<p>リストでは、チェックしたミスがグレーになって線が引かれました。どのToDoアプリも「完了」をそう表します。14番を読んでうなずき、読んだからという理由でチェックした人に、今あなたは何かを白状しましたよと伝えるものは、画面のどこにもありませんでした。</p>
+<p>丸は11月17日までその隅にありました。その日に外して、親指の届く画面の下に幅の広いボタンを置きました。「I've made this mistake.」（このミスをやりました）と書いてあります。</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/tick.png" alt="10月は隅にラベルのない小さなチェック、11月は I&#x27;ve made this mistake と書かれた幅広のボタン" loading="lazy"><figcaption>左は10月の実際の画面に私が枠をつけたもの。右は新しい配置を描いた図です。</figcaption></figure>
+<p>これなら答えられる文です。はい、やりました。いいえ、やっていません。どちらでも、先へ進めます。</p>
+<h2>14番</h2>
+<p>その「先へ進む」話です。最初のコミットの翌日、2月26日に有料プランを入れました。10のカテゴリのうち7つに鍵がかかり、購入画面、設定タブ、ストアとやり取りするコード、アプリアイコンも加わりました。それが全部ひとつのコミットで、15ファイルに手が入り、825行増えました。</p>
+<p>このアプリの14番は「Changing a lot of working code all at once.」（動いているコードを一度に大量に変える）です。例として出てくるのは、10ファイル500行を一気に変えて、どの変更で壊れたのかわからなくなった人。その時点で、もう1日前からアプリに入っていた文章です。</p>
+<p>壊れたのは最初のタップでした。カテゴリを開いてミスをタップしても、何も起きません。戻ってもう一度入ると開きます。鍵をつけるためにカテゴリの開き方を変えたのですが、そのせいで、ひと続きの画面の重なりの中に「この画面へ進め」の言い方が2通りできてしまいました。その2つは折り合いが悪かったのです。</p>
+<p>直したのは7月1日、夜10時半を少し過ぎたころです。修正は数行でした。行き先はすべて1か所で、ひとつのやり方で宣言するようにしました。直したコミットが触ったのは2ファイル。それも14番が勧めていることです。</p>
+<h2>100個のマス</h2>
+<p>その修正の19分後に、進捗画面が変わりました。</p>
+<p>それまではカテゴリごとに1本、合わせて10本のバーが並び、それぞれに名前と 7/10 のようなスコアがついていました。カテゴリが埋まるとバーが緑になります。進み具合を見せる方法としては何も悪くありません。ただ、10分の7まで埋まったバーは、残りの3つがどれなのかを教えてくれません。それに、別々の10個のミスがひとまとまりの量に見えてしまいます。</p>
+<p>そこでバーをやめて、10マス×10マスのグリッドにしました。マスひとつがミスひとつで、1行がひとつのカテゴリ、行ごとに色が違います。14番をチェックすると、2行目の4つ目のマスが埋まります。</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/grid.png" alt="10本の進捗バーと、同じ23個のチェックを10×10のグリッドのマスで表したもの" loading="lazy"><figcaption>同じ23個のチェックを、アプリの色で2通りに描きました。どのマスが埋まっているかは作りものです。</figcaption></figure>
+<p>名前はなくなり、スコアもなくなりました。どちらも最初の画面でなら今も見られます。カテゴリのカードそれぞれに小さなバーがついているからです。グリッドにあるのは、ミスひとつひとつの居場所です。しかも100個が、横にスクロールすることも点のように縮むこともなく、スマートフォンに収まります。</p>
+<p>数字が落ち着くまでには、もっとかかりました。10月の時点で、画面には23が3回出ていました。大きなリングの中、その下のカード、そしてグリッドの上にもう一度。11月の終わりに、2つ目と3つ目を消しました。</p>
+<h2>10個のミスに20回のタップ</h2>
+<p>11月17日に変わったもうひとつは、通り道です。</p>
+<p>それまでは、最初の10個を順に読もうとすると、カテゴリを開き、1番を開き、読み、リストに戻り、2番を開き、読み、また戻る、という流れでした。10個のミスに20回のタップで、そのうち9回は「戻る」です。100個全部をこの調子で読むと218回になります。</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/taps.gif" alt="タップを数える点。10個のミスを読むのに、以前の道では20回、新しい道では10回" loading="lazy"><figcaption>最初の画面から始めて、アプリの画面の順番どおりに数えました。</figcaption></figure>
+<p>今は大きなボタンの隣に「Next」（次へ）ボタンがあり、押すとその場で次のミスに切り替わって、いちばん上までスクロールが戻ります。最初の画面には「Continue」（続きから）というカードがあり、まだチェックしていない最初のミスを開いてくれます。すべてのロックが外れていて、何もチェックしていない状態から始めれば、100個のミスに100回のタップです。一気にやってもらおうとは思っていません。もうひとつ読むのにかかるのがタップ1回で済むように、というだけです。</p>
+<p>同じ日に検索ボックスも入りました。今まさに自分がやらかしている最中のミスがどれなのか、はっきりわかっていることもあるからです。</p>
+<h2>忘れる前に尋ねる</h2>
+<p>その日のコミットにはもうひとつあって、101番と言っても通りそうなものでした。</p>
+<p>ジャーナルは、自分で書く部分です。答えの横には、小さくて色の薄いごみ箱がありました。タップすると、何も聞かれないまま答えが消えます。書いている途中でページを下にスワイプしても、やはり消えました。何がいけなかったのかをじっくり考えてほしいと言うアプリが、指が少しそれただけでその考えを捨ててしまえたわけです。</p>
+<p>今はどちらの場面でも先に尋ねます。何も入力していなければ、ページはこれまでどおりすっと閉じます。ごみ箱も大きくなり、リストの丸も同じです。44ポイント四方のどこを押しても反応するようになりました。以前は、行にチェックをつけたいだけなのに、タップが少しずれるとページが開いていました。</p>
+<p>こうした変更のどれも、ミスそのものには触れていません。100個は2月の100個のままで、質問もそうです。まわりに言語が増えただけです。変わったのは、次のひとつにたどり着けるようになったことと、自分が何を認めようとしているのかをボタンが教えてくれるようになったことです。</p>
+<p>自分のものがいくつあるか見てみたくなったら、<a href="https://m1zz.github.io/JuniorDevMistakes/en/?ct=blog-ja">Road to Senior Dev</a> はApp Storeにあります。私はまず14番です。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

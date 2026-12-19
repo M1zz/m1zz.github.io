@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/">
+<title>発車案内に、降りる駅の名前はほとんど出てこない</title>
+<meta name="description" content="日本の発車案内が教えてくれるのは、どこに止まるかではなく、どこで終わるかです。それを代わりに読むアプリを作りましたが、最初のバージョンは人を間違った方へ送り出していました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="発車案内に、降りる駅の名前はほとんど出てこない">
+<meta property="og:description" content="日本の発車案内が教えてくれるのは、どこに止まるかではなく、どこで終わるかです。それを代わりに読むアプリを作りましたが、最初のバージョンは人を間違った方へ送り出していました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JapanTransit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "発車案内に、降りる駅の名前はほとんど出てこない", "description": "日本の発車案内が教えてくれるのは、どこに止まるかではなく、どこで終わるかです。それを代わりに読むアプリを作りましたが、最初のバージョンは人を間違った方へ送り出していました。", "datePublished": "2027-01-20", "dateModified": "2027-01-20", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/japan-transit-not-on-the-board/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JapanTransit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Japan Transit", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6827173470"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/japan-transit-not-on-the-board/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/japan-transit-not-on-the-board/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/japan-transit-not-on-the-board/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/japan-transit-not-on-the-board/" hreflang="es">Español</a></nav>
+<article>
+<h1>発車案内に、降りる駅の名前はほとんど出てこない</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-20">2027年1月20日</time></p>
+<p>夜遅くの新宿駅で、八王子へ行くところだとします。発車案内には列車が三本。一本は高尾、一本は豊田、一本は青梅と出ています。八王子と書いてあるものはありません。</p>
+<p>高尾行きなら着きます。豊田行きは正しい路線を正しい方向へ進み、降りたい駅の一つ手前で終わります。青梅行きは立川までは同じように忠実にあなたの路線をたどり、そこで別の路線へそれていきます。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/three-trains.gif" alt="新宿の発車案内に出た三本の列車と、それぞれが実際に行く先" loading="lazy"><figcaption>列車は私のテスト用の案内板の1枚から取りました。経路と停車駅はアプリ自身の路線データによるものです。</figcaption></figure>
+<p>私は <a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-ja">Japan Transit</a> を作っています。日本で電車に乗るけれど発車案内が読めない人、あるいは読めてもやはりわからない人のための iPhone アプリです。経路も探しますが、それが上手なアプリはいくらでもあります。私がやらせたかったのは、ホームで起きる部分です。カメラを案内板か列車の先頭に向けると、乗っていいかどうかを教えてくれる、というものです。</p>
+<p>文字を読む仕事のように聞こえます。やってみると、文字が省いているものを知っておく仕事が大半でした。</p>
+<h2>10回に1回</h2>
+<p>案内板が教えてくれるのは、列車の種別と、終点の駅です。自分の降りる駅がそこに出るのは、たまたま終点まで乗る場合だけです。</p>
+<p>それがどのくらいの頻度なのか、この記事のために数えてみました。アプリには85路線が入っています。一つの路線の中だけで完結する移動を、ある駅から別の駅へ、ありうるかぎりすべて挙げると、24,604通りあります。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/rides.png" alt="ありうる24,604通りの乗車のうち、路線の終点で終わるのは2,360通りだけ" loading="lazy"><figcaption>ありうる移動の数です。実際に何人がそう乗るかを数えたものではありません。</figcaption></figure>
+<p>つまり、案内板で自分の駅を探すと、10回のうち9回は、そこにないものを探していることになります。</p>
+<p>問いを逆さにしなければなりません。自分の駅のことは忘れる。あそこに出ている名前のうち、どれが自分の駅を通って連れていってくれるのか。</p>
+<h2>乗っていい名前の一覧</h2>
+<p>最初に動いたバージョンは10月21日にできました。東京近郊の20路線です。経路を選ぶと、アプリは駅名の一覧を二つ作ります。一つは降りる駅とその先すべてで、そのどれかへ行く列車なら大丈夫です。もう一つは役に立たない行き先、つまり自分の後ろ側か、手前で終わってしまうところです。カメラが一行を読み、アプリがどちらかの一覧から名前を見つけ、緑か赤が出ます。</p>
+<p>確認はもう一つあります。方向が合っているだけでは足りないからです。渋谷から和光市行きに乗れば北参道を通ります。ただし案内板に急行とも書いてあれば、そのまま通過します。そこでアプリは、どの種別がどこに止まるかの一覧も持っています。85路線のうち29路線に、気をつけなければならない種別があります。</p>
+<p>一覧は、アプリが案内できる範囲よりずっと遠くまで届いていなければなりません。日本では、列車が自分の路線の端を越えて、そのまま別の会社の路線へ走っていくことがよくあります。渋谷発の各駅停車に小手指と出ることがあります。別の鉄道の、ずいぶん先の駅です。アプリがその名前を聞いたこともなければ、この見慣れない名前は2駅先へ行く人にとって何の問題もない列車です、とは言えません。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/names.png" alt="アプリの路線数と、知っておかなければならない遠くの行き先の数" loading="lazy"><figcaption>三つの日付のデータから数えました。オレンジのバーは、案内板には出るけれど、アプリがそこまでの経路を持っていない行き先です。</figcaption></figure>
+<p>最初の夜、アプリには20路線と、連れていくことのできない場所の名前が75個入っていました。</p>
+<h2>それていく列車</h2>
+<p>そしてこれです。新橋にいて、浅草線の終点、西馬込へ行くとします。そこへ三崎口行きの普通がやって来ます。</p>
+<p>10月21日のバージョンは、乗ってくださいと言います。</p>
+<p>この記事のためにもう一度動かしたので、確かです。間違っています。三崎口行きは途中の泉岳寺で浅草線を離れ、別の鉄道で南へ向かいます。西馬込はもう一方の枝の先です。</p>
+<p>その路線の一覧には、泉岳寺で出ていく列車があるという注記と、その行き先の名前が入っていました。私はそれらの名前を良いほうに分類していました。後ろではなく前へ進むからです。泉岳寺より手前で降りる人にとっては、良い名前です。その先へ行く人にとっては、最後までずっと正しく感じられて、実は正しくない唯一の種類の列車です。分かれ目までは自分の路線を走り、自分の知っている駅に止まっていくのですから。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/verdicts.png" alt="同じ列車について、アプリの三つのバージョンが出した答え" loading="lazy"><figcaption>それぞれの日付のコードとデータを、同じ文字の行に対して動かしました。白抜きの四角は、乗せなかったこと自体は正しかったのに、理由が事実ではなかった列車です。</figcaption></figure>
+<p>修正は10月26日、39路線の追加と一緒に入りました。いまアプリは、分かれ目がどこにあるかを見ます。降りる駅より手前にあれば、その枝の先の名前はすべて悪いほうの一覧に入ります。先に降りるのなら、良いほうに残ります。同じ列車が、あなたには緑で、隣の人には赤ということがありえます。それで正しいのです。</p>
+<p>いまアプリにある85路線のうち、18路線にこういう分かれ目があります。</p>
+<h2>答えは合っていて、理由が違う</h2>
+<p>あの図に一つだけある白抜きの四角を見てください。</p>
+<p>11月の下旬まで、豊田行きには赤が出ていました。それは正しい。そして「opposite direction」(反対方向)という言葉が出ていました。これはでたらめです。まさにあなたの行く方向へ進む列車です。1駅手前でやめてしまうだけです。</p>
+<p>アプリには一覧が二つあったので、答えも二つで、悪いほうの一覧にあるものはすべて反対方向と呼ばれていました。ホームでそれを読んだら、反対側へ歩いていくのが筋の通った行動です。そうすれば本当に逆方向へ行くことになります。理由が嘘の赤は、嘘の緑と同じくらい害になりえます。</p>
+<p>11月21日、そういう列車に専用の答えを用意しました。そこまでは行きません、です。これを読んだ人は同じホームにとどまって次の列車を待ちます。そうするのが正解です。</p>
+<h2>自分で描いた15枚の案内板</h2>
+<p>ホームに立たずに、こういうものをどうやってテストするのでしょうか。</p>
+<p>11月21日、発車案内を描くスクリプトを書きました。全部で15枚、それぞれに正解が決まっています。乗れる速い列車、乗れない速い列車、手前で終わる列車、それていく列車、そして、どちら回りかを示す一語だけが手がかりの環状線。その絵を、カメラが使うのと同じ文字認識に通し、答えが一致しなければなりません。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/boards.png" alt="テスト用の案内板のうち3枚と、アプリの答え" loading="lazy"><figcaption>15枚のうちの3枚です。最初の2枚は同じ路線で、見慣れない名前の付いた各駅停車、そして見慣れた名前の付いた急行です。</figcaption></figure>
+<p>私が何かを壊したときに捕まえるには役に立ちます。ただ、どれもきれいで、まっすぐで、明るさが均一で、コードを書いたのと同じ人間が描いたものです。次にやることのリストは、いまも、本物の駅でカメラを試すことから始まっています。</p>
+<h2>間に合うように出す</h2>
+<p>最初のうち、カメラはわざわざ行く場所でした。経路を開き、ボタンを探し、押す。かばんを持って、列車が入ってくるホームでは、手順が多すぎます。</p>
+<p>11月の終わりにかけて、カメラは近くへ寄ってきました。順を追って案内するガイドの一部になり、待っているあいだ、すでに画面の中で開いています。次に、スマホを振るだけで、これから乗るはずの列車に合わせて出てくるようになりました。答えは振動でも届きます。乗っていいときと駄目なときで種類が違うので、目は列車に向けたままでいられます。</p>
+<figure><img src="https://m1zz.github.io/notes/japan-transit-not-on-the-board/img/app.png" alt="場所を探す、経路を選ぶ、そして探すべき表示" loading="lazy"><figcaption>現在の Japan Transit です。暗いパネルには、ホームの表示に書かれているとおりの文字が出ます。</figcaption></figure>
+<p>経路の画面は、出発する前に、同じ仕事をもっと静かにこなします。降りる駅に印を付けた路線を描き、乗っていい名前と駄目な名前を、案内板で目にする書き方のまま並べます。</p>
+<p>実のところ、この一覧こそがアプリです。カメラは、そこから何かをすばやく引くための手段です。</p>
+<p><a href="https://m1zz.github.io/JapanTransit/en/?ct=blog-ja">Japan Transit は無料で</a>、85路線すべてがスマホに保存されているので、通信がなくても使えます。行ってみたい場所を一つ選んで、乗っていいと出る名前を眺めてみてください。そのほとんどは、あなたが向かう場所ではないはずです。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

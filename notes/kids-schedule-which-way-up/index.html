@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<title>The calendar scored higher upside down</title>
+<meta name="description" content="A daycare calendar photographed sideways gave my app nothing. My first fix picked a direction by how much it looked like a calendar, and upside down won.">
+<link rel="canonical" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The calendar scored higher upside down">
+<meta property="og:description" content="A daycare calendar photographed sideways gave my app nothing. My first fix picked a direction by how much it looked like a calendar, and upside down won.">
+<meta property="og:url" content="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The calendar scored higher upside down", "description": "A daycare calendar photographed sideways gave my app nothing. My first fix picked a direction by how much it looked like a calendar, and upside down won.", "datePublished": "2027-01-21", "dateModified": "2027-01-21", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/kids-schedule-which-way-up/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/" hreflang="es">Español</a></nav>
+<article>
+<h1>The calendar scored higher upside down</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-21">January 21, 2027</time></p>
+<p>Turn a page upside down and most people stop reading. The text reader built into an iPhone doesn't mind. It will hand you the words from an upside-down page, neatly spelled, without mentioning that anything is wrong.</p>
+<p>That would have been useful to know before August, when I was trying to teach an app which way up a photo was.</p>
+<p>The app is <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-en">Kids Schedule</a>. Daycares in Korea hand out a monthly calendar on paper, with a trip here and a birthday party there. You photograph it, and the app puts the whole month in your phone and reminds you the evening before. It does that by finding the row of weekday names and the dates under it, rebuilding the grid, and working out which box each bit of writing sits in.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/four-ways.gif" alt="One calendar read in four directions, with the number of weekdays, dates and events found each time" loading="lazy"><figcaption>A calendar I drew for this article, run on a Mac through Apple's text reader and the app's own code. Look at the top two numbers when it's upside down.</figcaption></figure>
+<p>In July it passed on the photos I had, including one calendar with 32 events on it. Then came a photo of an August calendar, taken sideways. The app found no events at all.</p>
+<h2>Enough text to stop looking</h2>
+<p>I had thought about sideways photos. The app would read the picture as it came, count the lines of text, and if there were fewer than fifteen it would turn the picture and try again. My assumption was that text read the wrong way would come out as almost nothing.</p>
+<p>This photo gave 37 lines the wrong way round. That was well past fifteen, so the app was satisfied and never turned it.</p>
+<p>Those 37 lines were real text. They just weren't much use. Among them were four date numbers, where the right direction had 22.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/real-numbers.png" alt="Date numbers read from the real photo: 4 in the direction the app chose, 22 in the right one" loading="lazy"><figcaption>Counts from my notes on the fix. The real photo isn't shown anywhere in this article.</figcaption></figure>
+<p>A count of lines tells you that the reader found something to read. I'd been treating it as proof that the page was the right way up.</p>
+<h2>Twenty-two dates agreed, and I threw them out</h2>
+<p>Turning the photo wasn't enough. Even read in the right direction, it still gave zero events, because there was a second bug waiting behind the first.</p>
+<p>August 1, 2026 is a Saturday. So the first week on the page has a single date in it, a lonely 1 in the last box, and on this calendar a picture was sitting on top of it. The app never saw a 1. The first row it could see began with 2.</p>
+<p>The app doesn't trust any single number, because numbers get misread. It lets them vote. Each date it can read says where the month must have started, and the most popular answer wins. This time all 22 gave the same answer: the 1st belongs one box before the beginning of the calendar.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/hidden-first.png" alt="August 2026 with the first week hidden" loading="lazy"><figcaption>Drawn from the bug. The answer was correct for a calendar whose first row had gone missing.</figcaption></figure>
+<p>That's a strange thing to say, and it's also exactly right. The arithmetic for every other date worked perfectly from there. But I had written a check that the month must start somewhere in the first seven boxes. Minus one isn't, so the app threw away the grid and everything in it.</p>
+<p>I had put that check there to catch nonsense. What it caught was a unanimous and correct result that I hadn't imagined.</p>
+<p>With both fixed, the photo went from 0 events to 24. Seven were one-off events. The other 17 came from a small timetable printed beside the calendar, the kind that says music is on Mondays at three, which the app spreads across the month.</p>
+<h2>Looking like a calendar</h2>
+<p>To pick a direction, I replaced the line count with a score that knew something about calendars. Ten points for each weekday name in a row across the page, and one for each date number. If a direction reached 70, that was a calendar, and the app could stop there.</p>
+<p>It was a better question than "is there text?", and it was still the wrong one. Two days later I had a calendar that scored like this:</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/scores.png" alt="The right way up scored 62, upside down scored 70" loading="lazy"><figcaption>From my notes on August 20. The higher score was the useless one.</figcaption></figure>
+<p>Upside down won by eight points, and landed exactly on the mark I'd set for "stop looking".</p>
+<p>It's fair, by the rules I had written. The weekday names are still in a straight line when you turn the page over. The numbers are still numbers. And the right direction had lost points for something silly: the reader had seen Mon as "Men", which isn't a day, so it didn't count.</p>
+<p>What breaks upside down is the arrangement. The weekday row ends up under the dates, and runs from Saturday to Sunday.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/two-readings.png" alt="What the text reader returned in each direction" loading="lazy"><figcaption>The real output for my drawn calendar. Each number is placed where the reader said it was. A couple go missing, and that's normal.</figcaption></figure>
+<p>The part of the app that rebuilds the grid can't do anything with that. It expects the weekdays to run from left to right with the dates below them, gets neither, and returns nothing. The app then fell back on reading the page line by line, as if it were a letter, and came up with two events. Both were wrong.</p>
+<p>That's worse than zero. When the app finds nothing, you know to try again. When it finds two, you might believe it.</p>
+<h2>Asking for the thing itself</h2>
+<p>So I stopped scoring directions on their looks. The app now takes each direction all the way through. It reads the text, rebuilds the grid, pulls out the events, and counts them. The direction with the most events wins. The calendar score is only there to break a tie, and the line count comes last.</p>
+<p>That sounds slow, and it isn't. Reading the text out of a photo is the part that takes time. Turning that text into events costs next to nothing beside it, so there was never a need to guess from the outside.</p>
+<p>It can still stop early. If a direction gives eight or more events, that's a real month, and the others aren't tried.</p>
+<p>I also taught it a few more ways a weekday gets misread, so "Men" is now a Monday. After that I turned the real photo through all four directions and got 24 events each time.</p>
+<h2>Running the old versions again</h2>
+<p>For this article I drew a calendar with the same traps in it, hidden 1st included, and gave it to all three versions of the code, held four ways.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/three-versions.png" alt="Events found by three versions of the code with the page held four ways" loading="lazy"><figcaption>The blue band is the weekday row. These count events placed on a date. Where it says 0, the app would have fallen back to reading line by line.</figcaption></figure>
+<p>The top row is the app I had in July. It fails even when the page is straight, because of the hidden 1st.</p>
+<p>The middle row is something my notes from August don't mention. My first fix handled a page lying on one side and failed on a page lying on the other. The app tries the directions in a fixed order and stops at the first one that looks good enough. On one side it meets the right answer first. On the other it meets the upside-down one, which scores 99 against 100 for the right way up, and stops there.</p>
+<p>On August 17 I had checked the fix against a photo of one calendar, lying on one side. It gave 24 events, and I wrote that it was verified. It was, for that side.</p>
+<h2>What the app still can't tell</h2>
+<p>Both fixes are in version 1.0.3, and that's still how the app picks a direction today. You can edit what it found before you save, and if the page covers several classes, it drops the events that belong to the others.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/app.png" alt="Taking a photo, checking the events, and seeing today" loading="lazy"><figcaption>Kids Schedule today, with sample children and a sample notice.</figcaption></figure>
+<p>Counting events works when there's a grid. A plain letter from the daycare doesn't have one, so every direction gives zero, and the choice falls back down the list until it reaches the number of lines. That's the same test that failed on the August photo. My notes have no case of it failing on a letter. In July they had no case of it failing on a calendar either.</p>
+<p>The app does show you the list before it saves anything. If a month comes back with two events in it, don't believe it.</p>
+<p>Reading photos is free in <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-en">Kids Schedule</a>, however many you take. Hold the page any way you like.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

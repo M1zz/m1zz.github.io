@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/">
+<title>只在我桌上响的门铃</title>
+<meta name="description" content="开发的时候，按一下响一下。而在大家下载的那一份里，每一次都被拒绝了，屏幕上却怪他们的网络。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="只在我桌上响的门铃">
+<meta property="og:description" content="开发的时候，按一下响一下。而在大家下载的那一份里，每一次都被拒绝了，屏幕上却怪他们的网络。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FindMe/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "只在我桌上响的门铃", "description": "开发的时候，按一下响一下。而在大家下载的那一份里，每一次都被拒绝了，屏幕上却怪他们的网络。", "datePublished": "2027-01-10", "dateModified": "2027-01-10", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/ringrong-doorbell-in-production/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FindMe/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "RingRong", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758373947"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/ringrong-doorbell-in-production/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/ringrong-doorbell-in-production/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/ringrong-doorbell-in-production/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/ringrong-doorbell-in-production/" hreflang="es">Español</a></nav>
+<article>
+<h1>只在我桌上响的门铃</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-10">2027年1月10日</time></p>
+<p>按了门铃没人出来，你会以为家里没人。等一会儿，也许再按一次，然后就走了。你不会想到是门铃坏了，屋里的人也根本不知道你来过。</p>
+<p>门铃坏掉，大概是最安静的一种故障了。门的两边，谁都没有什么可报告的。</p>
+<p>我做的应用叫 <a href="https://m1zz.github.io/FindMe/en/?ct=blog-zh">RingRong</a>，是一个可以打印出来的门铃。你把一个二维码贴在家门口、办公室或者实验室的门上。来访的人拿 iPhone 对着它，不用安装任何东西，就会打开一个小界面，然后按下按钮。不管你在哪儿，你的手机都会叮咚一声，你还可以回一句“I'm coming out”（我这就出来）或者“Free in 30 minutes”（30 分钟后有空）。</p>
+<p>12 月初，我围绕这个按钮把整个应用重做了一遍。12 月 4 日，我写下一条提交，说在 App Store 版本里，每一次按铃都失败了。</p>
+<h2>名字相同的两台服务器</h2>
+<p>一次按铃要从访客的手机到你的手机，中间得经过一台服务器。我用的是 Apple 的，叫 CloudKit，它有两份。一份是开发用的，我可以随便折腾。另一份是正式环境，也就是真的那份。</p>
+<p>用哪一份由应用自己选。我在自己电脑上运行的版本连的是开发服务器。你从 App Store 下载的版本连的是正式环境。这个安排很好，但它也意味着，我整天按的那一份和你按的那一份，从来没有跟同一台服务器说过话。</p>
+<p>服务器也不是谁的按铃都收。每个请求都得出示一个在服务器名单上的 ID。我的 ID 在开发环境的名单上。它从来没被加进正式环境的名单，况且两台服务器发的 ID 本来就不一样。我的应用里只写了一个 ID，对两边出示的都是它。</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/two-servers.gif" alt="开发版和 App Store 版发出的同一次按铃" loading="lazy"><figcaption>12 月 4 日之前的规则示意图。两行唯一的区别是问的是哪台服务器。</figcaption></figure>
+<p>所以在我桌上：通过，叮咚。从 App Store 来的：401，这是网络世界里“我不认识你”的说法。不是一部分按铃，也不是 Wi-Fi 不好时的那些。是全部。</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/ids.png" alt="修复前后，哪个版本向哪台服务器出示了哪个 ID" loading="lazy"><figcaption>修法是到真正的服务器上注册，并让每个版本出示属于那边的 ID。</figcaption></figure>
+<p>修起来只是一次注册加几行代码。现在它上面有一句注释，写着把开发环境的 ID 发给正式环境会发生什么。</p>
+<h2>这不是新问题</h2>
+<p>这看起来像是重做的那一周里出的疏忽。可是为了写这篇文章，我回头翻历史记录，发现这个不匹配在 2 月 8 日就已经在了。</p>
+<p>那天我改了发送按铃的方式。在那之前，访客那一边进来的办法对访客要求更多，而我希望没有登录 iCloud 的人也能按铃。新方法做到了这一点。同一次提交引入了两台服务器之间的切换，而两边共用一个 ID。</p>
+<p>12 月的重做几乎改掉了人能看到的一切，却把那一行原封不动地带了过来。</p>
+<h2>访客被告知了什么</h2>
+<p>如果每一次按铃都失败，总该有人发现。于是我去看了，按铃没送到的时候，应用的每个版本到底说了什么。</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/messages.png" alt="三个版本的应用在三种情况下对访客说了什么" loading="lazy"><figcaption>从每个版本的代码里读出来的。措辞有缩短。</figcaption></figure>
+<p>1 月的第一个版本最糟。访客一打开页面，它就通知主人，然后显示一条横幅，说消息已发送。消息发出去了，它显示这条横幅。没有网络，它显示这条横幅。服务器拒绝了，它还是显示这条横幅。代码是知道失败的，因为它往一份只有开发者才会看到的日志里写了一行。然后它照常往下走，告诉访客办好了。</p>
+<p>2 月的版本修掉了这一点。发送失败，它就说发送失败。</p>
+<p>12 月的版本想更贴心一些。它说：没能按响，请检查网络连接后重试。对大多数失败来说，这是好建议。对这一种失败，它却让一个站在门口的人去检查明明没问题的 Wi-Fi，再去按一个永远不可能成功的按钮。一句含糊的话反倒更接近事实。</p>
+<p>这句话今天还在应用里。它说错的那种拒绝已经没有了，但应用依然是不管哪种失败都用同一句话。</p>
+<h2>主人被告知了什么</h2>
+<p>主人这边很平静。太平静了。</p>
+<p>重做后的应用，主屏幕上有一张卡片，写着“Your doorbell is on”（你的门铃已开启）。它不是摆设。它会检查通知是否已允许，你是否登录了 iCloud，以及你的手机是否已经请服务器把按铃转给你。哪一项缺了，它会告诉你是哪一项。</p>
+<p>这三项说的都是你能不能听到门铃。没有一项说的是别人能不能按响它。访客的按钮进服务器走的是和你手机不同的另一道门，而这张卡片从来不往那边看。</p>
+<p>设置里还有一个测试按钮。它完全按访客按铃会走的路线给你发一次按铃，所以思路是对的。在一份从 App Store 下载的应用里，它会失败，并且显示差不多算是实情的话：“Couldn't send. Check your network connection.”（没能发送。请检查网络连接。）在我桌上，它通过了。</p>
+<p>它还有第二个弱点。服务器接受按铃之后，按钮就说已经发送，通知很快就到。它并不等着看结果。如果什么都没来，唯一能知道的人就是你，坐在那儿，琢磨“很快”到底是多久。</p>
+<h2>等到声音响起</h2>
+<p>12 月 10 日，我重写了那个按钮。</p>
+<p>它先把卡片上的三项过一遍，能修的就修好。接着按访客的路线把按铃发出去。然后它等着，最多 20 秒，等这一次按铃回到你手里的手机上。到这时它才说成功了。</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/check.png" alt="每种检查沿着按铃的路径看了多远" loading="lazy"><figcaption>卡片对它检查的东西从没说错过。它只是走到一半就停了。</figcaption></figure>
+<p>现在它有四种结局，每一种都有自己的说法。你这边有东西没准备好。没能发出去。发出去了，但 20 秒内什么都没到，请看看专注模式和通知设置。或者，通知到了，从你门口按的铃响起来会和它一模一样。</p>
+<p>以前测试按铃上还标着测试两个字。现在它带着你自己门铃的名字，看起来和真的完全一样。一个看起来和真的不一样的测试，已经告诉你它在某个地方走了另一条路。</p>
+<p>看着到达这件事，我也开始看它们是怎么到达的。每次按铃的同时，我一直在请求系统在后台唤醒应用，好让它把这次来访记下来。带着这种请求的通知可能被降低优先级发送，也就是会晚到，或者没有声音。对门铃来说，晚到等于没到。所以按铃不再带这个请求了。如果你当时没在看应用，这次来访会在你下次打开时记上。</p>
+<h2>我在这儿按不到的那部分</h2>
+<p>12 月 16 日，应用在一台真的 iPhone 上跑完了一长串检查。创建门铃没问题，测试按铃也没问题，它按该有的样子回到了手机上。</p>
+<p>但报告的结尾还是一份没能做到的事的清单，第一条是这个。拿第二台没装这个应用的 iPhone。扫门上的码。按下按钮。看第一台手机响不响。</p>
+<p>这短短四步就是整个产品，而它恰恰是在单独一台手机上跑检查证明不了的那件事。它需要两台手机，一个人，还有一份和你的应用来自同一个地方的应用。</p>
+<figure><img src="https://m1zz.github.io/notes/ringrong-doorbell-in-production/img/app.png" alt="现在的 RingRong：访客按的按钮和主人的列表" loading="lazy"><figcaption>现在的应用，名字是示例。绿色卡片就是故事里的那一张。</figcaption></figure>
+<p>“能用”这句话少了几个字。是在这儿能用。2 月的版本在这儿能用，而且就这样过了将近十个月。</p>
+<p><a href="https://m1zz.github.io/FindMe/en/?ct=blog-zh">RingRong 是免费的</a>。把码贴到门上之后，到设置里把检查跑一遍。然后借一部朋友的手机，按一按你自己家的门铃。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

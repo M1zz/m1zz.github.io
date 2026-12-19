@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<title>The answer wasn&#x27;t on the list</title>
+<meta name="description" content="My app marks people on forty cocktails for a Korean bartending exam. Sixteen minutes past one in the morning, I found two drinks where the app itself had the answer wrong.">
+<link rel="canonical" href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The answer wasn&#x27;t on the list">
+<meta property="og:description" content="My app marks people on forty cocktails for a Korean bartending exam. Sixteen minutes past one in the morning, I found two drinks where the app itself had the answer wrong.">
+<meta property="og:url" content="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BartenderPractice/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "The answer wasn't on the list", "description": "My app marks people on forty cocktails for a Korean bartending exam. Sixteen minutes past one in the morning, I found two drinks where the app itself had the answer wrong.", "datePublished": "2027-01-08", "dateModified": "2027-01-08", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/bartender-two-lemon-wedges/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BartenderPractice/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bartender Practice", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6827375122"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/bartender-two-lemon-wedges/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/bartender-two-lemon-wedges/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/bartender-two-lemon-wedges/" hreflang="es">Español</a></nav>
+<article>
+<h1>The answer wasn&#x27;t on the list</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-08">January 8, 2027</time></p>
+<p>In a bar, a Cuba Libre with a piece of lime on the rim is a Cuba Libre. In the recipe list I was reading at one in the morning on November 27, it's a wedge of fresh lemon. It doesn't say lime, and it doesn't say whichever you have.</p>
+<p>My app said lime or lemon. My app was the one giving out the marks.</p>
+<p>It's called <a href="https://m1zz.github.io/BartenderPractice/en/?ct=blog-en">Bartender Practice</a>, and it's for people taking Korea's practical exam for bartenders. You're given three cocktails and seven minutes, and the drinks come from a set of forty standard recipes. The app calls out an order. You choose the glass, the ingredients and how much of each, the method, and the garnish. Then it scores you out of a hundred and shows what you got wrong.</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/app.png" alt="An order, a marked result and a recipe in the app" loading="lazy"><figcaption>The app's own screens. The English version is in the next update. The one in the App Store today is in Korean.</figcaption></figure>
+<h2>Forty recipes in one file</h2>
+<p>All forty drinks live in a single file, and it's the plainest part of the app. A name, a glass, a method, a list of ingredients with amounts, a garnish. There are 142 lines of ingredients in it, from bourbon to a spirit made with ginseng.</p>
+<p>Everything else leans on that file. The recipe pages show it. The practice rounds ask about it. The scoring compares your choices with it, and whatever the file says is right.</p>
+<p>I'd had the file since the first day, October 27. By November 27 the app was ready to go out, and the build I meant to release was already made. It was made at 12:55 that night. At 1:16 I saved a change to the recipes.</p>
+<p>That change came from a comparison. I'd put the recipes next to a list put out by a Korean association of bartending professionals, the 2025 edition of the forty exam cocktails. I checked glass, method, ingredients, amounts, garnish, drink after drink.</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/forty.gif" alt="Forty glasses being checked, with two turning orange" loading="lazy"><figcaption>The forty drinks in the app's order, each in its own glass. My note from that night counts 39 compared, and two that differed.</figcaption></figure>
+<p>Every amount agreed. So did every glass. Two garnishes didn't, on the Long Island Iced Tea and the Cuba Libre. In both cases my file said a wedge of lime or lemon, and the list said a wedge of fresh lemon.</p>
+<h2>Wrong in a way you can't see</h2>
+<p>Two garnishes out of forty recipes sounds like a rounding error. Follow them through the app, though, and the number matters less than the kind of wrong it was.</p>
+<p>If the app had asked for a cherry on a Cuba Libre, somebody would have noticed. A strange answer gets looked up. "Lime or lemon" looks fine. It's true of three other drinks on the list, and it's close to what you'd be handed in most bars.</p>
+<p>And nobody using the app could have caught it by playing well. When you practise, you pick the garnish from a list. Lemon wedge wasn't on it. Suppose you had studied from the association's list and knew it had to be lemon. You'd go down the choices, find nothing that said so, settle for "lime or lemon", and get all twenty points.</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/choices.png" alt="The citrus choices before and after the fix" loading="lazy"><figcaption>Only the choices with lemon or lime in them. The full list has more. The right answer had to be added before it could be right.</figcaption></figure>
+<p>So the app would never have told you that you were wrong. It would have told you that you were right, about something slightly different, as many times as you cared to practise.</p>
+<h2>Seven things to do with a lemon</h2>
+<p>The fix was a few lines. I added a new choice to the garnish list, a wedge of fresh lemon, and pointed two drinks at it.</p>
+<p>That made the list harder, and I think it should be. Twelve of the forty drinks are finished with lemon in some form, and they do it in seven different ways. There's a slice and there's a wedge. There's a strip of peel, twisted. There's a slice with a cherry. Three of the seven let you use lime instead, and each of those belongs to exactly one drink.</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/lemons.png" alt="Seven lemon garnishes and the drinks that use them" loading="lazy"><figcaption>Every drink of the forty with lemon in its garnish, as the recipes stand now.</figcaption></figure>
+<p>Seen like this, "lime or lemon" isn't a relaxed way of saying lemon. It's its own answer, and it belongs to the Moscow Mule, the Sea Breeze and the Cosmopolitan. By spreading it over two more drinks I'd blurred a line that somebody preparing for this exam has to learn.</p>
+<p>Fourteen of the forty have no garnish at all, by the way. That's a choice on the list too, and an easy one to forget.</p>
+<h2>What twenty points are worth</h2>
+<p>Here's what a garnish costs in the app's own scoring. The glass, the method and the garnish are worth twenty points each, all or nothing. The ingredients share forty. A right ingredient in the wrong amount gets half of its share, and something that isn't in the recipe takes five points away.</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/score.png" alt="What one mistake costs on a Cuba Libre" loading="lazy"><figcaption>Worked out with the app's scoring rules on the corrected recipe. The weights are the app's own, not the examiners'.</figcaption></figure>
+<p>On a Cuba Libre, forgetting the lime juice costs you thirteen points. The wrong garnish costs twenty. Of all the single mistakes in that chart, the one I'd got wrong myself is the most expensive.</p>
+<p>You'd still pass with eighty. But this is an app whose whole promise is that it checks your answers, so its answers had better have been checked first.</p>
+<h2>When the list looks wrong</h2>
+<p>There was one more difference, and I didn't change it.</p>
+<p>For the Negroni, the association's page gave the method as blend. Blending means crushed ice and a machine. A Negroni is gin, vermouth and Campari in a short glass over ice, and my file said to build it, which is to pour it straight into the glass it's served in. I took the other one for a typing mistake and left mine alone.</p>
+<p>It would've been simpler to copy everything and stop thinking. But then I'd have fixed two errors and brought home a third. A list you trust still has to be read.</p>
+<p>What I did do was write it down. At the top of the recipe file there's now a short note that says which list I compared with, on which date, what I compared, and that I disagreed about the Negroni and why. If I turn out to be the one who's wrong, the next person to open that file will know where to look. It'll probably be me.</p>
+<p>The same note says what I left out. The association's page has photographs and descriptions, and it asks people not to copy them. I took neither.</p>
+<h2>Telling people</h2>
+<p>The first version reached the App Store on November 28 from the build I'd already made, so it went out with the old answers. The corrected recipes went into the next one, built on December 7.</p>
+<p>Usually, the notes that go with an update are about what's new. These were three lines, and all three were about this. The recipes have been checked again against the association's 2025 list. The Cuba Libre garnish is now a lemon wedge. So is the one on the Long Island Iced Tea.</p>
+<p>I named the drinks because "various fixes" would have been no use to anyone. If you'd practised those two with the old answer, you needed to know which two they were.</p>
+<p>Recipes for an exam can change, too. A list that's right for 2025 is only right until there's a newer one. The app's page says so, and tells you to check the latest recipes from the body that runs the exam before you sit it. I'd rather send you there than have you take my word for it.</p>
+<h2>Forty drinks, free</h2>
+<p><a href="https://m1zz.github.io/BartenderPractice/en/?ct=blog-en">Bartender Practice</a> is free, all forty recipes included, and it doesn't need an account. You don't have to be taking an exam. It's also a decent way to find out how much of a Margarita you actually know, starting with which glass it goes in.</p>
+<p>And if a Cuba Libre comes up, it's lemon.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

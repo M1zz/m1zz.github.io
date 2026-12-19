@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/dontgomart-open-tomorrow/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/dontgomart-open-tomorrow/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/dontgomart-open-tomorrow/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/dontgomart-open-tomorrow/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/dontgomart-open-tomorrow/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/dontgomart-open-tomorrow/">
+<title>Is the store open tomorrow?</title>
+<meta name="description" content="I cut my app down to one answer and made it free. Then I found out how many ways a single answer can be wrong.">
+<link rel="canonical" href="https://m1zz.github.io/notes/dontgomart-open-tomorrow/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Is the store open tomorrow?">
+<meta property="og:description" content="I cut my app down to one answer and made it free. Then I found out how many ways a single answer can be wrong.">
+<meta property="og:url" content="https://m1zz.github.io/notes/dontgomart-open-tomorrow/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/DontGoMart/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Is the store open tomorrow?", "description": "I cut my app down to one answer and made it free. Then I found out how many ways a single answer can be wrong.", "datePublished": "2027-01-17", "dateModified": "2027-01-17", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/dontgomart-open-tomorrow/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/DontGoMart/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "DontGoMart", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6450387984"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/dontgomart-open-tomorrow/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/dontgomart-open-tomorrow/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/dontgomart-open-tomorrow/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/dontgomart-open-tomorrow/" hreflang="es">Español</a></nav>
+<article>
+<h1>Is the store open tomorrow?</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-17">January 17, 2027</time></p>
+<p>In most of Korea, the big supermarkets shut on the second and fourth Sunday of every month. In parts of Gyeonggi it's Wednesdays. In Ulsan it's one of each, and on Jeju it's a Friday and a Saturday. Nobody keeps that in their head, so you find out in the car park.</p>
+<p>I make <a href="https://m1zz.github.io/DontGoMart/en/?ct=blog-en">DontGoMart</a>. You pick your store and it tells you when not to go. That's a yes or a no, which sounds like the easiest thing an app could be asked to say.</p>
+<p>By June this year the app was saying a lot of other things as well.</p>
+<h2>Everything around the answer</h2>
+<p>You could keep a shopping list in it. You could star your favourite stores, and switch the list of closed days between a week and a month. There was a banner near the bottom of the main screen asking you to unlock Pro.</p>
+<p>The banner was there because I had put locks on things in February. A free user could follow one store, and the list held five items. Reminders before a closed day were locked completely. Think about that last one for a second. The app exists so that you don't drive to a closed store, and the part that could stop you was the part you had to pay for.</p>
+<p>On June 24 I took most of it out. The shopping list went, and so did the stars, the week and month switch, and a second set of screens that had been sitting in the project unused. That one commit added 819 lines and removed 2,228. The next day I opened every lock. Any number of stores, your own stores, reminders, all free.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/home.png" alt="The main screen&#x27;s sections before and after the cut" loading="lazy"><figcaption>A diagram, with the sections in the order the code had them on each date.</figcaption></figure>
+<p>What was left got the space. Each closed day became a page from a calendar, with the number big and Sundays in red. Next to it I added words, because "D-17" makes you do arithmetic and "tomorrow" doesn't.</p>
+<p>That was the plan, anyway. With nothing else on the screen, there was nowhere for a bad answer to hide, and I had several.</p>
+<h2>"Sunday"</h2>
+<p>The words went like this. Today, tomorrow, in two days. Then this week and next week. Anything further away just got the name of the day.</p>
+<p>For a store that closes on Sundays, that meant a column of cards saying Sunday, Sunday, Sunday.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/sunday.png" alt="Four closed days as the June wording and the July wording described them" loading="lazy"><figcaption>The two versions of the rule, run for the same Thursday. Orange is where the June version only said the day.</figcaption></figure>
+<p>Each card did have the date on it. But the bold line, the one I had added so you wouldn't need to read the date, said "Sunday" about a day more than two weeks off. Anyone glancing at that would take it to mean the coming one, and stay home for nothing.</p>
+<p>I fixed it on July 9 by counting the weeks: "in 3 weeks, Sunday". It's a clumsy phrase. It's also the first version that told you which Sunday.</p>
+<h2>The widget that got stuck on one date</h2>
+<p>A lot of the value of an app like this is in never opening it. You look at the widget and go.</p>
+<p>Back in February the widget had a simple fault. The app wrote a sentence for it, such as "closed tomorrow", and the sentence stayed there until you opened the app again. The next day it still said tomorrow. I changed it so the app handed over a date instead, and the widget did its own counting.</p>
+<p>One date, though. Once that day had passed, the widget had nothing else to count towards. It fell back to its plainest line, which in English is "Mart Closed". If you didn't open the app, it would go on saying that every day, on days when the store was wide open.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/widget.png" alt="Seventeen days of widget messages without opening the app, under the two versions" loading="lazy"><figcaption>Both rules replayed for a store that closes on the second and fourth Sunday.</figcaption></figure>
+<p>Since June 25 the app leaves the widget a list of the next 24 closed days, and the widget picks the nearest one that hasn't passed. You can ignore the app for months and it still moves along.</p>
+<p>Look at the lower row, though. There's still a run of pink in the middle, and I'll come back to it.</p>
+<h2>Nine o'clock</h2>
+<p>Then there were the reminders, the part I had just set free.</p>
+<p>By default the app warns you three days ahead and again the day before. On July 9 I was tidying that up. There were two separate reminders on the day before, saying nearly the same thing, and there was a switch for one of them that did nothing at all. You could turn it off and the reminder still came.</p>
+<p>So I removed the duplicate and connected the switch. It was a sensible clean-up, and it broke the reminder for anyone who had never touched the settings.</p>
+<p>When an app asks an iPhone for a saved setting that was never saved, the phone doesn't say "there isn't one". It answers "off" for a switch and zero for a number. My settings screen knew that and filled in the defaults, so it showed the switch on and the time as 09:00. The code that booked the reminders had a default written down too, but in a way that could never take effect. It read "off" and zero.</p>
+<p>As long as the switch did nothing, the "off" didn't matter. Once I connected it, the app believed it.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/alerts.png" alt="Which reminders were booked, compared with what the settings screen showed" loading="lazy"><figcaption>For a store closed on Sunday, if you turned reminders on and changed nothing else. Dates are when the code changed, so the update on your phone came a little later.</figcaption></figure>
+<p>For two months, the day-before reminder was shown as on and never sent. That's the one that says the store is closed tomorrow and today is a good day to shop. The zero was older. Since November 2025, a screen promising nine in the morning had been sending its reminders at midnight.</p>
+<p>I fixed both on September 9. The code now asks whether anything was ever saved before it believes the answer. While I was there I found one more limit. An iPhone holds at most 64 waiting reminders per app and quietly drops the rest, so the app now books the nearest 60 and leaves the far future for later.</p>
+<p>None of this ever showed up on screen. The screen said 09:00, with a switch that was on.</p>
+<h2>This Sunday, next Sunday</h2>
+<p>While writing this, I ran today's wording for every day leading up to December 13, a closed Sunday, and found something I hadn't noticed.</p>
+<p>The app can't say "this Sunday". On an iPhone set to Korea or the United States, a week begins on Sunday. So from Monday to Thursday, the coming Sunday belongs to next week, and the card calls it "next Sunday". On the Saturday eight days before, it's "in 2 weeks".</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/countdown.gif" alt="The same closing day approaching, with the two names the app gives it" loading="lazy"><figcaption>Today's rules, replayed day by day. The card and the widget are both right about the date.</figcaption></figure>
+<p>Meanwhile the app has a widget just for Sundays, and it calls the same day "This Sunday". So does the answer you get from Siri. They mean the next Sunday that comes along, which is what people mean too. You can see the other version in my own App Store screenshots, where the card you send to friends says D-8 and "in 2 weeks" a few millimetres apart.</p>
+<p>The pink run in the widget is the same sort of problem. When the next closing day is a week or more away, the small widget still says "Mart Closed", with no hint of when. I fixed which day it was looking at and never reread the sentence.</p>
+<p>I haven't repaired either of these as I write. Both come from a phrase that made sense to me because I already knew the date.</p>
+<h2>The short version is harder</h2>
+<p>The app didn't stay as bare as it was in June. In October it learned the days off of restaurants you go to. In November paid plans came back, for things like extra widgets and unlimited custom stores. The closing days, today's answer, the calendar and the reminders are outside of that and stay free, and people who had the app when everything was free kept everything.</p>
+<p>There's also a new main screen you can switch on in the settings, where the date fills most of the top and turns red on a closed day. Under it, the next closed day is written as a date and a number of days left. It has no weeks in it. I didn't plan that as a fix, but a line like that can't get Sunday wrong.</p>
+<figure><img src="https://m1zz.github.io/notes/dontgomart-open-tomorrow/img/app.png" alt="DontGoMart now: today&#x27;s answer, the month, and the card to send" loading="lazy"><figcaption>Today's app, photographed on Saturday, December 5. December 13 is eight days away.</figcaption></figure>
+<p>Cutting the app down took two days. Finding out whether the one thing left was true has taken since June, and I'm on my third meaning of the word Sunday.</p>
+<p><a href="https://m1zz.github.io/DontGoMart/en/?ct=blog-en">DontGoMart is free to download</a>. If your store isn't in the list, you can add it with its own pattern of days. Trust the number on the card, and for now, read the words next to it twice.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

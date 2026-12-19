@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<title>我删掉了整段行程，只留下下一站</title>
+<meta name="description" content="我的首尔地铁向导原本用十个方框展示一趟行程。有天晚上我把它砍成了一个方块，然后才发现这个方块必须把什么说对。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="我删掉了整段行程，只留下下一站">
+<meta property="og:description" content="我的首尔地铁向导原本用十个方框展示一趟行程。有天晚上我把它砍成了一个方块，然后才发现这个方块必须把什么说对。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "我删掉了整段行程，只留下下一站", "description": "我的首尔地铁向导原本用十个方框展示一趟行程。有天晚上我把它砍成了一个方块，然后才发现这个方块必须把什么说对。", "datePublished": "2027-01-19", "dateModified": "2027-01-19", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-one-thing-now/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/" hreflang="es">Español</a></nav>
+<article>
+<h1>我删掉了整段行程，只留下下一站</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-19">2027年1月19日</time></p>
+<p>5月26日傍晚5点35分，我的地铁应用会用十个方框告诉你怎么从首尔站到江南。到了9点59分，同一趟行程只剩一个方框和一个按钮。</p>
+<p>这四个小时里，路线一点没变。坐4号线到舍堂，换乘，再坐2号线到江南。我只是不再把其中大部分显示出来了。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/evening.gif" alt="同一个晚上四个时刻的引导界面，从十个方框的列表变成一个方块" loading="lazy"><figcaption>按那天晚上四次保存时的代码重新画的。当时的文字是日语，这里已经翻译过来。</figcaption></figure>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-zh">Korea Navi</a> 是一个 iPhone 应用，给来韩国的游客当地铁向导。我是前一天，也就是5月25日开始做的，对象是到首尔的日本游客。它会查路线，和别的地铁应用一样。我在意的是那之后的部分：你站在站台上，两边各有一趟车，站名用的是你不认识的文字。</p>
+<h2>十个方框</h2>
+<p>最初的向导是一个列表，因为行程本来就是一个列表。坐这趟车。这趟车现在在这里。下一站是这个。在这里换乘。坐那趟车。就这样一路往下，最底下是一个灰色按钮，到了以后按。</p>
+<p>这些都没错，可在站台上，其中几乎全是以后的事。舍堂的换乘还有七站。第二趟车是另一个站台上的问题。你需要的东西在头一两个方框里，而它们和另外八个长得一模一样。</p>
+<p>我最先想到的是让你边走边清列表。上了车，就把那一段划掉。这个做法只撑过了一次保存。上下滚动的列表对手指在上面划过是什么意思自有主张，每次赢的都是滚动。下一次保存，我把滑动换成了每一段上的一个小小的“已上车”按钮。</p>
+<p>9点13分，我在底部加了一条横栏，告诉你此刻该做什么：上了车点一下，下了车再点一下。当前这一段保持明亮，其他的变暗。</p>
+<p>于是屏幕上有了一条只说一件事的横栏，压在一个写着其余所有事的列表下面。</p>
+<h2>一趟车，一个方块</h2>
+<p>二十五分钟后，列表没了。我给那次改动留的说明写着，屏幕现在只显示眼下要做的事。坐完的那几段消失了，还没坐的根本不画。负责画列表的大约480行代码也跟着一起走了。</p>
+<p>那个版本数的是步骤。两趟车就是四步：等第一趟，坐上去，等第二趟，再坐上去。顶上有一小排四条短线，显示你走到了哪儿。</p>
+<p>它在21分钟后也没了。在站台上，人不是按步骤想的，是按车想的。于是换乘一次的行程变成了两个方块，一趟车一个，换乘不再单独算一步。它只是第一个方块让你下车的那个地方。</p>
+<p>整段行程后来确实回来了，是在十天以后，换了个位置。6月5日，我在选好目的地和出发之间加了一个界面：两个车站、几号线、在哪儿换乘、一共多少站。你在出门前读一遍，那时候你有时间读。然后按下开始，它就让到一边去了。</p>
+<h2>一趟不存在的车</h2>
+<p>屏幕上只有一个方块时，里面的每个字都会被当真。我的方块开头就是要找的那趟车，用的是最大的字：4号线，开往乌耳岛。站台的指示牌上也是这么写的，你对一对，上车就行。</p>
+<p>然后你在舍堂换乘，第二个方块让你找2号线开往江南的车。</p>
+<p>没有这样的车。2号线是环线。它的车没有终点，指示牌上写的是内环或外环。我的代码靠问“这趟车开到哪儿为止”来判断方向，碰到环线就放弃了，改用你下车的那一站。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/loop.png" alt="5月28日前后，应用在两段2号线行程里让乘客找的车" loading="lazy"><figcaption>我把这两天各自的路线代码拿来，在同样的两趟行程上跑了一遍。</figcaption></figure>
+<p>在十个方框的列表里，这只是众多标签中一个古怪的。成了屏幕上唯一方块的大标题以后，它会让人在站台上来回走，找一个哪块牌子上都没有的词。我在5月28日，也就是第四天修好了它，环线现在会说往哪个方向绕。</p>
+<p>那个方块的第二行倒是一直没错。下一站，方背。不管一趟车管自己叫什么，它的下一站只可能有一个，而且车一开，车厢里的显示屏就会显示出来。</p>
+<h2>最大的字</h2>
+<p>那时我已经开始更相信下一站，而不是车的名字。5月27日凌晨一点左右，我把下一站变成了方块里的主角。</p>
+<p>在那之前它是小小的一行：你在哪儿，一个箭头，下一站。站名用日语写得很大，因为应用是日语的，韩语用很小的灰字放在下面。这正好弄反了。车里的显示屏用的是韩文。游客是在对形状，我却把他们要对的形状印成了脚注那么大。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/hangul.png" alt="下一站卡片的三个阶段，韩语站名从12 pt 变大到44 pt，最后定在32 pt" loading="lazy"><figcaption>字号取自代码。几张卡片是按相互比例画的，不是从屏幕上照搬的。</figcaption></figure>
+<p>于是韩语升到了44 pt，是屏幕上最大的字，你自己语言的读法放到它下面作辅助。四十分钟后，我又把卡片缩小了，因为它占满了整个屏幕，还带着两句在站台上没人会读的建议。建议变成了只出现一次的提示。顺序留了下来：韩文在前，要大。你的语言在后，要小。现在是32 pt。</p>
+<h2>车门关上以后</h2>
+<p>你一点“已上车”，方块的任务就变了。要找哪趟车已经不重要。重要的是在哪儿下车，还有多久。</p>
+<p>同一天夜里，方块学会了随距离变化。离得远的时候，下车的站安安静静地待在那里，是灰色的。还剩三站，它变成橙色，提醒你准备。还剩一站是红色，到站时是绿色，而且很大。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/countdown.png" alt="离下车站四种距离时的下车卡片" loading="lazy"><figcaption>规则是5月27日的。颜色、文字和大小是现在的。</figcaption></figure>
+<p>一个这么自信的界面是有风险的，我在六月发现了它。应用数站，一部分靠时钟，一部分靠手机自己对列车在动的感觉，它可能会跑到列车前头去。真那样的话，一个大大的红色“下一站”，就会让人提前一站下到不该下的站台上。从6月19日起，只有位置被手机自己的计数以外的东西确认过，比如首尔市的实时列车数据、GPS 或车厢里的广播，才会出现醒目的那一版。没确认的时候，卡片会说下车前请先核对站名。</p>
+<h2>让它一直只有一个</h2>
+<p>画这个界面的文件，在我删掉列表的那天晚上有1,389行。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/size.png" alt="引导界面代码在五个时间点的长度，从1,389行到4,570行" loading="lazy"><figcaption>这是一个文件的行数。车站搜索和路线界面也在这个文件里，所以只当趋势看。</figcaption></figure>
+<p>之后加进来的每样东西，都想在那个方块里占个位置。替你读指示牌的摄像头。给带行李的人的提示。车的名字在6月19日拿掉了，当时我认定显示你要下车的那一站所在的方向更稳妥。6月22日它又回来了，成了顶上小小的一行，好让你能拿去和站台的指示牌对一对。</p>
+<p>所以删东西成了一件隔一阵就得再做一遍的杂事。11月29日，我带着一条规矩把各个界面过了一遍：一个界面里，一件事只说一次。进度图上那个把目的地又说了一遍的标题拿掉了。连着出现两次的韩语站名，去掉了第二个。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/app.png" alt="路线界面、上车前的方块和车上的方块" loading="lazy"><figcaption>取自十月拍的 App Store 图片。之后有几处文字挪了位置。</figcaption></figure>
+<p>在 <a href="https://m1zz.github.io/KORA/en/?ct=blog-zh">Korea Navi</a> 里，路线、乘车方向和摄像头核对都是免费的。下车提醒在头三趟行程里免费，之后一次性买断。路线界面上仍然有整段行程，每一次换乘、每一段的站数都在。它出现在你按下开始之前，那是你还有时间读它的最后一刻。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

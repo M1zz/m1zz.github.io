@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/">
+<title>실수 백 개를 하나씩</title>
+<meta name="description" content="주니어 개발자를 위한 체크리스트인데, 여기서 체크는 그 실수를 해 봤다는 뜻입니다. 그 말을 단추에 적기까지 아홉 달이 걸렸고, 그사이 제 실수도 몇 개 있었습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="실수 백 개를 하나씩">
+<meta property="og:description" content="주니어 개발자를 위한 체크리스트인데, 여기서 체크는 그 실수를 해 봤다는 뜻입니다. 그 말을 단추에 적기까지 아홉 달이 걸렸고, 그사이 제 실수도 몇 개 있었습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "실수 백 개를 하나씩", "description": "주니어 개발자를 위한 체크리스트인데, 여기서 체크는 그 실수를 해 봤다는 뜻입니다. 그 말을 단추에 적기까지 아홉 달이 걸렸고, 그사이 제 실수도 몇 개 있었습니다.", "datePublished": "2027-01-26", "dateModified": "2027-01-26", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/senior-dev-a-hundred-mistakes/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Road to Senior Dev", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6759643878"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/senior-dev-a-hundred-mistakes/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/senior-dev-a-hundred-mistakes/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/senior-dev-a-hundred-mistakes/" hreflang="es">Español</a></nav>
+<article>
+<h1>실수 백 개를 하나씩</h1>
+<p class="meta">글 Leeo · <time datetime="2027-01-26">2027년 1월 26일</time></p>
+<p>"아직 시작하지 않았습니다. 첫 번째 실수를 경험해보세요!"</p>
+<p>첫날 진행률 화면을 열면 나오는 말입니다. 끝까지 가면 이렇게 바뀝니다. "축하합니다! 모든 실수를 경험했습니다!" 비밀번호를 코드에 커밋하고(25번), 금요일 오후에 배포하고(71번), 백업을 한 번도 시험해 보지 않은(80번) 사람을 축하해 주는 체크리스트입니다.</p>
+<p><a href="https://m1zz.github.io/JuniorDevMistakes/ko/?ct=blog-ko">시니어 개발자로</a>는 주니어 개발자가 흔히 하는 실수 백 가지를 모은 앱입니다. 열 개 분야에 열 개씩 들어 있습니다. 실수마다 어떤 상황이 벌어지는지, 어떻게 하면 되는지, 무엇을 배우게 되는지 풀어 놓았습니다. 그 아래에는 스스로에게 물어볼 질문이 네 개씩 있고, 답을 적으면 회고 일지에 모입니다. 처음 서른 개는 무료입니다.</p>
+<p>백 개는 2월 25일 첫 커밋에 이미 다 들어 있었습니다. 제가 자꾸 놓친 것은 그보다 작은 일이었습니다. 앱은 체크가 무슨 뜻인지 제대로 말해 주지 않았고, 다음 실수로 넘어가는 길은 쓸데없이 멀었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/ko/app.png" alt="열 개 분야, 체크한 실수에 줄이 그어진 목록, 답을 모은 회고 일지" loading="lazy"><figcaption>10월 28일의 화면입니다. 답은 예시로 넣은 것입니다.</figcaption></figure>
+<h2>이 동그라미는 뭘까요</h2>
+<p>체크리스트에서 체크는 보통 다 했다는 뜻입니다. 이 앱에서는 "나도 해 봤다"는 뜻입니다. 앱 전체가 이 생각 하나에 기대고 있으니, 누르는 곳 가까이에 그렇게 적혀 있어야 할 것 같습니다.</p>
+<p>적혀 있지 않았습니다. 실수 하나를 열면 오른쪽 위 구석에 작은 그림 두 개가 있었습니다. 하나는 북마크, 하나는 아무 말 없는 빈 동그라미입니다. 누르면 초록색으로 바뀌고 제목 위에 "경험 완료"라는 표시가 붙었습니다. 무엇에 쓰는 동그라미인지 알려 주기는 하는데, 이미 눌러 본 다음이었습니다.</p>
+<p>목록에서는 체크한 실수가 회색이 되고 줄이 그어졌습니다. 할 일 앱에서 다 했다는 표시로 쓰는 그 모양입니다. 14번을 읽고 고개를 끄덕인 다음 읽었다는 뜻으로 체크했다면, 방금 자백을 했다는 사실을 화면 어디에서도 알 수 없었습니다.</p>
+<p>동그라미는 11월 17일까지 그 구석에 있었습니다. 그날 구석에서 빼고, 엄지가 닿는 화면 아래에 넓은 단추를 놓았습니다. 단추에는 "이 실수 경험했어요"라고 적혀 있습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/ko/tick.png" alt="10월에는 구석에 이름 없는 작은 체크가 있었고, 11월에는 아래에 이 실수 경험했어요 단추가 있다" loading="lazy"><figcaption>왼쪽은 10월의 실제 화면에 테두리를 두른 것이고, 오른쪽은 바뀐 배치를 그린 것입니다.</figcaption></figure>
+<p>이제는 대답할 수 있는 문장입니다. 해 봤으면 누르고, 아니면 그냥 다음으로 가면 됩니다.</p>
+<h2>14번</h2>
+<p>그 "다음으로 가기"에 관한 이야기입니다. 첫 커밋 다음 날인 2월 26일에 유료 요금제를 넣었습니다. 열 개 분야 중 일곱 개에 자물쇠가 달렸고, 구매 화면과 설정 탭, 스토어와 주고받는 코드, 앱 아이콘이 함께 들어갔습니다. 전부 커밋 하나였습니다. 파일 열다섯 개에 825줄이 늘었습니다.</p>
+<p>이 앱의 14번은 "작동하던 코드를 대량으로 한꺼번에 수정한다"입니다. 예시로는 파일 열 개, 코드 500줄을 한 번에 바꿨다가 무엇 때문에 깨졌는지 알 수 없게 된 상황이 나옵니다. 제가 그 커밋을 만들 때 이미 앱 안에 들어 있던 글입니다.</p>
+<p>깨진 것은 첫 번째 탭이었습니다. 분야를 열고 실수를 누르면 아무 일도 일어나지 않았습니다. 뒤로 나갔다가 다시 들어와야 열렸습니다. 자물쇠를 달면서 분야를 여는 방식을 바꿨는데, 그 바람에 "이 화면으로 가라"는 말을 서로 다른 두 방식으로 하게 됐고 둘이 부딪혔습니다.</p>
+<p>고친 것은 7월 1일 밤 열 시 반이 조금 넘어서입니다. 갈 곳을 모두 한자리에서 한 가지 방식으로 정하게 했고, 몇 줄이면 됐습니다. 이번 커밋이 건드린 파일은 두 개였습니다. 작게 나눠 고치라는 것도 14번에 적혀 있는 말입니다.</p>
+<h2>네모 백 개</h2>
+<p>그로부터 19분 뒤에 진행률 화면을 바꿨습니다.</p>
+<p>원래는 분야마다 막대가 하나씩, 모두 열 개였습니다. 이름이 있고 7/10 같은 점수가 있고, 다 채우면 초록색이 됐습니다. 얼마나 했는지 보여 주는 데는 모자람이 없습니다. 그런데 열 중 일곱이 찬 막대는 남은 셋이 무엇인지 말해 주지 못합니다. 따로따로인 실수 열 개가 한 덩어리의 양으로 보입니다.</p>
+<p>막대를 걷어 내고 가로 열 칸, 세로 열 칸짜리 격자를 넣었습니다. 네모 하나가 실수 하나이고, 한 줄이 한 분야입니다. 14번을 체크하면 둘째 줄 네 번째 네모가 채워집니다.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/ko/grid.png" alt="막대 열 개와, 같은 체크 23개를 열 칸씩 열 줄의 네모로 나타낸 격자" loading="lazy"><figcaption>같은 체크 23개를 앱의 색으로 두 가지로 그렸습니다. 어느 네모가 찼는지는 지어낸 것입니다.</figcaption></figure>
+<p>대신 이름과 점수가 사라졌습니다. 둘 다 첫 화면의 분야 카드에는 남아 있습니다. 격자에 생긴 것은 실수마다의 자리입니다. 백 개가 휴대전화 한 화면 너비에 들어갑니다.</p>
+<p>숫자를 정리하는 데는 더 걸렸습니다. 10월의 진행률 화면에는 23이 세 번 나왔습니다. 큰 고리 안에, 그 아래 카드에, 격자 머리에 또 한 번. 11월 말에 뒤의 둘을 뺐습니다.</p>
+<h2>열 개를 읽는 데 스무 번</h2>
+<p>11월 17일에 바뀐 또 하나는 지나가는 길입니다.</p>
+<p>그전까지 처음 열 개를 순서대로 읽으려면 분야를 열고, 1번을 열고, 읽고, 목록으로 돌아와서, 2번을 열고, 읽고, 또 돌아와야 했습니다. 열 개에 스무 번을 누르는데 그중 아홉 번이 뒤로 가기입니다. 백 개를 다 그렇게 읽으면 218번입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/senior-dev-a-hundred-mistakes/img/ko/taps.gif" alt="열 개를 읽는 데 예전 길은 스무 번, 새 길은 열 번 누르는 것을 세는 점들" loading="lazy"><figcaption>첫 화면에서 시작해, 앱의 화면 순서대로 센 횟수입니다.</figcaption></figure>
+<p>이제 큰 단추 옆에 "다음 실수"가 있습니다. 누르면 그 자리에서 다음 실수로 바뀌고 맨 위로 올라갑니다. 첫 화면에는 "이어서 보기" 카드가 생겼고, 아직 체크하지 않은 첫 번째 실수를 열어 줍니다. 모두 열려 있고 아무것도 체크하지 않은 상태라면 백 개를 백 번에 읽습니다. 한자리에서 다 읽으라는 뜻은 아닙니다. 하나 더 읽고 싶을 때 한 번만 누르면 되게 하려는 것입니다.</p>
+<p>같은 날 검색도 넣었습니다. 지금 막 저지르고 있는 실수가 무엇인지 정확히 알 때도 있으니까요.</p>
+<h2>지우기 전에 묻기</h2>
+<p>그날 커밋에는 하나가 더 있습니다. 101번이라고 해도 될 만한 일입니다.</p>
+<p>회고 일지는 쓰는 사람이 직접 적는 칸입니다. 답마다 옆에 작고 흐린 휴지통이 있었는데, 누르면 묻지도 않고 바로 지워졌습니다. 쓰던 도중에 화면을 아래로 쓸어내려도 쓰던 글이 사라졌습니다. 무엇이 잘못됐는지 찬찬히 생각해 보라는 앱이, 손가락 한 번 잘못 스치면 그 생각을 버렸던 셈입니다.</p>
+<p>지금은 두 곳 모두 먼저 묻습니다. 아무것도 적지 않았다면 전처럼 그냥 닫힙니다. 휴지통도 커졌고, 목록의 동그라미는 눌리는 범위가 가로세로 44포인트로 넓어졌습니다. 전에는 체크하려다 조금만 빗나가도 그 실수의 화면이 열렸습니다.</p>
+<p>이날 바뀐 것 중에 실수의 내용은 없습니다. 백 가지 실수와 질문은 2월의 그 백 가지이고, 읽을 수 있는 언어만 늘었습니다. 달라진 것은 다음 실수로 바로 갈 수 있다는 점, 그리고 내가 무엇을 인정하는지 단추가 말해 준다는 점입니다.</p>
+<p>몇 개나 해 보셨는지 궁금하다면 <a href="https://m1zz.github.io/JuniorDevMistakes/ko/?ct=blog-ko">시니어 개발자로</a>를 App Store에서 받을 수 있습니다. 저는 우선 14번입니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

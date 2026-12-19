@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<title>카메라는 한 번만 보면 된다</title>
+<meta name="description" content="밖에 있던 시간을 세는 앱입니다. 처음에는 걷는 내내 카메라를 켰고, 그다음에는 한 번 흘끗 본 밝기가 산책 전체의 점수를 정했습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="카메라는 한 번만 보면 된다">
+<meta property="og:description" content="밖에 있던 시간을 세는 앱입니다. 처음에는 걷는 내내 카메라를 켰고, 그다음에는 한 번 흘끗 본 밝기가 산책 전체의 점수를 정했습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SunlightTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "카메라는 한 번만 보면 된다", "description": "밖에 있던 시간을 세는 앱입니다. 처음에는 걷는 내내 카메라를 켰고, 그다음에는 한 번 흘끗 본 밝기가 산책 전체의 점수를 정했습니다.", "datePublished": "2027-01-03", "dateModified": "2027-01-03", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SunlightTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Photosynthesis", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758931631"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/" hreflang="es">Español</a></nav>
+<article>
+<h1>카메라는 한 번만 보면 된다</h1>
+<p class="meta">글 Leeo · <time datetime="2027-01-03">2027년 1월 3일</time></p>
+<p>한낮에 현관을 나서면 문이 닫히기도 전에 밖이라는 것을 압니다. 모퉁이에서 다시 확인하고 건널목에서 또 확인하지 않습니다. 한 번 알고 나면 그다음에 달라지는 것은 시간뿐입니다.</p>
+<p>제 앱은 1초에 서른 번씩 확인했습니다.</p>
+<p>저는 <a href="https://m1zz.github.io/SunlightTracker/ko/?ct=blog-ko">광합성</a>이라는 앱을 만듭니다. 햇빛 아래 있던 시간을 세어 빛살이 열두 개 달린 작은 해로 보여 줍니다. 하루 목표에 가까워질수록 빛살이 더 켜집니다. 올해 12월까지는 이름이 햇빛바라기였고 안에 해바라기도 살았는데, 그 이야기도 나옵니다. 이 글은 앱이 밖이라는 것을 어떻게 아는지, 그 일에서 센서의 몫과 시계의 몫을 가르는 데 왜 그렇게 오래 걸렸는지에 대한 기록입니다.</p>
+<h2>카메라를 빌리다</h2>
+<p>아이폰은 주변 밝기를 이미 재고 있습니다. 화면이 알아서 어두워지는 것도 그 덕분입니다. 다만 그 값을 앱에는 주지 않습니다. 다른 길이 필요했습니다.</p>
+<p>그 길이 카메라입니다. 카메라는 사진을 알맞은 밝기로 찍으려고 빛을 얼마나 오래 받을지, 얼마나 키울지를 스스로 정합니다. 밝은 곳에서는 두 값이 다 작습니다. 그 값을 읽어 조금만 계산하면 밝기가 lux 단위로 대강 나옵니다. 사진은 남기지 않습니다. 가장 낮은 화질로 카메라를 켜고 설정값만 읽습니다.</p>
+<p>300 lux를 넘으면 밖으로 봅니다. 어림값이고, 앱 설정에도 그렇게 적어 두었습니다.</p>
+<p>2월 8일 저녁의 첫 버전은 이 값을 가장 뻔한 방법으로 썼습니다. 걷는 내내 카메라를 켜 두고, 밝으면 시간이 가고 어두우면 멈췄습니다.</p>
+<h2>20분 걷고 7분</h2>
+<p>카메라를 계속 켜면 배터리가 닳습니다. 고친 이유로 적어 둔 것도 배터리였습니다. 그런데 이 글을 쓰려고 옛 규칙을 다시 들여다보니 문제가 하나 더 있었습니다.</p>
+<p>그 버전은 어두운 값이 여섯 번 이어지면 실내로 들어갔다고 판단했습니다. 값은 화면 한 장마다, 1초에 서른 번쯤 읽고 최근 열 개를 평균 냈습니다. 그러니 0.5초만 어두워도 산책이 끝납니다. 손가락이 렌즈를 덮거나 소매가 스치기만 해도요.</p>
+<p>다시 밝아지면 새 산책이 시작됩니다. 그렇게 잘린 토막은 저마다 분 단위로 내림하고, 1분이 안 되는 토막은 버렸습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/ko/walk.gif" alt="같은 산책을 첫 규칙과 두 번째 규칙으로 센 모습" loading="lazy"><figcaption>렌즈가 열여섯 번 가려지는 산책을 지어내 두 버전의 규칙에 넣은 결과. 밖에 20분 있었는데 7분만 셌습니다.</figcaption></figure>
+<p>20분을 걷는 동안 렌즈가 2초에서 6초씩 열여섯 번 가려진다고 하고, 그 규칙을 옮긴 코드에 넣어 봤습니다. 기록은 7분이었습니다.</p>
+<p>센서는 필요한 것보다 많이 일했고, 많이 일할수록 답은 나빠졌습니다. 달라진 것이 없는데 한 번 더 물을 때마다 틀릴 기회만 한 번 더 생긴 셈입니다.</p>
+<h2>보고, 그다음은 센다</h2>
+<p>첫 버전은 커밋 시각으로 한 시간 반쯤 갔습니다. 두 번째 버전은 밤 열두 시 반에 들어갔습니다.</p>
+<p>여기서 카메라가 답할 질문은 하나입니다. 지금 밖인가? 밝은 값이 충분히 이어지면 앱은 그 시각을 적고 카메라를 끕니다. 그만 받기를 누르면 나중 시각에서 처음 시각을 뺍니다. 뺄셈을 하려고 그사이 뭔가를 계속 돌릴 필요는 없습니다.</p>
+<p>잃은 것도 있습니다. 카메라가 꺼져 있으니 다시 들어간 것은 앱이 모릅니다. 직접 눌러 알려 줘야 합니다. 대신 그동안 렌즈에 무슨 일이 생기든 산책이 끝나지 않습니다. 손을 잘못 짚었다고 실내로 쫓겨나는 일이 없어졌습니다.</p>
+<p>2분 뒤 커밋을 하나 더 했습니다. 뒤쪽 카메라를 앞쪽으로 바꿨습니다. 재기에는 뒤쪽이 더 정확합니다. 하지만 한 번만 보면 된다면, 평소처럼 폰을 들고 화면을 보는 동안 볼 수 있어야 합니다. 정확하지만 땅바닥을 보는 카메라보다 이쪽이 낫습니다.</p>
+<p>새벽 한 시가 되기 전에 시간은 맞게 세고 있었습니다. 그리고 그날 오후, 그 위에 11월까지 틀려 있을 것을 얹었습니다.</p>
+<h2>흘끗 본 한 번이 정한 점수</h2>
+<p>시간 위에 배터리를 올렸습니다. 햇빛을 받으면 충전되고, 모은 것을 해바라기에게 주면 해바라기가 시들지 않는 식이었습니다.</p>
+<p>밝은 빛은 그늘보다 빨리 충전됐습니다. 시간에 평균 밝기를 곱하고 3,000으로 나눴습니다.</p>
+<p>그럴듯합니다. 그 평균이 어디서 오는지 묻기 전까지는요. 카메라는 전날 밤에 제 손으로 껐습니다. 평균 같은 것은 없었습니다. 밖으로 나선 순간에 읽은 값 몇 개가 있었고, 산책 전체의 점수를 그것으로 매겼습니다.</p>
+<p>나무 밑에서 앱을 켜서 500 lux가 나왔다고 해 보죠. 그 뒤로 트인 길을 30분 걸어도 배터리는 5%입니다. 열 걸음 더 나가 햇볕에서 켰다면 같은 30분에 가득 찹니다.</p>
+<p>7월에는 무엇이 문제인지 모르는 채로 조금 낫게 만들었습니다. 처음 확인한 뒤 카메라를 90초 더 켜 두고, 앱이 화면에 떠 있는 동안 2분마다 20초씩 다시 봤습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/ko/camera.png" alt="밖에 30분 있는 동안 카메라가 켜진 시간" loading="lazy"><figcaption>버전마다 코드에 적힌 타이머로 셈했습니다. 폰을 잠그거나 다른 앱으로 가면 카메라는 아예 돌지 못합니다.</figcaption></figure>
+<p>전체의 5분의 1쯤입니다. 이제 한 번보다는 많이 봅니다. 그런데 주머니 속은 어두우니 어두운 값은 빼는 규칙을 함께 넣어야 했습니다. 결국 점수는 여전히, 카메라가 어쩌다 뭔가를 본 순간들로 만들어지고 있었습니다.</p>
+<h2>두 번째 목격자</h2>
+<p>그러다 밝기를 아예 알려 주지 않는 기기를 더했고, 계산식은 붙들 것이 없어졌습니다.</p>
+<p>Apple Watch는 햇빛 아래 있던 시간을 스스로 기록합니다. 허락하면 앱이 건강 앱에서 그 기록을 읽을 수 있습니다. 11월 4일에 설정 스위치로 넣었고, 켜기 전에는 꺼져 있습니다. 켜면 제 카메라 없이, 앱을 열지 않아도 밖에 있던 시간이 들어옵니다.</p>
+<p>그런데 목격자가 둘이면 새로운 실수가 생깁니다. 폰으로 재면서 워치를 차고 18분을 걸으면 둘 다 그 산책을 봅니다. 그래서 워치 기록을 5분 조각으로 받아, 폰이 이미 센 시간과 겹치는 몫을 뺍니다.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/ko/overlap.png" alt="폰과 워치가 함께 잰 점심시간에서 겹친 몫을 뺀 그림" loading="lazy"><figcaption>지어낸 점심시간을 앱의 실제 규칙에 넣은 결과. 칸 안의 숫자는 그 5분 가운데 햇빛 아래 있던 분입니다.</figcaption></figure>
+<p>시간은 깔끔하게 맞았습니다. 배터리가 문제였습니다. 계산식은 밝기를 달라는데 워치에는 줄 밝기가 없습니다. 그래서 제가 5,000 lux라고 적어 넣고, 맑은 날 밝기라고 불렀습니다.</p>
+<p>이쯤 되니 같은 30분에 값이 여러 개였습니다. 카메라로 재면 흘끗 본 밝기에 달렸습니다. 워치로 재면 제가 고른 숫자 때문에 늘 50%였습니다. 폰을 두고 나갔다가 나중에 손으로 적으면, 시간은 늘어도 배터리는 꿈쩍하지 않았습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/ko/worth.png" alt="밖에 있던 30분의 값, 고치기 전과 후" loading="lazy"><figcaption>같은 30분을 옛 계산식과 지금 계산식에 넣은 결과. 카메라 밝기는 예로 든 값이고, 계산식과 워치의 5,000은 코드에 있던 그대로입니다.</figcaption></figure>
+<p>30분 동안 밖에 서 있던 사람에게 이 셋은 다른 일이 아닙니다.</p>
+<h2>밝기를 빼다</h2>
+<p>11월 15일, 점수에서 밝기를 뺐습니다. 배터리는 시간으로만 찹니다. 하루 목표를 채우면 100%입니다. 카메라가 쟀든 워치가 쟀든 기억해서 적었든 똑같습니다.</p>
+<p>새 코드 위에는 이렇게 적어 두었습니다. 조도는 밖인지 가리는 데만 쓰고, 얼마나 밝았는지는 따지지 않는다. 이 한 줄을 쓰는 데 아홉 달이 걸렸습니다. 카메라의 일은 2월 9일 밤부터 예, 아니요로 답하는 질문 하나였는데, 숫자가 나오니까 저는 계속 숫자를 물었습니다.</p>
+<p>채우는 길이 하나가 되자 둘레에 있던 것들이 필요 없어졌습니다. 전에는 햇빛을 먼저 모으고, 그다음 해바라기에게 주는 두 단계였습니다. 그 단계가 없어졌고 해바라기도, 그 옆에 떠다니던 팁도, 두 번 두드리라는 안내도 없어졌습니다. 모아 둔 햇빛은 한 번 옮겨 담아 잃는 사람이 없게 했습니다. 이튿날에는 첫 화면의 밝기 카드도 뺐습니다.</p>
+<p>2분마다 짧게 보는 일은 아직 합니다. 통계에 보이는 밝기를 채울 뿐, 몇 분인지에는 끼어들지 않습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/ko/app.png" alt="지금의 오늘 화면, 통계, 워치" loading="lazy"><figcaption>예시 기록을 넣은 앱. 화면을 새로 고친 며칠 뒤인 12월 초의 모습입니다.</figcaption></figure>
+<h2>지금 화면에 있는 것</h2>
+<p>12월 1일, 첫 화면은 하늘 하나가 됐습니다. 해가 하나, 숫자가 하나, 단추가 하나 있습니다. 숫자는 오늘 밖에 있던 시간이고, 그 옆에 큼직한 더하기가 있습니다.</p>
+<p>이 더하기는 원래 작은 링크였습니다. 폰을 두고 나간 산책, 마당에서 보낸 한 시간처럼 앱이 못 본 시간을 더하는 곳입니다. 카메라를 안 썼을 때를 위한 보조 수단이라 한쪽에 비켜나 있었습니다. 하지만 어떤 1분이든 똑같이 친다면 보조일 이유가 없습니다. 30분 나가 있었다고 말하는 사람은, 1초쯤 올려다본 카메라만큼은 믿을 만한 목격자입니다.</p>
+<p>가득 찬 배터리는 한 시간에 2.5%씩 줄어 40시간 갑니다. 그날이 얼마나 밝았는지는 어디에도 들어가지 않습니다. 흐린 화요일도 맑은 화요일만큼 배터리를 채웁니다. 나가 있기만 했다면요.</p>
+<p>시간을 재고, 목표를 정하고, 워치의 시간을 받고, 기록을 보는 것은 <a href="https://m1zz.github.io/SunlightTracker/ko/?ct=blog-ko">광합성</a>에서 모두 무료입니다. 위젯과 잠금 화면 실시간 현황, 월간 통계는 유료 버전에 있습니다. 카메라는 허락을 한 번 묻고, 빛을 보고, 나머지는 시계에 맡깁니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<title>相机只需要看一眼</title>
+<meta name="description" content="我的应用记录你在日光下待了多少分钟。一开始它把整段散步都拍了下来。后来，只看了一眼的亮度就决定了整段散步值多少。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="相机只需要看一眼">
+<meta property="og:description" content="我的应用记录你在日光下待了多少分钟。一开始它把整段散步都拍了下来。后来，只看了一眼的亮度就决定了整段散步值多少。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SunlightTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "相机只需要看一眼", "description": "我的应用记录你在日光下待了多少分钟。一开始它把整段散步都拍了下来。后来，只看了一眼的亮度就决定了整段散步值多少。", "datePublished": "2027-01-03", "dateModified": "2027-01-03", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SunlightTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Photosynthesis", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758931631"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/" hreflang="es">Español</a></nav>
+<article>
+<h1>相机只需要看一眼</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-03">2027年1月3日</time></p>
+<p>正午走出家门，门还没关上，你就知道自己在外面了。你不会到了拐角再确认一次，到了路口又确认一次。知道了就是知道了，从那以后变的只有时间。</p>
+<p>我的应用每秒确认三十次。</p>
+<p>我做的应用叫 <a href="https://m1zz.github.io/SunlightTracker/en/?ct=blog-zh">Photosynthesis</a>，它记录你在日光下待了多少分钟，用一个带十二道光芒的小太阳显示出来。每天的目标里，在外面度过的部分越多，亮起来的光芒就越多。到今年 12 月为止，它一直叫 Sunny Sunflower，里面还有一朵花，下面会说到。这篇文章讲的是它怎么判断你在外面，以及我花了多久才看清，这件事里哪一部分归传感器，哪一部分归时钟。</p>
+<h2>借用相机</h2>
+<p>iPhone 本来就在测周围的光线，屏幕就是靠这个知道什么时候该变暗。但这个数值不给应用用，所以我的应用得另找一条路。</p>
+<p>这条路就是相机。为了拍出亮度合适的照片，相机会自己算出让光进来多久、把信号放大多少。光线强的时候，这两个数都很小。读出它们，稍微算一下，就能得到一个大致的亮度，单位是 lux（勒克斯），也就是通常用来表示有多少光落在物体上的单位。应用从不保留照片。它用最低的画质开相机，只读设置值。</p>
+<p>超过 300 lux 就算在户外。这是个估计值，应用的设置里也是这么写的。</p>
+<p>2 月 8 日晚上的第一个版本，用了最直接的办法来用这个估计值。整段散步相机一直开着。亮，分钟数就在走。暗，就停。</p>
+<h2>二十分钟里的七分钟</h2>
+<p>相机一直开着很费电，我当时写下来的修改理由也是这个。为了写这篇文章回头去看旧规则时，我才发现它还有第二个问题。</p>
+<p>那个版本连续读到六次暗值，就认定你进屋了。它每一帧读一次，一秒大约三十次，再取最近十次的平均。所以只要暗上半秒，散步就结束了。拇指盖住镜头就够了，袖子蹭一下也够了。</p>
+<p>接下来的亮帧会开始一段新的散步。然后每一段都向下取整到整分钟，不足一分钟的直接扔掉。</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/walk.gif" alt="同一段散步在第一种规则和第二种规则下的样子" loading="lazy"><figcaption>一段虚构的散步，镜头被短暂遮住十六次，分别用两个版本的规则跑了一遍。在外面二十分钟，只算了七分钟。</figcaption></figure>
+<p>我虚构了一段二十分钟的散步，镜头被遮住十六次，每次两到六秒，然后拿一份照搬那些规则的代码跑了一遍。应用记下的是七分钟。</p>
+<p>传感器干的活比需要的多，而这些多干的活全都在让答案变差。每多读一次，就多一次机会把一件没变的事弄错。</p>
+<h2>先看，再数</h2>
+<p>从提交记录看，第一个版本活了大约一个半小时。第二个版本是午夜十二点半提交的。</p>
+<p>在这一版里，相机只需要回答一个问题：你在外面吗？只要连续看到足够多的亮值，应用就记下时间，把相机关掉。你按停止的时候，它拿后一个时间减去前一个时间。做一道减法，中间不需要有任何东西一直跑着。</p>
+<p>这就得放弃一样东西。相机关着，应用看不到你回屋，所以得你来告诉它。换来的是，这期间镜头上发生什么都结束不了你的散步。手放错了地方，也不会把你送回屋里。</p>
+<p>那次提交两分钟后，我又提交了一次，把后置相机换成了前置。后置测得更准。但既然应用只需要看一眼，就应该能在你像平常那样拿着手机、看着屏幕的时候看这一眼。够用而且位置对，胜过精确却对着地板。</p>
+<p>就这样，到凌晨一点，分钟数是对的了。而就在同一天下午，我在它上面搭了一样东西，这样东西一直错到 11 月。</p>
+<h2>一眼定全局</h2>
+<p>我在分钟数上面加了一块电池。阳光给它充电，你再把电交给一朵向日葵，让它不枯萎。</p>
+<p>强光充得比阴凉处快。公式是分钟数乘以平均亮度，再除以 3,000。</p>
+<p>读起来挺合理，直到你问一句：这个平均值从哪儿来？相机头一天晚上就被我关掉了。根本没有什么平均值。有的只是你走出门那一刻的几次读数，整段散步就是按这几个数打的分。</p>
+<p>假设你在树下启动应用，读数是 500 lux，然后在开阔的地方走了半小时。你的电池只得到 5%。要是多走十步，在大太阳底下启动，同样的半小时能把它充满。</p>
+<p>7 月我把它改好了一些，却没看出问题在哪儿。第一眼之后，相机会继续开 90 秒，然后只要应用还在屏幕上，每两分钟回来看 20 秒。</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/camera.png" alt="在外面半小时里相机开着的时间" loading="lazy"><figcaption>根据每个版本里的计时器算出来的。一旦手机锁屏或者切到别的应用，相机就完全没法运行。</figcaption></figure>
+<p>这大约是五分之一的时间，打分时能参考的也不止一眼了。但我不得不加一条规则，暗的读数不算数，因为手机放在口袋里就是暗的。所以分数依然是用相机碰巧看到的东西拼出来的，而且是在它碰巧能看到东西的时候。</p>
+<h2>第二个证人</h2>
+<p>后来我加进了一种完全不报告亮度的设备，这下公式没有东西可抓了。</p>
+<p>Apple Watch 自己会记录在日光下的时间，经你允许，应用可以从健康应用里读到它。11 月 4 日我把它做成了设置里的一个开关，你不打开它就一直关着。有了它，在外面的分钟数不用我的相机、不用打开应用也能进来。</p>
+<p>不过，两个证人会带来一种新的错误。如果你让手机计着时、手腕上戴着手表走了 18 分钟，这段路两边都看见了。所以应用按五分钟一段去取手表的记录，再把和手机已经算过的时段重叠的部分去掉。</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/overlap.png" alt="手机和手表都记了的一段午休，去掉了重叠部分" loading="lazy"><figcaption>一段虚构的午休，用应用自己的规则算出来的。每个格子里的数字是那五分钟里在日光下的分钟数。</figcaption></figure>
+<p>这部分解决得很干净。电池却没有。公式要一个亮度，而手表给不出来，于是我手动填了一个：5,000 lux，并把它叫作晴天的亮度。</p>
+<p>到了这一步，同样的半小时有了好几个价钱。用相机测，要看那一眼。用手表测，永远是 50%，因为那是我挑的数。而如果你把手机落在家里，事后手动把时间填进去，分钟数涨了，电池却纹丝不动。</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/worth.png" alt="在外面三十分钟值多少，修改前后" loading="lazy"><figcaption>同样的三十分钟，分别用旧公式和现在的公式算。亮度数字是举例。公式和手表固定的 5,000 来自代码。</figcaption></figure>
+<p>任何一个在外面站了半小时的人，都不会说这是三件不同的事。</p>
+<h2>把亮度拿掉</h2>
+<p>11 月 15 日，我把亮度从分数里拿掉了。电池靠时间充，只靠时间。达到每天的目标就是 100%，不管这些分钟来自相机、手表还是你自己的记忆。</p>
+<p>我在那行新代码上面留了一句注释，说亮度只用来判断是不是在外面，有多亮并不重要。把这句话写下来花了九个月。从 2 月 9 日夜里起，相机的工作就只是回答一个是或否的问题，而我一直向它要一个数字，只因为那个数字就摆在那儿。</p>
+<p>充电的方式只剩一种之后，周围很多东西就没有存在的理由了。以前是先把电攒起来，第二步再交给向日葵。这一步没了，向日葵也没了，飘在它周围的小提示、让你点两下的提示也都没了。你攒下的东西统一迁移了一次，所以没有人损失什么。第二天，我把主屏幕上的亮度表也拿掉了。</p>
+<p>每两分钟短暂看一下的做法还留着。它们用来填统计里你看到的亮度，对分钟数没有发言权。</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/app.png" alt="现在的今日界面、统计和手表" loading="lazy"><figcaption>装了示例数据的应用。界面是 12 月初的样子，重新设计后几天。</figcaption></figure>
+<h2>现在屏幕上有什么</h2>
+<p>12 月 1 日，主屏幕变成了一片天空，里面有一个太阳、一个数字和一个按钮。数字是你今天在外面待了多久。旁边有一个大大的加号。</p>
+<p>这个加号原来是靠近底部的一个小链接。它用来补上应用没看到的时间：忘带手机的那次散步，在院子里待的那一个小时。它原本是不用相机时的后备手段，放在正主的旁边。但既然每一分钟都算得一样，它就不是次一等的选择。一个说自己在外面待了半小时的人，作为证人，至少不比一台抬头看了一秒的相机差。</p>
+<p>电池充满之后每小时掉 2.5%，所以满电能撑 40 个小时。那天有多亮，哪儿都不参与计算。灰蒙蒙的星期二和蓝天的星期二一样能把电池充满，只要你人在外面。</p>
+<p>计时、目标、来自手表的分钟数和历史记录，在 <a href="https://m1zz.github.io/SunlightTracker/en/?ct=blog-zh">Photosynthesis</a> 里都是免费的。小组件、锁屏上的实时显示和月度统计在付费版里。相机只请求一次权限，看一眼光线，剩下的交给时钟。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

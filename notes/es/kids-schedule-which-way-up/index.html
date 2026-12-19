@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<title>El calendario sacó más puntos boca abajo</title>
+<meta name="description" content="Un calendario de guardería fotografiado de lado no le dio nada a mi app. Mi primer arreglo elegía la orientación según cuánto se parecía a un calendario, y ganó la que estaba boca abajo.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="El calendario sacó más puntos boca abajo">
+<meta property="og:description" content="Un calendario de guardería fotografiado de lado no le dio nada a mi app. Mi primer arreglo elegía la orientación según cuánto se parecía a un calendario, y ganó la que estaba boca abajo.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "El calendario sacó más puntos boca abajo", "description": "Un calendario de guardería fotografiado de lado no le dio nada a mi app. Mi primer arreglo elegía la orientación según cuánto se parecía a un calendario, y ganó la que estaba boca abajo.", "datePublished": "2027-01-21", "dateModified": "2027-01-21", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/kids-schedule-which-way-up/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/kids-schedule-which-way-up/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>El calendario sacó más puntos boca abajo</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-21">21 de enero de 2027</time></p>
+<p>Dale la vuelta a una hoja y casi todo el mundo deja de leer. Al lector de texto que trae el iPhone le da igual. Te entrega las palabras de una hoja boca abajo, bien escritas, sin mencionar que algo va mal.</p>
+<p>Me habría venido bien saberlo antes de agosto, cuando intentaba enseñarle a una app cuál era la parte de arriba de una foto.</p>
+<p>La app es <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-es">Kids Schedule</a>. Las guarderías de Corea reparten cada mes un calendario en papel, con una excursión por aquí y una fiesta de cumpleaños por allá. Le haces una foto, y la app mete el mes entero en tu teléfono y te avisa la tarde anterior. Para eso busca la fila con los nombres de los días de la semana y las fechas que hay debajo, reconstruye la cuadrícula y calcula en qué casilla cae cada trozo de texto.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/four-ways.gif" alt="Un calendario leído en cuatro orientaciones, con el número de días de la semana, fechas y eventos encontrados cada vez" loading="lazy"><figcaption>Un calendario que dibujé para este artículo, pasado en un Mac por el lector de texto de Apple y por el código de la app. Fíjate en los dos números de arriba cuando está boca abajo.</figcaption></figure>
+<p>En julio superó todas las fotos que tenía, incluido un calendario con 32 eventos. Luego llegó la foto de un calendario de agosto, hecha de lado. La app no encontró ni un solo evento.</p>
+<h2>Suficiente texto para dejar de buscar</h2>
+<p>Había pensado en las fotos de lado. La app leía la imagen tal como llegaba, contaba las líneas de texto y, si había menos de quince, la giraba y lo intentaba otra vez. Yo daba por hecho que un texto leído en la orientación equivocada saldría casi vacío.</p>
+<p>Esta foto dio 37 líneas en la orientación equivocada. Eran muchas más de quince, así que la app se quedó satisfecha y nunca la giró.</p>
+<p>Esas 37 líneas eran texto de verdad. Solo que no servían de mucho. Entre ellas había cuatro números de fecha, y en la orientación correcta había 22.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/real-numbers.png" alt="Números de fecha leídos en la foto real: 4 en la orientación que eligió la app, 22 en la correcta" loading="lazy"><figcaption>Cifras de mis notas sobre el arreglo. La foto real no aparece en ningún lugar de este artículo.</figcaption></figure>
+<p>Un recuento de líneas te dice que el lector encontró algo que leer. Yo lo había estado tratando como una prueba de que la hoja estaba derecha.</p>
+<h2>Veintidós fechas estaban de acuerdo, y las tiré</h2>
+<p>Girar la foto no bastaba. Incluso leída en la orientación correcta seguía dando cero eventos, porque detrás del primer fallo esperaba un segundo.</p>
+<p>El 1 de agosto de 2026 es sábado. Así que la primera semana de la hoja tiene una sola fecha, un 1 solitario en la última casilla, y en este calendario había un dibujo encima. La app nunca vio un 1. La primera fila que podía ver empezaba por el 2.</p>
+<p>La app no se fía de ningún número suelto, porque los números se leen mal. Los pone a votar. Cada fecha que consigue leer dice dónde tuvo que empezar el mes, y gana la respuesta más repetida. Esta vez las 22 dieron la misma: el día 1 va una casilla antes de donde empieza el calendario.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/hidden-first.png" alt="Agosto de 2026 con la primera semana tapada" loading="lazy"><figcaption>Dibujado a partir del fallo. La respuesta era correcta para un calendario al que le había desaparecido la primera fila.</figcaption></figure>
+<p>Es una cosa rara de decir, y además es exactamente así. Desde ahí, las cuentas de todas las demás fechas salían perfectas. Pero yo había escrito una comprobación según la cual el mes tiene que empezar en alguna de las siete primeras casillas. Menos uno no lo es, así que la app tiró la cuadrícula y todo lo que contenía.</p>
+<p>Había puesto esa comprobación para atrapar disparates. Lo que atrapó fue un resultado unánime y correcto que yo no había imaginado.</p>
+<p>Con las dos cosas arregladas, la foto pasó de 0 eventos a 24. Siete eran eventos sueltos. Los otros 17 salían de un pequeño horario impreso junto al calendario, de esos que dicen que hay música los lunes a las tres, y que la app reparte por todo el mes.</p>
+<h2>Parecerse a un calendario</h2>
+<p>Para elegir la orientación, cambié el recuento de líneas por una puntuación que supiera algo de calendarios. Diez puntos por cada nombre de día de la semana en una fila a lo ancho de la hoja, y uno por cada número de fecha. Si una orientación llegaba a 70, aquello era un calendario y la app podía parar ahí.</p>
+<p>Era una pregunta mejor que «¿hay texto?», y seguía siendo la equivocada. Dos días después tenía un calendario que puntuaba así:</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/scores.png" alt="Del derecho sacó 62 puntos, boca abajo sacó 70" loading="lazy"><figcaption>De mis notas del 20 de agosto. La puntuación más alta era la que no servía.</figcaption></figure>
+<p>Boca abajo ganó por ocho puntos, y cayó justo en la marca que yo había fijado para «deja de buscar».</p>
+<p>Es justo, según las reglas que yo había escrito. Los nombres de los días siguen en línea recta cuando le das la vuelta a la hoja. Los números siguen siendo números. Y la orientación correcta había perdido puntos por una tontería: el lector había visto Mon (lunes) como «Men», que no es ningún día, así que no contó.</p>
+<p>Lo que se rompe boca abajo es la disposición. La fila de los días acaba debajo de las fechas, y va del sábado al domingo.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/two-readings.png" alt="Lo que devolvió el lector de texto en cada orientación" loading="lazy"><figcaption>La salida real de mi calendario dibujado. Cada número está colocado donde el lector dijo que estaba. Faltan un par, y eso es normal.</figcaption></figure>
+<p>La parte de la app que reconstruye la cuadrícula no puede hacer nada con eso. Espera que los días vayan de izquierda a derecha con las fechas debajo, no encuentra ni lo uno ni lo otro, y no devuelve nada. Entonces la app recurría a leer la hoja línea por línea, como si fuera una carta, y sacaba dos eventos. Los dos estaban mal.</p>
+<p>Eso es peor que cero. Cuando la app no encuentra nada, sabes que toca intentarlo de nuevo. Cuando encuentra dos, puede que te lo creas.</p>
+<h2>Preguntar por lo que de verdad importa</h2>
+<p>Así que dejé de puntuar las orientaciones por su aspecto. Ahora la app lleva cada orientación hasta el final. Lee el texto, reconstruye la cuadrícula, extrae los eventos y los cuenta. Gana la orientación con más eventos. La puntuación de calendario solo está para deshacer un empate, y el recuento de líneas va en último lugar.</p>
+<p>Suena lento, y no lo es. Lo que lleva tiempo es leer el texto de una foto. Convertir ese texto en eventos no cuesta casi nada en comparación, así que nunca hubo necesidad de adivinar desde fuera.</p>
+<p>Todavía puede parar antes. Si una orientación da ocho eventos o más, eso es un mes de verdad, y las demás no se prueban.</p>
+<p>También le enseñé algunas formas más en que se lee mal un día de la semana, así que «Men» ahora es un lunes. Después giré la foto real en las cuatro orientaciones y obtuve 24 eventos cada vez.</p>
+<h2>Volver a ejecutar las versiones antiguas</h2>
+<p>Para este artículo dibujé un calendario con las mismas trampas, día 1 tapado incluido, y se lo pasé a las tres versiones del código, sujetándolo de cuatro maneras.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/three-versions.png" alt="Eventos encontrados por tres versiones del código con la hoja sujeta de cuatro maneras" loading="lazy"><figcaption>La franja azul es la fila de los días de la semana. Se cuentan los eventos colocados en una fecha. Donde pone 0, la app habría recurrido a leer línea por línea.</figcaption></figure>
+<p>La fila de arriba es la app que tenía en julio. Falla incluso con la hoja derecha, por culpa del día 1 tapado.</p>
+<p>La fila del medio es algo que mis notas de agosto no mencionan. Mi primer arreglo resolvía una hoja tumbada hacia un lado y fallaba con una hoja tumbada hacia el otro. La app prueba las orientaciones en un orden fijo y se detiene en la primera que parece lo bastante buena. Hacia un lado, se topa primero con la respuesta correcta. Hacia el otro, se topa con la que está boca abajo, que saca 99 frente a los 100 de la orientación correcta, y ahí se queda.</p>
+<p>El 17 de agosto había comprobado el arreglo con la foto de un calendario, tumbado hacia un lado. Dio 24 eventos, y escribí que estaba verificado. Lo estaba, para ese lado.</p>
+<h2>Lo que la app todavía no sabe distinguir</h2>
+<p>Los dos arreglos están en la versión 1.0.3, y así sigue eligiendo la orientación la app hoy. Puedes editar lo que ha encontrado antes de guardar y, si la hoja incluye varias clases, descarta los eventos que son de las otras.</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/app.png" alt="Hacer una foto, revisar los eventos y ver el día de hoy" loading="lazy"><figcaption>Kids Schedule hoy, con niños de ejemplo y un aviso de ejemplo.</figcaption></figure>
+<p>Contar eventos funciona cuando hay una cuadrícula. Una simple carta de la guardería no la tiene, así que todas las orientaciones dan cero, y la elección va bajando por la lista hasta llegar al número de líneas. Es la misma prueba que falló con la foto de agosto. En mis notas no hay ningún caso en que falle con una carta. En julio tampoco había ninguno en que fallara con un calendario.</p>
+<p>Eso sí, la app te enseña la lista antes de guardar nada. Si un mes vuelve con dos eventos, no te lo creas.</p>
+<p>Leer fotos es gratis en <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-es">Kids Schedule</a>, hagas las que hagas. Sujeta la hoja como quieras.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

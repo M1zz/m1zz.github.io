@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<title>이미 아는 숫자부터 묻기</title>
+<meta name="description" content="비용을 하나씩 물었더니 앱은 빠듯한 가게를 부자라고 했습니다. 대충이라도 전체를 먼저 묻자 첫 답부터 달라졌습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="이미 아는 숫자부터 묻기">
+<meta property="og:description" content="비용을 하나씩 물었더니 앱은 빠듯한 가게를 부자라고 했습니다. 대충이라도 전체를 먼저 묻자 첫 답부터 달라졌습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/OwnerProfit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "이미 아는 숫자부터 묻기", "description": "비용을 하나씩 물었더니 앱은 빠듯한 가게를 부자라고 했습니다. 대충이라도 전체를 먼저 묻자 첫 답부터 달라졌습니다.", "datePublished": "2027-01-29", "dateModified": "2027-01-29", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/OwnerProfit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Shop Check", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6843874174"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/" hreflang="es">Español</a></nav>
+<article>
+<h1>이미 아는 숫자부터 묻기</h1>
+<p class="meta">글 Leeo · <time datetime="2027-01-29">2027년 1월 29일</time></p>
+<p>한 달에 2,600만 원어치를 파는 작은 식당이 있다고 합시다. 제 앱의 첫 버전은 그 가게 사장님에게 이번 달 월급이 2,600만 원이라고 말했습니다.</p>
+<p>계산이 틀린 것은 아닙니다. 월급은 매출에서 비용을 뺀 값인데, 비용을 아직 하나도 안 적었습니다. 앱은 2,600만에서 0을 빼고 그 결과를 가장 큰 글자로 보여 줬습니다.</p>
+<p>앱 이름은 <a href="https://m1zz.github.io/OwnerProfit/ko/?ct=blog-ko">내 장사 점검</a>이고, 하려는 말은 정반대입니다. 매출은 이익이 아니라는 것입니다. 하루 종일 손님이 들어도 사장님에게 남는 돈은 최저임금보다 적을 수 있습니다. 그 금액을 한 달과 한 시간으로 보여 주려고 만든 앱입니다. 장부는 아닙니다. 한 달에 한 번쯤 열어 내 장사가 괜찮은지 보는 용도입니다.</p>
+<p>첫 답이 엉뚱하지 않게 되기까지 하루가 걸렸습니다. 바꾼 것은 묻는 순서였습니다.</p>
+<h2>빈칸은 모두 0원이었다</h2>
+<p>12월 5일의 첫 버전에서 비용은 재료, 사람, 자리, 수수료, 세금, 기타 여섯 줄이었습니다. 하나씩 열어 나간 돈을 적으면 앱이 더해서 매출에서 빼고, 남은 것을 월급이라고 불렀습니다.</p>
+<p>여섯 줄을 다 채우면 맞는 말입니다. 그 전까지는 틀리고, 늘 같은 쪽으로 틀립니다. 아직 안 적은 비용을 없는 비용으로 치기 때문입니다. 빈칸이 많을수록 부자로 보입니다.</p>
+<p>앱 스크린샷에 쓰는 예시 가게를 넣어 봤습니다. 왼쪽이 첫 버전의 규칙, 오른쪽이 지금 규칙입니다. 같은 비용 여섯 개를 같은 차례로 적습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/ko/fill.gif" alt="비용 여섯 개를 하나씩 적을 때 두 버전의 화면" loading="lazy"><figcaption>앱 코드의 두 규칙을 옮겨 같은 예시 가게에 돌린 결과. 왼쪽 막대의 회색은 첫 버전이 한 번도 말하지 않은 돈입니다.</figcaption></figure>
+<p>왼쪽 월급은 2,600만 원에서 시작해 한 줄 적을 때마다 떨어집니다. 재료를 적으면 1,620만 원. 절반을 적어도 900만 원이라 아주 잘된 달처럼 보입니다. 마지막 줄까지 가야 뜻이 생기는 숫자인데, 화면 어디에도 그런 말이 없었습니다.</p>
+<p>끝나는 자리도 다릅니다. 다 채웠을 때 왼쪽은 290만 원, 오른쪽은 200만 원입니다. 그 사이의 90만 원은 달마다 나가지만 어느 줄인지 사장님도 이름을 못 대는 돈입니다. 첫 버전은 들은 것만 알았으니 이 돈을 보여 줄 길이 없었습니다.</p>
+<h2>사람은 부분보다 전체를 먼저 안다</h2>
+<p>지난 휴가에 얼마 썼느냐고 물으면 대개 답이 나옵니다. 딱 떨어지는 숫자이고, 얼추 맞습니다. 밥값과 택시비와 입장료로 나눠 달라고 하면 한참 걸립니다.</p>
+<p>가게도 비슷합니다. 매출은 카드단말기에 찍혀 있습니다. 한 달에 통장에서 얼마쯤 나갔는지도 어림은 합니다. 그중 채소가 얼마였는지는 훨씬 어려운 물음입니다. 제 목록은 어려운 것부터 묻고 있었습니다.</p>
+<p>그래서 12월 6일, 첫 화면 위쪽에 '먼저 전체 금액부터'라는 자리를 만들었습니다. 한 달 매출과 한 달 비용, 칸은 둘뿐입니다. 아래에는 정확히 몰라도 감으로 먼저 적으라고 써 두었습니다.</p>
+<p>2,600만과 2,400만을 적으면 월급은 200만 원입니다. 숫자 두 개 만에 나온 답입니다. 감이 거친 만큼 답도 거칠지만 엉뚱한 데 가 있지는 않습니다. 첫 버전은 거의 모든 줄을 채워야 그 근처에 왔습니다.</p>
+<p>그다음부터 항목을 채우는 일은 하는 몫이 달라집니다. 재료비를 적어도 월급은 움직이지 않습니다. 움직이는 것은 아는 비용과 모르는 비용의 경계입니다. 처음에는 2,400만 원이 통째로 모르는 돈입니다. 재료와 사람과 자리를 적으면 700만 원이 남습니다. 생각나는 것을 다 적어도 예시 가게에는 이름 없는 90만 원이 남습니다.</p>
+<p>이 숫자에는 따로 색이 있습니다. 앱은 이것을 주황색으로 보여 주며, 설명 안 되는 지출이 곧 새는 곳이라고 말합니다.</p>
+<h2>규칙은 이미 안에 있었다</h2>
+<p>재미있는 것은 고치는 데 든 코드가 얼마 안 된다는 점입니다. 감을 간직하는 법은 첫 버전도 알고 있었습니다.</p>
+<p>재료에 금액을 적었다가 나중에 육류, 채소, 양념으로 쪼개면 앱은 처음 금액을 버리지 않았습니다. 쪼갠 것을 더해 처음 금액과 견주고, 모자라는 만큼을 미분류로 보여 줬습니다. 같은 생각이 첫날부터 모든 칸에서 돌고 있었던 셈입니다.</p>
+<p>비용 전체에서만 안 됐습니다. 감은 칸을 쪼개는 순간에 저장되는데, 비용은 제가 처음부터 여섯으로 쪼개서 내놓았습니다. 맨 위에는 감을 적을 빈칸이 있어 본 적이 없습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/ko/one-level-down.png" alt="첫 버전에서 재료는 감을 간직할 수 있었고 비용 전체는 그럴 수 없었다" loading="lazy"><figcaption>한 층 차이로 갈린 첫 버전의 규칙. 감이 가장 쓸모 있을 자리가 감을 못 적는 유일한 자리였습니다.</figcaption></figure>
+<p>앱은 다른 데서는 감을 묻고 있기까지 했습니다. 기본 설정에 '지금 가져가는 것 같은 금액'이라는 칸이 있어서 나중에 계산 결과와 견줍니다. 앱이 계산해 줄 답에 대해서는 감을 물으면서, 정작 계산에 필요한 비용은 감으로 적을 데가 없었습니다.</p>
+<p>계산하는 쪽에서 바뀐 것은 스무 줄쯤입니다. 안이 빈 칸이면 적은 숫자가 곧 금액입니다. 이미 쪼개진 칸이면 적은 숫자를 전체에 대한 감으로 간직하고, 안의 항목을 거기에 대 봅니다.</p>
+<h2>감이 틀렸다면</h2>
+<p>당연히 이런 물음이 따라옵니다. 감이 너무 낮으면 어떻게 될까요?</p>
+<p>예시 가게 사장님이 비용을 2,400만이 아니라 2,000만 원으로 어림했다고 합시다. 월급은 600만 원으로 시작합니다. 너무 후한 답입니다. 비용을 적어 나가도 한동안 그대로입니다. 아직 감 안에 다 들어가니까요. 그러다 수수료를 적는 순간 합이 2,125만 원이 되고, 처음의 감은 더는 맞을 수 없습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/ko/wrong-guess.png" alt="첫 버전과 두 가지 감에서, 비용을 적을 때마다의 월급" loading="lazy"><figcaption>같은 비용 여섯 개를 세 가지로 돌린 결과. 항목의 합이 감을 넘으면 앱은 항목을 믿습니다.</figcaption></figure>
+<p>그때부터 앱은 항목을 믿습니다. 안의 항목 합이 전체로 적은 금액보다 크다고 알려 주고, 큰 쪽으로 계산합니다. 월급도 따라 내려옵니다. 낮은 감은 결국 첫 버전과 같은 290만 원에서 끝납니다. 감이 낮게 빗나가도 감이 없을 때보다 나빠지지는 않습니다. 2,600만 원 대신 600만 원에서 출발할 뿐입니다. 너무 높게 어림했다면 남는 만큼이 모르는 돈에 주황색으로 쌓여 있으니 거기서 의심해 볼 수 있습니다.</p>
+<p>여섯 가운데 도무지 모르겠는 것이 있으면 '모르겠어요' 단추가 있습니다. 업종의 거친 평균으로 채우고 물음표를 붙여, 사장님이 직접 적은 숫자와 섞이지 않게 합니다.</p>
+<h2>모든 돈을 한 달로 알지는 않는다</h2>
+<p>앱은 첫 화면에 전체 금액 칸을 달고 12월 9일 앱스토어에 나갔습니다. 이틀 뒤 같은 실수를 더 작은 자리에서 또 고쳤습니다.</p>
+<p>모든 칸이 한 달 금액을 물었습니다. 그런데 오븐 값을 달마다 내는 사람은 없고, 보험은 1년 치가 한 번에 나오기도 합니다. 밤에 문을 닫으며 보는 것은 하루 매출입니다. 사장님은 숫자를 알고 있는데 앱은 다른 숫자를 달라고 한 것입니다.</p>
+<p>이제 줄마다 아는 단위를 고릅니다. 하루, 한 달, 1년, 한 번에. 한 달로 바꾸는 일은 앱이 합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/ko/units.png" alt="사장님이 아는 단위로 적은 금액 네 개와 한 달로 바꾼 값" loading="lazy"><figcaption>지어낸 금액에 앱의 환산 규칙을 돌린 결과. 영업일은 일주일에 며칠 일하는지로 세며 여기서는 엿새입니다.</figcaption></figure>
+<p>흔히 하는 실수도 받아 줍니다. 한 달 칸에 하루 매출을 적었다가 뒤늦게 알아차렸다면, 단위만 '하루'로 바꾸면 됩니다. 적은 숫자는 그대로 있고 뜻만 바뀝니다. 맞는 말을 한 사람에게 같은 말을 두 번 시킬 일은 아니니까요.</p>
+<h2>숫자 두 개</h2>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/ko/app.png" alt="전체 금액을 적는 결과 화면과, 아는 금액과 모르는 금액이 나뉜 비용 화면" loading="lazy"><figcaption>앱에 넣은 예시 가게. 한 달 286시간을 일하면 200만 원은 시급 6,993원이고, 최저임금 10,320원보다 낮습니다. 12월 7일 화면이라 지금은 모양이 조금 다릅니다.</figcaption></figure>
+<p>세부부터 묻는 양식은 만들기 쉽습니다. 계산이 그 차례로 돌기 때문입니다. 부분이 먼저고 합이 나중입니다. 휴대폰을 든 사람은 거꾸로입니다. 합은 얼추 알고, 부분에서 도움이 필요합니다.</p>
+<p><a href="https://m1zz.github.io/OwnerProfit/ko/?ct=blog-ko">내 장사 점검은 무료</a>이고 계정이 없습니다. 적은 숫자는 기기 안에만 남습니다. 가게를 하신다면 처음 두 물음은 물이 끓기 전에 답할 수 있을 겁니다. 재미있는 것은 그다음 물음입니다. 나머지는 다 어디로 갔을까요?</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

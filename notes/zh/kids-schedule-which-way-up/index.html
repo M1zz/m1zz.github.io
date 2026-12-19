@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/kids-schedule-which-way-up/">
+<title>倒过来的月历，得分反而更高</title>
+<meta name="description" content="一张横着拍的幼儿园月历，我的应用什么也没读出来。我的第一个修法是挑最像月历的方向，结果赢的是倒过来的那个。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="倒过来的月历，得分反而更高">
+<meta property="og:description" content="一张横着拍的幼儿园月历，我的应用什么也没读出来。我的第一个修法是挑最像月历的方向，结果赢的是倒过来的那个。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CalendarSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "倒过来的月历，得分反而更高", "description": "一张横着拍的幼儿园月历，我的应用什么也没读出来。我的第一个修法是挑最像月历的方向，结果赢的是倒过来的那个。", "datePublished": "2027-01-21", "dateModified": "2027-01-21", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/kids-schedule-which-way-up/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CalendarSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Kids Schedule", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6789881830"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/kids-schedule-which-way-up/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/kids-schedule-which-way-up/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/kids-schedule-which-way-up/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/kids-schedule-which-way-up/" hreflang="es">Español</a></nav>
+<article>
+<h1>倒过来的月历，得分反而更高</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-21">2027年1月21日</time></p>
+<p>把一页纸倒过来递给人，大多数人就不读了。iPhone 自带的文字识别却不在乎。倒着的一页，它照样把字交给你，拼写整整齐齐，一句也不提哪里不对。</p>
+<p>这件事要是在八月之前知道就好了。那时我正想办法教一个应用分清照片哪边朝上。</p>
+<p>这个应用叫 <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-zh">Kids Schedule</a>。韩国的幼儿园每个月会发一张纸质月历，这天有郊游，那天有生日会。你把它拍下来，应用就把整个月放进手机，并在前一天傍晚提醒你。它的做法是找到写着星期的那一行和下面的日期，把格子重新搭起来，再算出每一处文字落在哪个格子里。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/four-ways.gif" alt="同一张月历按四个方向读，每次找到的星期、日期和日程数量" loading="lazy"><figcaption>这是我为这篇文章画的月历，在 Mac 上用 Apple 的文字识别和应用自己的代码跑出来的。倒过来的时候，请看上面两个数字。</figcaption></figure>
+<p>七月，我手头的照片它全都通过了，其中一张月历上有32个日程。然后来了一张八月的月历照片，是横着拍的。应用一个日程也没找到。</p>
+<h2>文字够多，就不再找了</h2>
+<p>横着拍的照片我是考虑过的。应用会先按原样读图，数一数有多少行文字，不到十五行就把图转个方向再试。我的假设是，方向读错了，几乎什么也读不出来。</p>
+<p>这张照片在错误的方向上读出了37行。远远超过十五行，应用很满意，再也没去转它。</p>
+<p>那37行是真的文字，只是没多大用处。其中的日期数字只有四个，而正确的方向上有22个。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/real-numbers.png" alt="从真实照片里读出的日期数字：应用选的方向是4个，正确的方向是22个" loading="lazy"><figcaption>数字出自我修复时的笔记。真实照片没有出现在这篇文章的任何地方。</figcaption></figure>
+<p>行数只能说明识别程序找到了可读的东西。我却一直把它当作纸张方向正确的证据。</p>
+<h2>二十二个日期意见一致，我却把它们扔了</h2>
+<p>光把照片转过来还不够。就算按正确的方向读，日程依然是零，因为第一个 bug 后面还等着第二个。</p>
+<p>2026年8月1日是星期六。所以纸上的第一周只有一个日期，一个孤零零的1待在最后一格，而这张月历上正好有一幅画盖在它上面。应用根本没看到1。它能看到的第一行是从2开始的。</p>
+<p>应用不相信任何单独的一个数字，因为数字会被读错。它让数字投票。每个读得出的日期都说一说这个月应该从哪一格开始，得票最多的答案胜出。这一次，22个日期给出的答案完全相同：1号在月历开头的前一格。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/hidden-first.png" alt="第一周被遮住的2026年8月" loading="lazy"><figcaption>根据这个 bug 画的。对一张第一行不见了的月历来说，这个答案是对的。</figcaption></figure>
+<p>这话听起来很怪，可它一点没错。从那里往后算，其余每个日期都分毫不差。但我写过一项检查，要求一个月必须从前七格里的某一格开始。负一不在其中，于是应用把整个格子连同里面的东西都扔掉了。</p>
+<p>我加那项检查，本来是为了拦住荒唐的结果。它拦住的却是一个全票通过、而且正确、只是我没想到的结果。</p>
+<p>两处都修好以后，这张照片从0个日程变成了24个。其中七个是一次性的活动。另外17个来自印在月历旁边的一张小课程表，就是写着星期一三点上音乐课的那种，应用会把它铺到整个月里。</p>
+<h2>看起来像月历</h2>
+<p>为了挑方向，我把行数换成了一个懂一点月历的分数。横着排成一行的星期名称，每个十分。日期数字，每个一分。哪个方向达到70分，那就是月历，应用可以到此为止。</p>
+<p>这比“有没有文字”问得好，可还是问错了。两天后，我遇到一张月历，得分是这样的：</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/scores.png" alt="正着放得62分，倒过来得70分" loading="lazy"><figcaption>出自我8月20日的笔记。分数高的那个，正是没用的那个。</figcaption></figure>
+<p>倒过来的赢了八分，而且不多不少，正好落在我定的“不用再找”的那条线上。</p>
+<p>按我写的规则，这很公平。纸翻过来，星期名称还是排成一条直线，数字也还是数字。而正确的方向因为一件很傻的事丢了分：识别程序把 Mon 看成了“Men”，这不是哪一天，所以没算进去。</p>
+<p>倒过来以后坏掉的是排列。星期那一行跑到了日期下面，而且是从星期六排到星期日。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/two-readings.png" alt="文字识别在两个方向上各自返回的内容" loading="lazy"><figcaption>这是我画的那张月历的真实输出。每个数字都放在识别程序说它所在的位置。少了一两个，这很正常。</figcaption></figure>
+<p>应用里负责重搭格子的那部分对此无能为力。它以为星期是从左到右排的，日期在它们下面，结果两样都不是，于是什么也不返回。接着应用退而求其次，像读一封信那样一行一行地读，找出了两个日程。两个都是错的。</p>
+<p>这比零还糟。应用什么都没找到，你知道该再试一次。它找到两个，你说不定就信了。</p>
+<h2>直接问想要的东西</h2>
+<p>所以我不再按长相给方向打分。现在应用会把每个方向从头走到尾。读出文字，重搭格子，提取日程，然后数一数。日程最多的方向胜出。月历分数只在打平时用来分胜负，行数排在最后。</p>
+<p>听起来很慢，其实不慢。花时间的是从照片里读出文字这一步。相比之下，把文字变成日程几乎不费什么，所以从来就没有必要从外面去猜。</p>
+<p>它仍然可以提前停下。哪个方向给出八个或更多日程，那就是实实在在的一个月，其余方向不再尝试。</p>
+<p>我还多教了它几种星期被读错的样子，所以“Men”现在是星期一了。之后我把那张真实照片转到四个方向各试一遍，每次都是24个日程。</p>
+<h2>把旧版本再跑一遍</h2>
+<p>为了这篇文章，我画了一张带着同样陷阱的月历，包括被遮住的1号，然后按四种拿法交给代码的三个版本。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/three-versions.png" alt="纸张按四种方向拿时，三个版本的代码各找到多少日程" loading="lazy"><figcaption>蓝色条带是星期那一行。这里数的是落在日期上的日程。写着0的地方，应用本会退回去逐行读。</figcaption></figure>
+<p>最上面一行是我七月时的应用。因为那个被遮住的1号，纸放正了它也失败。</p>
+<p>中间一行是我八月的笔记里没提到的事。我的第一个修法能处理朝一边躺倒的纸，朝另一边躺倒就失败。应用按固定的顺序尝试各个方向，遇到第一个看起来够好的就停下。朝这一边躺，它先碰到正确答案。朝另一边躺，它先碰到倒过来的那个，那个方向得99分，正确的方向得100分，它就停在了那里。</p>
+<p>8月17日，我用一张月历的照片检查了这个修法，那张是朝一边躺的。它给出了24个日程，我写下了“已验证”。确实验证了，对那一边而言。</p>
+<h2>应用仍然分不清的事</h2>
+<p>两处修复都在1.0.3版里，应用到今天还是这样挑方向的。保存之前你可以修改它找到的内容，如果一页纸上有好几个班，它会去掉属于别的班的日程。</p>
+<figure><img src="https://m1zz.github.io/notes/kids-schedule-which-way-up/img/app.png" alt="拍照、核对日程、查看今天" loading="lazy"><figcaption>现在的 Kids Schedule，孩子和通知都是示例。</figcaption></figure>
+<p>数日程这个办法在有格子的时候管用。幼儿园发的纯文字通知没有格子，所以每个方向都是零，判断只好顺着清单一级一级往下退，一直退到行数。那正是在八月那张照片上失败过的标准。我的笔记里没有它在通知上失败的例子。七月的时候，笔记里也没有它在月历上失败的例子。</p>
+<p>应用在保存任何东西之前，确实会先把列表给你看。如果一个月读回来只有两个日程，别信。</p>
+<p>在 <a href="https://m1zz.github.io/CalendarSnap/en/?ct=blog-zh">Kids Schedule</a> 里，读照片是免费的，拍多少张都一样。纸想怎么拿就怎么拿。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

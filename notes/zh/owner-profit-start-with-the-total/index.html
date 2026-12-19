@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<title>先问那个你已经知道的数字</title>
+<meta name="description" content="我给店主做的应用一项一项地问成本，结果它告诉一家勉强维持的餐馆：你很有钱。改成先问一个大概的总数之后，答案才对了。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="先问那个你已经知道的数字">
+<meta property="og:description" content="我给店主做的应用一项一项地问成本，结果它告诉一家勉强维持的餐馆：你很有钱。改成先问一个大概的总数之后，答案才对了。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/OwnerProfit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "先问那个你已经知道的数字", "description": "我给店主做的应用一项一项地问成本，结果它告诉一家勉强维持的餐馆：你很有钱。改成先问一个大概的总数之后，答案才对了。", "datePublished": "2027-01-29", "dateModified": "2027-01-29", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/OwnerProfit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Shop Check", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6843874174"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/" hreflang="es">Español</a></nav>
+<article>
+<h1>先问那个你已经知道的数字</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-29">2027年1月29日</time></p>
+<p>想象一家小餐馆，一个月卖出 2600 万韩元的饭菜。我的应用第一版看到这个数字，会告诉店主，你这个月的工资是 2600 万韩元。</p>
+<p>这不是算术上的 bug。工资等于销售额减去成本，而成本一项都还没填。于是应用从两千六百万里什么也没减，把结果用最大的字显示了出来。</p>
+<p>这款应用叫 <a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-zh">Shop Check</a>，它存在的意义恰恰是要说明相反的事。销售额不是利润。一家店可以从早忙到晚，留给店主的却比最低工资还少，应用就是要把这个数字按月、按小时摆出来。它不是用来记账的。你大概一个月打开一次，看看情况是否还好。</p>
+<p>让第一个答案不再是胡话，花了一天。改的是提问的顺序。</p>
+<h2>每个空格都被当成了零</h2>
+<p>在 12 月 5 日的第一版里，成本是一张六行的清单：食材、人工、场地、手续费、税，以及其他一切。你逐项点开，填上付出去的钱。应用把它们加起来，从销售额里减掉，剩下的就叫你的工资。</p>
+<p>六项全填完，这是对的。在那之前它是错的，而且总是朝同一个方向错。一项你还没填的成本，被当成了你没有的成本。表格越空，你看上去越有钱。</p>
+<p>这是我给应用截图用的示例店铺。左边是第一版的规则。右边是应用现在的规则，填的是同样六项成本，顺序也相同。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/fill.gif" alt="六项成本逐项填入时，应用的两个版本" loading="lazy"><figcaption>两条规则都是从应用的代码里照搬出来的，跑在同一家虚构的店上。左边条形里灰色的部分，是第一版从没提过的钱。</figcaption></figure>
+<p>左边，工资从 2600 万韩元起步，每填一行就往下掉。填完食材是 1620 万。六项填了三项，还有 900 万韩元，那可是相当好的一个月。你得填到最后一行，这个数字才有意义，而屏幕上没有任何地方告诉你这一点。</p>
+<p>再看它最后停在哪里。所有格子都填满，左边说 290 万韩元，右边说 200 万韩元。差的这 90 万韩元，是每个月都在往外走、却归不进店主叫得出名字的任何一行的钱。第一版没有办法把它显示出来，因为它只知道别人告诉它的东西。</p>
+<h2>人先知道总数，后知道细项</h2>
+<p>问一个人上次度假花了多少，多半能得到一个答案。是个整数，也大致不差。让他把这笔钱分成吃饭、打车和门票，他就得想上一阵。</p>
+<p>开店也差不多。销售额就在刷卡机上。一个月里账户出去了多少，店主至少猜得出来。其中多少花在了蔬菜上，就是难得多的问题了，而我的清单一上来问的就是这些难的。</p>
+<p>于是 12 月 6 日，应用首页靠上的位置多了一个新区块，叫“Start with the totals”（先从总数开始）。里面有两个格子，月销售额和月成本，下面还有一行字，说大概的数字就可以。</p>
+<p>填上 2600 万和 2400 万，你的工资就是 200 万韩元。这是填了两个数之后的答案。你猜得有多粗，它就有多粗，但它落在了对的范围里，而第一版差不多要把每一行都填上才能靠近。</p>
+<p>在那之后，填细项干的是另一件事。你填食材时，工资不会动。动的是已知成本和未知成本之间的分界。一开始，2400 万韩元全是未知。填上食材、人工和场地，还剩 700 万。把想得到的全填上，示例店铺仍然有 90 万韩元叫不出名字。</p>
+<p>这个数字有自己专属的颜色。应用把它标成橙色，并且说，解释不了的支出正是钱漏掉的地方。</p>
+<h2>规则本来就在里面</h2>
+<p>奇怪的是，这件事用到的代码少得很。第一版本来就懂得怎么把一个估计留住。</p>
+<p>如果你给食材填了一个数，后来又把它拆成肉、蔬菜和调料，应用会留着你最初填的那个数。它把各部分加起来，和估计作比较，把差额列为未分类。这是同一个思路，从第一天起就在清单的每个格子上运转。</p>
+<p>它只是没法用在整个成本上。估计是在你拆分一个格子的那一刻存下来的，而我发布时成本就已经拆成了六项。最上面从来没有过一个空格子，可以让人填进一个估计。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/one-level-down.png" alt="在第一版里，食材能留住估计，成本总数却不能" loading="lazy"><figcaption>第一版的规则，只差了一层。估计最有用的那个位置，恰恰是唯一填不进去的位置。</figcaption></figure>
+<p>应用甚至在别处问过你的直觉。基本设置下面有一个格子，填你觉得自己拿回家多少，方便之后和结果比较。它要的是你对那个它正打算替你算出来的东西的估计，而你对它真正需要的东西的估计，却没地方放。</p>
+<p>改动是负责算术的那部分里大约二十行。格子里什么都没有，你填的数就是金额。里面已经有细项了，你填的数就作为对整体的估计留下来，细项拿去和它对照。</p>
+<h2>要是猜错了</h2>
+<p>一个大概的总数会带来一个很自然的问题。要是它偏低了怎么办？</p>
+<p>假设示例店铺的店主猜的不是 2400 万，而是 2000 万韩元。应用一开始显示的工资是 600 万韩元，这太客气了。成本一项项填进去，有一阵子什么都不变，因为它们还装得进那个估计。然后填了手续费，各行加起来到了 2125 万韩元，这个估计就不可能成立了。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/wrong-guess.png" alt="每填一项成本之后的月工资，分别是第一版和两种不同的估计" loading="lazy"><figcaption>同样六项成本，三种情况。各行加起来一旦超过估计，应用就以各行为准。</figcaption></figure>
+<p>从这里起，应用相信的是各行。它会告诉你，里面的项目加起来比你填的总数还多，按较大的那个数计算，你的工资也跟着降下来。一个偏低的估计，最后停在和第一版相同的 290 万韩元上。所以猜低了也不会比不猜更糟。它只意味着你从 600 万韩元起步，而不是 2600 万。猜得太高，多出来的部分就待在未知的那一堆里，橙色的，你可以去质疑它。</p>
+<p>而如果六项里有哪一项你完全不知道，也有一个按钮管这个。它用你这类生意的粗略平均值把这一行填上，并且打上一个问号，这样它就不会冒充成你自己填的东西。</p>
+<h2>并不是每样东西都按月知道</h2>
+<p>应用在 12 月 9 日上架 App Store，总数就在首页上。两天后我又修了一遍同样的错误，这次是在一个更小的地方。</p>
+<p>每个格子要的都是每月的金额。可是没有人按月给烤箱付钱，保险常常是一年一张账单。每天晚上打烊时你看到的是当天的销售额。这些东西店主都知道一个数字，而应用问的是另一个。</p>
+<p>现在每一行都可以选你是按什么知道它的：每天、每月、每年，或者一次付清。换算由应用来做。</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/units.png" alt="按店主知道的单位填的四笔金额，换算成每月的金额" loading="lazy"><figcaption>虚构的韩元金额，经过应用的换算。天数取决于你说自己每周工作几天，这里是六天。</figcaption></figure>
+<p>它还照顾到一种常见的手误。如果你把一天的销售额填进了每月的格子，过后才发现，把单位切换成“per day”（每天）就行，数字还是你填的那个。变的只是它的含义。你告诉应用的是一件真事，它就不该让你说第二遍。</p>
+<h2>两个数字</h2>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/app.png" alt="带总数的结果页面，以及分成已知和未知的成本页面" loading="lazy"><figcaption>应用里的示例店铺。一个月工作 286 小时，200 万韩元折合时薪 6,993 韩元，低于韩国 10,320 韩元的最低工资。</figcaption></figure>
+<p>从细项问起的表单很好做，因为算术就是按这个顺序跑的。先有各部分，再有总和。拿着手机的那个人正好反过来。总和他大致有数，想要的是有人帮他理清各部分。</p>
+<p><a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-zh">Shop Check 是免费的</a>，不需要账号，你的数字留在你的设备上。它按韩元计算，用的是韩国的最低工资。我写这篇文章时，商店里的版本是韩语的，这些图片里的英文版已经做完，会随下一次更新发布。如果你开着一家店，水还没烧开，你就能答完它的头两个问题，而再往后的那个才有意思：剩下的钱去哪儿了？</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<title>食卓の上の中央銀行</title>
+<meta name="description" content="家族が自分たちだけの通貨を作って使う、おこづかいアプリを作っています。この秋の5週間、その通貨を発行できたのは親だけではありませんでした。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="食卓の上の中央銀行">
+<meta property="og:description" content="家族が自分たちだけの通貨を作って使う、おこづかいアプリを作っています。この秋の5週間、その通貨を発行できたのは親だけではありませんでした。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FamilyBank/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "食卓の上の中央銀行", "description": "家族が自分たちだけの通貨を作って使う、おこづかいアプリを作っています。この秋の5週間、その通貨を発行できたのは親だけではありませんでした。", "datePublished": "2027-01-05", "dateModified": "2027-01-05", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FamilyBank/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SukSuk Allowance", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790130891"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/" hreflang="es">Español</a></nav>
+<article>
+<h1>食卓の上の中央銀行</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-05">2027年1月5日</time></p>
+<p>砂はどうしてお金になれないのでしょう。どこにでも山ほどあるからです。牛は十分に値打ちがありますが、お店まで連れていくには重すぎます。そしてわが家のコインに価値があるのは、お父さんとお母さんが気の向くままに発行したりしないからです。</p>
+<p>これは、私が作っているアプリに入っている全10回のレッスンの2回目です。親が子どもにそのまま読み聞かせられるように書きました。ところがこの秋の5週間、アプリ自身が最後のルールを破っていました。子どものスマホからコインをくださいと頼むと、もらえてしまったのです。</p>
+<p>アプリの名前は<a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-ja">SukSuk Allowance</a>です。家族で通貨をひとつ作り、豆でも星でも好きな名前をつけて、親が銀行を受け持ちます。子どもはその通貨でおこづかいをもらい、家族で開いたお店で使い、貯金をして、投資も試してみます。作りもののお金を本物のお金のように動かすには何が要るのか、そして私が開けたままにしていた扉について書きます。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/ask.gif" alt="古いルールと新しいルールで、子どものスマホからコインを頼んだときのようす" loading="lazy"><figcaption>画面の録画ではなく説明用の図です。残高は2つのバージョンのルールを実際に動かして出した値で、返事の文面は短くしてあります。</figcaption></figure>
+<h2>コインはどこから来るのか</h2>
+<p>おこづかいアプリの多くは、ノート1冊でも代わりがききます。子どもごとに数字がひとつあり、それが増えたり減ったりするだけです。7月12日の最初のバージョンから、このアプリは少し違うものになろうとしていました。おこづかいを渡す関数の上のコメントに、かっこ書きで「親 = 中央銀行」とあります。</p>
+<p>関数のやっていることを見れば、そのとおりだとわかります。子どもの財布に金額を足し、帳簿に1行書きます。誰かから引くことはしません。おこづかいの日に減っていく親の残高などないのです。さっきまで存在しなかったコインが、いまはあります。</p>
+<p>使うときは違います。子どもが家族のお店でゲーム30分を買うと、コインはひとつの財布を出て別の財布に入ります。生まれるものも消えるものもありません。貯金も同じで、こちらのポケットからあちらのポケットへ移すだけです。利子は、また新しく生まれるお金です。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/supply.png" alt="どの操作がコインを生み、移し、消すのか" loading="lazy"><figcaption>アプリのお金の計算部分から書き出しました。投資体験の利益と損失も全体の量を変えます。</figcaption></figure>
+<p>その最初の日の夜には、これをすべて合計して見せる Market(市場)タブができていました。すべての財布、すべての貯金、投資に回した分すべてです。ラベルは money supply、つまり通貨供給量で、本物の中央銀行が見張っているのと同じ数字です。今月は気前がよすぎたな、というときはここに表れます。</p>
+<h2>1年は長すぎる</h2>
+<p>利子を決めるのは銀行です。ここで私は本物の銀行のまねをやめるしかありませんでした。</p>
+<p>1,000コインを年5%で預けて、1週間後に見にいくとします。増えたのは1コインほどです。計算は正しいのですが、見るものがありません。</p>
+<p>このアプリの利率は週単位です。最初は週5%で、親が0から20まで好きに動かせます。1,000コインは1週間後に1,050、4週間後には1,216になります。親向けのガイドでは、子どもの財布の半分を貯金に入れ、1週間後にいっしょに利子を見てみるようすすめています。1週間後に目に見えるものがあるから言えることです。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/week.png" alt="1,000コインを週5%で預けた場合と年5%で預けた場合" loading="lazy"><figcaption>週単位の線はアプリの計算そのままで、毎週コイン単位に丸めています。</figcaption></figure>
+<p>曲線はすぐに急になります。半年で3,557です。銀行を任された人なら、20%を約束する前に知っておいたほうがいいことです。だからレッスンの横に計算機を置きました。利率をドラッグすると、52週目までにどうなるかが見られます。</p>
+<h2>お金を弱くする</h2>
+<p>最初のバージョンには物価の上昇もありました。物価指数は100から始まり、週ごとの上昇率は2%が初期値です。財布に置いたままの1,000コインは1,000コインのままですが、26週間たつと買える量は598コイン分になります。週5%で貯金していれば、逆に2,125コイン分まで増えています。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/power.png" alt="財布に置いた1,000コインと貯金した1,000コインで、26週間に買える量" loading="lazy"><figcaption>Learn タブのインフレ体験と同じ式を、初期設定のまま使いました。</figcaption></figure>
+<p>おつりを数えられるようになったばかりの子に、ひとことで説明するには荷が重い話です。レッスンでは、少しずつ空気の抜けていく風船にたとえています。</p>
+<p>ただ、この指数は温度計です。お店に入っていって値札を書き換えたりはしません。お店にはお店のルールがあります。おやつには韓国ウォンでの実際の値段があり、為替レートという数字ひとつがそれをコインに換えます。物価上昇率のスライダーの下には、指数が上がるのに合わせておやつやおもちゃの値段も少しずつ上げてください、という注意書きがあります。銀行はインフレを発表するだけで、それを本当のことにするのは人の役目です。</p>
+<h2>12時間、話す相手を間違えていた</h2>
+<p>最初のコミットは朝の9時38分です。そのときからレッスンはありましたが、子どもに向けて書かれていました。物々交換と希少性についてのきちんとした短い文章で、かっこの中に「耐久性」のような言葉が入っていました。</p>
+<p>同じ日の夜9時44分には、すべて書き直されています。読み手は親になりました。レッスンはそれぞれ、話して聞かせること、たずねること、アプリでいっしょにやってみること、覚えておく1行になりました。「レゴのブロックは5つのテストに合格するかな」というのが、そのたずねることのひとつです。</p>
+<p>アプリは自分で教えようとしていたのです。家の銀行にはもうその役目の人がいるのですから、アプリは10分で読める台本を手渡せば足ります。</p>
+<p>その夜には、子どものスマホもできました。親は1台の端末を、ひとりの子ども専用の画面に変えられます。その子の財布、投資、履歴が並び、その画面から出るには親の PIN が要ります。おこづかいを渡す操作は最初の朝から PIN の向こうにありましたが、これでスマホ全体がそうなりました。設定画面にもはっきり書いてあります。おこづかいを渡したり利率を変えたりできるのは、この PIN を知っている人だけです、と。</p>
+<h2>もうひとつの入口</h2>
+<p>11月3日、アプリが Siri の言うことを聞けるようにしました。アプリの名前を言って、子どもにおこづかいを渡すよう頼めます。何も開く必要はありません。ボタンとまったく同じ関数を通るので、コインは1枚残らず帳簿に記録されます。</p>
+<p>関数は同じでした。扉が同じではありませんでした。ボタンは PIN の向こうにありますが、関数は PIN のことを何も知りません。ただコインを作るだけです。PIN はいつもボタンへ向かう途中で確かめていて、Siri はその道を通りません。</p>
+<p>つまり子ども用に設定したスマホでは、画面には鍵がかかっているのに、声にはかかっていませんでした。1,000コインくださいと頼めば、もらえました。もう一度頼めば、またもらえました。一度にもらえる上限は1,000万でした。</p>
+<p>帳簿にはコインがすべて残ったはずです。少しは慰めになりますが、誰かがお金を刷っていたことを自分の帳簿で知る中央銀行は、あまりいい立場にあるとは言えません。</p>
+<h2>扉を閉める</h2>
+<p>直したのは12月8日で、ほんの数行です。いまは何かを作る前に、それが誰のスマホなのかを確かめます。子どものスマホなら、そこで止まって親の端末を使うように伝えます。残高をたずねることは子どものスマホでもできますが、答えるのはその子自身の分だけです。そしてどのスマホでも、このふたつの頼みごとは先にロックを解除しないと通りません。</p>
+<p>その1週間半前に、このアプリで初めてのテストを33本書いていました。お金を扱うことだけが仕事のアプリなのに、それまでは計算が変わっても気づく手立てがなかったのです。テストのいくつかは、小さな国の決まりごとのように読めます。支払いはお金を移すだけで、作りはしない。空の口座への最初の入金に、それより前の10週間分の利子はつかない。</p>
+<p>テストはすべて通っていました。そのあいだ、Siri の扉はずっと開いていました。テストがたずねていたのは、銀行が数を数えられるかどうかでした。金庫に誰が入ってよいのかは、どれもたずねていなかったのです。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/app.png" alt="いまのアプリの、親の操作、市場、子どもの口座の画面" loading="lazy"><figcaption>いまのアプリです。画面の家族は架空のものです。</figcaption></figure>
+<h2>親が握っているもの</h2>
+<p>この銀行を切り盛りするのに決めることは、いくつもありません。通貨の名前、コイン1枚の値打ち、利率、そしてどのくらいの頻度で根負けしてお金を増やすか。毎週の計算はアプリがやります。むずかしいのは、いつだってそこではありません。</p>
+<p>通貨、おこづかい、お店、週ごとの利子、3つの投資体験ファンド、全10回のレッスンは、子ども2人、お店の品物10個まで<a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-ja">SukSuk Allowance で無料</a>です。物価の上昇、バーコードでの支払い、端末間の同期は Pro プランに入っています。値段の入力は、どこに住んでいても、いまのところウォンです。</p>
+<p>2回目のレッスンは、いまも同じ言葉で終わります。きみのコインに価値があるのは、コインを作ることについての約束をきみが守るからだ、と。銀行の中でここだけは、私がコードを書けない部分です。それでも、お子さんの手の中のスマホがコインを作ることは、もうありません。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

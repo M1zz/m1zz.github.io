@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<title>Empieza por el número que ya conoces</title>
+<meta name="description" content="Mi app para dueños de negocios pedía los costos uno por uno, así que le decía a un restaurante en apuros que era rico. Pedir primero un total aproximado arregló la respuesta.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Empieza por el número que ya conoces">
+<meta property="og:description" content="Mi app para dueños de negocios pedía los costos uno por uno, así que le decía a un restaurante en apuros que era rico. Pedir primero un total aproximado arregló la respuesta.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/OwnerProfit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Empieza por el número que ya conoces", "description": "Mi app para dueños de negocios pedía los costos uno por uno, así que le decía a un restaurante en apuros que era rico. Pedir primero un total aproximado arregló la respuesta.", "datePublished": "2027-01-29", "dateModified": "2027-01-29", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/OwnerProfit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Shop Check", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6843874174"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Empieza por el número que ya conoces</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-29">29 de enero de 2027</time></p>
+<p>Imagina un restaurante pequeño que vende ₩26 millones de comida al mes. La primera versión de mi app miraba eso y le decía al dueño que su sueldo de este mes era de ₩26 millones.</p>
+<p>No era un error en las cuentas. El sueldo es las ventas menos los costos, y todavía no se había escrito ningún costo. Así que la app no le restaba nada a veintiséis millones y mostraba el resultado en sus letras más grandes.</p>
+<p>La app es <a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-es">Shop Check</a>, y existe para decir justo lo contrario. Las ventas no son ganancia. Un negocio puede estar lleno todo el día y dejarle a su dueño menos que el salario mínimo, y la app está ahí para mostrar esa cifra, por mes y por hora. No es para llevar la contabilidad. La idea es abrirla más o menos una vez al mes y ver si las cosas van bien.</p>
+<p>Hizo falta un día para lograr que la primera respuesta no fuera un disparate. Lo que cambió fue el orden de las preguntas.</p>
+<h2>Cada casilla vacía contaba como cero</h2>
+<p>En la primera versión, del 5 de diciembre, los costos venían en una lista de seis: ingredientes, personal, el local, comisiones, impuestos y todo lo demás. Abrías cada uno y escribías lo que pagabas. La app los sumaba, restaba la suma de tus ventas y llamaba sueldo a lo que quedaba.</p>
+<p>Eso es correcto cuando los seis están llenos. Hasta entonces está mal, y siempre en la misma dirección. Un costo que aún no has escrito se trata como un costo que no tienes. Cuanto más vacío el formulario, más rico pareces.</p>
+<p>Este es el negocio de ejemplo que uso para las capturas de pantalla de la app. A la izquierda está la regla de la primera versión. A la derecha, la regla que la app tiene ahora, con los mismos seis costos en el mismo orden.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/fill.gif" alt="Dos versiones de la app mientras se escriben seis costos uno por uno" loading="lazy"><figcaption>Las dos reglas, copiadas del código de la app y ejecutadas sobre el mismo negocio inventado. La parte gris de la barra izquierda es dinero que la primera versión nunca mencionó.</figcaption></figure>
+<p>A la izquierda, el sueldo empieza en ₩26 millones y cae con cada línea. Después de los ingredientes es 16.2. Con tres de los seis, sigue en ₩9 millones, lo que sería un mes muy bueno. Tendrías que llegar a la última línea para que el número significara algo, y nada en la pantalla te lo decía.</p>
+<p>Mira también dónde termina. Con todas las casillas llenas, el lado izquierdo dice ₩2.9 millones. El derecho dice ₩2 millones. Los últimos ₩900,000 son dinero que sale cada mes y no pertenece a ninguna línea que el dueño sepa nombrar. La primera versión no tenía cómo mostrarlo, porque solo sabía lo que le habían dicho.</p>
+<h2>La gente conoce el total antes que las partes</h2>
+<p>Pregúntale a alguien cuánto gastó en sus últimas vacaciones y probablemente te dará una respuesta. Será redonda, y será más o menos correcta. Pídele que la divida en comida, taxis y entradas, y va a necesitar un rato.</p>
+<p>Con un negocio pasa algo parecido. La cifra de ventas está en la terminal de tarjetas. Lo que salió de la cuenta en un mes es algo que un dueño al menos puede estimar. Cuánto de eso fueron verduras es una pregunta mucho más difícil, y mi lista empezaba por las difíciles.</p>
+<p>Así que el 6 de diciembre la app recibió una sección nueva cerca de la parte superior de su primera pantalla, llamada "Start with the totals" (empieza por los totales). Tiene dos casillas, ventas del mes y costos del mes, y debajo una línea que dice que los números aproximados están bien.</p>
+<p>Escribe 26 millones y 24 millones, y tu sueldo es de ₩2 millones. Esa es la respuesta después de dos números. Es tan aproximada como lo sea tu estimación, pero está en la zona correcta, y la primera versión necesitaba casi todas las líneas para acercarse.</p>
+<p>Después de eso, llenar los detalles cumple otra función. Tu sueldo no se mueve cuando anotas los ingredientes. Lo que se mueve es la división entre los costos que conoces y los que no. Al principio, los ₩24 millones enteros son desconocidos. Anota ingredientes, personal y local, y quedan 7 millones. Anota todo lo que se te ocurra, y al negocio de ejemplo todavía le quedan ₩900,000 sin nombre.</p>
+<p>Ese número tiene un color propio. La app lo pone en naranja y dice que el gasto que no puedes explicar es por donde se escapa el dinero.</p>
+<h2>La regla ya estaba ahí dentro</h2>
+<p>Lo curioso es el poco código que hizo falta. La primera versión ya sabía cómo conservar una estimación.</p>
+<p>Si escribías una cifra para los ingredientes y más tarde la dividías en carne, verduras y salsas, la app conservaba tu primera cifra. Sumaba las partes, las comparaba con la estimación y mostraba la diferencia como sin clasificar. Es la misma idea, funcionando desde el primer día, en cada casilla de la lista.</p>
+<p>Solo que no podía ocurrir con los costos en conjunto. Una estimación se guardaba en el momento en que dividías una casilla, y yo había lanzado los costos ya divididos en seis. Nunca hubo arriba una casilla vacía donde escribir una estimación.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/one-level-down.png" alt="En la primera versión, los ingredientes podían conservar una estimación y el total de costos no" loading="lazy"><figcaption>La regla de la primera versión, con un nivel de diferencia. El lugar más útil para una estimación era el único donde no cabía.</figcaption></figure>
+<p>La app incluso pedía una corazonada en otra parte. En los ajustes básicos había una casilla para lo que crees que te llevas a casa, para poder compararlo después con el resultado. Quería tu estimación sobre lo único que iba a calcular por ti, y no tenía dónde poner tu estimación sobre lo que sí necesitaba.</p>
+<p>El cambio fueron unas veinte líneas en la parte que hace la aritmética. Si una casilla no tiene nada dentro, el número que escribes es el importe. Si ya tiene partes, el número que escribes se conserva como tu estimación del conjunto, y las partes se miden contra ella.</p>
+<h2>Cuando la estimación está mal</h2>
+<p>Un total aproximado plantea una pregunta obvia. ¿Y si es demasiado bajo?</p>
+<p>Supón que el dueño del negocio de ejemplo estima ₩20 millones en vez de 24. La app empieza mostrando ₩6 millones de sueldo, lo cual es demasiado amable. A medida que entran los costos, nada cambia durante un rato, porque todavía caben dentro de la estimación. Entonces entran las comisiones, las líneas suman ₩21.25 millones, y la estimación ya no es posible.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/wrong-guess.png" alt="Sueldo mensual después de cada costo, para la primera versión y para dos estimaciones distintas" loading="lazy"><figcaption>Los mismos seis costos, de tres maneras. En cuanto las líneas suman más que la estimación, la app se queda con las líneas.</figcaption></figure>
+<p>A partir de ahí la app les cree a las líneas. Te dice que las partidas de dentro suman más que el total que escribiste, cuenta la cifra mayor, y tu sueldo baja en consecuencia. Una estimación baja termina en los mismos ₩2.9 millones en los que terminaba la primera versión. Así que estimar por lo bajo no puede dejarte peor que no estimar. Solo significa que empiezas en ₩6 millones en vez de 26. Si estimas demasiado alto, el sobrante se queda en el montón de lo desconocido, en naranja, donde puedes cuestionarlo.</p>
+<p>Y si no conoces en absoluto alguno de los seis, hay un botón para eso. Llena la línea con un promedio aproximado para tu tipo de negocio y la marca con un signo de interrogación, para que no se haga pasar por algo que escribiste tú.</p>
+<h2>No todo se conoce por mes</h2>
+<p>La app llegó al App Store el 9 de diciembre con los totales en su primera pantalla. Dos días después arreglé otra vez el mismo error, en un lugar más pequeño.</p>
+<p>Todas las casillas pedían un importe por mes. Pero nadie paga un horno por mes, y el seguro muchas veces llega como una sola factura al año. Las ventas del día son lo que ves cuando cierras por la noche. En todos esos casos el dueño conocía un número, y la app le pedía otro distinto.</p>
+<p>Ahora cada línea te deja elegir cómo lo conoces: por día, por mes, por año o en un solo pago. La app hace la conversión.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/units.png" alt="Cuatro importes en las unidades que conoce un dueño, convertidos a importes mensuales" loading="lazy"><figcaption>Importes inventados en wones coreanos, pasados por la conversión de la app. Los días salen de cuántos días a la semana dices que trabajas, aquí seis.</figcaption></figure>
+<p>También contempla un descuido frecuente. Si escribiste las ventas de un día en la casilla mensual y luego te das cuenta, cambias la unidad a "per day" (por día) y el número se queda tal como lo escribiste. Solo cambia su significado. Le dijiste a la app algo cierto, así que no debería hacértelo decir dos veces.</p>
+<h2>Dos números</h2>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/app.png" alt="La pantalla de resultados con los totales, y la pantalla de costos con lo conocido y lo desconocido" loading="lazy"><figcaption>El negocio de ejemplo en la app. Con 286 horas al mes, ₩2 millones equivalen a ₩6,993 la hora, por debajo del salario mínimo de Corea, que es de ₩10,320.</figcaption></figure>
+<p>Un formulario que empieza por los detalles es fácil de construir, porque ese es el orden en que corre la aritmética. Primero van las partes, luego la suma. La persona que tiene el teléfono en la mano lo tiene al revés. Tiene la suma, más o menos, y le vendría bien algo de ayuda con las partes.</p>
+<p><a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-es">Shop Check es gratis</a>, sin cuenta, y tus cifras se quedan en tu dispositivo. Calcula en wones coreanos y usa el salario mínimo de Corea. La versión que está en la tienda está en coreano mientras escribo esto, y la versión en inglés de estas imágenes está terminada y sale con la próxima actualización. Si tienes un negocio, podrías contestar sus dos primeras preguntas antes de que hierva el agua, y la que viene después es la interesante: ¿adónde fue a parar el resto?</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

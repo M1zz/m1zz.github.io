@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<title>Start with the number you already know</title>
+<meta name="description" content="My app for shop owners asked for costs one at a time, so it told a struggling restaurant it was rich. Asking for a rough total first fixed the answer.">
+<link rel="canonical" href="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Start with the number you already know">
+<meta property="og:description" content="My app for shop owners asked for costs one at a time, so it told a struggling restaurant it was rich. Asking for a rough total first fixed the answer.">
+<meta property="og:url" content="https://m1zz.github.io/notes/owner-profit-start-with-the-total/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/OwnerProfit/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Start with the number you already know", "description": "My app for shop owners asked for costs one at a time, so it told a struggling restaurant it was rich. Asking for a rough total first fixed the answer.", "datePublished": "2027-01-29", "dateModified": "2027-01-29", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/owner-profit-start-with-the-total/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/OwnerProfit/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Shop Check", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6843874174"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/owner-profit-start-with-the-total/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/owner-profit-start-with-the-total/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/owner-profit-start-with-the-total/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/owner-profit-start-with-the-total/" hreflang="es">Español</a></nav>
+<article>
+<h1>Start with the number you already know</h1>
+<p class="meta">By Leeo · <time datetime="2027-01-29">January 29, 2027</time></p>
+<p>Picture a small restaurant that sells ₩26 million of food a month. The first version of my app would look at that and tell the owner that their pay this month was ₩26 million.</p>
+<p>It wasn't a bug in the sums. Pay is sales minus costs, and no costs had been typed in yet. So the app took nothing away from twenty-six million and showed the result in its biggest letters.</p>
+<p>The app is <a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-en">Shop Check</a>, and it exists to make the opposite point. Sales aren't profit. A shop can be busy all day and leave its owner with less than the minimum wage, and the app is there to show that number, per month and per hour. It isn't for bookkeeping. You're meant to open it about once a month and see whether things are okay.</p>
+<p>It took one day to see to it that the first answer wasn't nonsense. What changed was the order of the questions.</p>
+<h2>Every blank counted as zero</h2>
+<p>In the first version, from December 5, costs came as a list of six: ingredients, people, the place, fees, taxes and everything else. You opened each one and typed what you paid. The app added them up, took the sum away from your sales, and called the rest your pay.</p>
+<p>That's correct once all six are filled in. Until then it's wrong, and always in the same direction. A cost you haven't typed yet is treated as a cost you don't have. The emptier the form, the richer you look.</p>
+<p>Here's the sample shop I use for the app's screenshots. On the left is the first version's rule. On the right is the rule the app has now, given the same six costs in the same order.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/fill.gif" alt="Two versions of the app as six costs are typed in one at a time" loading="lazy"><figcaption>Both rules copied from the app's code and run on the same made-up shop. The grey part of the left bar is money the first version never mentioned.</figcaption></figure>
+<p>On the left, the pay starts at ₩26 million and falls with every line. After ingredients it's 16.2. After three of the six, it's still ₩9 million, which would be a very good month. You'd have to reach the last line before the number meant anything, and nothing on the screen told you that.</p>
+<p>Look at where it ends up, too. With every box filled, the left side says ₩2.9 million. The right side says ₩2 million. The last ₩900,000 is money that goes out each month and doesn't belong to any line the owner could name. The first version had no way to show it, because it only knew what it had been told.</p>
+<h2>People know the total before the parts</h2>
+<p>Ask someone what they spent on their last holiday and you'll probably get an answer. It'll be round, and it'll be roughly right. Ask them to split it into food, taxis and tickets, and they'll need a while.</p>
+<p>A shop is similar. The sales figure is on the card terminal. What went out of the account in a month is something an owner can at least guess. How much of it was vegetables is a much harder question, and my list opened with the hard ones.</p>
+<p>So on December 6 the app got a new section near the top of its first screen, called "Start with the totals". It has two boxes, monthly sales and monthly costs, and a line underneath saying that rough numbers are fine.</p>
+<p>Type 26 million and 24 million, and your pay is ₩2 million. That's the answer after two numbers. It's as rough as your guess is, but it's in the right neighbourhood, and the first version needed nearly every line to get close.</p>
+<p>After that, filling in the details does a different job. Your pay doesn't move when you enter the ingredients. What moves is the split between the costs you know and the costs you don't. At the start, all ₩24 million is unknown. Put in ingredients, people and the place, and 7 million is left. Put in everything you can think of, and the sample shop still has ₩900,000 with no name.</p>
+<p>That number gets a colour of its own. The app puts it in orange and says that spending you can't explain is where money leaks.</p>
+<h2>The rule was already in there</h2>
+<p>The odd part is how little code this took. The first version already knew how to keep a guess.</p>
+<p>If you typed a figure for ingredients and later split it into meat, vegetables and sauces, the app held on to your first figure. It added up the parts, compared them with the guess, and listed the gap as unsorted. That's the same idea, working from day one, for every box on the list.</p>
+<p>It just couldn't happen for costs as a whole. A guess was saved at the moment you split a box, and I'd shipped the costs already split into six. There was never an empty box at the top to type a guess into.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/one-level-down.png" alt="Ingredients could keep a guess in the first version, and the cost total couldn&#x27;t" loading="lazy"><figcaption>The first version's rule, one level apart. The most useful place for a guess was the one place it couldn't go.</figcaption></figure>
+<p>The app even asked for a gut feeling elsewhere. Under the basic settings there was a box for what you think you take home, so it could compare that with the result later. It wanted your guess about the one thing it was going to work out for you, and had nowhere to put your guess about the thing it needed.</p>
+<p>The change was about twenty lines in the part that does the arithmetic. If a box has nothing inside, the number you type is the amount. If it already has parts, the number you type is kept as your guess for the whole, and the parts are measured against it.</p>
+<h2>When the guess is wrong</h2>
+<p>A rough total raises an obvious question. What if it's too low?</p>
+<p>Say the owner of the sample shop guesses ₩20 million instead of 24. The app starts by showing ₩6 million of pay, which is too kind. As the costs go in, nothing changes for a while, since they still fit inside the guess. Then the fees go in, the lines add up to ₩21.25 million, and the guess is no longer possible.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/wrong-guess.png" alt="Monthly pay after each cost, for the first version and for two different guesses" loading="lazy"><figcaption>The same six costs, three ways. Once the lines add up to more than the guess, the app goes with the lines.</figcaption></figure>
+<p>From there the app believes the lines. It tells you the items inside add up to more than the total you entered, counts the larger figure, and your pay comes down to match. A low guess ends at the same ₩2.9 million the first version ended at. So guessing low can't leave you worse off than not guessing. It only means you start from ₩6 million instead of 26. Guess too high and the extra sits in the unknown pile, in orange, where you can question it.</p>
+<p>And if you don't know one of the six at all, there's a button for that. It fills the line with a rough average for your kind of business and marks it with a question mark, so it doesn't pass itself off as something you typed.</p>
+<h2>Not everything is known by the month</h2>
+<p>The app reached the App Store on December 9 with the totals on its first screen. Two days later I fixed the same mistake again, in a smaller place.</p>
+<p>Every box wanted an amount per month. But nobody pays for an oven by the month, and insurance often comes as one bill for the year. Daily sales are what you see when you close up at night. For all of those, the owner knew a number, and the app was asking for a different one.</p>
+<p>Now each line lets you pick how you know it: per day, per month, per year, or paid once. The app does the conversion.</p>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/units.png" alt="Four amounts in the units an owner knows, turned into monthly amounts" loading="lazy"><figcaption>Made-up amounts in Korean won, run through the app's conversion. Days come from how many days a week you say you work, here six.</figcaption></figure>
+<p>It also allows for a common slip. If you've typed a day's sales into the monthly box and then notice, you switch the unit to "per day" and the number stays as you typed it. Only its meaning changes. You told the app something true, so it shouldn't make you say it twice.</p>
+<h2>Two numbers</h2>
+<figure><img src="https://m1zz.github.io/notes/owner-profit-start-with-the-total/img/app.png" alt="The result screen with the totals, and the costs screen with known and unknown" loading="lazy"><figcaption>The sample shop in the app. At 286 hours a month, ₩2 million works out to ₩6,993 an hour, below Korea's minimum wage of ₩10,320.</figcaption></figure>
+<p>A form that starts with the details is easy to build, because that's the order the arithmetic runs in. Parts come first, then the sum. The person holding the phone has it the other way round. They've got the sum, more or less, and would like some help with the parts.</p>
+<p><a href="https://m1zz.github.io/OwnerProfit/en/?ct=blog-en">Shop Check is free</a>, with no account, and your figures stay on your device. It counts in Korean won and uses Korea's minimum wage. The version in the store is in Korean as I write this, and the English one in these pictures is finished and goes out with the next update. If you run a shop, you could answer its first two questions before the kettle boils, and the one after that is the interesting one: where did the rest go?</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

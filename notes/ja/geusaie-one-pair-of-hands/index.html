@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/">
+<title>鍋は二つあっても、手は一組しかない</title>
+<meta name="description" content="二つの鍋を同時に進める料理タイマーを作りました。料理する人を正しく描けるまで、さらに4回作り直しています。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="鍋は二つあっても、手は一組しかない">
+<meta property="og:description" content="二つの鍋を同時に進める料理タイマーを作りました。料理する人を正しく描けるまで、さらに4回作り直しています。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/geusaie/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "鍋は二つあっても、手は一組しかない", "description": "二つの鍋を同時に進める料理タイマーを作りました。料理する人を正しく描けるまで、さらに4回作り直しています。", "datePublished": "2027-01-07", "dateModified": "2027-01-07", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/geusaie/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Geusaie", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793473149"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/geusaie-one-pair-of-hands/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/geusaie-one-pair-of-hands/" hreflang="es">Español</a></nav>
+<article>
+<h1>鍋は二つあっても、手は一組しかない</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-07">2027年1月7日</time></p>
+<p>アーリオ・オーリオのスパゲッティは15分ほどでできて、材料もほとんど要りません。ただ、終わりぎわに一度だけ山場があります。パスタは湯から上げなければならず、にんにくは火から下ろさなければなりません。どちらかを待たせると、夕食の味が落ちます。</p>
+<p>レシピはその瞬間に備えさせてくれません。レシピは手順を一つずつ並べたリストとして書かれていますが、コンロの前はリストのようには進まないからです。</p>
+<p>私は <a href="https://m1zz.github.io/geusaie/en/?ct=blog-ja">Geusaie</a> を作っています。鍋を二つ同時に使う料理のためのタイマーです。名前は韓国語で「その間に」という意味で、パスタをゆでているその間にソースを作る、というところから来ています。いまのアプリは一度に一つのことだけを伝え、それが待たせてもいい作業かどうかを知っています。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/app.png" alt="アプリの二つの画面。にんにくを切る画面と、炒める画面" loading="lazy"><figcaption>緑は急がなくていい作業、赤は後回しにできない作業です。カウントダウンがあるのは鍋だけです。</figcaption></figure>
+<p>ここにたどり着くまで、同じ一皿のパスタを5回描きました。最初の4回は描くたびに表が整っていき、そのたびに料理する人のことを取り違えていました。</p>
+<h2>すべてを同時に</h2>
+<p>最初のコミットは7月20日の午後4時33分です。実際のレシピを秒単位の表に起こしました。麺の行、ソースの行、仕上げの行。バーが上下に重なっているところは、同時に進む作業です。</p>
+<p>考えていたのはそれだけでした。料理は一本の線ではなく、何本もの線が同時に進むもので、アプリならそれを見せられる、と。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/first-chart.png" alt="最初の表。終盤で手の作業が二つ重なっている" loading="lazy"><figcaption>最初のコミットに入っていたレシピのデータから描きました。</figcaption></figure>
+<p>料理そのものについては正しい表です。湯が沸くまで5分、パスタは8分、八分の時点で炒めはじめたにんにくはパスタと同時に仕上がります。でも12分45秒を見てください。放っておくと焦げるにんにくを混ぜながら、ゆで汁をカップ一杯すくうことになっています。表は何も言いませんでした。別々の行だからです。</p>
+<p>抜けていたものもありました。8分ににんにくがフライパンに入るのに、誰かがそれを切ったとは、表のどこにも書かれていません。</p>
+<h2>手は一組</h2>
+<p>48分後、新しいルールをコミットしました。メッセージはそのルールで始まっています。手は一組しかない。</p>
+<p>鍋二つは同時に進められますが、手の作業二つは同時にはできません。そこで行の分け方を、料理の部位から、誰が作業するかに変えました。一行は自分の手で、順番どおりにしか進まず、重なりは許されません。もう一行は、湯を沸かす、パスタをゆでるといった、放っておいても進むことです。レシピを調べて、手の作業どうしが触れているところを見つけるチェックも入れました。</p>
+<p>こうなると、切ったり刻んだりする作業の置き場所が必要になり、それは湯が沸くまでの間にちょうど収まりました。料理されていく一皿ではなく、料理している人に見える表は、これが最初でした。</p>
+<p>そのあと、やりすぎました。新しい行にはすき間が合わせて3分ほどあり、私はそれを無駄として扱いました。最初のルールから14分後、二つめのルールをコミットしています。手を休ませない。チーズをおろす、皿を温める、戸棚から物を出す、といった作業で穴を埋め、手が空いている秒数をゼロにしました。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/hands.png" alt="同じ午後の三つのコミットにおける、手の行" loading="lazy"><figcaption>小さなバーはパスタを入れる作業と湯を切る作業です。5時35分には、空いた1秒も残っていません。</figcaption></figure>
+<p>同じコミットで、鍋ごとに一行ずつ持たせました。鍋が二つの料理ならタイマーは三つ、鍋ごとに一つと自分に一つです。こちらはいまも残っています。ゼロのほうは残っていません。</p>
+<p>翌朝、プロジェクトの名前を変えました。それから2か月、コミットはありません。</p>
+<h2>誰かが火をつけなければならない</h2>
+<p>9月23日に戻ってきたとき、足りないと気づいたものの一つが火でした。</p>
+<p>表には、0分から5分まで湯が沸く、とありました。ひとりでにそうなるかのようにです。誰かが鍋に水を張り、コンロをつけなければなりません。そこで、鍋がひとりで進む時間はどれも、人のする何かによって始まるようにし、そのためのチェックも書きました。</p>
+<p>同じ日、追われている感じにも手を入れました。自分の行にすき間がないので、いつも数字が減っていき、いつも次の作業が後ろに控えていました。手でしている作業からはカウントダウンを外し、代わりに満ちていくバーと「take your time」(ゆっくりどうぞ)のような言葉を置きました。手の作業が終わったと知らせる通知もなくしました。それ以来、スマホが人を呼ぶのは鍋が仕上がったときだけです。</p>
+<p>その日、チェックはすべて通りました。重なりなし、手の空き時間なし、ひとりでに始まるものなし。紙の上ではそれまでで一番よくできた予定表でしたが、翌朝を待たずに差し替えました。</p>
+<h2>予定表は、遅れていることを知らなかった</h2>
+<p>そこまでのどのバージョンにも共通点がありました。手順の一つひとつに時刻が書いてあったのです。5分にパスタを入れる。7分20秒ににんにくを始める。12分40秒に湯を切る。アプリが握っている事実はスタートを押した瞬間の一つだけで、残りはすべてそこから割り出していました。</p>
+<p>これは、何もかも時間どおりにやる場合にしか成り立ちません。5分で湯が沸いたのにまだ刻んでいて、パスタを入れるのが2分遅れたとします。表はそれを知りません。12分40秒になると、2分ゆで足りないパスタの湯を切るように言います。にんにくのほうは、2分早く始めさせたうえでです。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/late-pasta.gif" alt="同じ料理を、固定の時刻と新しい計画で比べたもの。パスタを入れるのが2分遅れている" loading="lazy"><figcaption>上は9月23日のレシピに書かれていた時刻です。下はいまのアプリの計画ルールを、この記事のためにパスタを遅らせて動かしたものです。</figcaption></figure>
+<p>一時停止はできました。でも時計は全体で一つきりで、鍋は止まってくれません。</p>
+<p>そこで9月24日の未明、時刻を取り除きました。アプリのレシピは、もういつ何が起こるかを言いません。何の次に何が来るかだけを言います。パスタは湯が沸いてから入れる。湯切りはパスタがゆで上がってから。アプリは、実際に何をいつ終えたかを見て、そこから残りを割り出します。料理をしている間、それを何度も繰り返します。</p>
+<p>ソースは逆向きに計画します。パスタが上がる瞬間に結びつけてあり、アプリはそこからさかのぼって、にんにくをいつ入れるかを決めます。パスタが遅れればにんにくも遅れます。まさにそうなってほしいのです。</p>
+<h2>待たせていいもの</h2>
+<p>時刻を取り除くと、それまで避けてきた問いが残りました。何もかも動かせるのなら、二つの作業が同時に自分を必要としたときはどうなるのか。</p>
+<p>二つは同等ではありません。にんにく一かけを半分切ったところでやめて、3分後に戻ってきても、それは半分切ったにんにくのままです。パスタの湯切りを途中でやめれば、パスタはのびます。私はその両方を同じ行に置いて、どちらも手の作業と呼んでいました。</p>
+<p>そこで、いまは作業が三種類あります。レシピファイルの冒頭のメモには、この分類がアプリのすべてだと書いてあります。</p>
+<ul><li><strong>まな板の作業。</strong> 切る、おろす、量る。いつでも待たせられます。</li><li><strong>コンロの前の作業。</strong> している間は手がふさがり、なかには遅れてはいけないものもあります。</li><li><strong>鍋がひとりで過ごす時間。</strong> 自分が始めたときに始まり、そのあとは誰のことも待ちません。</li></ul>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/three-kinds.png" alt="同じレシピの現在の計画。三種類の作業に分けてある" loading="lazy"><figcaption>矢印が逆向きに計画する部分です。にんにくをいつ始めるかは、パスタが上がる時点から数えます。</figcaption></figure>
+<p>まな板の作業は、もう時計では測りません。アプリはどれだけ進んだかを数えます。鍋に呼ばれたら、切る作業はその場で止まります。鍋の用が済めば、同じところから再開します。</p>
+<p>冒頭の二つの画面があれほど違って見えるのも、このためです。にんにくを切る画面は緑で、急がなくていいと伝えます。炒める画面は赤です。どちらも同じ二本の手の作業なのに、あの夜までアプリは二つを同じ種類の作業として扱っていました。</p>
+<h2>20秒</h2>
+<p>この料理の現在の計画は15分20秒で、以前のものより20秒長くなっています。その中に、手が何もすることのない時間が20秒あります。にんにくを入れる直前です。</p>
+<p>7月の私なら、そこに入れる作業を探したでしょう。いまはもう探しません。ゆとりのない予定表は、一度も遅れない人にしか合いませんし、そもそもゆとりが問題だったわけでもありません。問題は、にんにく一かけと鍋いっぱいのパスタを、同じくらい急ぐものとして扱っていたことでした。</p>
+<p>レシピの時間は、いまも目安です。お宅のコンロはうちのものとは違いますし、広い鍋と深い鍋では沸き方も違います。アプリは遅れても付いていけますが、何が起きたかは教えてもらって初めてわかります。Next(次へ)を押すか、手が濡れていれば声で伝えてください。</p>
+<p><a href="https://m1zz.github.io/geusaie/en/?ct=blog-ja">Geusaie は App Store にあります</a>。この記事のアーリオ・オーリオは、トマトクリームパスタとあわせて無料です。まず湯を沸かしてください。にんにくは待ってくれます。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

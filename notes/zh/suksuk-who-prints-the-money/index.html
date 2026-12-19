@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<title>餐桌上的中央银行</title>
+<meta name="description" content="我做了一款零花钱应用，让每个家庭发行自己的货币。今年秋天有五个星期，能印这种钱的不只是父母。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="餐桌上的中央银行">
+<meta property="og:description" content="我做了一款零花钱应用，让每个家庭发行自己的货币。今年秋天有五个星期，能印这种钱的不只是父母。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FamilyBank/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "餐桌上的中央银行", "description": "我做了一款零花钱应用，让每个家庭发行自己的货币。今年秋天有五个星期，能印这种钱的不只是父母。", "datePublished": "2027-01-05", "dateModified": "2027-01-05", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FamilyBank/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SukSuk Allowance", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790130891"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/" hreflang="es">Español</a></nav>
+<article>
+<h1>餐桌上的中央银行</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-05">2027年1月5日</time></p>
+<p>沙子为什么不能当钱？因为到处都是，要多少有多少。牛倒是够值钱，可是太重了，没法牵到小卖部去。而我们家的硬币之所以值钱，只是因为爸爸妈妈不会想印就印。</p>
+<p>这是我做的一款应用里十节课中的第二节，写成了家长可以直接念给孩子听的样子。可今年秋天有五个星期，应用自己破了最后那条规矩。孩子的手机开口要硬币，硬币就到手了。</p>
+<p>这款应用叫 <a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-zh">SukSuk Allowance</a>。一家人自己造一种货币，叫豆子、叫星星，叫什么都行，由父母来开银行。孩子领的零花钱是它，在家里开的小店花的是它，存的是它，还能拿它试着做投资。这篇文章写的是，要让一种编出来的钱像真钱一样运转需要些什么，以及我忘了关上的那扇门。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/ask.gif" alt="孩子的手机在旧规则和新规则下要硬币" loading="lazy"><figcaption>这是示意图，不是录屏。余额是把两个版本的规则实际跑出来的结果，回答的文字做了缩短。</figcaption></figure>
+<h2>硬币从哪里来</h2>
+<p>大多数零花钱应用，用一个本子就能代替。每个孩子名下一个数字，涨涨落落。这款应用从 7 月 12 日的第一版起，就想做点别的。发零花钱的那个函数上方有一行注释，括号里写着“父母 = 中央银行”。</p>
+<p>看看这个函数做了什么就明白了。它往孩子的钱包里加上这笔钱，再在账本上记一行。它没有从任何人那里扣钱。发零花钱那天，没有哪位家长的余额会减少。这些硬币一分钟前还不存在，现在有了。</p>
+<p>花钱就不一样了。孩子在家里的小店买三十分钟游戏时间，硬币从一个钱包出去，进了另一个钱包。没有多出来，也没有少掉。存钱也是这样，从这个口袋挪到那个口袋。利息则又是新生出来的钱。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/supply.png" alt="哪些操作会造出硬币、转移硬币、销毁硬币" loading="lazy"><figcaption>取自应用里负责算钱的那部分代码。模拟投资的盈亏同样会改变总量。</figcaption></figure>
+<p>第一天晚上，应用里就有了一个 Market（市场）标签页，把这些全加在一起：所有钱包、所有存款、所有投出去的钱。它的名字是 money supply，也就是货币供应量，真正的中央银行盯着的就是这个数。这个月你要是出手大方了，在这里看得出来。</p>
+<h2>一年太久</h2>
+<p>利率由银行来定，而在这件事上，我只能不学真正的银行了。</p>
+<p>把 1,000 枚硬币按年利率 5% 存进去，一个星期后回来看，大约赚了 1 枚。算得没错，只是没什么可看的。</p>
+<p>这款应用里的利率是按周算的。起始值是每周 5%，家长可以在 0 到 20 之间随意调。1,000 枚硬币一周后是 1,050，四周后是 1,216。给家长的指南里建议，把孩子钱包里的一半存起来，一周后和孩子一起看看利息。这得有东西可看才行得通。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/week.png" alt="1,000 枚硬币按周利率 5% 和按年利率 5% 存" loading="lazy"><figcaption>周利率那条线用的就是应用自己的算法，每周四舍五入到整枚。</figcaption></figure>
+<p>曲线会越来越陡。半年后是 3,557。开这家银行的人，在许诺 20% 之前应该先知道这一点。所以课程旁边放了一个计算器，拖动利率，就能看到第 52 周会变成什么样。</p>
+<h2>让钱变弱</h2>
+<p>第一版里物价也会涨。有一个从 100 起步的物价指数，每周的涨幅一开始是 2%。留在钱包里的一千枚硬币仍然是一千枚，但 26 周之后，它们只买得起当初 598 枚能买的东西。要是按 5% 存起来，反而多了，相当于 2,125 枚。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/power.png" alt="1,000 枚硬币放在钱包里和存起来，26 周里各能买多少东西" loading="lazy"><figcaption>和 Learn 标签页里通货膨胀实验用的是同一个公式，取的是初始设置。</figcaption></figure>
+<p>对一个刚学会数零钱的孩子，这些很难用一句话讲清楚。课里用的比方是一只慢慢漏气的气球。</p>
+<p>不过，这个指数只是一支温度计。它不会走进小店去改价签。小店有自己的规矩：一包零食有一个用韩元标的真实价格，再由汇率这一个数字把它换算成硬币。通胀滑块下面有一行说明，请家长随着指数上涨，把零食和玩具的价格也调高一点。银行宣布通货膨胀，还得有个人去把它变成真的。</p>
+<h2>十二个小时，话都说给了错的人</h2>
+<p>第一次提交是在早上 9 点 38 分。那时已经有课了，是写给孩子的。是几篇讲以物易物和稀缺性的小文章，工工整整，括号里还有“耐久性”这样的词。</p>
+<p>当天晚上 9 点 44 分，它们全部重写了。读者换成了家长。每节课变成了要说的话、要问的问题、要在应用里一起做的事，再加一句要记住的话。“乐高积木能通过这五项测试吗？”就是其中一个问题。</p>
+<p>应用原本想自己来教。可家里的银行本来就有人做这件事，所以应用该做的，是递给他们一份十分钟的讲稿。</p>
+<p>那天晚上还多了孩子的手机。家长可以把一台设备变成某个孩子专用的界面，里面是这个孩子的钱包、投资和记录。要离开这个界面，得输入家长的 PIN 码。发零花钱从第一天早上起就在 PIN 码后面，现在整台手机都在了。设置页面上写得很明白：只有知道这个 PIN 码的人，才能发零花钱或者改利率。</p>
+<h2>另一个入口</h2>
+<p>11 月 3 日，我让应用学会了听 Siri 的话。你可以说出应用的名字，让它给孩子发零花钱，什么都不用打开。它走的函数和按钮走的一模一样，所以每一枚硬币都会在账本上记下一行。</p>
+<p>函数是同一个，门却不是同一扇。按钮在 PIN 码后面，函数对 PIN 码却一无所知，它只管造硬币。PIN 码一直是在通往按钮的路上检查的，而 Siri 不走那条路。</p>
+<p>于是在一台设成孩子专用的手机上，界面锁住了，声音却没锁。开口要一千枚硬币，就能拿到。再要一次，又能拿到。一次最多能给一千万。</p>
+<p>账本会把每一枚硬币都记下来。这算是一点安慰，可一家中央银行要是翻自己的账才发现有别人一直在印钱，处境实在算不上好。</p>
+<h2>把门关上</h2>
+<p>修复是在 12 月 8 日加进去的，只有几行。现在，在造出任何东西之前，这个请求会先看看自己在谁的手机上。在孩子的手机上，它会停下来，告诉对方请用家长的设备。查余额在孩子的手机上仍然可以，但只能查这个孩子自己的。而无论在哪台手机上，这两种请求现在都要先解锁才行。</p>
+<p>在那之前一个半星期，我给这款应用写了第一批测试，一共 33 个。在那之前，一款全部工作就是管钱的应用，竟然没有任何东西能发现账算得不一样了。其中有些测试读起来像一个小国的法规。付款只是让钱换个地方，不会造出钱来。空账户里存进的第一笔钱，不能收到此前十周的利息。</p>
+<p>它们全都通过了，而 Siri 那扇门一直开着。这些测试问的是银行会不会数数。没有哪一个问过，谁可以走进金库。</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/app.png" alt="如今应用里的家长操作、市场和孩子的账户" loading="lazy"><figcaption>如今的应用，画面里的一家人是虚构的。</figcaption></figure>
+<h2>父母手里握着的</h2>
+<p>开这家银行，要拿主意的事只有几件。货币叫什么，一枚硬币值多少，利息给多少，还有你隔多久会心软一次，再多印一点。每周的账由应用来算，难的从来不是那一部分。</p>
+<p>货币、零花钱、小店、每周利息、三只模拟基金和全部十节课，在 <a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-zh">SukSuk Allowance 里都是免费的</a>，最多两个孩子、货架上十样东西。物价上涨、条码支付和设备间同步在 Pro 方案里。目前不管你住在哪里，价格都要用韩元输入。</p>
+<p>第二节课的结尾还是原来那样。你们的硬币之所以值钱，是因为你们说好了怎么造它，并且说到做到。整家银行里只有这一部分我没法写成代码，但至少，孩子手里的那台手机不会再造硬币了。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

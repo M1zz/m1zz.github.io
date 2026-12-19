@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/">
+<title>Un banco central en la mesa de la cocina</title>
+<meta name="description" content="Mi app de pagas le da a cada familia su propia moneda. Este otoño, durante cinco semanas, los padres no fueron los únicos que podían emitirla.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Un banco central en la mesa de la cocina">
+<meta property="og:description" content="Mi app de pagas le da a cada familia su propia moneda. Este otoño, durante cinco semanas, los padres no fueron los únicos que podían emitirla.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/FamilyBank/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Un banco central en la mesa de la cocina", "description": "Mi app de pagas le da a cada familia su propia moneda. Este otoño, durante cinco semanas, los padres no fueron los únicos que podían emitirla.", "datePublished": "2027-01-05", "dateModified": "2027-01-05", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/suksuk-who-prints-the-money/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/FamilyBank/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SukSuk Allowance", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6790130891"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/suksuk-who-prints-the-money/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/suksuk-who-prints-the-money/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/suksuk-who-prints-the-money/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/suksuk-who-prints-the-money/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Un banco central en la mesa de la cocina</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-05">5 de enero de 2027</time></p>
+<p>¿Por qué la arena no puede ser dinero? Porque hay montones por todas partes. Una vaca vale lo suficiente, pero pesa demasiado para llevarla a la tienda. Y las monedas de una familia valen algo solo porque los padres no las fabrican cada vez que les apetece.</p>
+<p>Esa es la segunda de las diez lecciones de una app que hago, escrita para que un padre o una madre pueda leérsela en voz alta a su hijo. Este otoño, durante cinco semanas, fue la propia app la que rompió esa última regla. El teléfono de un niño podía pedir monedas y recibirlas.</p>
+<p>La app es <a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-es">SukSuk Allowance</a>. Una familia se inventa su propia moneda, la llama frijoles, estrellas o como quiera, y los padres llevan el banco. Los niños cobran en ella, la gastan en una tienda que monta la familia, la ahorran y prueban a invertirla. Aquí cuento qué hace falta para que un dinero inventado se comporte como dinero, y hablo de la puerta que dejé abierta.</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/ask.gif" alt="El teléfono de un niño pidiendo monedas con la regla antigua y con la nueva" loading="lazy"><figcaption>Es un dibujo, no una grabación de pantalla. Los saldos salen de ejecutar las dos versiones de la regla. El texto de las respuestas está abreviado.</figcaption></figure>
+<h2>De dónde sale una moneda</h2>
+<p>La mayoría de las apps de pagas podrían ser una libreta. Hay un número por cada niño, y sube y baja. La primera versión de esta, del 12 de julio, ya quería ser otra cosa. El comentario que hay encima de la función que paga la paga dice, entre paréntesis, «padres = banco central».</p>
+<p>Se ve en lo que hace la función. Suma la cantidad a la cartera del niño y escribe una línea en el libro de cuentas. No se la quita a nadie. No hay ningún padre con un saldo que baje el día de pago. Hace un momento esas monedas no existían, y ahora existen.</p>
+<p>Gastar es distinto. Cuando un niño compra treinta minutos de videojuegos en la tienda de la familia, las monedas salen de una cartera y llegan a otra. No se crea nada y no se pierde nada. Meter dinero en la cuenta de ahorro funciona igual, de un bolsillo al otro. Los intereses vuelven a ser dinero nuevo.</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/supply.png" alt="Qué acciones crean monedas, cuáles las mueven y cuáles las eliminan" loading="lazy"><figcaption>Sacado del motor de dinero de la app. Las ganancias y pérdidas de las inversiones de práctica también cambian el total.</figcaption></figure>
+<p>Esa primera noche ya había una pestaña Market (mercado) que lo sumaba todo: cada cartera, todos los ahorros, todo lo invertido. Lleva la etiqueta money supply, la masa monetaria, lo mismo que vigila un banco central de verdad. Si este mes has sido generoso, ahí es donde se nota.</p>
+<h2>Un año es demasiado</h2>
+<p>El banco fija los intereses, y en esto tuve que dejar atrás a los bancos de verdad.</p>
+<p>Mete 1.000 monedas en una cuenta de ahorro al 5 % anual y vuelve al cabo de una semana. Has ganado más o menos una moneda. Es correcto, y no hay nada que mirar.</p>
+<p>En esta app los tipos son semanales. Empieza en un 5 % a la semana, y los padres pueden moverlo a cualquier valor entre 0 y 20. Las 1.000 monedas son 1.050 al cabo de una semana y 1.216 al cabo de cuatro. La guía para padres propone meter la mitad de la cartera del niño en ahorros y mirar juntos los intereses una semana después. Eso solo funciona si hay algo que ver.</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/week.png" alt="1.000 monedas al 5 % semanal y al 5 % anual" loading="lazy"><figcaption>La línea semanal usa el cálculo de la propia app, redondeado a monedas enteras cada semana.</figcaption></figure>
+<p>La curva se empina. Al cabo de medio año son 3.557. Quien lleve este banco debería saberlo antes de prometer un 20 %, y por eso junto a las lecciones hay una calculadora en la que puedes arrastrar el tipo y ver qué pasa de aquí a la semana 52.</p>
+<h2>Debilitar el dinero</h2>
+<p>La primera versión también dejaba que subieran los precios. Hay un índice de precios que arranca en 100 y una tasa semanal que empieza en el 2 %. Mil monedas que se quedan en una cartera siguen siendo mil monedas, pero al cabo de 26 semanas tienen el poder de compra de 598. Ahorradas al 5 %, salen ganando, con 2.125.</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/power.png" alt="Lo que pueden comprar 1.000 monedas a lo largo de 26 semanas, en la cartera y en ahorros" loading="lazy"><figcaption>La misma fórmula del experimento de inflación de la pestaña Learn, con sus ajustes iniciales.</figcaption></figure>
+<p>Es mucho que explicar en una frase a alguien que acaba de aprender a contar el cambio. La lección recurre a un globo que pierde aire poco a poco.</p>
+<p>Eso sí, el índice es un termómetro. No se mete en la tienda a cambiar las etiquetas. La tienda tiene su propia regla: una golosina tiene un precio real en wones coreanos, y un solo número, el tipo de cambio, lo convierte en monedas. La nota que hay debajo del control de la inflación les pide a los padres que suban un poco los precios de las golosinas y los juguetes a medida que sube el índice. El banco anuncia la inflación, y una persona tiene que ir a hacerla realidad.</p>
+<h2>Doce horas hablándole a quien no era</h2>
+<p>El primer commit es de las 9:38 de la mañana. Ya tenía lecciones, y estaban dirigidas al niño. Eran pequeños ensayos muy pulcros sobre el trueque y la escasez, con palabras como «durabilidad» entre paréntesis.</p>
+<p>A las 9:44 de esa misma noche estaban todas reescritas. Ahora quien leía era el padre o la madre. Cada lección pasó a ser algo que decir, algo que preguntar, algo que hacer juntos en la app y una frase para recordar. «¿Pasaría una pieza de Lego las cinco pruebas?» es una de las preguntas.</p>
+<p>La app había intentado enseñar. Un banco en casa ya tiene a alguien que se encarga de eso, así que lo que le toca a la app es darle un guion de diez minutos.</p>
+<p>Esa noche llegó también el teléfono del niño. Los padres pueden convertir un dispositivo en la pantalla de un solo niño, con su cartera, sus inversiones y su historial. Para salir de esa pantalla hace falta el PIN de los padres. Dar la paga había estado detrás del PIN desde la primera mañana, y ahora lo estaba el teléfono entero. La pantalla de configuración lo dice sin rodeos: solo quien conozca este PIN puede dar la paga o cambiar el tipo de interés.</p>
+<h2>La otra entrada</h2>
+<p>El 3 de noviembre le enseñé a la app a hacerle caso a Siri. Podías decir el nombre de la app y pedirle que le diera la paga a un niño, sin abrir nada. Pasaba exactamente por la misma función que el botón, así que cada moneda quedaba con su línea en el libro de cuentas.</p>
+<p>Era la misma función. No era la misma puerta. El botón está detrás del PIN, y la función no sabe nada de ningún PIN. Solo fabrica monedas. El PIN siempre se había comprobado de camino al botón, y Siri no va por ese camino.</p>
+<p>Así que en un teléfono configurado como el de un niño, las pantallas estaban cerradas y la voz no. Podías pedir mil monedas y recibirlas. Podías pedirlas otra vez. Lo máximo que daba de una sola vez eran diez millones.</p>
+<p>El libro de cuentas habría mostrado cada moneda. Algo consuela, pero un banco central que se entera por sus propios registros de que otro ha estado emitiendo no está en una buena posición.</p>
+<h2>Cerrarla</h2>
+<p>El arreglo entró el 8 de diciembre, y son solo unas pocas líneas. Antes de crear nada, la petición mira ahora en el teléfono de quién está. En el de un niño se detiene y dice que hay que usar el dispositivo de uno de los padres. Preguntar por un saldo sigue funcionando ahí, pero solo por el del propio niño. Y en cualquier teléfono, las dos peticiones exigen ahora que esté desbloqueado.</p>
+<p>Una semana y media antes había escrito las primeras pruebas de la app, 33 en total. Hasta entonces, una app cuyo único trabajo es manejar dinero no tenía nada que avisara si las cuentas cambiaban. Algunas de esas pruebas se leen como las normas de un país pequeño. Pagar mueve dinero sin crear nada. El primer ingreso en una cuenta vacía no cobra intereses por las diez semanas anteriores.</p>
+<p>Pasaban todas, y la puerta de Siri estuvo abierta todo ese tiempo. Las pruebas preguntaban si el banco sabía contar. Ninguna preguntaba quién tenía permiso para entrar en la cámara acorazada.</p>
+<figure><img src="https://m1zz.github.io/notes/suksuk-who-prints-the-money/img/app.png" alt="Las acciones de los padres, el mercado y la cuenta de un niño en la app de hoy" loading="lazy"><figcaption>La app hoy, con una familia inventada.</figcaption></figure>
+<h2>Lo que queda en manos de los padres</h2>
+<p>Para llevar este banco hay que decidir pocas cosas. Eliges el nombre, cuánto vale una moneda, qué interés paga y cada cuánto cedes y fabricas más. Las cuentas las hace la app todas las semanas, y nunca son lo difícil.</p>
+<p>La moneda, la paga, la tienda, los intereses semanales, tres fondos de práctica y las diez lecciones son <a href="https://m1zz.github.io/FamilyBank/en/?ct=blog-es">gratis en SukSuk Allowance</a>, para un máximo de dos niños y diez cosas en el estante. La subida de precios, los pagos con código de barras y la sincronización entre dispositivos están en el plan Pro. Por ahora los precios se introducen en wones, vivas donde vivas.</p>
+<p>La segunda lección sigue terminando igual. Tus monedas valen algo porque cumples lo que prometiste sobre fabricarlas. Es la única parte del banco para la que no puedo escribir código, pero al menos el teléfono que tu hijo tiene en la mano ya no las fabrica.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

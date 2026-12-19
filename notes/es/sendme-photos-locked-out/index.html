@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/sendme-photos-locked-out/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/sendme-photos-locked-out/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/sendme-photos-locked-out/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/sendme-photos-locked-out/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/sendme-photos-locked-out/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/sendme-photos-locked-out/">
+<title>Las fotos llegaron y nadie pudo abrirlas</title>
+<meta name="description" content="La pantalla del invitado decía Done (listo). La del anfitrión decía None (ninguna). Las dos decían la verdad sobre una foto cerrada con una llave que yo ya había tirado.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/sendme-photos-locked-out/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Las fotos llegaron y nadie pudo abrirlas">
+<meta property="og:description" content="La pantalla del invitado decía Done (listo). La del anfitrión decía None (ninguna). Las dos decían la verdad sobre una foto cerrada con una llave que yo ya había tirado.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/sendme-photos-locked-out/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/moa/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Las fotos llegaron y nadie pudo abrirlas", "description": "La pantalla del invitado decía Done (listo). La del anfitrión decía None (ninguna). Las dos decían la verdad sobre una foto cerrada con una llave que yo ya había tirado.", "datePublished": "2027-01-28", "dateModified": "2027-01-28", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/sendme-photos-locked-out/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/moa/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "SendMe", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6815054026"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/sendme-photos-locked-out/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/sendme-photos-locked-out/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/sendme-photos-locked-out/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/sendme-photos-locked-out/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Las fotos llegaron y nadie pudo abrirlas</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-28">28 de enero de 2027</time></p>
+<p>Aquí hay dos teléfonos, con unos minutos de diferencia. El del invitado dice "Done (sent through iCloud)", es decir, listo, enviado por iCloud, con una marca verde. El anfitrión abre el álbum, la app consulta iCloud y, en la línea de las fotos enviadas a distancia, pone "None" (ninguna).</p>
+<p>La foto está ahí. Está en iCloud, entera y sin un rasguño, y el teléfono del anfitrión acaba de mirarla de frente. No puede abrirla, y no podrá nunca.</p>
+<p>Hago <a href="https://m1zz.github.io/moa/en/?ct=blog-es">SendMe</a>, una app para reunir las fotos que tomaron los demás. Creas un álbum y muestras un código QR. Tus invitados lo enfocan con el iPhone, eligen sus fotos y las envían, con toda su calidad y con la hora en que se tomó cada una. Lo importante es que el invitado no instala nada. Esa única condición da forma a casi todo lo demás en la app, y por ella se perdió la llave.</p>
+<h2>Todo tiene que caber en el cuadrado</h2>
+<p>Al invitado que no tiene la app le aparece un App Clip. Es un trocito de la app que iOS descarga cuando escaneas el código y que más tarde desaparece. No sabe nada de ti. No tiene cuenta, ni lista de amigos, ni recuerdo de la fiesta anterior. Tampoco se le permite buscar por la sala el teléfono del anfitrión, cosa que una app completa sí puede hacer.</p>
+<p>Así que todo lo que necesite saber tiene que ir en el código QR.</p>
+<figure><img src="https://m1zz.github.io/notes/sendme-photos-locked-out/img/inside.png" alt="Lo que lleva el código QR" loading="lazy"><figcaption>Salvo el nombre del evento, nada de esto está pensado para que lo lea una persona.</figcaption></figure>
+<p>Los tres primeros días del proyecto, en septiembre, se fueron casi enteros en decidir adónde debían ir las fotos después. El primer día puse en medio un pequeño servidor propio. El segundo lo quité y dejé que el teléfono del invitado enviara directamente al del anfitrión por la misma wifi. Es rápido, no cuesta nada y las fotos no se detienen en ningún sitio por el camino.</p>
+<p>También exige que los dos teléfonos estén en la misma red y que el anfitrión tenga la pantalla abierta. La gente se va a casa. Las pantallas se cierran. Así que el tercer día añadí una segunda ruta. Si la directa falla, el App Clip deja la foto en iCloud y la app del anfitrión la recoge más tarde.</p>
+<p>Ese lugar de iCloud es compartido, así que nada entra sin candado. El App Clip cierra primero cada foto con la llave que viene en el código QR. Solo puede abrirla quien tenga ese código. Parecía limpio. El invitado ya tenía la llave en la mano, y el anfitrión también.</p>
+<h2>Una llave de vida corta</h2>
+<p>Esta es la frase que aparecía en la pantalla del anfitrión, debajo del código:</p>
+<blockquote><p>Photos arrive only while this screen is on. It won't turn off by itself. The QR code changes each time you reopen the screen.
+(Las fotos solo llegan mientras esta pantalla esté encendida. No se apagará sola. El código QR cambia cada vez que vuelves a abrir la pantalla.)</p></blockquote>
+<p>Era así desde que la ruta directa era la única. Cada vez que el anfitrión abría el álbum, la app creaba una llave nueva. Para enviar de teléfono a teléfono eso no hace daño. Al cerrar la pantalla el envío se acaba de todos modos, y si alguien aparece con un código viejo se le pide que escanee otra vez, con el nuevo ahí mismo delante.</p>
+<p>Luego le di a esa misma llave un segundo trabajo. Ahora tenía que abrir cosas cerradas antes, quizá horas atrás, por un teléfono que ya había salido del edificio.</p>
+<p>Piensa en cuándo se usa la segunda ruta. Un caso es el de un invitado en otra red mientras la pantalla del anfitrión sigue abierta. Ese funcionaba. El otro es que el anfitrión haya cerrado la pantalla. Ese es el que yo había anotado como motivo para construirla, y es justo el caso en que la llave ya no existe.</p>
+<figure><img src="https://m1zz.github.io/notes/sendme-photos-locked-out/img/two-keys.gif" alt="Un invitado envía después de que el anfitrión cierra la pantalla" loading="lazy"><figcaption>Un dibujo de la regla antigua, en el orden en que ocurren las cosas. La foto en sí nunca se daña.</figcaption></figure>
+<p>La segunda ruta funcionaba mejor cuando apenas hacía falta.</p>
+<h2>Nadie se enteró</h2>
+<p>Perder la llave fue un error. Callarlo fue otro.</p>
+<p>El teléfono del invitado había hecho su trabajo. La foto se había cerrado, enviado y aceptado, así que "Done" era justo. Hasta añadía que las fotos llegarían a Fotos cuando el anfitrión abriera la app.</p>
+<p>Del lado del anfitrión, la app traía la lista y probaba su llave con cada elemento. Si uno no se abría, se lo saltaba y seguía. No lo contaba como fallo, aunque la pantalla tenía cómo mostrar cuántos habían fallado. Después de saltárselo todo, en la lista no quedaba nada, y la palabra para eso es "None".</p>
+<p>Incluso había escrito un mensaje para esto. "Couldn't unlock this photo. The QR code may belong to a different event." (No se pudo abrir esta foto. Puede que el código QR sea de otro evento.) Estaba en la app, y estaba traducido. Ningún camino del código llevaba a la pantalla donde debía aparecer.</p>
+<p>Para asegurarme de que estaba leyendo bien todo esto, tomé las pocas líneas que crean una llave, cierran una foto y la abren, y las ejecuté fuera de la app. Tres aperturas del álbum, tres códigos y una foto cerrada con cada uno.</p>
+<figure><img src="https://m1zz.github.io/notes/sendme-photos-locked-out/img/keys.png" alt="Qué fotos se pueden abrir con la regla antigua y con la nueva" loading="lazy"><figcaption>El resultado real de ejecutar con las dos reglas el código con que la app cierra las fotos.</figcaption></figure>
+<p>Con la regla antigua, una foto se abre durante la misma visita en que se mostró su código. Una visita después queda cerrada para siempre.</p>
+<h2>Una sola llave para todo el evento</h2>
+<p>El 21 de noviembre lo cambié. La llave se crea una vez, al crear el álbum, y se guarda con él. El código que mostraste a las siete es el que muestras a medianoche, y un enlace que enviaste la semana pasada sigue funcionando.</p>
+<p>El teléfono del anfitrión también intenta volver al mismo puerto, para que un código anterior pueda seguir encontrándolo directamente en la misma wifi. Si entretanto algo ocupó el puerto, el código cambia un poco, pero la llave que lleva dentro no.</p>
+<p>Y como las fotos cerradas ya podían esperar a salvo, el anfitrión dejó de tener que quedarse ahí con la pantalla abierta. La app las recoge al abrirse y, de vez en cuando, mientras está cerrada, cada vez que iOS decide despertarla, y luego te avisa. No es instantáneo. No me toca a mí elegir cuándo.</p>
+<p>El calendario fue amable. La app salió por primera vez en el App Store el 30 de noviembre, nueve días después de este arreglo. Para entonces el error llevaba dos meses dentro.</p>
+<h2>Abrirlo sin ningún código</h2>
+<p>Hubo antes otro problema con la misma raíz, y ese lo encontró otra persona.</p>
+<p>En otoño los revisores de Apple rechazaron la app porque se toparon con un error después de escanear. Buscándolo, descubrí que un App Clip puede abrirse sin ningún evento en el enlace. Hay un enlace por defecto y otro que Apple usa para demostraciones, y ninguno sabe nada de tu fiesta. Cuando pasaba eso, el mío decía que no podía abrirse y que aquel no era un enlace de invitación válido. Además, lo decía solo en coreano.</p>
+<figure><img src="https://m1zz.github.io/notes/sendme-photos-locked-out/img/no-event.png" alt="Lo que dice el App Clip cuando su enlace no trae evento" loading="lazy"><figcaption>Redibujado a partir del texto del código, abreviado. La pantalla antigua solo existía en coreano, así que el inglés que ves aquí es traducción mía.</figcaption></figure>
+<p>Era exacto, y no había nada que hacer con ello. Quien acaba de abrir algo que nunca instaló no tiene ajustes donde mirar ni un botón de volver que le sirva. El único paso útil es escanear el código del anfitrión, así que ahora la pantalla se lo dice, en tres líneas. Ya no hay error, porque desde donde está esa persona todavía no ha salido nada mal.</p>
+<h2>Lo que cuesta una llave duradera</h2>
+<p>Un código que funciona siempre también funciona para gente a la que no pensabas dárselo. Si alguien reenvía el enlace, la siguiente persona también puede enviar a tu álbum.</p>
+<p>A finales de noviembre decidí apoyarme en esto. SendMe es ahora un álbum compartido, y quien tiene el enlace es miembro. No hay una lista de personas que añadir una por una. Pero eso significó que las fotos ya no podían ir directas a tu propia fototeca, como antes. Desde el 5 de diciembre esperan en una bandeja hasta que las hayas mirado. Marcas las que no quieres y el resto entra en Fotos de una vez.</p>
+<figure><img src="https://m1zz.github.io/notes/sendme-photos-locked-out/img/app.png" alt="SendMe hoy, con lo que ve un invitado y el álbum del anfitrión" loading="lazy"><figcaption>La app actual, con fotos y nombres de ejemplo.</figcaption></figure>
+<p>Siguen quedando límites. El invitado tiene que mantener la pantalla encendida hasta que todo se haya enviado. Por iCloud, un archivo no puede superar los 60 MB, así que los videos largos necesitan la misma wifi. Y la app todavía pasa en silencio sobre lo que no puede abrir. Con una llave por álbum no debería haber nada así. La versión de septiembre tampoco les dejó sitio, así que debería decir algo.</p>
+<p>La próxima vez que estés en una fiesta, <a href="https://m1zz.github.io/moa/en/?ct=blog-es">crea un álbum en SendMe</a>, que es gratis, y deja que unas cuantas personas escaneen el código. Después cierra la app y ve a comer un poco de pastel. Hasta noviembre, eso era justo lo que no había que hacer.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

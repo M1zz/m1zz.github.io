@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/geusaie-one-pair-of-hands/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/">
+<title>锅有两口，手只有一双</title>
+<meta name="description" content="我做了一个能同时照看两口锅的做饭计时器。之后又改了四版，才把做饭的人画对。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="锅有两口，手只有一双">
+<meta property="og:description" content="我做了一个能同时照看两口锅的做饭计时器。之后又改了四版，才把做饭的人画对。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/geusaie/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "锅有两口，手只有一双", "description": "我做了一个能同时照看两口锅的做饭计时器。之后又改了四版，才把做饭的人画对。", "datePublished": "2027-01-07", "dateModified": "2027-01-07", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/geusaie-one-pair-of-hands/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/geusaie/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Geusaie", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793473149"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/geusaie-one-pair-of-hands/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/geusaie-one-pair-of-hands/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/geusaie-one-pair-of-hands/" hreflang="es">Español</a></nav>
+<article>
+<h1>锅有两口，手只有一双</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-07">2027年1月7日</time></p>
+<p>蒜香橄榄油意面15分钟左右就能做好，几乎不需要什么食材。不过快做完的时候有一个关口：面得从水里捞出来，蒜得离火。哪一边被耽搁了，这顿晚饭都会打折扣。</p>
+<p>菜谱不会帮你准备好应付这一刻。菜谱是一张清单，一步接一步地写下来，可灶台不是照着清单运转的。</p>
+<p>我在做 <a href="https://m1zz.github.io/geusaie/en/?ct=blog-zh">Geusaie</a>，一个给需要同时用两口锅的菜准备的做饭计时器。名字是韩语，意思是“在这期间”，也就是面正煮着，在这期间把酱做了。现在它一次只说一件事，而且知道这件事能不能等。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/app.png" alt="应用里的两个画面，一个是切蒜，一个是炒蒜" loading="lazy"><figcaption>绿色表示不用急，红色表示不能拖。只有锅才有倒计时。</figcaption></figure>
+<p>走到这一步，同一盘意面我画了五版。前四版一版比一版整齐，也一版一版地把做饭的人弄错了。</p>
+<h2>所有事情同时进行</h2>
+<p>第一次提交是在7月20日下午4点33分。我拿了一份真实的菜谱，把它变成一张以秒为单位的图表。面一行，酱一行，收尾一行。两根横条上下重叠的地方，就是同时在做的事。</p>
+<p>想法就这么多。做饭不是一条线，而是好几条线同时往前走，应用可以把它们画出来。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/first-chart.png" alt="第一张图表，快结束时有两件要动手的事重叠在一起" loading="lazy"><figcaption>根据第一次提交里的菜谱数据绘制。</figcaption></figure>
+<p>单看食物，这张图表没有错。水烧开要5分钟，面煮8分钟，第8分钟开始炒的蒜会和面同时好。可是请看12分45秒。你正在翻炒蒜，这东西一放着不管就会焦，同时你还得舀出一杯面汤。图表没有任何意见，因为那是两行。</p>
+<p>它还漏了别的东西。蒜在第8分钟下锅，可图表上没有任何地方说有人切过它。</p>
+<h2>一双手</h2>
+<p>48分钟后，我提交了一条新规则，提交说明就是用它开头的：手只有一双。</p>
+<p>两口锅可以同时进行，两件要动手的事不行。于是行的划分变了，不再按菜的各个部分，而是按谁在干活。一行是你的手，严格按顺序，不允许任何重叠。另一行是不用你管也会继续的事，比如烧水和煮面。我还加了一项检查，把菜谱过一遍，只要有两件动手的事挨在一起就会被揪出来。</p>
+<p>这样一来，切和剁就得有个去处，而它们正好能放进烧水的那段时间。这是第一版看起来像一个人在做饭的图表，而不是一道菜在被做出来。</p>
+<p>然后我做过了头。新的那一行有空档，加起来大约3分钟，我把它们当成了浪费。第一条规则之后14分钟，我提交了第二条：手不能闲着。我用擦奶酪、温盘子、从橱柜里拿东西把空档填上，直到手空着的秒数变成零。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/hands.png" alt="同一个下午三次提交里，属于手的那一行" loading="lazy"><figcaption>小横条是下面条和沥水。到5点35分，1秒空闲都不剩了。</figcaption></figure>
+<p>在那次提交里，我还给每口锅各分了一行，所以用两口锅的菜有三个计时器，每口锅一个，你自己一个。这部分保留到了现在。那个零没有。</p>
+<p>第二天早上我给项目改了名字。在那之后，有两个月没有提交。</p>
+<h2>总得有人去点火</h2>
+<p>9月23日我回来的时候，发现缺的东西里有一样是火。</p>
+<p>图表上写着从0分到5分是烧水，好像水自己会烧开似的。总得有人往锅里接水，把灶打开。所以现在，锅独自待着的每一段时间，都必须由人做的某件事来开头，我也为此写了一项检查。</p>
+<p>同一天，我开始对付那种被追着跑的感觉。你那一行没有空档，所以总有一个数字在往下掉，后面总还排着一件事。我把倒计时从手上正在做的事情上拿掉，换成一根慢慢填满的进度条，旁边配上“take your time”（慢慢来）这样的话。告诉你某件动手的事做完了的提醒，我也删了。从那以后，手机只在锅好了的时候才叫你。</p>
+<p>那天我所有的检查都通过了。没有重叠，没有空闲的秒数，没有自己开始的事。纸面上那是我做过的最好的一份安排，而我没等到第二天早上就把它换掉了。</p>
+<h2>时间表不知道你晚了</h2>
+<p>在那之前的每一版都有一个共同点。每一步上都写着时间。第5分钟下面条。7分20秒开始炒蒜。12分40秒沥水。应用只抓着一个事实，就是你按下开始的那一刻，其余的全都从这里推算出来。</p>
+<p>这只有在你每件事都准时的时候才行得通。假设水在第5分钟烧开了，你却还在切东西，面晚了2分钟才下锅。图表并不知道。到了12分40秒，它叫你把还差2分钟的面沥出来，旁边的蒜也是它让你早了2分钟开始炒的。</p>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/late-pasta.gif" alt="同一道菜在固定时间和新计划下的对比，面晚了2分钟下锅" loading="lazy"><figcaption>上面是9月23日的菜谱里写死的时间。下面是应用现在的计划规则，为这篇文章运行了一遍，面下得晚了。</figcaption></figure>
+<p>你可以按暂停，但那是所有东西共用的一个钟，而你的锅不会暂停。</p>
+<p>于是在9月24日凌晨，我把时间拿掉了。应用里的菜谱不再说什么时候发生什么，只说什么在什么之后。面在水开之后下。沥水在面煮好之后。应用看的是你实际做完了什么、什么时候做完的，然后从那里推算剩下的部分，在你做饭的过程中一遍又一遍地算。</p>
+<p>酱是倒着排的。它和面出锅的那一刻绑在一起，应用从那里往回数，决定蒜该什么时候下锅。面晚了，蒜也跟着晚，而这正是你想要的。</p>
+<h2>什么可以等</h2>
+<p>把时间拿掉之后，留下了一个我一直绕开的问题。如果什么都可以挪动，那两件事同时需要你的时候怎么办？</p>
+<p>它们并不对等。一瓣蒜切到一半停下，3分钟后回来，它还是半瓣切过的蒜。沥面沥到一半停下，面就坨了。我一直把这两样放在同一行里，都叫作动手的事。</p>
+<p>所以现在有三种活儿，菜谱文件开头的注释里写着，这个分类就是整个应用：</p>
+<ul><li><strong>案板上的活儿。</strong> 切、擦、量。随时都可以等。</li><li><strong>灶台前的活儿。</strong> 做的时候手被占着，其中有些不能晚。</li><li><strong>锅独自待着的时间。</strong> 你让它开始它才开始，之后它不等任何人。</li></ul>
+<figure><img src="https://m1zz.github.io/notes/geusaie-one-pair-of-hands/img/three-kinds.png" alt="同一份菜谱现在的计划，分成三种活儿" loading="lazy"><figcaption>箭头就是倒着排的部分：什么时候开始炒蒜，是从面出锅的时间倒推出来的。</figcaption></figure>
+<p>案板上的活儿不再用钟来衡量。应用数的是你做了多少。锅需要你的时候，切到哪儿就停在哪儿。等你把锅处理完，再从同一个地方接着切。</p>
+<p>文章开头那两个画面看起来差别那么大，也是因为这个。切蒜是绿色的，告诉你不用急。炒蒜是红色的。它们都是同一双手的活儿，而在那一晚之前，应用一直把它们当成同一种活儿。</p>
+<h2>20秒</h2>
+<p>这道菜现在的计划是15分20秒，比旧的多了20秒。其中有20秒你的手无事可做，就在蒜下锅之前。</p>
+<p>要是在7月，我会找件事塞进去。现在我不找了。没有余量的时间表只适合从不迟到的人，况且余量本来就不是问题。麻烦在于把一瓣蒜和一锅面当成一样着急的事。</p>
+<p>菜谱里的时间仍然是估计值。你家的灶和我家的不一样，宽口锅和深锅烧开的情况也不同。你晚了，应用能跟上你，但发生了什么，得你告诉它它才知道：按一下 Next（下一步），或者手湿的时候直接说出来。</p>
+<p><a href="https://m1zz.github.io/geusaie/en/?ct=blog-zh">Geusaie 已在 App Store 上架</a>，这篇文章里的蒜香橄榄油意面是免费的，另外还有一道番茄奶油意面。先把水烧上。蒜可以等。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

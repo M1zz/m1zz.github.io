@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/malmun-the-clock-i-took-out/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/malmun-the-clock-i-took-out/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/malmun-the-clock-i-took-out/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/malmun-the-clock-i-took-out/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/">
+<title>La app de idiomas que sabía qué hora era</title>
+<meta name="description" content="Construí un banner que ofrecía el indonesio que ibas a necesitar a esa hora exacta. Toda la noche, todas las noches, tuvo exactamente una idea.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/malmun-the-clock-i-took-out/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La app de idiomas que sabía qué hora era">
+<meta property="og:description" content="Construí un banner que ofrecía el indonesio que ibas a necesitar a esa hora exacta. Toda la noche, todas las noches, tuvo exactamente una idea.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/malmun-the-clock-i-took-out/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/IndonesianSmallTalk/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "La app de idiomas que sabía qué hora era", "description": "Construí un banner que ofrecía el indonesio que ibas a necesitar a esa hora exacta. Toda la noche, todas las noches, tuvo exactamente una idea.", "datePublished": "2027-01-14", "dateModified": "2027-01-14", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/malmun-the-clock-i-took-out/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/IndonesianSmallTalk/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Malmun", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6764088776"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/malmun-the-clock-i-took-out/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/malmun-the-clock-i-took-out/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/malmun-the-clock-i-took-out/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>La app de idiomas que sabía qué hora era</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-14">14 de enero de 2027</time></p>
+<p>A las nueve de la noche, mi app de idiomas te sugería practicar una conversación en el vestíbulo de un hotel. Sugería lo mismo a las diez, a medianoche y a las tres de la madrugada. Si ya habías terminado esa conversación, le ponía una marca verde y seguía sugiriéndola.</p>
+<p>Lo hizo durante nueve horas cada noche, toda la semana. La había construido para que fuera útil.</p>
+<p><a href="https://m1zz.github.io/IndonesianSmallTalk/en/?ct=blog-es">Malmun</a> es una app para iPhone con la que se practican conversaciones triviales. Eliges una escena, alguien dice algo, tú escoges qué contestar, y la conversación toma un rumbo distinto según tu respuesta. Hoy cubre seis idiomas. En primavera solo cubría el indonesio, con cinco conversaciones que no tenían nada que ver entre sí.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/banner.gif" alt="Un banner que sigue al reloj a lo largo de un día y se queda atascado en una escena desde las 21:00" loading="lazy"><figcaption>Un dibujo del banner, no una captura de pantalla. Las escenas salen de ejecutar la regla del 9 de septiembre para cada hora de un miércoles.</figcaption></figure>
+<h2>Cien palabras</h2>
+<p>Las conversaciones llegaron primero, en abril. El 10 de mayo puse cien palabras a su lado, elegidas para un viaje de trabajo. Hola, por favor, cuánto cuesta, izquierda, derecha, la cuenta. Cada palabra venía con dos frases de ejemplo, y estaban ordenadas en tres niveles, con las imprescindibles arriba.</p>
+<p>Una lista así da gusto recorrerla, porque se puede contar. El problema aparece cuando abres la boca. El indonesio tiene más de una manera de decir casi todo, y cuál es la correcta depende de quién tengas delante.</p>
+<p>Así que las palabras que añadí al día siguiente venían casi todas por parejas. Hay una frase para tu jefe y una frase para tu amigo, marcadas como formal o informal. También añadí una forma de leerlas como un chat, la formal a la izquierda como si hablara otra persona, la informal a la derecha como si fueras tú.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/register.png" alt="Tres parejas de frases en indonesio, la formal a la izquierda y la informal a la derecha" loading="lazy"><figcaption>Tres de las parejas añadidas el 11 de mayo.</figcaption></figure>
+<p>Eso es mejor que una lista. Pero las palabras estaban en una parte de la app y las conversaciones en otra, y una pareja de frases no puede enseñarte a quién se las estarías diciendo.</p>
+<h2>La respuesta incorrecta no es incorrecta</h2>
+<p>Aquí va una frase que cualquier principiante puede decir: «Jalan-jalan aja.» Significa «solo ando de paseo». La gramática está bien y un amigo asentiría al oírla.</p>
+<p>Ahora díselo a un agente de inmigración que acaba de preguntarte, con toda formalidad, cuál es el motivo de tu visita.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/scene.png" alt="La escena de inmigración con una respuesta completa a un lado y una respuesta informal al otro" loading="lazy"><figcaption>Parte de la primera escena del día en Bandung, con las frases de la propia app.</figcaption></figure>
+<p>En la app, esa respuesta te trae más preguntas. ¿Cuánto tiempo se queda? ¿Dónde? La frase completa, con el motivo, el número de días y la ciudad, hace que te dejen pasar sin más. Una nota bajo la informal explica que «aja» es propio de una charla relajada, y que en ese mostrador suena un poco grosero.</p>
+<p>Ninguna tarjeta de vocabulario puede decirte eso. Las palabras son correctas en los dos lados. Es el lugar lo que vuelve incorrecta una de ellas, así que el lugar tiene que estar en la lección. Esta escena viene del curso que escribí en septiembre, y el lugar es por donde empieza ese curso.</p>
+<h2>Tres días, dieciocho escenas</h2>
+<p>El 9 de septiembre dejé de reunir conversaciones sueltas y, en su lugar, escribí tres días.</p>
+<p>Está el primer día de un viaje a Bandung, desde el mostrador de inmigración hasta el hotel. Está el primer día en una oficina nueva, que empieza en el asiento de atrás de un mototaxi. Y está un fin de semana en un barrio, con un mercado, una barbería y un mercado nocturno. Cada día tiene seis escenas, cada escena tiene una hora y un lugar, y entre ellas hay pequeñas notas sobre cómo se llega de una a la siguiente.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/days.png" alt="Tres días dibujados como líneas con seis escenas cada una, de las 07:30 a las 21:30" loading="lazy"><figcaption>Las dieciocho escenas y sus horas.</figcaption></figure>
+<p>Me gusta lo que un día le hace a una lección. Nadie se acuerda de la unidad siete. Pero sabes lo que viene después de aterrizar en un aeropuerto, así que sabes por dónde vas en el curso sin que te lo digan.</p>
+<p>Volví atrás y comparé la lista de palabras de mayo con estas escenas. De las cien palabras, 62 aparecen en algún punto de las dieciocho conversaciones. Entre las otras 38 están «izquierda», «derecha» y «todo recto». Resulta que en ninguno de mis tres días tienes que preguntar cómo llegar a un sitio.</p>
+<h2>Así que añadí un reloj</h2>
+<p>En cuanto cada escena tuvo una hora, el siguiente paso parecía evidente. Tu teléfono también sabe qué hora es.</p>
+<p>Dividí el día en seis franjas, le di a cada curso sus días de la semana y puse un banner en lo más alto de la pantalla de inicio. Ahora: miércoles, 12:10. Aquí tienes la comida de equipo, practícala. La línea de debajo decía que eran palabras que la gente usa de verdad a esa hora.</p>
+<p>Fue más allá del banner. Una línea roja en el horario del día mostraba el momento presente, una insignia marcaba la escena que ocurría «ahora», y podías ordenar el curso para que empezara por la hora actual. En la cuadrícula semanal, la celda de esa hora tenía un borde rojo.</p>
+<p>Había incluso una regla de reserva. Si ninguna escena caía en la franja actual del día, la app buscaba la más cercana.</p>
+<h2>Nueve horas en el vestíbulo</h2>
+<p>Para este artículo tomé esa regla y la ejecuté para cada hora de una semana.</p>
+<p>Cinco de las seis franjas del día duraban tres horas. La sexta se llamaba noche, e iba de las nueve de la noche a las seis de la mañana. De las dieciocho escenas, exactamente una caía dentro: el vestíbulo del hotel a las 21:30, donde preguntas en recepción por el día siguiente.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/week.png" alt="Una semana de 168 horas con las nueve horas nocturnas de cada día marcadas" loading="lazy"><figcaption>Un cuadrado es una hora. En rosa, cuando el banner tenía el vestíbulo del hotel y nada más.</figcaption></figure>
+<p>Son 63 horas de 168. Y como de noche siempre había una escena, la regla de reserva nunca se ejecutó. Estaba esperando una franja vacía, y no había ninguna.</p>
+<p>El día era raro a su manera. El mostrador de inmigración es la primera escena del viaje, la que querrías dominar antes de aterrizar. La regla lo ponía en lo alto del banner durante quince minutos el sábado y quince el domingo, poco después de las nueve de la mañana. Entre semana nunca salía el primero, porque a las nueve el curso de la oficina también tenía una escena, y ganaba esa.</p>
+<p>Nada de esto es un fallo. El código hizo lo que yo le había pedido. Lo que le había pedido era la pregunta equivocada. La hora del teléfono es la hora de quien aprende, y la hora de la escena pertenece al día de la historia. Alguien que aprende indonesio en un sofá de Seúl a las once de la noche no está en el vestíbulo de un hotel. Puede que vuele el viernes, y lo que necesita es inmigración.</p>
+<h2>Quitarlo</h2>
+<p>El 19 de octubre, poco después de medianoche, quité el reloj. El banner, la línea roja, la insignia, el orden y la celda resaltada se fueron todos, junto con el código que elegía escenas según la hora. Se borraron más de ochocientas líneas, la mayoría traducciones de frases sobre el momento del día.</p>
+<p>El commit enumera todo lo que se eliminó y no dice por qué. Lo que sí puedo decir es que el reloj nunca llegó al App Store. Los tres días sí, en la versión que salió al día siguiente.</p>
+<p>Lo que quedó es la parte que no tiene nada que ver con el ahora. Las escenas siguen teniendo hora, porque un día necesita una forma. La cuadrícula semanal sigue ahí, y te cuenta algo que el reloj no podía.</p>
+<figure><img src="https://m1zz.github.io/notes/malmun-the-clock-i-took-out/img/grid.png" alt="La cuadrícula semanal con escenas aprendidas y por aprender" loading="lazy"><figcaption>Un dibujo de la cuadrícula con un progreso inventado. El viaje a Bandung no tiene día de la semana, así que en la app tiene su propia fila debajo.</figcaption></figure>
+<p>Puedes ver en qué partes de la semana ya sabrías salir del paso hablando, y en cuáles no. Toca una celda y puedes practicar lo que ocurre ahí, a la hora que quieras.</p>
+<h2>No hace falta empezar por el principio</h2>
+<p>Una tarjeta pequeña pasó por el cambio sin que nadie la tocara. Está al final de cada curso, y le lleva la contraria al horario que tiene encima. Dice que no tienes que empezar por el principio. Los días de verdad tampoco llegan en orden. Cada escena es una conversación por sí misma, y puedes abrir cualquiera sin haber hecho la anterior.</p>
+<p>Creo que esa tarjeta tuvo la idea correcta antes que el resto de la pantalla. El horario está para que encuentres tu sitio dentro de un día. Qué parte del día necesitas es algo que solo sabes tú, y a la app le va mejor cuando te lo deja a ti.</p>
+<p>Los tres días se pueden practicar gratis. Para encontrarlos, pon el indonesio como el idioma que estás aprendiendo.</p>
+<p><a href="https://m1zz.github.io/IndonesianSmallTalk/en/?ct=blog-es">Malmun está en el App Store</a>. Si tienes un vuelo a la vista, empieza por el mostrador de inmigración, sea la hora que sea.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

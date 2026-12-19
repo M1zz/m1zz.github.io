@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/korea-navi-one-thing-now/">
+<title>道のりをまるごと消して、次の駅だけを残した</title>
+<meta name="description" content="ソウルの地下鉄を案内する私のアプリは、ひとつの移動を10個の箱で見せていました。ある晩それをひとつのブロックに削り、そのブロックが何を間違えてはいけないのかを知りました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="道のりをまるごと消して、次の駅だけを残した">
+<meta property="og:description" content="ソウルの地下鉄を案内する私のアプリは、ひとつの移動を10個の箱で見せていました。ある晩それをひとつのブロックに削り、そのブロックが何を間違えてはいけないのかを知りました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/KORA/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "道のりをまるごと消して、次の駅だけを残した", "description": "ソウルの地下鉄を案内する私のアプリは、ひとつの移動を10個の箱で見せていました。ある晩それをひとつのブロックに削り、そのブロックが何を間違えてはいけないのかを知りました。", "datePublished": "2027-01-19", "dateModified": "2027-01-19", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/korea-navi-one-thing-now/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/KORA/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Korea Navi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6775176578"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/korea-navi-one-thing-now/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/korea-navi-one-thing-now/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/korea-navi-one-thing-now/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/korea-navi-one-thing-now/" hreflang="es">Español</a></nav>
+<article>
+<h1>道のりをまるごと消して、次の駅だけを残した</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-19">2027年1月19日</time></p>
+<p>5月26日の午後5時35分、私の地下鉄アプリは、ソウル駅からカンナムまでの移動を10個の箱で見せていました。午後9時59分には、同じ移動が箱ひとつとボタンひとつになっていました。</p>
+<p>その4時間のあいだ、経路は何も変わっていません。4号線でサダンまで行き、乗り換えて、2号線でカンナムへ。私がそのほとんどを見せるのをやめただけです。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/evening.gif" alt="ある晩の4つの時点での案内画面。10個の箱の一覧が、ひとつのブロックになっていく" loading="lazy"><figcaption>その晩に保存した4回それぞれの時点のコードから描き直したものです。当時のラベルは日本語で、ここでは訳してあります。</figcaption></figure>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>は、韓国を訪れる人のための、地下鉄を案内するiPhoneアプリです。作り始めたのはその前日の5月25日で、ソウルに来る日本人旅行者に向けたものでした。経路を探すところは、どの地下鉄アプリとも同じです。私が大事にしたのはそのあとです。両側に列車が入ってくるホームに立ち、駅名は読めない文字で書かれている、という場面です。</p>
+<h2>10個の箱</h2>
+<p>最初の案内は一覧でした。移動というのは一覧だからです。この列車に乗る。その列車はいまここにいる。次の駅はここ。ここで乗り換える。あの列車に乗る。そうやって下へ続き、いちばん下には到着したときに押す灰色のボタンがありました。</p>
+<p>どれも正しい内容でした。ただ、ホームにいる人にとっては、そのほとんどがあとの話です。サダンでの乗り換えは7駅先です。2本目の列車は、別のホームで考えればいい問題です。必要なことは最初の箱ひとつかふたつにあるのに、見た目は残りの8つと変わりません。</p>
+<p>最初に思いついたのは、進むにつれて一覧を片づけていけるようにすることでした。列車に乗ったら、その区間をスワイプで消すのです。これは保存1回分しかもちませんでした。上下にスクロールする一覧は、その上を動く指が何を意味するかについて自分なりの考えを持っていて、毎回スクロールのほうが勝ちました。次の保存で、スワイプをやめて区間ごとに小さな「乗車した」ボタンを付けました。</p>
+<p>9時13分には、いま何をするかを伝えるバーを下端に足しました。列車に乗ったらタップし、降りたらまたタップします。いまの区間は明るいままで、ほかは薄くなります。</p>
+<p>こうして画面は、するべきことをひとつだけ伝えるバーが、それ以外のすべてを並べた一覧の下に置かれているものになりました。</p>
+<h2>列車ひとつにブロックひとつ</h2>
+<p>25分後、一覧はなくなりました。その変更に添えたメモには、画面はいますることだけを見せるようになった、と書いてあります。終わった区間は消え、これからの区間はそもそも描かれません。一覧を描いていた480行ほどのコードも一緒に消えました。</p>
+<p>このバージョンはステップを数えていました。列車が2本なら4ステップです。1本目を待ち、それに乗り、2本目を待ち、それに乗る。いちばん上には、どこまで進んだかを示す短い線が4本並んでいました。</p>
+<p>それも21分後にはなくなりました。ホームにいる人はステップでは考えません。列車で考えます。そこで、乗り換えが1回の移動は、列車ごとにひとつずつの2ブロックになり、乗り換えは独立したステップではなくなりました。最初のブロックが降りるように言う駅が、そのまま乗り換えの駅です。</p>
+<p>道のりの全体は、10日後に別の場所へ戻ってきました。6月5日、目的地を選んでから出発するまでのあいだに画面をひとつ足したのです。出発駅と到着駅、路線、乗り換える駅、駅の数。出かける前、読む時間があるときに一度読むものです。スタートを押せば、じゃまにならないところへ下がります。</p>
+<h2>存在しない列車</h2>
+<p>画面にブロックがひとつしかなければ、そこにあるものはすべて信じられます。私のブロックは、探すべき列車をいちばん大きな文字で先頭に出していました。4号線、オイド行き。ホームの表示にもそう書いてあるので、見比べて乗ればいいのです。</p>
+<p>そしてサダンで乗り換えると、2つめのブロックが、2号線のカンナム行きを探すようにと言います。</p>
+<p>そんな列車はありません。2号線は環状線です。列車に終点はなく、表示には内回りか外回りかが出ています。私のコードは列車がどこで終わるかを調べて方向を決めていたのですが、環状線ではそれをあきらめ、降りる駅を代わりに使っていました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/loop.png" alt="5月28日の前と後で、2号線の2つの乗車についてアプリが探すように伝えていた列車" loading="lazy"><figcaption>それぞれの日の経路コードを、同じ2つの移動で動かしてみました。</figcaption></figure>
+<p>10個の箱の一覧では、これはたくさんあるラベルのうちのおかしなひとつでした。画面にただひとつのブロックの見出しになると、どの表示にも書かれていない言葉を探して、人がホームを行ったり来たりすることになります。4日目の5月28日に直し、環状線ではどちら回りかを出すようにしました。</p>
+<p>そのブロックの2行目は、はじめからずっと正しかったのです。次の駅、パンベ。列車が何と名乗っていようと、次に行ける駅はひとつしかなく、動き出せば車内の表示にそれが出ます。</p>
+<h2>いちばん大きな文字</h2>
+<p>列車の名前よりも次の駅のほうを信じる気持ちは、すでに芽生えていました。5月27日の午前1時ごろ、私は次の駅をブロックの主役にしました。</p>
+<p>それまでは小さな1行でした。いまいる駅、矢印、次の駅。アプリが日本語だったので、駅名は日本語で大きく書き、韓国語はその下に小さな灰色の文字で添えていました。これはまったくの逆です。車内の表示はハングルです。旅行者は形を見比べているのに、その見比べるべき形を、私は脚注の大きさで出していたのです。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/hangul.png" alt="3つの時点での次の駅のカード。韓国語の駅名が12ポイントから44ポイントに大きくなり、32ポイントに落ち着く" loading="lazy"><figcaption>文字の大きさはコードから取りました。カードは互いの縮尺を合わせて描いたもので、画面を写したものではありません。</figcaption></figure>
+<p>そこで韓国語を、画面でいちばん大きい44ポイントに上げ、自分の言語での読み方は助けとしてその下に置きました。40分後、カードをもう一度小さくしました。カードが画面いっぱいになり、ホームでは誰も読まない助言が2文も付いていたからです。助言は一度だけ出るヒントにしました。順番は残しました。ハングルが先で大きく、自分の言語はそのあとで小さく。いまは32ポイントです。</p>
+<h2>ドアが閉まったあと</h2>
+<p>乗ったとタップすると、ブロックの仕事が変わります。探すべき列車はもう関係ありません。大事なのは、どこで降りるか、あとどのくらいかです。</p>
+<p>同じ夜、ブロックは距離に応じて変わることを覚えました。遠いうちは、降りる駅が灰色で静かに出ています。あと3駅になるとオレンジ色に変わり、準備するように言います。あと1駅で赤、着いたら緑で大きくなります。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/countdown.png" alt="降りる駅までの4つの距離での、降車のカード" loading="lazy"><figcaption>決まりは5月27日のものです。色、言葉、大きさは現在のものです。</figcaption></figure>
+<p>ここまで自信たっぷりの画面には危うさがあり、私はそれを6月に見つけました。アプリは、時計と、列車が動いているというスマートフォン自身の感覚にも頼って駅を数えていて、列車より先に進んでしまうことがあります。そうなると、大きな赤い「次の駅」のせいで、誰かが1駅早く違うホームに降りてしまいます。6月19日からは、スマートフォン自身の数え方とは別のもの、たとえば市のリアルタイムの列車データやGPS、車内のアナウンスで位置が確かめられたときにだけ、強い知らせ方をします。確かめられていないときは、カードは駅名を確認してから降りるようにと伝えます。</p>
+<h2>ひとつのままにしておく</h2>
+<p>この画面を描くファイルは、一覧を消した夜には1,389行でした。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/size.png" alt="5つの時点での案内画面のコードの長さ。1,389行から4,570行まで" loading="lazy"><figcaption>ひとつのファイルの行数です。駅の検索と経路の画面も同じファイルにあるので、傾向として見てください。</figcaption></figure>
+<p>それから足したものはどれも、あのブロックの中に場所を欲しがりました。表示を代わりに読んでくれるカメラ。荷物のある人へのヒント。列車の名前は6月19日に外しました。自分が降りる駅の方向を見せるほうが安全だと判断したからです。そして6月22日に、ホームの表示と見比べられるように、いちばん上の小さな1行として戻しました。</p>
+<p>つまり、消すというのは、何度でも巡ってくる雑用だったのです。11月29日には、ひとつの画面で同じことは一度だけ言う、という決まりひとつで画面を見直しました。進み具合の図からは、目的地を繰り返していたタイトルを外しました。続けて2回出ていた韓国語の名前は、2つめをなくしました。</p>
+<figure><img src="https://m1zz.github.io/notes/korea-navi-one-thing-now/img/app.png" alt="経路の画面、乗る前のブロック、乗っているあいだのブロック" loading="lazy"><figcaption>10月に撮ったApp Store用の画像からです。その後、いくつかのラベルは場所が変わっています。</figcaption></figure>
+<p><a href="https://m1zz.github.io/KORA/en/?ct=blog-ja">Korea Navi</a>では、経路、乗る方向、カメラでの確認は無料です。降りる駅の通知は最初の3回の移動まで無料で、そのあとは一度きりの買い切りです。経路の画面には、いまも道のりの全体があります。乗り換えも、駅の数も、すべてです。それはスタートを押す前、つまり読む時間がある最後の瞬間に置いてあります。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

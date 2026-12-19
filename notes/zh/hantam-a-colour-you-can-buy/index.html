@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/hantam-a-colour-you-can-buy/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/hantam-a-colour-you-can-buy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/hantam-a-colour-you-can-buy/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/hantam-a-colour-you-can-buy/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/">
+<title>像素可以是任何颜色，豆子不行</title>
+<meta name="description" content="我的像素画应用能画、能做动画、能分图层。后来我要它的方格变成买得到的拼豆，它对颜色的那点了解大半都派不上用场了。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/hantam-a-colour-you-can-buy/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="像素可以是任何颜色，豆子不行">
+<meta property="og:description" content="我的像素画应用能画、能做动画、能分图层。后来我要它的方格变成买得到的拼豆，它对颜色的那点了解大半都派不上用场了。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/hantam-a-colour-you-can-buy/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/PixelMe/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "像素可以是任何颜色，豆子不行", "description": "我的像素画应用能画、能做动画、能分图层。后来我要它的方格变成买得到的拼豆，它对颜色的那点了解大半都派不上用场了。", "datePublished": "2027-01-25", "dateModified": "2027-01-25", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/hantam-a-colour-you-can-buy/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/PixelMe/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Hantam", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6449769987"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/hantam-a-colour-you-can-buy/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/hantam-a-colour-you-can-buy/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/hantam-a-colour-you-can-buy/" hreflang="es">Español</a></nav>
+<article>
+<h1>像素可以是任何颜色，豆子不行</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-25">2027年1月25日</time></p>
+<p>拿一张狗的照片，切成29乘29个方格。每个方格填上它下面那一块的平均色。你会得到一张小小的、一格一格的、但完全看得出是狗的图。我用一张比格犬的照片试了，841个方格里出来了829种不同的颜色。</p>
+<p>现在去手工店，跟店员说你要这些颜色。</p>
+<p>我在做 <a href="https://m1zz.github.io/PixelMe/en/?ct=blog-zh">Hantam</a>，它能把照片变成拼豆或十字绣的图纸。拼豆就是那种小塑料管，摆在模板上，再用熨斗烫化粘在一起。这个应用以前叫 Pixel MeMe，是一个像素画编辑器。这篇文章讲的是，当它的方格必须变成实物时，它经历了什么。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/beads.gif" alt="一张比格犬照片先变成829种颜色，再变成26种、12种，最后变成符号图纸" loading="lazy"><figcaption>应用自己的步骤，在它的演示照片上运行。规则是我用一个小脚本重写的，所以可能有一两颗豆子和你在应用里看到的不一样。</figcaption></figure>
+<h2>什么都能做的应用</h2>
+<p>Pixel MeMe 始于2023年6月，当时只有一个写着 Pixelize 的按钮。它做的就是字面上的事。</p>
+<p>到今年春天，它已经有了一个像样的编辑器：七种绘图工具、图层、撤销、对称、色轮。你可以一帧一帧地做动画，上一帧会淡淡地显示在下面。它能打开和保存职业像素画师使用的文件。它还有110张可以照着描的小图。</p>
+<p>里面装了这么多东西，门就一直在挪。3月3日午夜到凌晨两点之间，首页的同一块地方我改了五次。七个方块变成了五个。其中两个先是打开新编辑器，然后是旧的，然后又是新的，全都发生在15分钟之内。那天晚些时候我删了将近10,000行代码，其中相当一部分是整个整个的画面，早就没有编进应用里了。</p>
+<p>所有这些工作，都是关于怎么进入编辑器。在那些提交里，我没有任何一处写下是谁要进去，或者他们出来的时候手里会拿着什么。</p>
+<h2>同样的方格，不同的问题</h2>
+<p>10月18日，应用有了新名字和新的首屏。Hantam 是韩语，意思是一针。</p>
+<p>拼豆图纸看起来很像像素画。它是一张网格，每个方格一种颜色。把照片变成网格的代码我已经有了。远远看去，大部分工作我都做完了。</p>
+<p>凑近了看，要紧的那部分得重写，因为问题变了。像素画问的是，这里放哪种颜色看起来对。图纸问的是，哪种颜色放在这里看起来对，包装袋上有编号，以及你需要多少颗。</p>
+<p>所以我把店搬进了应用。里面有三家拼豆厂商和一家绣线厂商的色卡：Perler 103色，Hama 92色，Artkal 199色，还有 DMC 绣线456色。你先选材料。从那以后，每个方格都必须是那张清单上的东西。</p>
+<p>对每个方格，应用会在色卡上找最接近的颜色。“最接近”需要小心对待。屏幕用红、绿、蓝各有多少来描述一种颜色，而在这些数值上接近的两种颜色，在人眼里可能相当不同。所以距离是在一种按人的视觉方式建立的尺度上量的，在这种尺度上，明暗的变化比一种本来就很浓的颜色的细微偏移分量更重。</p>
+<p>比格犬就是在这里从829种颜色变成26种的。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/colours.png" alt="这张图在像素状态、拼豆状态以及限制为12色时的颜色" loading="lazy"><figcaption>全部841个方格，从暗到亮排列。每一块是一种颜色。</figcaption></figure>
+<h2>一颗灰色的豆子</h2>
+<p>26种颜色，听起来是一张做得出来的图纸。可是看看数量。26种里有12种用了不到10次。其中三种只用了一次。Grey 一颗，Rose 一颗，Twilight Plum 一颗。</p>
+<p>在屏幕上，只用一次的颜色不花钱。在桌子上，那是为了一颗豆子拆开一整包。</p>
+<p>所以应用有一个上限，拼豆是12种颜色，除非你去改它。只要颜色还太多，它就找出方格最少的那种颜色，把它去掉，再把这些方格分别交给还留着的颜色里最接近的那一种。然后重新数一遍，处理下一种。</p>
+<p>之所以一次只去一种，是因为每去掉一种，数量都会变。一种只有六颗的颜色，可能从刚刚离开的邻居那里接过来四颗，这样它就值得留下了。</p>
+<p>这是一条粗糙的规则，粗糙在哪里，看比格犬的舌头就知道。粉色只有寥寥几颗，所以最先被去掉的颜色里就有它。12种颜色的时候，这条狗的舌头是灰的。让它用16种，粉色就回来了。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/tongue.png" alt="图纸的同一部分，12色和16色" loading="lazy"><figcaption>规则数的是方格。它不知道哪些方格是舌头。</figcaption></figure>
+<p>再怎么数方格，也数不出那八颗才是要紧的。所以上限做成了滑块，预览就在旁边。你也可以点任意一个方格去改它，或者在整张图纸里把一种颜色换成另一种。算术由应用来做，知道那是舌头的人是你。</p>
+<h2>纸需要的东西</h2>
+<p>其余的新工作，都是为你放下手机的那一刻准备的。</p>
+<p>像素编辑器从来不必关心图有多大。一块模板每边有29个钉，所以快捷尺寸是横向一块板、两块、三块或四块，一块板结束、下一块开始的地方用粗线标出。一颗豆子是5毫米，所以应用可以告诉你，你的狗会有14.5厘米宽。如果是十字绣，它会根据你手头的布算出尺寸。</p>
+<p>印出来的图纸不能指望颜色。两种棕色在台灯下看起来一样，黑白打印机更是把一切都印成一样。所以每种颜色都有一个符号。容易互相认错的我没有用，比如字母 O 和数字 0，或者 I 和 1。你用得最多的颜色分到最简单的形状，因为这些符号你要读上几百遍。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/make.png" alt="手机上的符号、可打印的图纸和十字绣版本" loading="lazy"><figcaption>应用自己的画面，用的是演示照片，10月时的样子。</figcaption></figure>
+<p>还有一张购物清单。上面有每种颜色的厂商编号、名称和数量，如果你用的是拼豆，还会多加一成备用。</p>
+<h2>我扔掉的，和没扔掉的</h2>
+<p>如果说我把像素编辑器删了，那会是个干净利落的结尾。我没有删。那四个工具还在，在首页更靠下的地方，有它们自己的标题。</p>
+<p>去掉的是它们周围那些已经哪儿也通不到的东西。改名后的第二天，我拿掉了1,868行：一个旧的购买页面，一个没有入口的功能，一条每天免费试三次的规则，根本没有东西在检查它。像素工具对冲着它们来的人照样能用。只是它们不再是你最先被问到的事了。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/homes.png" alt="改动前后的首页" loading="lazy"><figcaption>两个画面都是10月时的样子。左边是四扇门。右边是一个问题，四扇门挪到了下面。</figcaption></figure>
+<p>在左边，你得先知道自己想要什么，才能按下任何东西。在右边，有一张照片等你选。</p>
+<h2>门上的招牌</h2>
+<p>应用变了，名字也变了。它在 App Store 的页面却没跟上，我直到11月25日才逐行过了一遍。在18种语言里，名字下面那一行还在说它能把照片变成像素画。就连英文写的也是“Turn Photos into DIY Patterns”（把照片变成 DIY 图样），这说的也可能是裙子的纸样。</p>
+<p>第一张图有另一个问题。它展示的是手机里一块完成的拼豆板，29乘29。如果你见过它的原照片，那显然是一只比格犬。如果没见过，那就是一大堆棕色的点。</p>
+<figure><img src="https://m1zz.github.io/notes/hantam-a-colour-you-can-buy/img/store.png" alt="App Store 第一张图的改动前后" loading="lazy"><figcaption>真正的区别只有那张照片。</figcaption></figure>
+<p>所以我把照片放在它旁边，加了一个箭头。我给那次改动留的备注说得很直白：没有原照片，看不出那是一条狗。</p>
+<p>这和拼豆是同一个教训，只是从另一边来的。一个方格单独放着，说不出自己是干什么用的。你得看到它从哪里来，或者它将要变成什么。</p>
+<h2>如果你想做一个</h2>
+<p>在 <a href="https://m1zz.github.io/PixelMe/en/?ct=blog-zh">Hantam</a> 里，不超过一块板或40针的图纸是免费的，色号、数量和购物清单也是。更大的图纸和可打印的图纸在付费方案里。挑一张脸占满画面的照片，买任何东西之前先看看舌头。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

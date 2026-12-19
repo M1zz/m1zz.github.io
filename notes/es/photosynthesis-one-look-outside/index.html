@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/">
+<title>La cámara solo tiene que mirar una vez</title>
+<meta name="description" content="Mi app cuenta los minutos que pasas a la luz del día. Primero filmaba todo el paseo. Después, un solo vistazo decidía cuánto valía el paseo entero.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="La cámara solo tiene que mirar una vez">
+<meta property="og:description" content="Mi app cuenta los minutos que pasas a la luz del día. Primero filmaba todo el paseo. Después, un solo vistazo decidía cuánto valía el paseo entero.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/SunlightTracker/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "La cámara solo tiene que mirar una vez", "description": "Mi app cuenta los minutos que pasas a la luz del día. Primero filmaba todo el paseo. Después, un solo vistazo decidía cuánto valía el paseo entero.", "datePublished": "2027-01-03", "dateModified": "2027-01-03", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/photosynthesis-one-look-outside/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/SunlightTracker/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Photosynthesis", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6758931631"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/photosynthesis-one-look-outside/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/photosynthesis-one-look-outside/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/photosynthesis-one-look-outside/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/photosynthesis-one-look-outside/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>La cámara solo tiene que mirar una vez</h1>
+<p class="meta">Por Leeo · <time datetime="2027-01-03">3 de enero de 2027</time></p>
+<p>Cuando sales por la puerta de tu casa al mediodía, sabes que estás afuera antes de que la puerta se cierre. No lo vuelves a comprobar en la esquina, y otra vez en el cruce. Lo sabes, y a partir de ahí solo cambia el tiempo.</p>
+<p>Mi app lo comprobaba treinta veces por segundo.</p>
+<p>Hago <a href="https://m1zz.github.io/SunlightTracker/en/?ct=blog-es">Photosynthesis</a>, que cuenta los minutos que pasas a la luz del día y los muestra como un pequeño sol con doce rayos. Cuanto más de tu objetivo diario hayas pasado afuera, más rayos se encienden. Hasta este diciembre se llamaba Sunny Sunflower, y dentro había una flor, que aparece más abajo. Esto trata de cómo decide que estás afuera, y de cuánto tardé en ver qué parte de ese trabajo le tocaba al sensor y qué parte le tocaba a un reloj.</p>
+<h2>Tomar prestada la cámara</h2>
+<p>Tu iPhone ya mide la luz que lo rodea. Así sabe la pantalla cuándo atenuarse. A las apps no se les da ese número, de modo que la mía tuvo que buscar otra entrada.</p>
+<p>La entrada es la cámara. Para tomar una foto bien iluminada, una cámara calcula cuánto tiempo dejar pasar la luz y con cuánta fuerza amplificarla. Con mucha luz, los dos números son pequeños. Los lees, haces un poco de aritmética y obtienes un brillo aproximado en lux, la unidad habitual para medir cuánta luz cae sobre algo. La app nunca guarda una foto. Usa la cámara en su calidad más baja y solo lee los ajustes.</p>
+<p>Todo lo que pase de 300 lux cuenta como exterior. Es una estimación, y la app lo dice en sus ajustes.</p>
+<p>La primera versión, de la noche del 8 de febrero, usaba esa estimación de la manera obvia. La cámara seguía encendida durante todo el paseo. Con luz, los minutos corrían, y a oscuras se detenían.</p>
+<h2>Siete minutos de veinte</h2>
+<p>Una cámara siempre encendida gasta batería, y ese fue el motivo que anoté para cambiarla. Cuando volví a las reglas antiguas para este artículo, descubrí que tenían un segundo problema.</p>
+<p>Aquella versión decidía que habías entrado después de seis lecturas oscuras seguidas. Tomaba una lectura de cada fotograma, unas treinta por segundo, y promediaba las diez últimas. Así que medio segundo de oscuridad bastaba para terminar tu paseo. Lo conseguía un pulgar sobre la lente, o una manga.</p>
+<p>Los siguientes fotogramas con luz empezaban un paseo nuevo. Luego cada trozo se redondeaba hacia abajo a minutos enteros, y los trozos de menos de un minuto se descartaban.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/walk.gif" alt="El mismo paseo con la primera regla y con la segunda" loading="lazy"><figcaption>Un paseo inventado con dieciséis tapones breves de la lente, pasado por las reglas de las dos versiones. Veinte minutos afuera, siete contados.</figcaption></figure>
+<p>Inventé un paseo de veinte minutos en el que la lente se tapa dieciséis veces, entre dos y seis segundos cada vez, y lo pasé por una copia de aquellas reglas. La app registró siete minutos.</p>
+<p>El sensor estaba trabajando más de lo necesario, y todo ese trabajo empeoraba la respuesta. Cada lectura de más era otra oportunidad de equivocarse sobre algo que no había cambiado.</p>
+<h2>Mirar y luego contar</h2>
+<p>La primera versión duró más o menos una hora y media, a juzgar por los commits. La segunda entró a las doce y media de la noche.</p>
+<p>En ella, la cámara tiene una sola pregunta que responder: ¿estás afuera? En cuanto ha visto suficientes lecturas con luz seguidas, la app anota la hora y apaga la cámara. Cuando pulsas detener, le resta una hora a la otra. Para que una resta funcione no hace falta que nada esté en marcha entre medias.</p>
+<p>Eso significaba renunciar a algo. Con la cámara apagada, la app no puede verte volver a entrar, así que tienes que decírselo tú. A cambio, nada de lo que le pase a la lente mientras tanto puede terminar tu paseo. Una mano mal puesta no te manda adentro.</p>
+<p>Dos minutos después de ese commit hice otro, para pasar de la cámara trasera a la frontal. La trasera mide mejor. Pero si la app solo necesita una mirada, debería poder echarla mientras sostienes el teléfono como siempre y miras la pantalla. Algo aceptable y en el lugar correcto le gana a algo preciso que apunta al suelo.</p>
+<p>Así que a la una de la madrugada los minutos estaban bien. Y esa misma tarde construí encima de ellos algo que estuvo mal hasta noviembre.</p>
+<h2>Un vistazo, toda la puntuación</h2>
+<p>Encima de los minutos puse una batería. La luz del sol la cargaba, y tú le entregabas la carga a un girasol para que no se marchitara.</p>
+<p>La luz intensa la cargaba más rápido que la sombra. La fórmula era minutos por brillo medio, dividido entre 3,000.</p>
+<p>Suena razonable, hasta que preguntas de dónde sale la media. Yo había apagado la cámara la noche anterior. No había ninguna media. Había unas pocas lecturas del momento en que salías, y el paseo entero se puntuaba con ellas.</p>
+<p>Digamos que abres la app debajo de un árbol, donde marca 500 lux, y luego caminas media hora a cielo abierto. Tu batería recibe un 5%. Ábrela diez pasos más allá, a pleno sol, y la misma media hora la llena por completo.</p>
+<p>En julio lo mejoré sin ver qué estaba mal. Después de la primera mirada, la cámara ahora seguía encendida 90 segundos, y luego volvía cada dos minutos durante 20 segundos, siempre que la app estuviera en pantalla.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/camera.png" alt="Cuánto tiempo está encendida la cámara durante media hora afuera" loading="lazy"><figcaption>Calculado a partir de los temporizadores de cada versión. En cuanto el teléfono se bloquea o cambias de app, la cámara no puede funcionar en absoluto.</figcaption></figure>
+<p>Eso es más o menos una quinta parte del tiempo, y le daba a la puntuación más de un vistazo en que apoyarse. Pero había tenido que añadir una regla para que las lecturas oscuras no contaran, porque un teléfono en un bolsillo está a oscuras. De modo que la puntuación seguía saliendo de lo que la cámara alcanzara a ver cuando alcanzaba a ver algo.</p>
+<h2>Un segundo testigo</h2>
+<p>Luego añadí un dispositivo que no informa del brillo en absoluto, y la fórmula se quedó sin nada a que agarrarse.</p>
+<p>Un Apple Watch lleva su propio registro del tiempo a la luz del día, y con tu permiso una app puede leerlo desde la app Salud. El 4 de noviembre lo añadí como un interruptor en los ajustes, apagado hasta que lo enciendes. Con él, los minutos afuera llegan sin mi cámara y sin que la app esté abierta.</p>
+<p>Eso sí, dos testigos traen un nuevo tipo de error. Si caminas 18 minutos con el teléfono contando y el reloj en la muñeca, los dos lo vieron. Por eso la app pide el registro del reloj en tramos de cinco minutos y quita lo que se solape con un tramo que el teléfono ya contó.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/overlap.png" alt="Una pausa para comer contada por el teléfono y el reloj, sin el solapamiento" loading="lazy"><figcaption>Una pausa para comer inventada, pasada por la regla de la propia app. El número de cada casilla son los minutos de luz del día en ese tramo de cinco minutos.</figcaption></figure>
+<p>Esa parte quedó limpia. La batería, no. La fórmula quería un brillo y el reloj no tenía ninguno que dar, así que escribí uno a mano: 5,000 lux, al que llamé el brillo de un día despejado.</p>
+<p>A esas alturas, la misma media hora tenía varios precios. Con la cámara, dependía del vistazo. Con el reloj, era siempre un 50%, por un número que yo había elegido. Y si habías dejado el teléfono en casa y anotabas el tiempo después, tus minutos subían y la batería no se movía ni un poco.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/worth.png" alt="Lo que valían treinta minutos afuera, antes y después" loading="lazy"><figcaption>La fórmula antigua y la de hoy, aplicadas a los mismos treinta minutos. Las cifras de brillo son ejemplos. La fórmula y el 5,000 fijo del reloj salen del código.</figcaption></figure>
+<p>Nadie que haya estado media hora de pie afuera diría que esas son tres cosas distintas.</p>
+<h2>Quitar el brillo</h2>
+<p>El 15 de noviembre quité el brillo de la puntuación. La batería se llena con tiempo, y solo con tiempo. Llega a tu objetivo diario y está al 100%, hayan venido los minutos de la cámara, del reloj o de tu propia memoria.</p>
+<p>Dejé un comentario encima de la nueva línea de código, que dice que el brillo solo sirve para saber si estás afuera, y que cuánta luz había no importa. Había tardado nueve meses en escribir eso. El trabajo de la cámara era una sola pregunta de sí o no desde la noche del 9 de febrero, y yo le había seguido pidiendo un número porque el número estaba ahí.</p>
+<p>Con una única manera de llenar la batería, mucho de lo que la rodeaba dejó de tener razón de ser. Antes la carga se acumulaba primero y se le entregaba al girasol en un segundo paso. Eso se fue, y también el girasol, los consejos que flotaban a su alrededor y la pista que te decía que tocaras dos veces. Lo que tenías ahorrado se traspasó una sola vez, así que nadie perdió nada. Al día siguiente quité también el medidor de brillo de la pantalla principal.</p>
+<p>Las miradas breves cada dos minutos siguen ahí. Rellenan el brillo que ves en las estadísticas, y no tienen ni voz ni voto en tus minutos.</p>
+<figure><img src="https://m1zz.github.io/notes/photosynthesis-one-look-outside/img/app.png" alt="La pantalla de hoy, las estadísticas y el reloj" loading="lazy"><figcaption>La app con datos de muestra. Las pantallas son de principios de diciembre, unos días después del rediseño.</figcaption></figure>
+<h2>Lo que hay ahora en la pantalla</h2>
+<p>El 1 de diciembre la pantalla principal pasó a ser un cielo con un sol, un número y un botón. El número es cuánto tiempo has estado afuera hoy. Al lado hay un signo de más grande.</p>
+<p>Ese signo de más era antes un enlace pequeño cerca del borde inferior. Añade tiempo que la app no vio: el paseo en el que olvidaste el teléfono, la hora en el jardín. Había sido un recurso de reserva para cuando no se usaba la cámara, apartado a un lado de lo principal. Pero una vez que cada minuto cuenta igual, deja de ser un segundo plato. Alguien que dice que estuvo afuera media hora es un testigo al menos tan bueno como una cámara que levantó la vista un segundo.</p>
+<p>Una vez llena, la batería baja un 2.5% por hora, así que una llena dura 40 horas. Lo luminoso que fue el día no interviene en ningún lado. Un martes gris llena la batería igual de bien que uno azul, siempre que hayas estado afuera.</p>
+<p>Contar, el objetivo, los minutos de tu reloj y tu historial son gratis en <a href="https://m1zz.github.io/SunlightTracker/en/?ct=blog-es">Photosynthesis</a>. Los widgets, la vista en vivo en la pantalla de bloqueo y las estadísticas mensuales están en la versión de pago. La cámara pide permiso una vez, mira la luz y le deja el resto al reloj.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/bartender-two-lemon-wedges/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/">
+<title>正确答案不在选项里</title>
+<meta name="description" content="我的应用给韩国调酒师考试的四十款鸡尾酒打分。凌晨一点十六分，我发现有两款酒，应用自己的答案就是错的。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="正确答案不在选项里">
+<meta property="og:description" content="我的应用给韩国调酒师考试的四十款鸡尾酒打分。凌晨一点十六分，我发现有两款酒，应用自己的答案就是错的。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/BartenderPractice/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "正确答案不在选项里", "description": "我的应用给韩国调酒师考试的四十款鸡尾酒打分。凌晨一点十六分，我发现有两款酒，应用自己的答案就是错的。", "datePublished": "2027-01-08", "dateModified": "2027-01-08", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/bartender-two-lemon-wedges/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/BartenderPractice/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Bartender Practice", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6827375122"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/bartender-two-lemon-wedges/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/bartender-two-lemon-wedges/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/bartender-two-lemon-wedges/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/bartender-two-lemon-wedges/" hreflang="es">Español</a></nav>
+<article>
+<h1>正确答案不在选项里</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-01-08">2027年1月8日</time></p>
+<p>在酒吧里，杯沿上插一块青柠的自由古巴，就是自由古巴。而在 11 月 27 日凌晨一点我读的那份配方表里，它配的是一角新鲜柠檬。上面没写青柠，也没写手边有哪个就用哪个。</p>
+<p>我的应用写的是青柠或柠檬。而打分的正是我的应用。</p>
+<p>它叫 <a href="https://m1zz.github.io/BartenderPractice/en/?ct=blog-zh">Bartender Practice</a>，是给参加韩国调酒师实操考试的人用的。考试给你三款鸡尾酒和七分钟，酒从四十款标准配方里出。应用报出一份订单，你来选杯子、材料和各自的用量、调制方法，还有装饰物。然后它按百分制打分，并告诉你哪里错了。</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/app.png" alt="应用里的订单、评分结果和配方" loading="lazy"><figcaption>应用的实际界面。英文版在下一次更新里。目前 App Store 上的版本是韩语的。</figcaption></figure>
+<h2>四十个配方，一个文件</h2>
+<p>四十款酒全都放在一个文件里，这是整个应用最朴素的部分。名称、杯子、调制方法、带用量的材料清单、装饰物。里面一共有 142 行材料，从波本威士忌到一种用人参酿的酒。</p>
+<p>其余的一切都靠这个文件。配方页面显示的是它，练习问的是它，评分时拿你的选择和它比对。文件里怎么写，正确答案就是什么。</p>
+<p>这个文件从第一天，也就是 10 月 27 日起就有了。到 11 月 27 日，应用已经可以上线，准备发布的那个构建版本也做好了，是那天夜里 12 点 55 分做的。1 点 16 分，我保存了一处对配方的修改。</p>
+<p>这处修改是对照出来的。我把配方和韩国一家调酒从业者协会发布的清单放在一起，那是四十款考试鸡尾酒的 2025 年版。杯子、调制方法、材料、用量、装饰物，一款一款地核对。</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/forty.gif" alt="四十个杯子逐个接受检查，其中两个变成橙色" loading="lazy"><figcaption>按应用里的顺序排列的四十款酒，各自装在对应的杯子里。那天夜里的笔记写着：对照了 39 款，有两款不一样。</figcaption></figure>
+<p>用量全都对得上，杯子也全都对得上。有两处装饰物不一致，是长岛冰茶和自由古巴。这两款在我的文件里都写着一角青柠或柠檬，清单上写的是一角新鲜柠檬。</p>
+<h2>错得让人看不出来</h2>
+<p>四十个配方里错了两处装饰物，听上去可以忽略不计。可是顺着它们在应用里走一遍就会发现，重要的不是数量，而是这种错法。</p>
+<p>假如应用要求在自由古巴上放一颗樱桃，肯定会有人注意到。奇怪的答案会有人去查。“青柠或柠檬”看上去没毛病。它对清单里另外三款酒来说确实是对的，和大多数酒吧端给你的也差不多。</p>
+<p>而且，用这个应用的人不管答得多好，都发现不了。练习时，装饰物是从列表里选的，列表里没有柠檬角。假设你是照着协会的清单复习的，知道必须是柠檬。你把选项从头看到尾，找不到这么写的，只好选“青柠或柠檬”，然后二十分全拿。</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/choices.png" alt="修正前后的柑橘类选项" loading="lazy"><figcaption>只列出了含柠檬或青柠的选项，完整的列表更长。正确答案得先加进选项，才有可能被选对。</figcaption></figure>
+<p>所以应用永远不会告诉你错了。它会告诉你对了，只不过对的是一个略有出入的东西，你练多少遍，它就说多少遍。</p>
+<h2>一个柠檬的七种用法</h2>
+<p>修改只有几行。我在装饰物列表里加了一个新选项，新鲜柠檬角，再把两款酒指向它。</p>
+<p>这样一来列表变难了，我觉得本该如此。四十款酒里有十二款以某种形式用柠檬收尾，而做法有七种。有柠檬片，有柠檬角。有削下一条皮拧一下的。有柠檬片配一颗樱桃的。七种里有三种允许用青柠代替，而这三种每一种都只属于一款酒。</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/lemons.png" alt="七种柠檬装饰以及用到它们的酒" loading="lazy"><figcaption>四十款酒里装饰物带柠檬的全部酒款，以目前的配方为准。</figcaption></figure>
+<p>这么一看，“青柠或柠檬”并不是柠檬的一种宽松说法。它本身就是一个独立的答案，属于莫斯科骡子、海风和大都会。我把它又摊到另外两款酒上，等于把备考的人必须记住的一条界线弄模糊了。</p>
+<p>顺便说一句，四十款里有十四款根本没有装饰物。这也是列表里的一个选项，而且很容易忘。</p>
+<h2>二十分值多少</h2>
+<p>说说在应用自己的评分规则里，一个装饰物值多少。杯子、调制方法和装饰物各占二十分，要么全得，要么不得。材料一共占四十分。材料对了但用量不对，得这项材料应得分数的一半，加了配方里没有的东西则扣五分。</p>
+<figure><img src="https://m1zz.github.io/notes/bartender-two-lemon-wedges/img/score.png" alt="在自由古巴上犯一个错要丢多少分" loading="lazy"><figcaption>用应用的评分规则在修正后的配方上算出来的。分值是应用自己定的，不是考官的。</figcaption></figure>
+<p>做自由古巴时忘了青柠汁，丢十三分。装饰物选错，丢二十分。图里所有的单项错误中，最贵的恰好是我自己弄错的那一个。</p>
+<p>拿八十分你照样能过。但这个应用全部的承诺就是替你核对答案，那它自己的答案最好先被核对过。</p>
+<h2>当清单看上去不对的时候</h2>
+<p>还有一处不同，我没有改。</p>
+<p>内格罗尼这一款，协会页面上写的调制方法是搅拌机法。搅拌机法意味着碎冰和机器。内格罗尼是金酒、味美思和金巴利，盛在加了冰的矮杯里，我的文件写的是兑和法，也就是直接倒进出品用的那只杯子。我认为对方那里是笔误，自己的就没动。</p>
+<p>全部照抄、不再动脑子，本来会更省事。可那样的话，我改掉了两个错误，又带回来第三个。再信得过的清单，也得读着用。</p>
+<p>我做的是把它记下来。配方文件的开头现在有一段简短的说明，写着我对照的是哪份清单，哪一天对照的，对照了哪些内容，还有我在内格罗尼上持不同意见以及原因。如果最后错的是我，下一个打开这个文件的人就知道该看哪里。那个人多半还是我。</p>
+<p>同一段说明里也写了我没拿什么。协会的页面上有照片和文字介绍，并要求不得转载。这两样我都没用。</p>
+<h2>告诉大家</h2>
+<p>第一个版本在 11 月 28 日上架 App Store，用的是我早就做好的那个构建版本，所以它是带着旧答案出去的。修正后的配方进了下一个版本，构建于 12 月 7 日。</p>
+<p>通常，更新说明讲的是有什么新东西。这次只有三行，三行讲的都是这件事。配方已经对照协会 2025 年的清单重新核对过。自由古巴的装饰物现在是柠檬角。长岛冰茶的也是。</p>
+<p>我点了这两款酒的名字，因为“若干修复”对谁都没用。如果你用旧答案练过这两款，你需要知道是哪两款。</p>
+<p>考试的配方也是会变的。一份对 2025 年来说正确的清单，只在更新的一份出来之前正确。应用的介绍页面上写了这一点，并提醒你在考试前去查主办考试的机构发布的最新配方。比起让你只信我的话，我更愿意把你送到那里去。</p>
+<h2>四十款酒，免费</h2>
+<p><a href="https://m1zz.github.io/BartenderPractice/en/?ct=blog-zh">Bartender Practice</a> 是免费的，四十个配方全都在内，也不用注册账号。你不一定非得要考试。拿它来看看自己对玛格丽特到底了解多少也不错，就从它该用哪种杯子开始。</p>
+<p>要是抽到自由古巴，记得是柠檬。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

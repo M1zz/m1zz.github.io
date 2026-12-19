@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/">
+<title>Wi-Fiを確かめるコードが、Wi-Fiを切っていた</title>
+<meta name="description" content="本当にネットワークにつながったかを確かめる手順をアプリに足しました。その手順は5秒であきらめ、ちゃんと動いていた接続を取り消していました。">
+<link rel="canonical" href="https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wi-Fiを確かめるコードが、Wi-Fiを切っていた">
+<meta property="og:description" content="本当にネットワークにつながったかを確かめる手順をアプリに足しました。その手順は5秒であきらめ、ちゃんと動いていた接続を取り消していました。">
+<meta property="og:url" content="https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/WifiSnap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Wi-Fiを確かめるコードが、Wi-Fiを切っていた", "description": "本当にネットワークにつながったかを確かめる手順をアプリに足しました。その手順は5秒であきらめ、ちゃんと動いていた接続を取り消していました。", "datePublished": "2027-01-11", "dateModified": "2027-01-11", "inLanguage": "ja", "mainEntityOfPage": "https://m1zz.github.io/notes/ja/myfi-the-check-that-cut-the-wifi/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/WifiSnap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "MyFi", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6793472383"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ja/">Leeo</a> · <a href="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/myfi-the-check-that-cut-the-wifi/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/zh/myfi-the-check-that-cut-the-wifi/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/myfi-the-check-that-cut-the-wifi/" hreflang="es">Español</a></nav>
+<article>
+<h1>Wi-Fiを確かめるコードが、Wi-Fiを切っていた</h1>
+<p class="meta">文 Leeo · <time datetime="2027-01-11">2027年1月11日</time></p>
+<p>カフェのWi-Fiの名前とパスワードを入力します。どちらも合っています。スマホがつながり始めます。使っているアプリは、うまくいったかどうかを見張っています。5秒たっても証拠が見えないので、アプリは入力のどこかが間違っていたのだと判断します。ネットワークを削除し、スマホは接続が切れ、画面にはWi-Fiが見つかりませんでしたというメッセージが出ます。</p>
+<p>この夏の4日間、私のアプリはそうなっていました。そして壊したのは、もっと慎重になるようにと私が足した部分でした。</p>
+<p>私は<a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-ja">MyFi</a>を作っています。壁に貼ってあるWi-Fiの案内を撮ると、名前とパスワードを読み取って、スマホをそのネットワークにつなぎます。知っているネットワークをQRコードにすることもでき、次の人は何も入力せずに済みます。つなぐことがこのアプリのすべてなので、バグがあるにはきまりの悪い場所です。もっともな一歩を重ねてどうやってそこに行き着いたのかを書きます。</p>
+<h2>「はい」は「はい」ではない</h2>
+<p>iPhoneのアプリは、自分ではネットワークにつなげません。名前とパスワードをiOSに渡すと、iOSがユーザーに許可を求め、それからアプリに返事をします。</p>
+<p>7月20日の最初のバージョンは、その返事を額面どおりに受け取っていました。iOSがエラーなしで戻ってくれば、アプリは「接続しました」と言って先へ進みます。</p>
+<p>問題は、その返事が何を指しているかです。意味しているのは、iOSが設定を受け取ったということです。スマホがそのネットワークにつながったという意味ではありません。存在しないネットワークの名前を渡しても、エラーは返ってきません。スマホは黙って何もしないだけです。</p>
+<p>写真から名前を読み取るアプリにとって、これはよくある話です。カメラが1文字読み違え、アプリは誰も持っていないネットワークを頼み、iOSは何も言わず、アプリは間違った名前を成功として保存します。</p>
+<h2>だから確認を足した</h2>
+<p>7月30日にそこを直しました。iOSが「はい」と言ったあと、アプリはもうひとつ質問します。いまこのスマホはどのネットワークにつながっているのか。名前が一致すれば成功です。一致しなければ1秒待ってもう一度尋ね、それを5秒間続けます。</p>
+<p>時間切れになると後片づけをします。存在しないネットワークが設定にずっと残っていてはいけないので、アプリはたったいま追加したものを削除し、そのWi-Fiは見つかりませんでしたと伝えます。</p>
+<p>計画として読むかぎり、文句のつけにくい内容です。でたらめな名前が成功として保存されることはなくなりました。もう一方のドアも閉めて、写真から読み取ったものは接続が本当に通るまで保存しないようにしました。</p>
+<p>考えていなかったのは、沈黙が何を意味するかでした。</p>
+<h2>5秒間の沈黙</h2>
+<p>ネットワークにつながるには少し時間がかかります。スマホはルーターを見つけ、パスワードを確かめ合い、アドレスをもらわなければなりません。5秒を超えることはよくあります。そのあいだ、「どのネットワークにつながっていますか」という質問には答えがありません。iOSは何も返しません。</p>
+<p>私の確認は、何もないことを「いいえ」として扱っていました。</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/race.gif" alt="同じ接続を古いルールと新しいルールで並べたところ" loading="lazy"><figcaption>アプリが実際に使った2つの制限時間をもとにした説明用の図です。接続はまったく同じで、違うのは待つ長さだけです。</figcaption></figure>
+<p>そのため、遅いけれどまったく問題のない接続はこうなりました。iOSが設定を受け取ります。アプリが尋ね、何も返ってこず、もう一度尋ねます。5秒であきらめて設定を削除しますが、設定を削除するとスマホの接続も切れます。そのうえで、入力した名前のせいにします。</p>
+<p>2つのバージョンのうち、悪いのはこちらでした。最初のバージョンはうそをつきましたが、Wi-Fiには手を出しませんでした。</p>
+<h2>2つだった答えを3つに</h2>
+<p>修正が入ったのは8月3日の夜遅くです。一部は地味な内容で、10秒待つことと、もう少しこまめに尋ねることです。</p>
+<p>大事だったのは、確認が3つ目のことを言えるようにした点です。それまで答えは、つながった、つながっていない、の2つで、はっきりしないものはすべて2つ目に流し込まれていました。いまは「わからない」もあります。わからないとき、アプリは設定をそのままにしておきます。</p>
+<p>めったにない場合の話に聞こえます。そうではないのは、iPhoneにある決まりのためです。いまつながっているネットワークの名前を読むには、アプリに位置情報の利用許可が必要です。それを断るもっともな理由がある人は大勢います。許可がなければ、私の2つ目の質問には決して答えが返ってきません。</p>
+<p>7月のバージョンには、そういう人たちのための近道がありました。確認を飛ばして、毎回「接続しました」と告げるのです。つまり、あの古いうそがまだ中に残っていました。8月のバージョンは、見ることを許されているただひとつのもの、スマホに使えるWi-Fiがあるかどうかを使います。10秒たってもなければ失敗です。あれば、それは新しいネットワークかもしれないし、元のネットワークかもしれません。だからアプリは知っていることだけを言います。接続の設定は済んでいて、確かめるには位置情報へのアクセスが必要です、と。</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/answers.png" alt="6つの状況と、3つのバージョンそれぞれの答え" loading="lazy"><figcaption>3つのバージョンのルールを小さなスクリプトに書き直し、6つの状況で動かしました。緑が正しい答えです。</figcaption></figure>
+<p>3行目を見てください。ここは解決していません。位置情報を許可していて、ルーターが10秒より長くかかる場合、いまのアプリもやはりあきらめて、やはりネットワークを削除します。私は線をもっとましな場所に動かしました。なくしたわけではありません。</p>
+<h2>正しい名前、間違ったつづり</h2>
+<p>確認を直したあとも、もっともな理由で失敗する接続がありました。名前が間違っていたのです。ただし、それを読んだ人が間違いだとは言わない程度に。</p>
+<p>ネットワーク名は大文字と小文字を区別します。<code>SK_WiFiGIGA1A2B</code>と<code>SK_WIFIGIGA1A2B</code>は、人には同じ案内に見え、スマホにとっては無関係な2つのネットワークです。そして大文字と小文字は、カメラがいちばんよく読み違えるところでもあります。大文字でも小文字でも同じ形をした文字が多いからです。</p>
+<p>iOSは近くにあるネットワークの一覧をアプリに渡してくれないので、正しいつづりを調べることはできませんでした。できるのは推測です。韓国のルーターには決まった名前がいくつかあるので、各ブランドが実際にどうつづっているかの小さなリストを書きました。最初の試みが失敗すると、アプリはそのブランドのつづりでもう一度試します。一度だけです。試すたびにシステムの許可ダイアログがまた出るからです。</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/spelling.png" alt="案内から読んだ2つの名前と、アプリが次に試すつづり" loading="lazy"><figcaption>8月のコードといまのコードに、作り物の名前を入れて実際に出た結果です。</figcaption></figure>
+<p>そのリスト自体も1か所間違っていました。gigaという語を、どこのものもGIGAと書いていたのです。大手通信会社のひとつKTは、これをGiGAとして発信していますが、案内にはGIGAと印刷されていることがよくあります。8月のバージョンにKTの案内を渡すと、直すところが見つからず、1回きりの再挑戦をすべて小文字の名前に使ってしまいました。これが片づいたのは11月3日です。</p>
+<p>同じアップデートで、アプリは自分が知らないことを認めるようにもなりました。接続が失敗したとき、iOSは名前とパスワードのどちらが悪かったのかを教えてくれません。そこでアプリは両方を見せます。タップして選べる別のつづりと、Oに対するゼロのように、読み違えたかもしれないパスワードの文字です。</p>
+<h2>もうきれいなものを掃除して</h2>
+<p>8月3日の修正は、同じ間違いをもうひとつ連れてきていました。それに気づくのに1週間かかりました。</p>
+<p>ほかの場所からコピーした文字列には、目に見えないものが紛れ込むことがあります。幅のないスペースなどです。まっすぐな引用符の代わりに曲がった引用符が入るような、そっくりな文字が紛れることもあります。そういう名前は画面では正しく見え、何も言わずに失敗します。そこで、名前とパスワードは使う前にすべてアプリに整えさせることにしました。</p>
+<p>そのあと、自分のテザリングを共有する機能に取りかかりました。iPhoneのテザリングの名前はたいていLeeo’s iPhoneのような形で、その中のアポストロフィは曲がったほうです。私の整える処理は、それをまっすぐなものに変えていました。</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/apostrophe.png" alt="整える前と後のテザリングの名前と、スマホが比べるバイト" loading="lazy"><figcaption>小さな箱がスマホの比べる値です。1文字違うだけで別のネットワークになります。</figcaption></figure>
+<p>その名前から作ったQRコードは問題なさそうに見え、存在しないネットワークを指していました。</p>
+<p>パスワードも同じでした。私がコードに残したメモには、パスワードから取り除くのは目に見えない文字だけ、ほかの文字はどれも意味を持つから、と書いてありました。その下のコードは、それでも全部の整形をしていました。パスワードに曲がった引用符が入っていて、それを正確に入力しても、アプリが書き換えてしまい、誰にも見当のつかない理由で失敗します。</p>
+<p>8月10日からは、QRコードのために自分で入力したものと、すべてのパスワードについては、目に見えない文字だけを取り除きます。あなたが入力したのなら、そのつもりで入力したのだとアプリは考えます。</p>
+<h2>自分のスマホが決してつながれないネットワーク</h2>
+<p>テザリングは別の問題も明るみに出しました。7月の時点で私は、接続できるまでは何も保存しないと決めていました。ごみを入れないための、まずまずのやり方に思えました。</p>
+<p>けれども、スマホは自分のテザリングにはつながれません。そのスマホ自身がテザリングの親機だからです。つまり、人に教えてと頼まれることがいちばん多そうなネットワークこそ、アプリがQRコードを決して作れないネットワークでした。来週予約している宿や、街の反対側にある店も同じです。名前もパスワードも知っている。ただ、そこにいないだけです。</p>
+<p>8月9日に、接続せずにコードを作る方法を足しました。翌日には、テザリングを特別扱いにしました。名前がスマホらしく見えるときは、大きなボタンがQRを作るボタンになり、接続ボタンは後ろに下がります。押しても失敗するしかないボタンだからです。ここでアプリは名前から推測しているだけなので、直すためのスイッチもあります。</p>
+<figure><img src="https://m1zz.github.io/notes/myfi-the-check-that-cut-the-wifi/img/app.png" alt="いまのMyFi。案内を読み取り、QRコードを表示し、保存した一覧を見せる" loading="lazy"><figcaption>いまのアプリに、サンプルのネットワークを入れたものです。一覧のテザリングには専用のラベルがつきます。</figcaption></figure>
+<h2>いま気をつけて見ること</h2>
+<p>これらはどれも安全装置でした。確認も、整形も、保存についてのルールも、間違った名前や間違ったパスワードから使う人を守るために入れたものです。そしてそのどれもが、確信が持てないとき、間違っているのは使う人のほうだという前提で動いていました。</p>
+<p>いま、あのファイルの先頭にはメモがあります。iOSが設定を受け取ったからといってスマホがつながったことにはならず、はっきりしない結果をアプリが早々と失敗扱いにすると、問題のなかった接続を切ってしまう、と書いてあります。5秒のバージョンは、読んでもおかしなところが何も見当たりませんでした。だからこの警告は、書いて残しておく必要があります。</p>
+<p><a href="https://m1zz.github.io/WifiSnap/en/?ct=blog-ja">MyFiは無料でダウンロードできます</a>。案内の読み取り、接続、QRコードの作成は、最初の20個のネットワークまで無料です。遅いルーターで試すときは、10まで数えてください。</p>
+</article>
+<footer><p>韓国でひとりでiOSアプリを作り、デベロッパーアカデミーでメンターをしています。暮らしの中で使う小さなアプリを作りながら、その過程を書き残しています。 <a href="/notes/ja/">ほかの記事</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>
