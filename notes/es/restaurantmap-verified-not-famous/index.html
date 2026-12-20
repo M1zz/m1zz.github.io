@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/restaurantmap-verified-not-famous/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/restaurantmap-verified-not-famous/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/restaurantmap-verified-not-famous/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/">
+<title>Cada frase necesita una cita</title>
+<meta name="description" content="Mi app de restaurantes empezó a describir sitios famosos. Entonces comparé cada frase con sus fuentes, y en Macao ocho de doce decían algo que nadie había dicho.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/restaurantmap-verified-not-famous/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cada frase necesita una cita">
+<meta property="og:description" content="Mi app de restaurantes empezó a describir sitios famosos. Entonces comparé cada frase con sus fuentes, y en Macao ocho de doce decían algo que nadie había dicho.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/restaurantmap-verified-not-famous/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/RestaurantMap/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Cada frase necesita una cita", "description": "Mi app de restaurantes empezó a describir sitios famosos. Entonces comparé cada frase con sus fuentes, y en Macao ocho de doce decían algo que nadie había dicho.", "datePublished": "2027-05-01", "dateModified": "2027-05-01", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/restaurantmap-verified-not-famous/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RestaurantMap/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Insaeng Matjip", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755934548"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/restaurantmap-verified-not-famous/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/restaurantmap-verified-not-famous/" hreflang="ja">日本語</a></nav>
+<article>
+<h1>Cada frase necesita una cita</h1>
+<p class="meta">Por Leeo · <time datetime="2027-05-01">1 de mayo de 2027</time></p>
+<p>Kau Kee es un local de falda de ternera en Central, Hong Kong. Su plato más conocido es la falda en un caldo claro, con hierbas medicinales chinas. La tarde del 4 de diciembre, la descripción de Kau Kee que mi app estaba a punto de mostrar decía que el caldo era intenso y oscuro de soja, con notas cálidas de especias, y que debajo había fideos elásticos.</p>
+<p>Se leía bien. Sonaba a alguien que había estado allí. Ninguna de las páginas que citaba como fuentes decía nada de eso.</p>
+<p>Hago <a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-es">Insaeng Matjip</a>, un mapa y diario de los restaurantes en los que has estado. Guardas un sitio, registras cada visita y la app va aprendiendo poco a poco tus gustos. Esto trata de una función que añadí en diciembre y que te habla de restaurantes a los que todavía no has ido, y de lo que hizo falta para que pudiera fiarme de una sola de sus frases.</p>
+<h2>Un mapa de tu gusto</h2>
+<p>La app coloca cada visita en dos escalas. Una es lo contundente que era la comida, la otra es cuánto picante y cuánta sal tenía. Tus visitas forman un punto en ese mapa, y ese punto es «tu gusto».</p>
+<p>El 2 de diciembre, a las seis y veinte de la mañana, añadí cincuenta restaurantes conocidos de Seúl al mismo mapa. Cada uno tenía unas cuantas frases sobre a qué sabe la comida, una posición en las dos escalas y entre dos y cuatro enlaces a las páginas en que se basaban las frases. La idea era simple. Si tu punto está cerca del suyo, puede que te gusten.</p>
+<p>A las ocho de esa misma mañana había 138 sitios, en Seúl, Busan, Tokio y 48 ciudades del extranjero, en los 24 idiomas de la app.</p>
+<p>Esa velocidad da una pista de cómo se hizo. No leí yo mismo cientos de reseñas. Un modelo de IA se encargó de leer y de escribir, siguiendo una guía que tenía en el proyecto. Lee varias reseñas públicas, decía la guía, y escribe solo el sabor con tus propias palabras. No copies frases, no incluyas valoraciones ni nombres de quienes reseñan.</p>
+<p>La guía pedía fuentes. No preguntaba en qué se apoyaba cada frase.</p>
+<h2>Veintidós minutos</h2>
+<p>A las 21:16 de esa noche entraron nueve sitios de Hong Kong y doce de Macao. Con ellos llegó un cambio en la forma de publicar el trabajo. A partir de entonces, cada ciudad iría directa a los datos de la app sin que yo la revisara, así que la guía decía que las reglas tenían que ser estrictas.</p>
+<p>Lo que pasó en los siguientes veintitrés minutos está en el historial del proyecto, minuto a minuto.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/img/evening.gif" alt="Cronología de la noche del 4 de diciembre, una regla tras otra" loading="lazy"><figcaption>Horas de los commits de esa noche, hora de Corea. El azul es una regla nueva, el rojo es algo retirado.</figcaption></figure>
+<p>Tres minutos después entró la primera regla nueva. Un sitio tenía que llevar abierto más de diez años, o haber sido valorado por una guía seria año tras año. Las publicaciones patrocinadas y las listas de pago dejaron de contar como fuentes. Dos minutos después llegó una regla sobre la velocidad: comprobar un sitio cada vez y, si no puedes leer una fuente, dejar el sitio para más tarde.</p>
+<p>A las 21:28 una tarea automática publicó quince sitios de Taipéi. Dieciséis segundos después los retiró, porque la guía había cambiado bajo sus pies. La nota de esa retirada enumera lo que estaba mal. La mayoría de sus fuentes eran blogs personales de viajes y artículos de listas. Muchos años de fundación no estaban confirmados. Un sitio abrió en 2020, otro era una sucursal de una cadena.</p>
+<p>Luego, dos reglas más. Busca primero certificados oficiales para locales antiguos, que no se pueden comprar. Y todos los sitios tienen que estar abiertos ahora, confirmado con algo fechado en los últimos doce meses.</p>
+<p>A las 21:38 Macao pasó de doce sitios a dos.</p>
+<h2>Qué estaba mal en Macao</h2>
+<p>Las descripciones de Macao se habían vuelto a comprobar, frase por frase, con las páginas que citaban. Parte de lo que salió era corriente, como una dirección de antes de una mudanza, o un local que había cambiado de manos. La mayor parte era otra cosa.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/img/macau.png" alt="Los doce sitios de Macao, coloreados según lo que encontró la comprobación" loading="lazy"><figcaption>Del archivo de comprobación del proyecto. Se quedaron dos. Se fueron diez, ocho de ellos por escribir cosas que ninguna fuente decía.</figcaption></figure>
+<p>Ocho de los doce tenían descripciones del sabor con detalles que no estaban en ninguna fuente. No eran disparates. Ese era el problema. El pollo de Restaurante Litoral venía en «una salsa espesa de leche de coco, ajo, mantequilla y pimentón». La página de Michelin describe un pollo a la africana con coco y cebolla caramelizada. La mantequilla, el ajo y el pimentón son lo que esa salsa podría llevar, dentro de lo razonable. Nadie dijo que los llevara.</p>
+<p>Castiço figuraba por su arroz con pato. Su página de Michelin no menciona en absoluto el arroz con pato. Los platos que nombra son un guiso de cerdo con almejas y buñuelos de bacalao. Tres sitios tenían el nombre chino mal por un carácter.</p>
+<p>Era siempre el mismo patrón. Cuando una fuente daba poco, el hueco se llenaba con lo que suele ser un plato como ese. Kau Kee es el caso más claro. Sus dos fuentes eran un artículo de lista y una página de listado de Michelin que da nombres y ninguna descripción. En ninguna de las dos había nada sobre el caldo, así que el caldo acabó descrito igualmente, como suele serlo el de los fideos con ternera.</p>
+<p>Un minuto después se fueron también ocho de los nueve sitios de Hong Kong. Uno más se fue de Seúl, una tienda de bagels que abrió en 2021. Era famosa, pero no llevaba mucho tiempo siéndolo.</p>
+<h2>Un libro de registro</h2>
+<p>El arreglo de esa noche fue a un segundo archivo por ciudad, uno que la app nunca ve. Lo llamo el libro de registro.</p>
+<p>Para cada sitio, el libro guarda un enlace y una cita corta por cada afirmación: que lleva mucho tiempo, que está abierto ahora, su dirección, su plato estrella. Y para la descripción, una cita por frase, en orden, tomada palabra por palabra de una página de la lista de fuentes de ese sitio, cuarenta palabras como mucho.</p>
+<p>Ahora un script de comprobación rechaza cualquier ciudad en la que una frase no tenga cita. La guía expone la regla de escritura con claridad. Si la fuente solo dice que la textura es suave, escribe «suave» y para ahí. No añadas métodos de cocción, ingredientes ni temperaturas por sentido común. Si no hay suficiente para dos frases, el sitio no entra.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/img/kau-kee.png" alt="La descripción de Kau Kee el 4 de diciembre y hoy, con las citas de hoy" loading="lazy"><figcaption>Kau Kee volvió más adelante con una descripción nueva. Cada frase se apoya en la cita que tiene debajo.</figcaption></figure>
+<p>El libro tiene también una lista de sitios que se estudiaron y se dejaron fuera, con un motivo para cada uno, para que nadie los investigue dos veces. Esas listas resultaron ser la parte más interesante del proyecto.</p>
+<p>Cantón terminó la mañana siguiente sin nada dentro. Se habían estudiado catorce sitios. Uno, un local de arroz en cazuela de barro con más de treinta años, tenía la historia y estaba confirmado como abierto. Una ciudad necesitaba al menos tres sitios así de seguros, y ese estaba solo. Jeonju, que los coreanos consideran la ciudad de la comida del país, tiene un sitio en la app y diecinueve en su lista de descartados. Uno de esos diecinueve abrió en 1952 y tiene el certificado oficial para locales de larga trayectoria. Nadie pudo encontrar una reseña, fuera de un anuncio, que dijera a qué sabe su comida.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/img/cities.png" alt="Sitios en la app y sitios anotados como descartados, en ocho ciudades" loading="lazy"><figcaption>De los archivos de ciudades y los libros de registro de hoy.</figcaption></figure>
+<h2>Una cita puede hablar de otro</h2>
+<p>Durante la noche, seis tandas de investigación recorrieron ciudades en paralelo. A las diez de la mañana siguiente había 572 sitios. Todos tenían su libro de registro.</p>
+<p>El 7 de diciembre se eligieron dieciocho y se compararon uno a uno con sus fuentes. El libro había hecho imposible un tipo de error y había dejado otro abierto de par en par.</p>
+<p>Una pizzería de Nápoles tenía una cita para cada frase. Una de las citas era una frase sobre la pizza napolitana en general, no sobre esa pizzería. Su plato estrella era uno que la fuente mencionaba por el precio. Y sus dos fuentes, que contaban como dos, pertenecían al mismo grupo de medios.</p>
+<p>El script puede comprobar que una cita existe, que es corta y que su enlace está en la lista de fuentes. No puede leer la cita y decidir si sostiene la frase. Eso todavía hay que hacerlo leyendo.</p>
+<p>Así que las reglas sobre las fuentes se endurecieron. Algunos sitios web parecen independientes pero aceptan solicitudes o pagos de los restaurantes, y esos quedaron bloqueados por su nombre. Las páginas de opiniones de usuarios dejaron de contar como reseña. Dos medios de la misma empresa pasaron a ser uno. Las reglas nuevas atraparon 174 sitios. Para 141 de ellos se encontraron fuentes mejores. Se borraron seis frases porque nada podía sostenerlas, y se quitaron 29 sitios. Esa misma tarde ya se había quitado un sitio de Nápoles, así que la lista pasó de 571 a 542.</p>
+<h2>De famosos a verificados</h2>
+<p>El 8 de diciembre le cambié el nombre a la función. Había sido «restaurantes famosos». Que fueran famosos nunca fue algo que yo pudiera avalar. Ni siquiera podía comprobarlo. Lo que sí podía comprobar era más estrecho, y la app dice ahora exactamente eso debajo de las fuentes de cada sitio:</p>
+<blockquote><p>Solo elegimos sitios con una larga trayectoria, al menos dos reseñas independientes que no sean publicidad y las puertas abiertas hoy. Las notas de sabor se reescriben usando solo lo que dicen esas reseñas.</p></blockquote>
+<p>Esa misma mañana volví a endurecer las reglas. En el extranjero, un sitio cuyo sabor se apoyara en un solo medio quedaba fuera, aunque ese medio fuera bueno. La web del propio local dejó de contar como prueba de a qué sabe su comida. En Corea permití una excepción. Un local con el certificado oficial de larga trayectoria necesita una sola descripción independiente, porque el certificado ya demuestra los años.</p>
+<p>Eso quitó otros 51. La lista pasó de 599 a 548.</p>
+<figure><img src="https://m1zz.github.io/notes/restaurantmap-verified-not-famous/img/count.png" alt="Número de sitios en la lista del 2 al 18 de diciembre" loading="lazy"><figcaption>Contado en los archivos de datos con cada cambio. No se ha movido desde el 8 de diciembre.</figcaption></figure>
+<p>Los sitios de la primera mañana de todas pasaron por las mismas comprobaciones, ya que se habían escrito antes de que existiera ningún libro de registro. De aquellos 138, 52 ya no están en la app.</p>
+<h2>Qué dice ahora</h2>
+<p>Hoy hay 548 sitios en 102 ciudades. Cada uno tiene una descripción corta en todos los idiomas, el plato por el que se lo conoce, su lugar en las dos escalas de sabor y enlaces a las páginas que hay detrás. Las listas de descartados reúnen 797 sitios de esas mismas ciudades, más de los que muestra la app.</p>
+<p>El script de comprobación sigue ejecutándose con cada cambio. No pasa un sitio con poca confianza y menos de dos fuentes distintas para su sabor. Tampoco uno cuya prueba de que «está abierto ahora» sea más de un año anterior a la fecha de la investigación. Nada de eso hace que las descripciones sean ciertas por sí solo. Hace que cada frase señale las palabras de las que salió, para que, cuando una esté mal, cualquiera pueda averiguar por qué.</p>
+<p>Tres de los sitios de Macao que quité esa noche han vuelto. El plato estrella de Castiço es ahora el guiso de cerdo con almejas. Y si vas a Kau Kee, la app te dirá que el caldo es claro y lleva hierbas.</p>
+<p><a href="https://m1zz.github.io/RestaurantMap/en/?ct=blog-es">Insaeng Matjip es gratis</a> para tus primeros 30 restaurantes, y puedes consultar los sitios verificados y sus fuentes sin pagar. Cada sitio tiene un botón que dice que la información está mal. Si una frase te suena mal, ese es el que hay que tocar.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

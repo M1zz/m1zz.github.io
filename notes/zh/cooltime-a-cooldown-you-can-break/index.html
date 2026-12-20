@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<title>一个可以打破的冷却时间</title>
+<meta name="description" content="我把游戏里的冷却计时器用在了外卖和购物上。游戏可以把按钮锁住，我的应用锁不住，所以它改成打分，而这个分数有个盲区。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="一个可以打破的冷却时间">
+<meta property="og:description" content="我把游戏里的冷却计时器用在了外卖和购物上。游戏可以把按钮锁住，我的应用锁不住，所以它改成打分，而这个分数有个盲区。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "一个可以打破的冷却时间", "description": "我把游戏里的冷却计时器用在了外卖和购物上。游戏可以把按钮锁住，我的应用锁不住，所以它改成打分，而这个分数有个盲区。", "datePublished": "2027-05-04", "dateModified": "2027-05-04", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/" hreflang="es">Español</a></nav>
+<article>
+<h1>一个可以打破的冷却时间</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-05-04">2027年5月4日</time></p>
+<p>在游戏里，你扔出一个火球，它的图标就暗了下去。一道阴影像表针一样绕着它扫一圈。扫完之前，你把按钮敲烂也没用，什么都放不出来。</p>
+<p>现在把这一套搬到炸鸡上试试。你是周五点的，今天是周日。外卖应用就在手边，巴不得为你效劳。没有哪个图标是暗的。</p>
+<p><a href="https://m1zz.github.io/CoolTime/en/?ct=blog-zh">CoolTime</a> 就是我想把那道阴影画到真实事物上的一次尝试。你添加一样会花钱的东西，设定两次之间要隔多久，用过之后按下 Use（使用）。圆圈会暗下去，再慢慢填满。2025 年 12 月 2 日的第一个版本自带一组建议：外卖每三天一次，咖啡馆每两天一次，衣服每两周一次，电子产品每六个月一次。欢迎页上说得很直白：就像游戏里的技能冷却。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/sweep.gif" alt="一个画着披萨的圆盘，使用后变暗，用三天填满，并在第二天被打破" loading="lazy"><figcaption>把外卖设为三天时应用规则的示意图。在第二天打破，三天就得从头再来。</figcaption></figure>
+<h2>不变灰的按钮</h2>
+<p>有一处我没法照搬游戏。火球归游戏管，你的晚饭却不归我管。就算我的应用在周日不让你按 Use，炸鸡照样会送到，只是应用不知道罢了。</p>
+<p>所以，冷却中的项目，按钮并不会被禁用。它是橙色的，带一道闪电，上面写着 Break（打破）。按下去会弹出一个面板，显示剩余时间和一句警告：现在使用会降低你的遵守率。有一栏问你为什么，可以留空，还有一栏填实际花了多少钱。然后你按下 Break cooldown（打破冷却），应用就把它记下来。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/break.png" alt="带有橙色 Break 按钮的主屏幕，以及按下后弹出的面板" loading="lazy"><figcaption>当前版本的截图，里面是示例数据。金额单位是韩元。</figcaption></figure>
+<p>这时会发生两件事。这次使用会被标记为打破，永远留着。等待也从零重新开始。如果三天你已经熬过了两天，那现在离可用不是还差一天，而是三天。</p>
+<p>这个面板一年来几乎没变过。第一个版本里，警告上还有一个标题“On cooldown!”（冷却中），就在剩余时间的正下方。11 月 29 日，我把应用从头到尾过了一遍，删掉说了两遍的东西，这个标题就去掉了。11 月我把应用分成免费和付费两部分时，这句警告连同备注和花费一起留在了免费那一边。</p>
+<p>应该说，这里有条路可以绕过去。长按一个冷却中的项目，菜单里会出现 Reset cooldown（重置冷却）。项目立刻恢复可用，没有面板，没有提问，也不留记号。不小心按了 Use 的时候，它很有用。它同时也是一道后门，而且从第一个版本起就在那里。</p>
+<h2>分数看得见什么</h2>
+<p>既然应用拦不住你，游戏里灰色按钮干的活，就得由遵守率来干。算法很短。用使用次数减去打破的次数，再除以使用次数。</p>
+<p>下面有三个人，规则相同，都是外卖每三天一次，过的都是一个 30 天的月份。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/rate.png" alt="三行订单分布在三十天里，遵守率分别是百分之 100、50 和 91" loading="lazy"><figcaption>用应用自己的公式算出来的。这三个人是虚构的。</figcaption></figure>
+<p>第一个人每隔三天准时下单。十单，250,000 韩元，遵守率是完美的 100%。</p>
+<p>第二个人第一天下单，两天后没忍住，然后这个月剩下的日子再也没点。两单，50,000 韩元。他的遵守率是 50%，接下来将近四周什么都不点，它也一直是 50%。</p>
+<p>第三个人和第二个人在同一天没忍住，之后继续每三天点一次。十一单，三个人里最多。最后的遵守率是 91%。</p>
+<p>遵守率只看使用，所以只有在你用了什么的时候才会动。不下单在里面留不下任何痕迹。如果你失手过一次，想让数字回升，唯一的办法就是按时再买一次。放在游戏里这说得通，因为火球本来就是要扔的，冷却只是帮你控制节奏。可在这里，清单上的很多东西，永远不按那个按钮才是最好的结果。</p>
+<h2>数一数没发生的事</h2>
+<p>旁边还有第二个数字，本月预计节省，这个数字确实想把你没下的单算进去。它同样从第一个版本起就有，除了加过一道防止金额大得离谱的保护，公式没有变过。</p>
+<p>它先算出按规则 30 天里可以用几次。外卖是十次。再减去你这个月已经用掉的次数，再多减一，把剩下的乘以价格。</p>
+<p>在每月 1 号试一下。你什么都还没做。十减零减一等于九，乘以 25,000 韩元。应用说你已经省了 225,000 韩元。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/savings.png" alt="预计节省在 1 号从 225,000 韩元起步，对守规则的人来说一路降到零" loading="lazy"><figcaption>用同一个公式算上面三个人中的两个。下方是每个建议项目在本月一次都没用之前显示的金额。</figcaption></figure>
+<p>从那以后，每下一单就扣掉 25,000，直到扣光为止，守规则的那些单也不例外。拿到完美 100% 的那个人，月底是零。欢迎页承诺，每守住一次冷却，应用都会显示你省了多少。而你每按时用一次，这个数字做的事情是往下掉。</p>
+<p>间隔长的东西它也看不见。一个月只允许一次的项目，算下来是一减零减一，所以永远是零。六个月一次的电子产品，500,000 韩元，是购物清单里没忍住时代价最高的一项，却永远加不上一分钱。6,000 韩元的咖啡，每个月开局就是 84,000。</p>
+<p>问题出在它拿什么跟你比。它是拿你自己的规则允许的上限来衡量你。要知道你省了多少，它得知道你在定规则之前多久点一次，而应用从来不问。</p>
+<p>它标明了是“预计”，第二个人在这里也确实得到了一些肯定，175,000 韩元。但关于谁这个月过得好，两个数字意见不一。遵守率选第一个人。节省额选第二个人。</p>
+<p>而我还在不断给它们腾地方。在 11 月 29 日的同一次清理里，我把主屏幕顶部的可用项目数和冷却中项目数拿掉了，因为下面的列表已经能看出来。顶上剩下的就是遵守率和节省额。一天后，我在节省金额下面加了一个链接，把它交给我的另一个应用 Toesagak，让它显示你能提前多久辞职。</p>
+<h2>在掏出手机之前</h2>
+<p>有一个地方，两个数字都插不上话。那就是你什么都还没按、只想知道自己是不是还在等的那一刻。</p>
+<p>问手机的尴尬之处在于，商店也在手机里。11 月，我在 Apple Watch 应用的最上面写了这么一句：把手机掏出来，购物应用就又一次到了手边。手表的用处，是在手腕上看到答案，然后就此打住。</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/watch.png" alt="手表应用显示冷却列表，以及外卖还剩 1 天 20 小时的圆环" loading="lazy"><figcaption>手表应用。它显示哪些在冷却，哪些可以用了。</figcaption></figure>
+<p>它显示列表、圆环和剩余时间。如果你太早按下 Log a Use（记录一次使用），它会问一次：还在冷却中，仍然要记录吗？一个按钮是 Log It（记录），另一个是 I'll Wait（我再等等）。Siri 会把同一个问题的答案说给你听，如果你告诉它你提前用了，它也会这样反问一句。</p>
+<p>I'll Wait 什么也不做。问题关掉，圆环继续走。它在哪里都不计数，所以我的两个数字永远不会知道你按过它。</p>
+<p>整个应用就是为这一下而存在的，而眼下它没有留下任何记录。</p>
+<p>在 <a href="https://m1zz.github.io/CoolTime/en/?ct=blog-zh">CoolTime</a> 里，你可以免费给五样东西设冷却，警告和手表应用也包含在内。圆圈显示的剩余时间是准的。节省金额请打个折扣来看，尤其是每月 1 号。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

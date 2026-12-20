@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<title>깰 수 있는 쿨타임</title>
+<meta name="description" content="게임의 쿨타임을 배달 음식과 쇼핑에 걸었습니다. 게임은 단추를 잠글 수 있지만 앱은 그럴 수 없어 점수를 매깁니다. 그런데 그 점수가 못 보는 것이 있습니다.">
+<link rel="canonical" href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="깰 수 있는 쿨타임">
+<meta property="og:description" content="게임의 쿨타임을 배달 음식과 쇼핑에 걸었습니다. 게임은 단추를 잠글 수 있지만 앱은 그럴 수 없어 점수를 매깁니다. 그런데 그 점수가 못 보는 것이 있습니다.">
+<meta property="og:url" content="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "깰 수 있는 쿨타임", "description": "게임의 쿨타임을 배달 음식과 쇼핑에 걸었습니다. 게임은 단추를 잠글 수 있지만 앱은 그럴 수 없어 점수를 매깁니다. 그런데 그 점수가 못 보는 것이 있습니다.", "datePublished": "2027-05-04", "dateModified": "2027-05-04", "inLanguage": "ko", "mainEntityOfPage": "https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/ko/">Leeo</a> · <a href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/" hreflang="es">Español</a></nav>
+<article>
+<h1>깰 수 있는 쿨타임</h1>
+<p class="meta">글 Leeo · <time datetime="2027-05-04">2027년 5월 4일</time></p>
+<p>게임에서 불덩이를 던지면 아이콘이 어두워집니다. 그림자가 시곗바늘처럼 한 바퀴 돌고, 다 돌기 전에는 단추를 아무리 두드려도 아무것도 나가지 않습니다.</p>
+<p>치킨은 다릅니다. 금요일에 시켜 먹었고 오늘은 일요일입니다. 배달 앱은 늘 있던 자리에 있고 언제든 주문을 받아 줍니다. 어두워진 아이콘은 없습니다.</p>
+<p><a href="https://m1zz.github.io/CoolTime/ko/?ct=blog-ko">쿨타임</a>은 그 그림자를 실제 물건에 씌워 보려는 앱입니다. 돈을 쓰는 일을 하나 적고, 한 번 쓰면 얼마나 기다릴지 정하고, 쓰고 나서 '사용'을 누릅니다. 원이 어두워졌다가 천천히 다시 찹니다. 2025년 12월 2일의 첫 버전에는 추천 목록이 들어 있었습니다. 배달은 3일에 한 번, 카페는 이틀에 한 번, 옷은 2주에 한 번, 전자기기는 6개월에 한 번. 첫 소개 화면에도 "게임의 스킬 쿨타임처럼"이라고 적혀 있었습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/ko/sweep.gif" alt="피자가 그려진 다이얼이 쓰면 어두워지고 사흘 동안 차오르다가 이틀째에 깨지는 그림" loading="lazy"><figcaption>배달을 3일로 둔 앱의 규칙을 옮긴 그림입니다. 이틀째에 깨면 3일이 처음부터 다시 시작됩니다.</figcaption></figure>
+<h2>회색이 아닌 단추</h2>
+<p>게임을 그대로 따라 할 수 없는 곳이 하나 있습니다. 불덩이는 게임의 것이지만 저녁밥은 앱의 것이 아닙니다. 일요일에 '사용'을 못 누르게 막아도 치킨은 옵니다. 앱만 그 사실을 모르게 됩니다.</p>
+<p>그래서 쿨타임 중인 아이템의 단추는 꺼져 있지 않습니다. 번개가 그려진 주황색 단추에 '깨기'라고 적혀 있습니다. 누르면 시트가 올라와 남은 시간과 함께 경고를 한 줄 보여 줍니다. 지금 사용하면 준수율이 낮아진다는 말입니다. 왜 쓰는지 묻는 칸은 비워 두어도 되고, 실제로 든 돈을 적는 칸도 있습니다. '쿨타임 깨기'를 누르면 앱은 그대로 기록합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/ko/break.png" alt="주황색 깨기 단추가 있는 홈 화면과, 누르면 올라오는 시트" loading="lazy"><figcaption>지금 버전의 화면이고 내용은 예시입니다.</figcaption></figure>
+<p>이때 두 가지가 일어납니다. 그 사용은 깬 것으로 남습니다. 그리고 기다림이 처음부터 다시 시작됩니다. 사흘 중 이틀을 기다렸다면 이제 하루가 아니라 사흘이 남습니다.</p>
+<p>이 시트는 1년 동안 거의 바뀌지 않았습니다. 첫 버전에는 경고 위에 "쿨타임 중입니다!"라는 제목이 하나 더 있었는데, 바로 위에 남은 시간이 이미 나와 있었습니다. 11월 29일에 한 화면에서 두 번 하는 말을 걷어내면서 그 제목도 뺐습니다. 11월에 무료와 유료를 나눌 때 이 경고는 메모, 비용 칸과 함께 무료 쪽에 두었습니다.</p>
+<p>돌아가는 길도 있습니다. 쿨타임 중인 아이템을 길게 누르면 '쿨타임 리셋'이 나옵니다. 누르면 바로 쓸 수 있는 상태가 되고, 시트도 질문도 기록도 없습니다. '사용'을 잘못 눌렀을 때 쓸모 있지만 뒷문이기도 합니다. 첫 버전부터 있었습니다.</p>
+<h2>점수가 볼 수 있는 것</h2>
+<p>앱이 막을 수 없으니, 게임의 회색 단추가 하던 일을 준수율이 해야 합니다. 계산은 짧습니다. 쓴 횟수에서 깬 횟수를 빼고, 쓴 횟수로 나눕니다.</p>
+<p>배달 3일이라는 같은 규칙으로 30일을 보낸 세 사람이 있다고 하겠습니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/ko/rate.png" alt="30일 동안의 주문을 세 줄로 놓은 그림. 준수율은 100, 50, 91퍼센트" loading="lazy"><figcaption>앱의 계산식 그대로 셌습니다. 세 사람은 지어낸 예입니다.</figcaption></figure>
+<p>첫째는 정확히 사흘마다 시킵니다. 열 번, 25만 원, 준수율 100%입니다.</p>
+<p>둘째는 첫날 시키고 이틀 뒤에 못 참고 한 번 더 시킨 다음, 남은 한 달 동안 시키지 않습니다. 두 번, 5만 원입니다. 준수율은 50%이고, 4주 가까이 아무것도 안 시켜도 50% 그대로입니다.</p>
+<p>셋째는 둘째와 같은 날 못 참았지만 그 뒤로도 사흘마다 계속 시킵니다. 열한 번으로 셋 중 가장 많습니다. 준수율은 91%로 끝납니다.</p>
+<p>준수율은 쓴 것만 보기 때문에 쓸 때만 움직입니다. 안 시킨 날은 흔적이 남지 않습니다. 한 번 깬 사람이 숫자를 되돌리려면 같은 것을 제때 또 사는 수밖에 없습니다. 게임이라면 맞는 계산입니다. 불덩이는 던지라고 있는 것이고 쿨타임은 속도를 맞춰 줄 뿐이니까요. 하지만 여기 적는 것 중에는 아예 안 누르는 편이 가장 좋은 것이 많습니다.</p>
+<h2>일어나지 않은 일을 세기</h2>
+<p>옆에 숫자가 하나 더 있습니다. 이번 달 예상 절약 금액입니다. 이 숫자는 안 시킨 것을 세어 보려고 합니다. 역시 첫 버전부터 있었고, 터무니없이 큰 금액을 막는 장치가 붙은 것 말고는 계산식이 그대로입니다.</p>
+<p>먼저 규칙대로면 30일에 몇 번 쓸 수 있는지 구합니다. 배달은 열 번입니다. 여기서 이번 달에 쓴 횟수를 빼고, 하나를 더 빼고, 남은 수에 가격을 곱합니다.</p>
+<p>매달 1일에 해 보면 이렇습니다. 아직 아무것도 하지 않았습니다. 10 빼기 0 빼기 1은 9이고, 25,000원을 곱합니다. 앱은 22만 5천 원을 아꼈다고 말합니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/ko/savings.png" alt="예상 절약이 1일에 22만 5천 원에서 시작해 규칙을 지킨 사람은 0원으로 내려가는 그림" loading="lazy"><figcaption>위의 두 사람을 같은 식으로 계산했습니다. 아래는 이번 달에 한 번도 쓰기 전 추천 아이템마다 나오는 금액입니다.</figcaption></figure>
+<p>그다음부터는 0원이 될 때까지 시킬 때마다 25,000원씩 줄어듭니다. 규칙을 지켜 시킨 것도 마찬가지입니다. 준수율 100%인 첫째는 0원으로 한 달을 마칩니다. 소개 화면은 쿨타임을 지킬 때마다 얼마나 절약했는지 알려 준다고 약속하는데, 제때 쓸 때마다 이 숫자가 하는 일은 내려가는 것입니다.</p>
+<p>느린 것도 보지 못합니다. 한 달에 한 번 쓰기로 한 것은 1 빼기 0 빼기 1이라 늘 0원입니다. 6개월에 한 번인 전자기기는 50만 원으로 쇼핑 목록에서 가장 비싸지만 한 푼도 더하지 못합니다. 6,000원짜리 카페는 매달 84,000원에서 시작합니다.</p>
+<p>문제는 비교하는 대상입니다. 이 식은 내 규칙이 허락하는 가장 많은 횟수와 지금을 견줍니다. 정말 아낀 돈을 알려면 규칙이 없던 때 얼마나 자주 시켰는지를 알아야 하는데, 앱은 그걸 묻지 않습니다.</p>
+<p>화면에는 '예상'이라고 적혀 있고, 둘째도 여기서는 17만 5천 원으로 인정을 받습니다. 다만 누가 한 달을 잘 보냈는지를 두고 두 숫자의 말이 다릅니다. 준수율은 첫째를 고르고, 절약은 둘째를 고릅니다.</p>
+<p>그런데도 저는 이 둘에게 자리를 더 내주었습니다. 11월 29일의 같은 정리에서 홈 맨 위에 있던 '사용 가능', '쿨타임 중' 개수를 뺐습니다. 아래 목록에 이미 보이기 때문입니다. 그 자리에는 준수율과 예상 절약만 남았습니다. 하루 뒤에는 절약 금액 밑에 제 다른 앱 퇴사각으로 가는 줄을 달았습니다. 그 돈이 퇴사를 얼마나 앞당기는지 보여 주는 길입니다.</p>
+<h2>폰을 꺼내기 전에</h2>
+<p>두 숫자가 끼어들지 않는 자리가 하나 있습니다. 무엇을 누르기 전, 아직 기다리는 중인지 궁금한 그 순간입니다.</p>
+<p>폰에게 묻기가 곤란한 까닭은 가게도 폰 안에 있기 때문입니다. 11월에 애플 워치 앱을 만들면서 코드 맨 위에 그렇게 적어 두었습니다. 폰을 꺼내면 쇼핑 앱이 한 번 더 손에 닿는다고요. 워치는 손목에서 답을 보고 끝내는 자리입니다.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/ko/watch.png" alt="쿨타임 목록과, 배달 음식이 1일 20시간 남은 고리를 보여 주는 워치 앱" loading="lazy"><figcaption>워치 앱입니다. 무엇이 쿨타임 중이고 무엇을 써도 되는지 보여 줍니다.</figcaption></figure>
+<p>목록과 고리와 남은 시간이 보입니다. 아직인데 '썼어요'를 누르면 한 번 묻습니다. "아직 쿨타임 중이에요. 그래도 남길까요?" 단추 하나는 '남기기'이고 다른 하나는 '참을게요'입니다. Siri에게 물어도 같은 답을 들을 수 있고, 일찍 썼다고 말하면 똑같이 되묻습니다.</p>
+<p>'참을게요'는 아무 일도 하지 않습니다. 질문이 닫히고 고리는 계속 찹니다. 어디에도 세지 않으니 두 숫자는 그 단추가 눌린 줄 모릅니다.</p>
+<p>이 앱이 있는 까닭은 그 단추인데, 지금은 눌러도 기록이 남지 않습니다.</p>
+<p><a href="https://m1zz.github.io/CoolTime/ko/?ct=blog-ko">쿨타임</a>에서는 다섯 가지까지 무료로 쿨타임을 걸 수 있고, 깨기 전 경고와 워치 앱도 무료입니다. 원이 알려 주는 남은 시간은 믿으셔도 됩니다. 절약 금액은 조금 깎아서 봐 주세요. 매달 1일에는 특히 그렇습니다.</p>
+</article>
+<footer><p>한국에서 혼자 iOS 앱을 만들고, 개발자 아카데미에서 멘토로 일합니다. 일상에 쓰는 작은 앱을 만들며 그 과정을 적어 둡니다. <a href="/notes/ko/">다른 글</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

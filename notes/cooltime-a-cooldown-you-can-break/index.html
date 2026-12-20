@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<title>A cooldown you&#x27;re allowed to break</title>
+<meta name="description" content="I put a game&#x27;s cooldown timer on takeout and shopping. A game can lock the button. My app can&#x27;t, so it keeps score, and the score has a blind spot.">
+<link rel="canonical" href="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A cooldown you&#x27;re allowed to break">
+<meta property="og:description" content="I put a game&#x27;s cooldown timer on takeout and shopping. A game can lock the button. My app can&#x27;t, so it keeps score, and the score has a blind spot.">
+<meta property="og:url" content="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/CoolTime/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A cooldown you're allowed to break", "description": "I put a game's cooldown timer on takeout and shopping. A game can lock the button. My app can't, so it keeps score, and the score has a blind spot.", "datePublished": "2027-05-04", "dateModified": "2027-05-04", "inLanguage": "en", "mainEntityOfPage": "https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/CoolTime/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "CoolTime", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755988507"}}</script>
+</head>
+<body><main>
+<nav><a href="/">Leeo</a> · <a href="https://m1zz.github.io/notes/ko/cooltime-a-cooldown-you-can-break/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/cooltime-a-cooldown-you-can-break/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/cooltime-a-cooldown-you-can-break/" hreflang="zh-Hans">中文</a> · <a href="https://m1zz.github.io/notes/es/cooltime-a-cooldown-you-can-break/" hreflang="es">Español</a></nav>
+<article>
+<h1>A cooldown you&#x27;re allowed to break</h1>
+<p class="meta">By Leeo · <time datetime="2027-05-04">May 4, 2027</time></p>
+<p>In a game, you throw the fireball and its icon goes dark. A shadow sweeps around it like a clock hand. Until the sweep is done you can hammer the button as much as you like, and nothing comes out.</p>
+<p>Now try that with fried chicken. You ordered on Friday and it's Sunday. The delivery app is right there and it would love to help. No icon is dark.</p>
+<p><a href="https://m1zz.github.io/CoolTime/en/?ct=blog-en">CoolTime</a> is my attempt to paint that shadow on real things. You add something you spend money on, say how long to wait between two goes, and press Use when you've had it. The circle goes dark and slowly fills back up. The first version, from December 2, 2025, came with a set of suggestions: food delivery every three days, a café every two, clothes every two weeks, electronics every six months. Its welcome screen said it outright: like skill cooldowns in a game.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/sweep.gif" alt="A dial with a pizza darkens when it&#x27;s used, fills over three days, and is broken on day two" loading="lazy"><figcaption>A drawing of the app's rule with food delivery set to three days. Breaking on day two starts the three days again.</figcaption></figure>
+<h2>The button that isn't grey</h2>
+<p>There's one place where I couldn't copy the game. A game owns the fireball. I don't own your dinner. If my app refused to let you press Use on a Sunday, the chicken would still arrive, and the app would simply not know about it.</p>
+<p>So on a cooling item, the button isn't disabled. It's orange, it has a lightning bolt, and it says Break. Press it and a sheet comes up with the time left and one warning: using it now will lower your compliance rate. There's a box that asks why, which you can leave empty, and a place for what it really cost. Then you press Break cooldown, and the app writes it down.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/break.png" alt="The home screen with orange Break buttons, and the sheet that opens when you press one" loading="lazy"><figcaption>Screenshots from the current version, with sample data. Prices are in won.</figcaption></figure>
+<p>Two things happen at that point. The use is marked as a broken one, forever. And the wait starts over from zero. If you were two days into three, you aren't one day away any more, you're three.</p>
+<p>That sheet has barely changed in a year. In the first version the warning had a headline too, "On cooldown!", sitting just below the time left. On November 29 I went through the app removing things that were said twice, and the headline went. When I split the app into free and paid in November, the warning stayed on the free side, along with the note and the cost.</p>
+<p>There's a way around it, I should say. Press and hold a cooling item and the menu offers Reset cooldown. The item is ready again at once, with no sheet, no question and no mark. It's useful when you pressed Use by accident. It's also a back door, and it's been there since the first version.</p>
+<h2>What the score can see</h2>
+<p>Since the app can't stop you, the compliance rate has to do the work the grey button does in a game. The sum is short. Take the number of uses, subtract the broken ones, divide by the number of uses.</p>
+<p>Here are three people with the same rule, delivery every three days, over a 30-day month.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/rate.png" alt="Three rows of orders over thirty days with compliance rates of 100, 50 and 91 percent" loading="lazy"><figcaption>Worked out with the app's own formula. The three people are made up.</figcaption></figure>
+<p>The first orders every third day on the dot. Ten orders, 250,000 won, and a perfect 100%.</p>
+<p>The second orders on day one, gives in two days later, and then stops for the rest of the month. Two orders, 50,000 won. Their rate is 50%, and it stays at 50% through nearly four weeks of not ordering anything.</p>
+<p>The third gives in on the same day as the second, then goes on ordering every three days. Eleven orders, the most of anyone. They finish on 91%.</p>
+<p>The rate only looks at uses, so it only moves when you use something. Not ordering leaves no trace in it. If you've slipped once and want the number to go back up, the one way to do it is to buy the thing again, on time. In a game that would make sense, because you're supposed to throw the fireball. The cooldown is there to pace you. Here, for a lot of the list, never pressing the button would be the best result there is.</p>
+<h2>Counting what didn't happen</h2>
+<p>There is a second number beside it, the estimated savings for the month, and that one does try to count the orders you didn't place. It's been there since the first version as well, and its formula hasn't changed, apart from a guard against absurdly large amounts.</p>
+<p>It works out how many times the rule would allow in 30 days. For delivery, that's ten. It subtracts the times you've used it this month, subtracts one more, and multiplies what's left by the price.</p>
+<p>Try it on the first of the month. You've done nothing yet. Ten minus zero minus one is nine, times 25,000 won. The app says you've saved 225,000 won.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/savings.png" alt="Estimated savings start at 225,000 won on day one and fall to zero for someone who follows the rule" loading="lazy"><figcaption>The same formula for two of the people above. Below, what each suggested item shows before you've used it once this month.</figcaption></figure>
+<p>From there, every order takes 25,000 off until there's nothing left, including the ones that kept the rule. The person with the perfect 100% ends the month at zero. The welcome screens promise that every time you keep a cooldown, the app shows how much you saved. What the number does each time you use something on schedule is go down.</p>
+<p>It also can't see slow things. An item you allow once a month comes to one minus zero minus one, so it's always zero. Electronics every six months, at 500,000 won, is the most expensive thing to give in to in the shopping list, and it will never add a single won. Coffee, at 6,000, opens every month on 84,000.</p>
+<p>The trouble is what it compares you with. It measures you against the most your own rule allows. To know what you saved, it would have to know how often you ordered before you had a rule, and the app never asks.</p>
+<p>It's labelled as an estimate, and the second person does get some credit here, 175,000 won. But the two numbers don't agree about who had a good month. Compliance picks the first person. Savings picks the second.</p>
+<p>And I kept giving them more room. In the same clean-up on November 29, I took the counts of ready and cooling items off the top of the home screen, because the lists below already show them. What's left up there is compliance and savings. A day later I added a link under the savings figure that hands it to another app of mine, Toesagak, to show how much sooner you could quit your job.</p>
+<h2>Before the phone comes out</h2>
+<p>There's one place where neither number gets a say. It's the moment before you press anything, when you want to know if you're still waiting.</p>
+<p>The awkward thing about asking a phone is that the shop is also on the phone. I wrote that at the top of the Apple Watch app in November: take the phone out, and the shopping app is within reach one more time. The watch is for seeing the answer on your wrist and being done.</p>
+<figure><img src="https://m1zz.github.io/notes/cooltime-a-cooldown-you-can-break/img/watch.png" alt="The watch app showing a list of cooldowns and a ring with 1 day 20 hours left on food delivery" loading="lazy"><figcaption>The watch app. It shows what's cooling and what's ready.</figcaption></figure>
+<p>It shows the list, the ring and the time left. If you press Log a Use too early, it asks once: still cooling down, log it anyway? One button says Log It. The other says I'll Wait. Siri answers the same question out loud, and asks the same thing back if you tell it you've used something early.</p>
+<p>I'll Wait does nothing. It closes the question and the ring carries on. It isn't counted anywhere, so neither of my two numbers will ever know you pressed it.</p>
+<p>That's the press the whole app is for, and at the moment it goes unrecorded.</p>
+<p>You can put cooldowns on five things for free in <a href="https://m1zz.github.io/CoolTime/en/?ct=blog-en">CoolTime</a>, and the warning and the watch app come with that. The circle is right about how long you have left. Go easy on the savings figure, especially on the first of the month.</p>
+</article>
+<footer><p>Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made. <a href="/">More notes</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

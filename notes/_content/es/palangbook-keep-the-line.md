@@ -58,13 +58,13 @@ Poco después de la medianoche ya había también una respuesta como es debido. 
 
 Lo último que quité aquella noche fue la razón de ser de la app.
 
-Ahora hay un interruptor en los ajustes que se llama Make Moving Pictures (hacer dibujos que se mueven). En un dispositivo nuevo está apagado. Lo que ofrece la pantalla de inicio es una hoja en blanco. No hay botón de video ni conejo para calcar. Si ya estabas haciendo folioscopios, nada cambió, porque la app comprueba si hay dibujos en el dispositivo y deja el interruptor encendido.
+Puse un interruptor en los ajustes que se llama Make Moving Pictures (hacer dibujos que se mueven). En un dispositivo nuevo estaba apagado. Lo que ofrecía la pantalla de inicio era una hoja en blanco. No había botón de video ni conejo para calcar. Si ya estabas haciendo folioscopios, nada cambió, porque la app comprobaba si había dibujos en el dispositivo y dejaba el interruptor encendido.
 
 ![La pantalla de inicio con los dibujos en movimiento apagados y encendidos]({img}/switch.png "Un dibujo de lo que hay en la pantalla de inicio en cada caso. Un adulto también puede añadir fotos para dibujar encima.")
 
-Es algo raro para hacérselo a tu propia idea. Pero un comentario que dejé en el código lo dice sin rodeos: recién sacada de la caja, un niño recibe un cuaderno de dibujo, y los folioscopios son decisión de un adulto. Una hoja en blanco no necesita explicación. Una página que va antes de otra, con un fantasma encima, sí.
+Es algo raro para hacérselo a tu propia idea. Pero un comentario que dejé en el código lo decía sin rodeos: recién sacada de la caja, un niño recibe un cuaderno de dibujo, y los folioscopios son decisión de un adulto. Una hoja en blanco no necesita explicación. Una página que va antes de otra, con un fantasma encima, sí.
 
-Así que, si te bajas la app por los folioscopios, eso es lo primero que tienes que hacer. Los ajustes están detrás de una pequeña multiplicación, para reservarlos a los adultos.
+En diciembre decidí volver a dejarlo encendido. La función que la App Store enseña primero no se veía al instalar la app por primera vez. El interruptor sigue en los ajustes, detrás de una pequeña multiplicación para reservarlos a los adultos, así que quien quiera solo la hoja en blanco puede apagarlo.
 
 ![Dos páginas calcándose en un iPad]({img}/app.png "Palang Book en un iPad hoy, con los dibujos en movimiento encendidos.")
 

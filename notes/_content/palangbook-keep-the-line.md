@@ -64,13 +64,13 @@ By just after midnight there was a proper answer as well. A page that's been wip
 
 The last thing I took out that evening was the point of the app.
 
-There's now a switch in the settings called Make Moving Pictures. On a new device it's off. What the home screen offers is a white sheet. There's no video button and no bunny to trace. If you were already making flipbooks, nothing changed, because the app checks whether there are any drawings on the device and leaves the switch on.
+I put a switch in the settings called Make Moving Pictures. On a new device it was off. What the home screen offered was a white sheet. There was no video button and no bunny to trace. If you were already making flipbooks, nothing changed, because the app checked whether there were any drawings on the device and left the switch on.
 
 ![The home screen with moving pictures off and on]({img}/switch.png "A drawing of what's on the home screen in each case. A grown-up can also add pictures to draw over.")
 
-It's an odd thing to do to your own idea. But a comment I left in the code puts it plainly: out of the box a kid gets a sketchbook, and flipbooks are a grown-up's call. A white sheet doesn't need explaining. A page that comes before another page, with a ghost on it, does.
+It's an odd thing to do to your own idea. But a comment I left in the code put it plainly: out of the box a kid gets a sketchbook, and flipbooks are a grown-up's call. A white sheet doesn't need explaining. A page that comes before another page, with a ghost on it, does.
 
-So if you get the app for the flipbooks, that's the first thing to do. The settings are behind a small multiplication problem, to keep them for the adults.
+In December I decided to leave it on again. The feature the App Store shows first wasn't there when you first installed the app. The switch is still in the settings, behind a small multiplication problem to keep them for the adults, so a grown-up who wants only the white sheet can turn it off.
 
 ![Two pages being traced on an iPad]({img}/app.png "Palang Book on an iPad today, with moving pictures on.")
 

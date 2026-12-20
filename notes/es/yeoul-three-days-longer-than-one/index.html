@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/">
+<title>Tres días deberían verse más largos que uno</title>
+<meta name="description" content="Hice una línea de tiempo en la que el espacio entre dos momentos es el tiempo que pasó. Después medí mis propias capturas de pantalla de la tienda.">
+<link rel="canonical" href="https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tres días deberían verse más largos que uno">
+<meta property="og:description" content="Hice una línea de tiempo en la que el espacio entre dos momentos es el tiempo que pasó. Después medí mis propias capturas de pantalla de la tienda.">
+<meta property="og:url" content="https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Gyeol/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Tres días deberían verse más largos que uno", "description": "Hice una línea de tiempo en la que el espacio entre dos momentos es el tiempo que pasó. Después medí mis propias capturas de pantalla de la tienda.", "datePublished": "2027-05-02", "dateModified": "2027-05-02", "inLanguage": "es", "mainEntityOfPage": "https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Gyeol/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Yeoul", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6808471728"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/es/">Leeo</a> · <a href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/yeoul-three-days-longer-than-one/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/yeoul-three-days-longer-than-one/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/" hreflang="zh-Hans">中文</a></nav>
+<article>
+<h1>Tres días deberían verse más largos que uno</h1>
+<p class="meta">Por Leeo · <time datetime="2027-05-02">2 de mayo de 2027</time></p>
+<p>En una lista, todo está a la misma distancia de todo lo demás. La vuelta a casa del hospital con un bebé queda justo debajo del nacimiento, y el primer cumpleaños queda justo debajo de la primera papilla. Uno de esos intervalos fue de tres días. El otro, de seis meses.</p>
+<p>Hago <a href="https://m1zz.github.io/Gyeol/en/?ct=blog-es">Yeoul</a>, una línea de tiempo que dibuja los intervalos. Anotas un momento, con una foto si quieres, y los momentos cuelgan de una línea vertical. El espacio entre dos de ellos depende de cuánto tiempo pasó. Tres días y cinco días se dibujan de tres a cinco.</p>
+<p>Esa última frase está en la descripción de la app desde el primer commit. Tengo una prueba que la comprueba. Mientras escribía este artículo la medí en las pantallas reales, y es cierta menos veces de lo que yo pensaba.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/shrink.gif" alt="Tres momentos separados por tres y cinco días, que se van apretando a medida que la línea de tiempo se alarga" loading="lazy"><figcaption>La regla de espaciado de la propia app. En los tres primeros momentos no cambia nada. Solo se añade uno posterior. Un punto es la unidad de longitud del iPhone.</figcaption></figure>
+<h2>Una sola escala para todo</h2>
+<p>La primera versión es de la mañana del 4 de septiembre. Su regla principal es un único número para cada línea de tiempo: cuántos puntos de pantalla vale un día.</p>
+<p>Usar un solo número para toda la línea es lo que la hace honesta. Una semana mide lo mismo arriba que abajo, así que puedes comparar dos intervalos cualesquiera con solo mirar. La app elige el número de modo que la línea de tiempo entera salga de unos 2.400 puntos de alto, unas tres pantallas de iPhone, y un día nunca recibe más de 40.</p>
+<p>Luego hay dos límites. Un intervalo no puede ser menor de 26 puntos, porque las tarjetas se tocarían y no quedaría sitio para la etiqueta. Y no puede ser mayor de 560, porque nadie quiere desplazarse a través de cuatro años de nada.</p>
+<p>Un intervalo que llega al límite superior se recorta, y la app lo dice. La línea se convierte en puntos, y al lado puedes leer cuánto duró de verdad, por ejemplo 2 yr 4 mo (2 años y 4 meses).</p>
+<p>Lo probé todo con tres días y cinco días. En la pantalla del simulador salieron 285 y 475 píxeles, que es exactamente tres a cinco. Puse los dos números en la nota de aquel primer commit.</p>
+<h2>La prueba equivocada</h2>
+<p>Fíjate en lo que había probado. Tres días y cinco días hacen una línea de tiempo de ocho días.</p>
+<p>En octubre escribí pruebas en condiciones, para que la app se revisara antes de cada versión. Una de ellas tiene un comentario que dice que esta es la promesa de la app. Construye una línea de tiempo de ocho días de largo y confirma el tres a cinco. Pasa siempre, y pasaría cualquier día del año, porque nunca se cruza con la vida de nadie.</p>
+<p>Las líneas de tiempo reales son largas. Si la tuya abarca un año, a un día le tocan unos seis puntos y medio, y tres días necesitarían veinte. El mínimo es 26, así que tres días reciben 26. Un día también. Una sola tarde también.</p>
+<p>Eso se puede convertir en una regla. Cualquier intervalo más corto que más o menos el uno por ciento de la línea de tiempo entera se dibuja con el mínimo. En cuanto tu línea de tiempo mide 277 días, tres días y un día son la misma imagen. Cualquier intervalo más largo que más o menos el 23 por ciento se recorta. Entre esos dos, la promesa se cumple.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/limits.png" alt="Para líneas de tiempo de ocho días a diez años, qué intervalos están a escala" loading="lazy"><figcaption>Calculado a partir de la regla de la app. Cada barra muestra todos los intervalos posibles en una línea de tiempo de esa longitud. La escala de arriba crece por múltiplos, así que la parte naranja es más pequeña en días de lo que parece.</figcaption></figure>
+<h2>Estaba en las capturas</h2>
+<p>Tengo líneas de tiempo de ejemplo para las imágenes del App Store. Una de ellas son tres años de viajes, e incluye una visita corta a Islandia: llegada, dos días, una cascada, tres días, otra cascada.</p>
+<p>Yeoul también puede reunir todos los momentos que llevan la misma etiqueta y dibujar con ellos una línea de tiempo nueva. Así que hay una segunda captura que muestra solo la parte de Islandia, las mismas tres tarjetas.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/store.png" alt="Los mismos tres momentos dentro de una línea de tiempo de tres años y por separado" loading="lazy"><figcaption>Dos de mis propias capturas del App Store, con el espacio entre las tarjetas en puntos. Izquierda: dos días y tres días son iguales. Derecha: dos a tres.</figcaption></figure>
+<p>Hice las dos imágenes para lucir una app cuyo argumento de venta es que los intervalos son distintos. En la de la izquierda, no lo son.</p>
+<p>La de la derecha demuestra que la idea sí funciona. Cuando la línea de tiempo solo mide cinco días, dos días y tres días salen con 80 y 120. Había construido la vista de etiquetas para juntar momentos de sitios distintos. Resulta que también es una lupa, porque cuando tomas menos momentos, los días recuperan su tamaño.</p>
+<h2>Solo reconoce uno de los dos</h2>
+<p>Esta es la parte que me molesta más que los límites. A los dos extremos no se los trata igual.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/six.png" alt="Seis intervalos de una línea de tiempo de tres años, a escala y tal como se dibujan" loading="lazy"><figcaption>Los seis intervalos de los viajes de ejemplo. El gris de arriba es lo que pide la escala, y debajo está lo que dibuja la app.</figcaption></figure>
+<p>Cuando un intervalo se recorta, te salen puntos. Cuando un intervalo se estira, no te sale nada. La línea es continua, igual que las líneas que están a escala. Mi prueba de octubre incluso se asegura de ello: comprueba que un intervalo corto retenido en el mínimo no quede marcado.</p>
+<p>Recortar quita algo, y es fácil ver por qué eso necesita una marca. Darle a un intervalo corto algo de espacio de más parece inofensivo. Pero una línea continua dice «esto está a escala», y en esta línea de tiempo lo dice junto a un intervalo al que se ha hecho cuatro veces más alto.</p>
+<p>El extremo largo tiene una versión más pequeña del mismo problema. En los viajes de ejemplo, 282 días y 656 días aparecen los dos con puntos y los dos con exactamente 560 puntos. Uno es más del doble del otro. Solo lo que está escrito junto a la línea los distingue.</p>
+<p>Entonces ese texto carga con mucho peso. Está en cada intervalo, y tiene un defecto propio. La app recuerda la hora del día junto con la fecha, aunque solo te muestra la fecha. Anota un momento a las nueve de la noche y otro a las ocho de la mañana siguiente, y solo han pasado once horas, así que la etiqueta dice «Same day» (mismo día). Es algo pequeño de arreglar. También está en el único sitio del que yo dependía para que fuera correcto cuando el dibujo no lo es.</p>
+<h2>Las tarjetas también tienen altura</h2>
+<p>Una medida más. Los espacios de la derecha de aquella imagen son 80 y 120, como debe ser. Pero ¿es eso lo que ves?</p>
+<p>Hay un punto junto a cada tarjeta, y una línea que pasa por los puntos. El ojo va de punto a punto. Esa distancia incluye la tarjeta que hay en medio, y las tarjetas no son todas del mismo tamaño. La de la foto grande mide 193 puntos de alto, la siguiente 157.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/dots.png" alt="La misma captura, medida de punto a punto" loading="lazy"><figcaption>La línea de tiempo de la etiqueta de antes. Entre las tarjetas es dos a tres. Entre los puntos es casi uno a uno.</figcaption></figure>
+<p>Dos días son 274 y tres días son 284. El espacio guarda la proporción y la imagen no.</p>
+<p>Mi sitio web comete una versión más pulcra del mismo error. Tiene una pequeña demostración que usa los números de la app, dibujada más pequeña, con una altura fija para cada entrada. Una nota en su código dice que los dos primeros intervalos se ven de tres a cinco. De punto a punto, son tres a cuatro.</p>
+<h2>Un nombre de una sola letra</h2>
+<p>La app tuvo otro nombre durante su primera mañana. Se llamaba Gyeol, una palabra coreana que significa veta, como la veta de la madera. El primer icono llevaba ese único carácter sobre un fondo de líneas pautadas muy tenues.</p>
+<p>En coreano se escribe con un solo carácter, y el App Store quiere un nombre de al menos dos. Así que poco más de una hora después de terminar el icono, fue sustituido. Yeoul es un tramo de un arroyo donde el agua corre poco profunda y rápida.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/names.png" alt="Los tres iconos" loading="lazy"><figcaption>El primer icono dice Gyeol, el segundo Yeoul. El tercero dibuja lo que significa la palabra: agua que se curva alrededor de unas piedras.</figcaption></figure>
+<p>El nombre antiguo sigue ahí si lo buscas. Mi página web de la app tiene Gyeol en su dirección, porque cambiarla rompería el enlace de la tienda.</p>
+<p>Otra palabra tardó más. Hasta el 10 de noviembre, la versión coreana llamaba a cada entrada sageon. Significa suceso, y también es como se le llama a un caso policial. Alguien que usaba la app señaló que sonaba a accidentes e incidentes, y ahora es un momento.</p>
+<h2>Lo que prometería hoy</h2>
+<p>En noviembre añadí un ajuste que hace que todos los intervalos tengan la misma altura. El tiempo transcurrido sigue escrito al lado, pero el dibujo no afirma nada. Comparado con lo que he medido aquí, es el modo más honesto que tiene la app, lo cual resulta un poco incómodo de decir del interruptor que apaga la idea principal.</p>
+<p>La idea principal sigue valiendo para un viaje, unas semanas, los primeros meses de algo. Para una línea de tiempo de años, vale para los intervalos del medio, y los más pequeños necesitan una marca propia que diga que han recibido más espacio del que se ganaron. Eso todavía no lo he hecho.</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/app.png" alt="Yeoul hoy: una línea de tiempo, un momento abierto y el editor" loading="lazy"><figcaption>La app de hoy con los viajes de ejemplo. En la primera imagen, el intervalo de 5 meses y 21 días es uno de los que están a escala.</figcaption></figure>
+<p>En <a href="https://m1zz.github.io/Gyeol/en/?ct=blog-es">Yeoul</a> puedes dibujar dos líneas de tiempo gratis, con tantos momentos y fotos como quieras. Las cortas son las que mejor lo muestran. Si tienes una larga, etiqueta la semana que te importa y mírala por separado.</p>
+</article>
+<footer><p>Desarrollador independiente de iOS en Corea y mentor en la Developer Academy. Hago apps pequeñas para el día a día y escribo cómo nace cada una. <a href="/notes/es/">Más notas</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>

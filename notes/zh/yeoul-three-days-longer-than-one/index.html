@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/notes/ko/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="ja" href="https://m1zz.github.io/notes/ja/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="es" href="https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/">
+<title>三天看起来应该比一天长</title>
+<meta name="description" content="我做了一条时间线，两个时刻之间隔多远，就是过去了多少时间。然后我量了量自己放在商店里的截图。">
+<link rel="canonical" href="https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/">
+<link rel="alternate" type="application/rss+xml" title="Leeo" href="/feed.rss">
+<meta property="og:type" content="article">
+<meta property="og:title" content="三天看起来应该比一天长">
+<meta property="og:description" content="我做了一条时间线，两个时刻之间隔多远，就是过去了多少时间。然后我量了量自己放在商店里的截图。">
+<meta property="og:url" content="https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/">
+<meta property="og:site_name" content="Leeo">
+<meta property="og:image" content="https://m1zz.github.io/Gyeol/img/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/notes/notes.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "三天看起来应该比一天长", "description": "我做了一条时间线，两个时刻之间隔多远，就是过去了多少时间。然后我量了量自己放在商店里的截图。", "datePublished": "2027-05-02", "dateModified": "2027-05-02", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/yeoul-three-days-longer-than-one/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/Gyeol/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Yeoul", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6808471728"}}</script>
+</head>
+<body><main>
+<nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/yeoul-three-days-longer-than-one/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/yeoul-three-days-longer-than-one/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/yeoul-three-days-longer-than-one/" hreflang="es">Español</a></nav>
+<article>
+<h1>三天看起来应该比一天长</h1>
+<p class="meta">作者 Leeo · <time datetime="2027-05-02">2027年5月2日</time></p>
+<p>在列表里，每样东西和别的东西之间的距离都一样。带着宝宝出院回家紧挨在出生下面，一岁生日紧挨在第一口辅食下面。其中一段间隔是三天，另一段是六个月。</p>
+<p>我做的是 <a href="https://m1zz.github.io/Gyeol/en/?ct=blog-zh">Yeoul</a>，一条会把间隔画出来的时间线。你记下一个时刻，愿意的话配一张照片，这些时刻就挂在一条竖线上。两个时刻之间的空当取决于过去了多少时间。三天和五天，就画成三比五。</p>
+<p>最后这句话从第一次提交起就写在应用的介绍里。我还有一个测试专门检查它。写这篇文章的时候，我在真实的界面上量了一下，它成立的时候比我以为的要少。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/shrink.gif" alt="相隔三天和五天的三个时刻，随着时间线变长被越压越扁" loading="lazy"><figcaption>用的是应用自己的间距规则。前三个时刻没有任何变化，只是在后面多加了一个。点是 iPhone 上的长度单位。</figcaption></figure>
+<h2>从头到尾一个比例</h2>
+<p>第一版是 9 月 4 日上午做出来的。它的核心规则是每条时间线只有一个数字：一天值屏幕上的多少个点。</p>
+<p>整条线只用一个数字，它才称得上老实。一个星期在顶上和在底下一样长，所以任意两段间隔，光看就能比较。应用挑这个数字的时候，会让整条时间线大约有 2,400 点高，差不多是三个 iPhone 屏幕，而且一天永远不超过 40。</p>
+<p>此外还有两个限制。一段间隔不能小于 26 点，否则卡片会贴在一起，标签也没地方放。它也不能大于 560，因为没有人想在四年的空白里一直往下滑。</p>
+<p>碰到上限的间隔会被截短，应用也会明说。线变成虚线，旁边能读到它实际有多长，比如 2 yr 4 mo（2 年 4 个月）。</p>
+<p>整套东西我是用三天和五天来测的。在模拟器的屏幕上，它们分别是 285 和 475 像素，正好三比五。我把这两个数字都写进了第一次提交的说明里。</p>
+<h2>测错了地方</h2>
+<p>看看我测的是什么。三天加五天，是一条八天的时间线。</p>
+<p>十月我写了正经的测试，好让应用在每次发布前都被检查一遍。其中一个带着一行注释，说这就是这款应用的承诺。它造出一条八天长的时间线，然后确认是三比五。它每次都通过，而且一年里哪一天跑都会通过，因为它从来没碰上过任何人的生活。</p>
+<p>真实的时间线是很长的。如果你的那条有一年，一天大约是六个半点，三天需要二十。最小值是 26，所以三天得到 26。一天也是。一个下午也是。</p>
+<p>这可以归结成一条规律。凡是短于整条时间线大约百分之一的间隔，都按最小值画。你的时间线一旦长到 277 天，三天和一天就是同一幅画面了。凡是长于大约百分之二十三的间隔，都会被截短。在这两者之间，承诺才成立。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/limits.png" alt="从八天到十年的时间线里，哪些间隔是按比例画的" loading="lazy"><figcaption>按应用的规则算出来的。每根条代表那个长度的时间线里所有可能出现的间隔。顶上的刻度是成倍增长的，所以橙色部分按天数算比看上去要短。</figcaption></figure>
+<h2>它就在截图里</h2>
+<p>我为 App Store 的图片准备了几条示例时间线。其中一条是三年的旅行，里面有一次短短的冰岛之行：到达，两天，一座瀑布，三天，另一座瀑布。</p>
+<p>Yeoul 还能把带同一个标签的时刻全部收集起来，用它们另画一条时间线。所以有第二张截图，只展示冰岛那一段，还是那三张卡片。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/store.png" alt="同样的三个时刻，在三年的时间线里，和单独拿出来" loading="lazy"><figcaption>我自己的两张 App Store 截图，标出了卡片之间的间隔，单位是点。左边：两天和三天一样长。右边：二比三。</figcaption></figure>
+<p>这两张图都是我做来展示这款应用的，而它的卖点正是间隔各不相同。在左边那张里，它们没有不同。</p>
+<p>右边那张说明这个想法本身是行得通的。时间线只有五天长的时候，两天和三天分别是 80 和 120。我做标签视图本来是为了把散在各处的时刻收到一起。结果发现它还是一面放大镜，因为你取的时刻少了，日子就找回了自己的大小。</p>
+<h2>两头里它只承认一头</h2>
+<p>下面这一点比那两个限制更让我在意。两头的待遇不一样。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/six.png" alt="三年时间线里的六段间隔，按比例该有的和实际画出来的" loading="lazy"><figcaption>示例旅行里的六段间隔。上面灰色的是比例要求的长度，下面是应用画出来的长度。</figcaption></figure>
+<p>一段间隔被截短，你会看到虚线。一段间隔被拉长，你什么都看不到。线是实线，和那些按比例画的线一模一样。我十月的那个测试甚至还特地确保这一点：它检查的是，被卡在最小值的短间隔没有被标出来。</p>
+<p>截短会拿走一些东西，这为什么需要一个记号很容易明白。给短间隔多留一点地方，看起来没什么害处。可一条实线的意思是“这是按比例的”，而在这条时间线上，它是在一段被拉高到四倍的间隔旁边这么说的。</p>
+<p>长的那一头也有同样的毛病，只是小一些。在示例旅行里，282 天和 656 天都是虚线，都正好是 560 点。其中一个比另一个的两倍还多。只有线旁边的文字能把它们分开。</p>
+<p>这样一来，那行文字的担子就很重了。每段间隔旁边都有它，而它自己也有一处毛病。应用除了日期还记着当天的时间，尽管它只给你看日期。晚上九点记下一个时刻，第二天早上八点再记一个，只过了十一个小时，于是标签上写的是“Same day”（同一天）。这个改起来不费事。可它偏偏出在我指望着画得不对时至少它要对的那个地方。</p>
+<h2>卡片也是有高度的</h2>
+<p>再量一样东西。那张图右边的间隔是 80 和 120，正是该有的样子。可你看到的是这个吗？</p>
+<p>每张卡片旁边有一个圆点，一条线从这些圆点中间穿过。眼睛是从圆点跳到圆点的。这段距离包括了中间的那张卡片，而卡片并不一样大。带大照片的那张高 193 点，下一张是 157。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/dots.png" alt="同一张截图，从圆点量到圆点" loading="lazy"><figcaption>还是前面那条标签时间线。卡片之间是二比三。圆点之间几乎是一比一。</figcaption></figure>
+<p>两天是 274，三天是 284。空当是成比例的，画面却不是。</p>
+<p>我的网站把同一个错误犯得更工整。上面有一个小演示，用的是应用里的数字，画得小一些，每个条目的高度是固定的。它代码里的一行注释说，头两段间隔呈现为三比五。从圆点到圆点量，是三比四。</p>
+<h2>只有一个字的名字</h2>
+<p>这款应用在它的第一个上午用的是另一个名字。它叫 Gyeol，是一个韩语词，意思是纹理，比如木头的纹理。第一个图标就是在一片淡淡的横线底纹上放了这一个字。</p>
+<p>在韩语里它只用一个字来写，而 App Store 要求名字至少两个字。所以图标做完一个多小时之后，它就被换掉了。Yeoul 是溪流里水又浅又急的那一段。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/names.png" alt="三个图标" loading="lazy"><figcaption>第一个图标上写的是 Gyeol，第二个是 Yeoul。第三个画的是这个词的意思：绕着石头流过去的水。</figcaption></figure>
+<p>旧名字找一找还在。这款应用的网页地址里有 Gyeol，因为改掉的话，商店里的链接就断了。</p>
+<p>另一个词花的时间更长。直到 11 月 10 日，韩语版一直把每条记录叫作 sageon。它的意思是事件，也是人们对警方案件的叫法。有位用户指出，这听起来像事故和案件，现在它叫“时刻”了。</p>
+<h2>今天我敢承诺的</h2>
+<p>十一月我加了一个设置，让每段间隔都一样高。中间隔了多久仍然写在旁边，但画面不再主张任何东西。和我在这里量到的相比，它是这款应用最老实的模式。对着一个用来关掉核心想法的开关说这话，多少有点尴尬。</p>
+<p>核心想法对一趟旅行、几个星期、某件事最初的几个月仍然成立。对一条跨越多年的时间线，它对中等长度的间隔成立，而最短的那些间隔需要一个自己的记号，说明它们得到的地方比它们该得的多。这个我还没做。</p>
+<figure><img src="https://m1zz.github.io/notes/yeoul-three-days-longer-than-one/img/app.png" alt="如今的 Yeoul：一条时间线、打开的一个时刻，以及编辑界面" loading="lazy"><figcaption>如今的应用，里面是示例旅行。在第一张图里，5 个月 21 天的那段间隔是按比例画的间隔之一。</figcaption></figure>
+<p>在 <a href="https://m1zz.github.io/Gyeol/en/?ct=blog-zh">Yeoul</a> 里可以免费画两条时间线，时刻和照片想放多少放多少。短的时间线最能看出效果。如果你有一条很长的，就给你在意的那个星期打上标签，把它单独拿出来看。</p>
+</article>
+<footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
+</main>
+<script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
+</body></html>
