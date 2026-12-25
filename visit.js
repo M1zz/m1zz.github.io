@@ -4,7 +4,7 @@
 //   누름   store/Goldweek/en/       App Store 로 가는 단추
 //   글     /go/goldweek/threads-0104  (go/ 의 넘김 쪽)
 window.leeoVisit = (function () {
-  var SITE = '';
+  var SITE = 'lee25';
   function send(path, isEvent) {
     if (!SITE || navigator.webdriver || !/github\.io$/.test(location.hostname)) return;
     var campaign = new URLSearchParams(location.search);
