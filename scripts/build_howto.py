@@ -168,7 +168,7 @@ def page(cfg, doc, lang, all_docs):
             out.append(f'<li><a href="{url_of(lang, d["slug"])}">{esc(d["langs"][lang]["h1"])}</a></li>')
         out.append("</ul>")
 
-    out.append(f'<footer><a href="{url_of(lang)}">{ui["hub"]}</a></footer></main></body></html>\n')
+    out.append(f'<footer><a href="{url_of(lang)}">{ui["hub"]}</a></footer></main><script defer src="https://m1zz.github.io/visit.js"></script></body></html>\n')
     return "\n".join(out)
 
 
@@ -189,7 +189,7 @@ def hub(cfg, lang, docs):
         for d in ds:
             out.append(f'<li><a href="{url_of(lang, d["slug"])}">{esc(d["langs"][lang]["h1"])}</a></li>')
         out.append("</ul>")
-    out.append("</main></body></html>\n")
+    out.append('</main><script defer src="https://m1zz.github.io/visit.js"></script></body></html>\n')
     return "\n".join(out)
 
 

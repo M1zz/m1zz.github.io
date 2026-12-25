@@ -147,7 +147,7 @@ def article(d):
 <footer><p>{esc(bio)} <a href="{home}">{more}</a></p></footer>
 </main>
 <script>document.querySelectorAll('a[href*="ct=blog-"]').forEach(a => a.href = a.href.replace(/ct=blog-[a-z]+/, "ct=notes"))</script>
-</body></html>
+<script defer src="https://m1zz.github.io/visit.js"></script></body></html>
 """
 
 
@@ -199,7 +199,7 @@ def main():
 <p class="lead">{esc(L[l][5])}</p>
 <h2>{L[l][7]}</h2>
 {listing(x)}
-</main></body></html>
+</main><script defer src="https://m1zz.github.io/visit.js"></script></body></html>
 """)
     home = head("Leeo, indie iOS developer", BIO, f"{SITE}/", {"@context": "https://schema.org", "@type": "ProfilePage", "mainEntity": PERSON}, extra=VERIFY)
     block = f"<h2>Notes from making them</h2>\n{listing(notes)}\n" + ("<p>" + " · ".join(f'<a href="/notes/{l}/" hreflang="{L[l][1]}">{L[l][0]}</a>' for l in by) + "</p>\n" if by else "") if notes else ""
@@ -209,7 +209,7 @@ def main():
 <p><a href="/app-portfolio/">See all the apps</a> · <a href="https://x.com/leeoios" rel="me">X</a> · <a href="https://www.threads.com/@lee25_ios" rel="me">Threads</a> · <a href="https://www.instagram.com/lee25_ios/" rel="me">Instagram</a></p>
 {block}<h2>iPhone guides</h2>
 <p><a href="/howto/en/">English</a> · <a href="/howto/ko/" hreflang="ko">한국어</a> · <a href="/howto/ja/" hreflang="ja">日本語</a></p>
-</main></body></html>
+</main><script defer src="https://m1zz.github.io/visit.js"></script></body></html>
 """)
     urls = [(f"{SITE}/", notes[0]["date"] if notes else "")] + [(d["url"], d.get("updated", d["date"])) for d in notes + sum(by.values(), [])] + [(f"{SITE}/notes/{l}/", x[0]["date"]) for l, x in by.items()]
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
