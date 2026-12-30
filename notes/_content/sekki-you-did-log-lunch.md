@@ -2,6 +2,7 @@
 title: You logged lunch. Your friend's phone said you hadn't.
 description: In a meal diary shared with friends, an empty space says something about a person. Mine was saying it whenever an upload failed.
 date: 2026-12-27
+updated: 2026-12-30
 app: Sekki
 page: RoutineCamera
 store: 6755164924
@@ -70,18 +71,20 @@ You'd remove a person, and the next time the screen refreshed, they'd be asking 
 
 That day's work also added the things that should have been there as soon as people could see each other's photos and write under them: blocking, reporting, and an invitation you can send to somebody who doesn't have the app yet.
 
-## It still says it, sometimes
+## It still said it, sometimes
 
-I went back to today's code to check every claim in this article, and the sentence from the top isn't completely fixed.
+When I checked every claim in this article against the code, the sentence from the top turned out not to be completely fixed. The first version of the article ended by admitting that. Version 2026.52.3 fixes it, so here is what was left.
 
-![Today's friend screen when loading fails, with two messages that disagree]({img}/still.png "Drawn from today's code. The two messages are decided separately, and only one of them knows that loading failed.")
+![The friend screen when loading failed, before the fix, with two messages that disagree]({img}/still.png "Drawn from the code before the fix. The two messages were decided separately, and only one of them knew that loading had failed.")
 
-If your friend opens your page and nothing loads, the middle of the screen now admits it. But the line above it is decided on its own. It only checks whether it has any of today's meals, and it has none. So the two sit on one screen, the first saying you haven't logged anything, with a Nudge button, and the second saying the app has no idea.
+If your friend opened your page and nothing loaded, the middle of the screen admitted it. But the line above it was decided on its own. It only checked whether it had any of today's meals, and it had none. So the two sat on one screen, the first saying you hadn't logged anything, with a Nudge button, and the second saying the app had no idea. Now the first line appears only when your day has really been loaded and there's nothing in it.
 
-There's another one that takes longer to show. To save data, a friend's phone keeps what it has already seen. Days that are more than three days old are kept as they are, including days that were empty, because I'd assumed the past doesn't change. But a photo that arrives late changes the past. If your friend looked while it was missing and only comes back the following week, they'll see the old blank until they pull down to refresh.
+Another one took longer to show. To save data, a friend's phone keeps what it has already seen. Days more than three days old were kept as they were, including days that were empty, because I'd assumed the past doesn't change. But a photo that arrives late changes the past. Now, when your friend looks back at an empty day, their phone asks about it again, up to once a day, until the day is more than a month old.
 
-Both come from the same habit as the first one. The code has a way of writing down "nothing", and whenever it isn't sure, that's the handiest thing to write.
+The last one was on the sending side. The list was kept on the phone by then, but a day was still crossed off just before it was sent, so if the app was closed halfway through, that day could be lost. Now a day comes off the list only once it's known to have arrived.
+
+All three were the same habit as the first bug. Whenever the code wasn't sure, it wrote down whatever answer was handiest.
 
 ![Sekki today, with a day's meals and one meal opened]({img}/app.png "Today's app with sample meals.")
 
-[Sekki]({app}) is on the App Store, and logging meals and sharing them with friends are free. If a friend nudges you about a lunch you've already logged, please don't be cross with them. Until I fix that line, it may well be my fault.
+[Sekki]({app}) is on the App Store, and logging meals and sharing them with friends are free. If a friend nudges you about a lunch you've already logged, please don't be cross with them. The photo may not have left your phone yet. Open the app when you have a signal and it'll go.

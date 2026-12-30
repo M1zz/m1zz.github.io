@@ -64,18 +64,20 @@ Eliminabas a una persona y, la siguiente vez que la pantalla se actualizaba, esa
 
 El trabajo de ese día añadió también lo que tendría que haber estado desde que la gente pudo ver las fotos de los demás y escribir debajo: bloquear, denunciar y una invitación que puedes enviarle a alguien que todavía no tiene la app.
 
-## Todavía lo dice, a veces
+## Todavía lo decía, a veces
 
-Volví al código de hoy para comprobar cada afirmación de este artículo, y la frase del principio no está arreglada del todo.
+Cuando comprobé cada afirmación de este artículo con el código, resultó que la frase del principio no estaba arreglada del todo. La primera versión del artículo terminaba reconociéndolo. La versión 2026.52.3 de la app lo arregla, así que ahora cuento qué quedaba pendiente.
 
-![La pantalla de amigo de hoy cuando falla la carga, con dos mensajes que se contradicen]({img}/still.png "Dibujado a partir del código de hoy. Los dos mensajes se deciden por separado, y solo uno de ellos sabe que la carga falló.")
+![La pantalla de amigo cuando fallaba la carga, antes del arreglo, con dos mensajes que se contradicen]({img}/still.png "Dibujado a partir del código anterior al arreglo. Los dos mensajes se decidían por separado, y solo uno de ellos sabía que la carga había fallado.")
 
-Si tu amigo abre tu página y no carga nada, el centro de la pantalla ahora lo reconoce. Pero la línea de arriba se decide por su cuenta. Solo comprueba si tiene alguna de las comidas de hoy, y no tiene ninguna. Así que las dos conviven en una misma pantalla: la primera dice que no has registrado nada, con un botón de Nudge, y la segunda dice que la app no tiene ni idea.
+Si tu amigo abría tu página y no cargaba nada, el centro de la pantalla lo reconocía. Pero la línea de arriba se decidía por su cuenta. Solo comprobaba si tenía alguna de las comidas de hoy, y no tenía ninguna. Así que las dos convivían en una misma pantalla: la primera decía que no habías registrado nada, con un botón de Nudge, y la segunda decía que la app no tenía ni idea. Ahora la primera línea aparece solo cuando tu día se ha cargado de verdad y no hay nada en él.
 
-Hay otro caso que tarda más en notarse. Para ahorrar datos, el teléfono de un amigo conserva lo que ya ha visto. Los días de hace más de tres días se quedan como están, incluidos los que estaban vacíos, porque yo había dado por hecho que el pasado no cambia. Pero una foto que llega tarde cambia el pasado. Si tu amigo miró mientras faltaba y no vuelve hasta la semana siguiente, verá el hueco antiguo hasta que deslice hacia abajo para actualizar.
+Había otro caso que tardaba más en notarse. Para ahorrar datos, el teléfono de un amigo conserva lo que ya ha visto. Los días de hace más de tres días se quedaban como estaban, incluidos los vacíos, porque yo había dado por hecho que el pasado no cambia. Pero una foto que llega tarde cambia el pasado. Ahora, cuando tu amigo vuelve a mirar un día vacío, su teléfono pregunta otra vez, como mucho una vez al día, hasta que ese día tiene más de un mes.
 
-Los dos vienen de la misma costumbre que el primero. El código tiene una manera de anotar "nada", y cada vez que no está seguro, eso es lo que tiene más a mano para escribir.
+El último estaba en el lado del envío. Para entonces la lista ya se guardaba en el teléfono, pero cada día se seguía tachando justo antes de enviarlo, así que si la app se cerraba a la mitad, ese día se podía perder. Ahora un día sale de la lista solo cuando se sabe que ha llegado.
+
+Los tres venían de la misma costumbre que el primer error. Cada vez que el código no estaba seguro, anotaba la respuesta que tenía más a mano.
 
 ![Sekki hoy, con las comidas de un día y una comida abierta]({img}/app.png "La app de hoy con comidas de muestra.")
 
-[Sekki]({app}) está en el App Store, y registrar comidas y compartirlas con amigos es gratis. Si un amigo te da un toque por un almuerzo que ya registraste, por favor no te enfades con él. Hasta que arregle esa línea, bien puede ser culpa mía.
+[Sekki]({app}) está en el App Store, y registrar comidas y compartirlas con amigos es gratis. Si un amigo te da un toque por un almuerzo que ya registraste, por favor no te enfades con él. Puede que la foto todavía no haya salido de tu teléfono. Abre la app cuando tengas señal y se enviará.
