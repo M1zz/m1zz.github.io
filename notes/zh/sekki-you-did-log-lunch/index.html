@@ -21,13 +21,13 @@
 <meta property="og:image" content="https://m1zz.github.io/RoutineCamera/img/en/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="/notes/notes.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "你记了午饭，朋友的手机却说你没记", "description": "在和朋友共享的饮食日记里，一块空白是在评价一个人。而我的应用，每次上传失败都在这么说。", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "你记了午饭，朋友的手机却说你没记", "description": "在和朋友共享的饮食日记里，一块空白是在评价一个人。而我的应用，每次上传失败都在这么说。", "datePublished": "2026-12-27", "dateModified": "2026-12-30", "inLanguage": "zh-Hans", "mainEntityOfPage": "https://m1zz.github.io/notes/zh/sekki-you-did-log-lunch/", "author": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "publisher": {"@type": "Person", "name": "Leeo", "url": "https://m1zz.github.io/", "jobTitle": "Indie iOS developer", "description": "Indie iOS developer from Korea and Developer Academy mentor. I build small apps for everyday life and write down how each one gets made.", "sameAs": ["https://x.com/leeoios", "https://www.threads.com/@lee25_ios", "https://www.instagram.com/lee25_ios/", "https://github.com/M1zz"]}, "image": "https://m1zz.github.io/RoutineCamera/img/en/og.jpg", "about": {"@type": "SoftwareApplication", "name": "Sekki", "operatingSystem": "iOS", "applicationCategory": "Application", "url": "https://apps.apple.com/app/id6755164924"}}</script>
 </head>
 <body><main>
 <nav><a href="/notes/zh/">Leeo</a> · <a href="https://m1zz.github.io/notes/sekki-you-did-log-lunch/" hreflang="en">English</a> · <a href="https://m1zz.github.io/notes/ko/sekki-you-did-log-lunch/" hreflang="ko">한국어</a> · <a href="https://m1zz.github.io/notes/ja/sekki-you-did-log-lunch/" hreflang="ja">日本語</a> · <a href="https://m1zz.github.io/notes/es/sekki-you-did-log-lunch/" hreflang="es">Español</a></nav>
 <article>
 <h1>你记了午饭，朋友的手机却说你没记</h1>
-<p class="meta">作者 Leeo · <time datetime="2026-12-27">2026年12月27日</time></p>
+<p class="meta">作者 Leeo · <time datetime="2026-12-27">2026年12月27日</time> · 更新于 2026年12月30日</p>
 <p>“Leeo hasn't logged any food today.”（Leeo 今天还没有记录任何食物。）这行字下面有一个写着 Nudge（戳一下）的按钮。按下去，应用就会就那顿还没记的饭，轻轻戳 Leeo 一下。</p>
 <p>现在假设 Leeo 其实记了。12 点 40 分，他在一家没信号的餐馆里拍了照片，照片好端端地躺在他自己的日记里。只是它从没离开过他的手机。两边的屏幕上都没有哪句话提到这一点。</p>
 <p>我做的应用叫 <a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-zh">Sekki</a>，是一本用照片做成的饮食日记。Sekki 在韩语里是一日三餐的意思。吃之前拍一张，这一天就自己填上了。你还可以和朋友连起来，看彼此吃了什么，互相打气。日记只给自己看的时候，空白就只是空白。朋友能看到之后，空白的意思就成了你没做某件事，而我的应用给起空白来非常大方。</p>
@@ -60,13 +60,14 @@
 <p>你删了一个人，下次屏幕刷新的时候，对方却在请求加你为好友。所以现在你的便条不会被删掉，而是改写成“不”。没有回应和说了不，快速读代码的时候看着差不多。可如果说不的人是你，这两者就差得不能再远了。</p>
 <p>那天的工作还加上了一些东西，这些东西在大家能看到彼此的照片并在下面留言的那一刻起就应该有：拉黑、举报，以及可以发给还没装应用的人的邀请。</p>
 <h2>它有时候还是会这么说</h2>
-<p>为了核对这篇文章里的每一个说法，我回去看了今天的代码，发现开头的那句话并没有完全修好。</p>
-<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/still.png" alt="现在的好友页面在加载失败时的样子，两条互相矛盾的消息" loading="lazy"><figcaption>根据今天的代码画的。两条消息是分别决定的，只有其中一条知道加载失败了。</figcaption></figure>
-<p>如果朋友打开你的页面，什么都没加载出来，屏幕中间现在会承认这一点。但上面的那一行是单独决定的。它只检查自己手里有没有今天的餐食，而它一顿都没有。于是这两条待在同一个界面上，第一条带着 Nudge 按钮说你什么都没记，第二条说应用也不清楚。</p>
-<p>还有一个要更久才会显出来的问题。为了省流量，朋友的手机会把已经看过的内容留着。三天以前的日子会原样保留，包括那些空着的日子，因为我想当然地认为过去不会变。可是一张迟到的照片会改变过去。如果朋友在照片缺着的时候看过，下个星期才再来，那么在下拉刷新之前，他看到的还是原来的空白。</p>
-<p>这两个问题和最初那个出自同一个习惯。代码里有一种写下“什么都没有”的办法，而每当它拿不准的时候，这就是最顺手能写的东西。</p>
+<p>我拿这篇文章里的每一个说法去和代码核对，发现开头的那句话当时并没有完全修好。文章最初发布时，结尾就是这么承认的。2026.52.3 版本把它修好了，所以这里改成写当时还剩下什么。</p>
+<figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/still.png" alt="修复之前，好友页面加载失败时的样子，两条互相矛盾的消息" loading="lazy"><figcaption>根据修复之前的代码画的。两条消息是分别决定的，只有其中一条知道加载失败了。</figcaption></figure>
+<p>如果朋友打开你的页面，什么都没加载出来，屏幕中间会承认这一点。但上面的那一行是单独决定的。它只检查自己手里有没有今天的餐食，而它一顿都没有。于是这两条待在同一个界面上，第一条带着 Nudge 按钮说你什么都没记，第二条说应用也不清楚。现在，只有确实加载到了这一天、而里面真的什么都没有的时候，上面那一行才会出现。</p>
+<p>还有一个要更久才会显出来的问题。为了省流量，朋友的手机会把已经看过的内容留着。三天以前的日子会原样保留，包括那些空着的日子，因为我想当然地认为过去不会变。可是一张迟到的照片会改变过去。现在，朋友回头看某个空着的日子时，只要那天过去还不到一个月，手机就会重新问一次，大约一天最多一次。</p>
+<p>最后一个在发送这一边。那时清单已经保存在手机里了，但日期还是在发送之前就被划掉。如果发到一半应用被关掉，那一天就可能丢失。现在，只有确认已经送达的日子才会从清单上划掉。</p>
+<p>这三个问题和最初那个出自同一个习惯。每当代码拿不准的时候，它就写下最顺手的那个答案。</p>
 <figure><img src="https://m1zz.github.io/notes/sekki-you-did-log-lunch/img/app.png" alt="现在的 Sekki，一天的餐食和打开的一顿饭" loading="lazy"><figcaption>装了示例餐食的现在的应用。</figcaption></figure>
-<p><a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-zh">Sekki</a> 已经在 App Store 上架，记录餐食和与朋友分享都是免费的。如果朋友为了一顿你已经记过的午饭来戳你，请别生他们的气。在我修好那一行之前，这很可能是我的错。</p>
+<p><a href="https://m1zz.github.io/RoutineCamera/en/?ct=blog-zh">Sekki</a> 已经在 App Store 上架，记录餐食和与朋友分享都是免费的。如果朋友为了一顿你已经记过的午饭来戳你，请别生他们的气。照片可能还没离开你的手机。到有信号的地方打开一次应用，它就会发出去。</p>
 </article>
 <footer><p>我在韩国独自开发 iOS 应用，也在开发者学院做导师。我做一些日常用得上的小应用，并把制作过程记下来。 <a href="/notes/zh/">更多文章</a></p></footer>
 </main>
